@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "18chh70", "what": "'There is no dua' (the option for which jamarat you stop at for a long dua) was 'Dua yapılmaz', which reads as a ban ('dua is not to be made') and uses the non-standard 'dua yapmak'. Now 'Dua yoktur'."},
+  {"h": "2hibtf", "what": "'arrival tawaf' for a Qiran or Ifrad pilgrim was 'varış tavafı', which is not a Turkish term. Now 'kudûm tavafı', as the term sheet and every other batch write it."},
+  {"h": "bshnuw", "what": "'in all four schools' was 'dört mezhebe göre de' ('also according to four schools'), which does not say that all four agree. Now 'dört mezhebin hepsine göre'."},
+  {"h": "1uqu41p", "what": "'The plain of Arafah itself' was 'Bizzat Arafat düzlüğü'. 'Bizzat' means 'in person', so it is unidiomatic for a place. Now 'Arafat düzlüğünün kendisi'."}
+ ],
+ "source_issues": [
+  {"h": "ajnv8i", "ref": "muslim:1218, bukhari:1662", "issue": "The line says Dhuhr and Asr at Arafah were 'two rakahs each'. Neither cited text gives a number of rakahs. Muslim 1218 has only: ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا. Bukhari 1662 has only: يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ فِي السُّنَّةِ. The adhan, the two iqamahs and the combining are supported; the shortening is not in these texts."},
+  {"h": "14oby65", "ref": "abudawud:1984", "issue": "The line names the measure 'a fingertip's length'. The cited hadith gives no measure: لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ. It supports trimming, not shaving, for women, and nothing more."},
+  {"h": "87lznr", "ref": "bukhari:1840", "issue": "The line says a pilgrim in ihram may 'change into a clean set of ihram garments'. The cited hadith is only about washing the head in ihram: كَيْفَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَغْسِلُ رَأْسَهُ وَهُوَ مُحْرِمٌ ... فَصَبَّ عَلَى رَأْسِهِ. It says nothing about changing the ihram cloths."}
+ ],
+ "unsure": [
+  {"h": "524exw", "what": "'Yawm at-Tarwiyah' is kept as the transliteration 'Yevmü't-terviye', matching 'Yevmü'l-karr' in B-quiz-01. The term sheet gives 'terviye günü' for the Day of Tarwiyah, though. The sibling option 'Yawm an-Nahr' shares a key that is translated 'Bayramın birinci günü' (A-rites-05). So the options of 'The 8th of Dhul Hijjah is called…' mix Turkish names and transliterations. Whether all four should use one style is a decision across batches."}
+ ]
+}
