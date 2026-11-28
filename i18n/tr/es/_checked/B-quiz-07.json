@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "laitm9",
+   "what": "«el yihad de los ancianos, los jóvenes, los débiles y las mujeres»: «los jóvenes» means young people in general, so it reads as if the Hajj is the jihad of young adults. The hadith's word is الصغير (the child, the minor), and every other line in the Spanish pack that quotes this hadith (B-learn-02, B-learn-05, B-quiz-04) writes «los pequeños». Now «los ancianos, los pequeños, los débiles y las mujeres»."
+  },
+  {
+   "h": "un7jo5",
+   "what": "«por un error genuino» is a calque of 'genuine mistake' and reads as machine-made. The rest of the pack writes this as «verdadero» («por verdadero olvido», «en caso de verdadera necesidad»). Now «por un verdadero error o por olvido»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "The option says that at Arafah the Prophet ﷺ prayed Dhuhr and Asr 'two rakahs each'. Neither cited text gives a number of rakahs. Muslim 1218 has only «ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا», and Bukhari 1662 has «فَهَجِّرْ بِالصَّلاَةِ يَوْمَ عَرَفَةَ» and «كَانُوا يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ فِي السُّنَّةِ». The one adhan, the two iqamahs and the Dhuhr time are supported. The shortening comes from other reports, which the line does not cite. Minor. Translated faithfully."
+  },
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "The option gives a measure, 'a fingertip's length'. The cited hadith says only that women trim and do not shave: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It has no measure. The fingertip measure (قدر الأنملة) comes from other reports and the jurists. Minor. Translated faithfully."
+  },
+  {
+   "h": "87lznr",
+   "ref": "bukhari:1840",
+   "issue": "The statement has two parts: washing with water, and changing into a clean set of ihram garments. Bukhari 1840 supports only the first, and only for the head: «يَغْسِلُ رَأْسَهُ، وَهُوَ مُحْرِمٌ ... فَصَبَّ عَلَى رَأْسِهِ، ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ». It says nothing about changing garments. The app's own explanation credits that to Ibrahim al-Nakha'i, in a chapter heading of al-Bukhari, which is not among the refs. Minor. Translated faithfully."
+  },
+  {
+   "h": "qtabza",
+   "ref": "quran:2:203, tirmidhi:889",
+   "issue": "The line states the majority rule: whoever is still in Mina at sunset on the 12th stays and stones on the 13th. Neither cited text has the sunset condition. Both give only the choice: «فَمَن تَعَجَّلَ فِي يَوۡمَيۡنِ فَلَآ إِثۡمَ عَلَيۡهِ وَمَن تَأَخَّرَ فَلَآ إِثۡمَ عَلَيۡهِ» (2:203), and «أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ» (Tirmidhi 889). The condition comes from Ibn Umar's mawquf report in the Muwatta, which this line's refs do not include. This is the same gap reported for the explanation line j30mzi in B-quiz-04. Translated faithfully."
+  }
+ ],
+ "unsure": []
+}

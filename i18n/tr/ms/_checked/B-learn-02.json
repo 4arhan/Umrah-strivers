@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1ue1yzs", "what": "The line said the sunnah is 'mengisyaratkan tangan ke arahnya' (pointing the hand at it) and cited Bukhari. The English only says 'pointing to it', and the cited hadith says the Prophet ﷺ, riding a camel, pointed with an object he had: «أَشَارَ إِلَيْهِ بِشَىْءٍ كَانَ عِنْدَهُ وَكَبَّرَ». So the Malay put a detail into the hadith that it does not have. It now reads 'memberi isyarat ke arahnya'. This departs on purpose from the term sheet's general phrase for istilam from a distance, because this line cites that hadith."},
+  {"h": "uyxg4g", "what": "'mazhab Maliki menambah dam bagi orang yang tidak mampu itu' read as if the Malikis add, or offer, a dam for him. The ruling, that the person who cannot stone and delegates it owes a dam, was unclear. It now reads 'menurut mazhab Maliki, orang yang tidak mampu itu juga dikenakan dam', using the term sheet's word for 'is owed'."},
+  {"h": "oxw897", "what": "'Hotel yang tidak dalam jarak berjalan kaki' is ungrammatical: Malay does not negate a prepositional phrase with 'tidak' alone. It now reads 'Hotel yang berada di luar jarak berjalan kaki'."}
+ ],
+ "source_issues": [
+  {"h": "xgttbf", "ref": "bukhari:1653", "issue": "The English cites Bukhari {2}, {3} for 'Dhuhr to Fajr prayed there, shortened not combined'. The only text in refs, Bukhari 1653 (Anas), says only that he prayed Dhuhr and Asr at Mina on the day of Tarwiyah: «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». It does not mention Maghrib, Isha or Fajr, and it says nothing about shortening or about not combining. The second Bukhari number has no entry in refs, so the 'shortened not combined' claim rests on a text that is not listed. The Malay follows the English."},
+  {"h": "rwudrb", "ref": "bukhari:1607", "issue": "The line cites this hadith for 'a wheelchair, the electric carts and the upper floors are fully valid' for tawaf and sa'i. The hadith says only that he performed tawaf riding a camel and touched the corner with a crooked staff: «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ». It does not mention sa'i or upper floors. Wheelchairs, carts and upper floors are the scholars' analogy from riding, and the line does not say so. The Malay follows the English."},
+  {"h": "1ue1yzs", "ref": "bukhari:1613", "issue": "The English says pointing 'from afar with a takbir is the sunnah when it cannot be reached'. The hadith describes the Prophet ﷺ riding a camel and pointing with an object each time he reached the corner: «طَافَ النَّبِيُّ صلى الله عليه وسلم بِالْبَيْتِ عَلَى بَعِيرٍ، كُلَّمَا أَتَى الرُّكْنَ أَشَارَ إِلَيْهِ بِشَىْءٍ كَانَ عِنْدَهُ وَكَبَّرَ». It gives no condition about not being able to reach the Stone, and it does not mention distance. Pointing with a takbir is supported. Limiting it to 'when it cannot be reached' is an inference, a standard one. The Malay follows the English, without the added 'hand'."}
+ ],
+ "unsure": []
+}

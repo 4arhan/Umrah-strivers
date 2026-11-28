@@ -1,0 +1,9 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1wmupnw", "what": "'Covered in Level {1}' wrote the level name in lowercase (ngazi ya {1}); the term sheet fixes 'Level {1}' = Ngazi ya {1}, as the quiz screens write it. Same fix in 1mpyp1s, 1lrhcx5, 1ia0g3l and wp7ksi."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

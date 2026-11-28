@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "30tjgt", "what": "Badge rule 'Quran on {1} days' was 'Qur'ani katika siku {1}', which reads as finishing the Quran within {1} days; now 'Qur'ani katika siku {1} tofauti' (on {1} separate days). The screen-reader version of this badge in A-ui-15 (vm20ow) uses the same wording and needs the same fix."},
+  {"h": "us6kw7", "what": "'Nimepitwa na wakati wa kurusha vijiwe' uses the idiom kupitwa na wakati (to be out of date) and did not match the title of the help article it opens, which is 'Muda wa kurusha vijiwe umenipita' (A-ui-06, A-ui-12); now 'Soma: Muda wa kurusha vijiwe umenipita'."},
+  {"h": "13usgtr", "what": "'Swala inayofuata Makka' can be read as 'the prayer that follows Makkah'; now 'Swala inayofuata mjini Makka'."},
+  {"h": "1n3tkdr", "what": "'kwa ajili ya umma' in lower case reads as 'for the public'; the English says the Ummah, so now 'Umma', as A-ui-05 writes it."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

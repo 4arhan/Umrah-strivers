@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "bmz24n",
+   "what": "Inconsistent wording, not a meaning error: 'Track today' was आज का रिकॉर्ड रखें, but the visible button on the same card ('Track today→', A-ui-13 se7clh) reads आज का हिसाब रखें→. A screen-reader user would hear different words from what is on screen, so the label now matches: आज का हिसाब रखें."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

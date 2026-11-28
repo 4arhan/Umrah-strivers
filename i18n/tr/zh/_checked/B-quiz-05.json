@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "84qi8s",
+   "what": "\"without obscenity\" was rendered 不说秽语 (\"not saying obscene words\"). That limits rafath (يرفث) to speech and leaves out the intimacy the app itself names in the question. Now 远离淫秽和罪过."
+  },
+  {
+   "h": "u8ux24",
+   "what": "\"cut\" was rendered 剃发或剪发, and \"out of ihram until the {1}th\" as 开戒直到{1}日 (\"exit ihram until the {1}th\"), which is ungrammatical. Its sibling options in the same question (B-quiz-06) read 剪发，然后开戒，{1}日之前不在受戒状态, so this wrong option stood out by its wording. Now aligned with them."
+  },
+  {
+   "h": "1pxurtp",
+   "what": "\"feeding the poor\" (Quran 5:95, طعام مساكين) was rendered 施舍贫民 (\"giving alms to the poor\"), which drops the food element. Now 供养贫民, as the term sheet and sibling line 1v8zudj have it."
+  },
+  {
+   "h": "gn74ur",
+   "what": "The doubled verb 命令让 was a grammar slip. Now 吉卜利勒命令圣门弟子们提高声音."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1gb3d94",
+   "what": "\"a prayer of repentance\" is rendered 忏悔礼拜. I left it because it is a wrong answer option. The term sheet has no entry for tawbah, and A-plan-02 uses 悔过. Adding the term would settle 忏悔拜 vs 悔过拜."
+  },
+  {
+   "h": "jizyij",
+   "what": "The transliteration of alladhi as 艾莱兹 is not a fixed form on the term sheet. The rest of the line follows the sheet's sound choices, and the line is a wrong answer option."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "162b17p", "what": "The angel's reply from Muslim 2733 (\"Amin, and for you the same\") was \"dan bagi anda juga seperti itu\", while the same narrated words in A-plan-02 (91bqug) read \"dan untuk anda juga seumpamanya\". A quoted narration should read the same everywhere, and seumpamanya is closer to the Arabic bi-mithl (the like of it). It now uses the A-plan-02 wording."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "162b17p", "what": "refs has no text for muslim:2733, so the angel's words could not be checked against the Arabic. The line follows the English and the wording already used in A-plan-02."},
+  {"h": "5is6ge", "what": "The toast tells the pilgrim to long-press the icon for \"Saya sesat jalan\" and \"Nombor bantuan\", but the Android shortcut labels come from manifest.json, which is in English (\"I'm lost\", \"Help numbers\") and is not translated. A Malay reader will see English names in that menu. The other packs also translate them. Someone should decide whether to keep the English names here or translate the manifest."}
+ ]
+}

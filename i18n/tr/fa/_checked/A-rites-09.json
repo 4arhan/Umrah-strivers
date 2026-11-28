@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "mtdtus", "what": "'keep reciting until you begin tawaf' was «تا وقتی طواف را آغاز می‌کنید، به گفتن آن ادامه دهید». With the indicative, «تا وقتی … می‌کنید» reads as 'as long as / while you begin tawaf', so a pilgrim could carry the talbiyah into the tawaf. Now «تا آغاز طواف به تلبیه گفتن ادامه دهید», the wording A-rites-03 uses for the same line."},
+  {"h": "1atps9g", "what": "'He ﷺ stoned…' was «پیامبر ﷺ رمی کرد…», which adds a name the English does not have. The term sheet and the rest of the pack (A-rites-10, A-ui-10) use «او ﷺ». Now «او ﷺ رمی کرد…»."},
+  {"h": "awigtz", "what": "'He ﷺ stoned Jamrat al-Aqabah…' was «پیامبر ﷺ روز نحر…». Now «او ﷺ روز نحر…», for the same reason as 1atps9g."},
+  {"h": "1u1xlbo", "what": "'He ﷺ rode to the House…' was «پیامبر ﷺ روز نحر…». Now «او ﷺ روز نحر…». The later 'he said' keeps «پیامبر فرمود», because after Safiyyah «او فرمود» would read as Safiyyah speaking."},
+  {"h": "1m3bqgs", "what": "«سپس رو به کعبه الله را ستایش کنید» can be read as 'facing the Kaaba of Allah'. A comma now separates the two: «رو به کعبه، الله را ستایش کنید» (as A-rites-02 has it)."}
+ ],
+ "source_issues": [
+  {"h": "1atps9g", "ref": "bukhari:1736 (and bukhari:1723, the {2}, which refs does not list)", "issue": "Neither text describes the Prophet's own order 'stoned, then slaughtered, then shaved, then went to the House'. Bukhari 1736 has only the questions «حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ» and «نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ» and the answer «افْعَلْ وَلاَ حَرَجَ». Bukhari 1723 (from i18n/src/hadith.json) has «رَمَيْتُ بَعْدَ مَا أَمْسَيْتُ … حَلَقْتُ قَبْلَ أَنْ أَنْحَرَ … لاَ حَرَجَ». The first half of the line needs a source that narrates his sequence."},
+  {"h": "mdk3xe", "ref": "ibnmajah:3062", "issue": "The cited text is Jabir's «مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ» and nothing more. The dua «عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ» and Ibn Abbas are not in it. The card's own source line in data.js names al-Daraqutni for the dua, but refs does not include that text, so its wording could not be checked."},
+  {"h": "pbye1h", "ref": "muslim:1218, quran:2:198", "issue": "At al-Mash'ar, Muslim 1218 has only «فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا», with no set wording. Neither text says 'after every prayer in the days of Mina'. The card's source line in data.js cites Ibn Umar (a Bukhari chapter heading) and Quran 2:203 for that part; refs includes neither."},
+  {"h": "1rlom4i", "ref": "bukhari:1745, abudawud:1975", "issue": "The line says he 'exempted only the water-carriers of Zamzam and the herdsmen'. Bukhari has a permission for al-Abbas himself: «اسْتَأْذَنَ النَّبِيَّ … لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ». Abu Dawud has «رَخَّصَ لِرِعَاءِ الإِبِلِ فِي الْبَيْتُوتَةِ», which is about camel herders. Neither text says 'only'. The 'only', on which 'so for everyone else it is a duty' rests, is an inference."},
+  {"h": "1u1xlbo", "ref": "quran:22:29", "issue": "The English quotes «ثُمَّ لْيَقْضُوا تَفَثَهُمْ» as 'then let them complete their rites'. تَفَث is the grooming and dirt of ihram: the published English has 'end their untidiness' and Fooladvand has «آلودگی خود را بزدایند». 'Rites' is a tafsir reading, not the wording. The fa line quotes Fooladvand as the rules require, so at this point it reads differently from the English."}
+ ],
+ "unsure": []
+}

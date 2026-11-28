@@ -1,0 +1,9 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "tvnskk", "what": "'फ़ोन स्टोरेज को बनाए रखता है' reads as the compound noun 'phone storage' with no subject ('[it] keeps the phone storage'). It is now 'फ़ोन यह स्टोरेज बनाए रखता है' (the phone keeps this storage), which matches 'Storage kept by the phone'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

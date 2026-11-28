@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "amudi9",
+   "what": "\"If the {2}th passes with any stoning undone\" had become \"Herhangi bir taşlama yapılmadan {2} Zilhicce günü geçerse\". In Turkish that means \"if the {2}th passes without any stoning being done\", so the dam seemed owed only when no stoning at all had been done. A pilgrim who missed one stoning would think nothing was owed. It now reads \"Yapılmamış bir taşlama varken {2} Zilhicce günü geçerse hepsine göre dem gerekir.\""
+  },
+  {
+   "h": "dt2oo4",
+   "what": "\"bu yüzden üç gün daha sonra kaza edilir\" reads as \"so it is made up three days later\", not \"so the three days are made up later\". \"esas alınan görüş ise caiz görmez\" also had the view doing the allowing. It now reads \"Şafii mezhebinde esas alınan görüşe göre ise caiz değildir, bu yüzden üç günlük oruç sonradan kaza edilir\", the same wording as the matching line in A-rites-01 (15bdee1)."
+  },
+  {
+   "h": "4pmce5",
+   "what": "\"Malikiler veda tavafını sünnet sayar ve bir şey gerekmez\" made \"nothing is owed\" a separate, general statement instead of the Maliki view, right after the majority view that a dam is owed. It now reads \"Malikiler veda tavafını sünnet sayar; onlara göre bir şey gerekmez.\""
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ, الطِّيبَ الَّذِي بِكَ), and the cloak is not said to be perfumed. He is given two orders: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ (wash the perfume off you three times, and take off the jubbah). So 'simply told to remove it' leaves out the washing. The text supports the point that no fidyah was ordered. But it is a man asking about the ruling, a case of not knowing. It says nothing about forgetting (no نسي), and the line cites it under 'Forgetting or not knowing'."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679",
+   "issue": "The English gives '(Asma stoned before Fajr, Bukhari {2})' as support for stoning from after midnight, against 'valid only from Fajr'. The Arabic gives no hour: فَارْتَحَلْنَا، وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا (she stoned, then went back and prayed Subh at her lodging). Her servant says only مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا (we set out while it was still dark). So the text supports 'before she prayed Fajr'. 'Before the Fajr time' is an inference from it. Her departure is tied to moonset (هَلْ غَابَ الْقَمَرُ ... فَارْتَحِلُوا), not to midnight. The permission she cites is أَذِنَ لِلظُّعُنِ, which is for the women."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1ezby8y",
+   "what": "\"the obligation still stands\" is rendered \"farz olan hac hâlâ üzerinizdedir\" (the obligatory Hajj is still upon you). That is right for a first Hajj. If the missed Hajj was voluntary, what remains is the duty to make it up, and \"farz olan hac\" does not fit that case. The English does not say which it means, so I left the line as it is."
+  },
+  {
+   "h": "dt2oo4",
+   "what": "\"Many groups can also sponsor a voucher\" is rendered \"Birçok kafile sizin adınıza bir kuponu da karşılayabilir\" (can cover a voucher for you). That matches \"sponsor\" in the sense of paying for it. I could not tell from the line whether the app means that the group pays, or only that it arranges the hady voucher (temin edebilir)."
+  }
+ ]
+}

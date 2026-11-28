@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "6x5w9c",
+   "ref": "ibnmajah:1406",
+   "issue": "Minor wording point. The English says one prayer in the Haram 'is worth {1} prayers elsewhere'. The Arabic says it is better than that many: 'وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ'. 'أَفْضَلُ مِنْ' means 'better than', not 'equal to'. The hadith also names 'الْمَسْجِدِ الْحَرَامِ' (the Sacred Mosque), where the line says 'the Haram'. The Hindi ('{1} नमाज़ों के बराबर है') follows the English, as the brief requires."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1u5kmd9",
+   "what": "'Prepare with ihsan' is 'एहसान के साथ तैयारी करें'. Hindi Islamic books write ihsan as एहसान, but in everyday Hindi एहसान usually means 'a favour', so a reader may misread the heading. The term sheet has no entry for ihsan. I left the line as it is: it should be settled on the term sheet."
+  }
+ ]
+}

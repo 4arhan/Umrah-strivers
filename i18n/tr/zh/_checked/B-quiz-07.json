@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "changed": 9,
+ "serious": [
+  {
+   "h": "3cdhun",
+   "what": "\"When does the Hajj pilgrim stop the talbiyah?\" was 朝觐者何时停止念应召词, but 朝觐者 is the sheet's word for any pilgrim, Hajj or Umrah. The question is there to set Hajj against Umrah (one of the options is 'on beginning tawaf, as in Umrah'), so the line now says 朝觐时，朝觐者…, as B-quiz-08 does."
+  },
+  {
+   "h": "cwwq6r",
+   "what": "\"How does a woman come out of ihram — after sa'i in Umrah, or after the stoning on the {1}th in Hajj?\" was written as a statement of when (副朝是在奔走之后，朝觐是在{1}日射石之后？). That reads as if the question were about the timing, while it asks how (shave or trim). It now names the two moments as the occasions: 在副朝中奔走之后，或在朝觐中{1}日射石之后？"
+  },
+  {
+   "h": "1vkp7mu",
+   "what": "The hadith \"Umrah to Umrah is an expiation for what is between them\" had 所犯的 added (对两者之间所犯的赎罪), which is clumsy and goes beyond the Arabic لِمَا بَيْنَهُمَا. Now 是对两者之间的赎罪, the wording A-ui-02 and A-ui-03 already use."
+  },
+  {
+   "h": "1nzxfqn",
+   "what": "Yalamlam was 叶莱姆莱姆 here (also in i3taja) but 叶兰姆兰 in A-ui-19 and B-learn-02. A pilgrim would see two names for one miqat, so both lines now use 叶兰姆兰."
+  },
+  {
+   "h": "ajnv8i",
+   "what": "\"two rakahs each\" was 每番两拜 here (also in 17n1vkd), but the same rite is 各礼两拜 in A-rites-03, A-rites-08, A-ui-10 and A-ui-12. Both lines now match; ajnv8i now copies A-ui-10 word for word (一次宣礼、两次成拜词)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "The line says Dhuhr and Asr at Arafah are prayed 'two rakahs each'. Neither cited text says anything about shortening. Muslim 1218 says only ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا (one adhan, two iqamahs, nothing between them). Bukhari 1662 says only فَهَجِّرْ بِالصَّلاَةِ يَوْمَ عَرَفَةَ and يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ (pray early, combining Dhuhr and Asr). The two-rakah detail needs another reference."
+  },
+  {
+   "h": "87lznr",
+   "ref": "bukhari:1840",
+   "issue": "The line says a person in ihram may wash with plain water and change into a clean set of ihram garments. Bukhari 1840 covers only washing the head in ihram: يَغْسِلُ رَأْسَهُ وَهُوَ مُحْرِمٌ, with Abu Ayyub pouring water on his head and saying هَكَذَا رَأَيْتُهُ صلى الله عليه وسلم يَفْعَلُ. Changing into a clean set is not in it. The app's own explanation credits that part to Ibrahim al-Nakha'i in a chapter heading, so only the reference list is incomplete."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "i3taja",
+   "what": "As-Sa'diyyah, today's name for the Yalamlam miqat, is written 赛阿迪耶. It is not on the term sheet and no other zh batch uses it, so I could not confirm the established Chinese form (萨阿迪耶 and 赛阿迪亚 are also seen). Proposed sheet entries: Yalamlam = 叶兰姆兰 (already used in A-ui-19 and B-learn-02) and a fixed form for As-Sa'diyyah."
+  },
+  {
+   "h": "2pkkcq",
+   "what": "'The minor pilgrimage' is 小朝觐, matching B-quiz-01's 大朝觐 for 'The greater pilgrimage'. The sheet keeps Ma Jian's 小朝 inside his verses only, but 小朝觐 here is the literal answer to 'Umrah is often called…'. I kept it; please confirm this pair is acceptable."
+  }
+ ]
+}

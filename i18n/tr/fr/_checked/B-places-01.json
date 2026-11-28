@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "15qxcva", "what": "\"L'ancienne porte ouest\" put ancienne before the noun, so it read as \"the former west gate\", as if Bab as-Salam were no longer a gate. The English says historic. Now \"La porte ouest historique de la mosquée\"."},
+  {"h": "14rh6vx", "what": "\"Les trois stèles ... marquent l'endroit où\" (one spot). There are three jamarat, which mark the places where Ibrahim stoned Shaytan. Now \"marquent les endroits où\"."},
+  {"h": "pgblxr", "what": "\"s'est tenu à Mouzdalifa en invocation\" is not natural French for \"making dua\". Now \"en faisant des invocations\", as the term sheet writes it, which also avoids repeating the verse's \"invoquez Allah\"."},
+  {"h": "w88bna", "what": "\"la révélation ordonnant de tourner la qibla de Jérusalem vers La Mecque\" was a calque: in French the qibla is changed, not turned. Now \"la révélation faisant passer la qibla de Jérusalem à La Mecque\"."}
+ ],
+ "source_issues": [
+  {"h": "1saffq8", "ref": "muslim:450", "issue": "The English says a group of jinn came to the Prophet, heard him recite and pledged allegiance (cf. Muslim). Muslim 450 has no pledge of allegiance: there is no bay'ah or يبايعونه anywhere in the text. It also has the Prophet going to the jinn, not the jinn coming to him: أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ (a caller of the jinn came to me, I went with him and recited the Quran to them). Version [e] says a tree told him of them: آذَنَتْهُ بِهِمْ شَجَرَةٌ. The 'cf.' supports only the meeting and the recitation, not the pledge or the name Mosque of Allegiance. The translation follows the English."},
+  {"h": "crp3eh", "ref": "bukhari:4083", "issue": "Minor. The English puts \"Uhud is a mountain that loves us and we love it\" in quotation marks, but the cited narration reads هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ (\"This is a mountain that loves us and we love it\"). It does not name Uhud in the Prophet's words; the referent comes only from the context. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "19a2npj", "what": "The English quotes only \"founded on taqwa\". The translation quotes more of Hamidullah's 9:108, « fondée dès le premier jour, sur la piété ». It is his exact wording and the meaning is unchanged, so I left it. A stricter reading of 'shorten to the part the English quotes' would give « fondée […] sur la piété »."}
+ ]
+}

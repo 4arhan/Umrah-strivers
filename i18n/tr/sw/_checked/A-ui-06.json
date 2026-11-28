@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "17tt5gl",
+   "what": "Grammar: 'usiamue peke yako ukiwa uwanja wa ndege' lacked the locative; written standard is 'ukiwa kwenye uwanja wa ndege'. Meaning, the ruling weights (wametofautiana, baadhi ya wanazuoni wameruhusu, inaondolewa), the hadith wording against Bukhari 305 and 1755, and all placeholders were checked and are right."
+  },
+  {
+   "h": "my46k",
+   "what": "Consistency: 'Umma' capitalised mid-sentence; every other batch writes 'kwa ajili ya umma' for 'for the Ummah' (A-ui-05, A-ui-07). Now 'Imetengenezwa kwa ajili ya umma'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1wkj4wp",
+   "ref": "tirmidhi:877",
+   "issue": "The title 'Young Muhammad ﷺ and the Black Stone' points to the story of the young Prophet ﷺ placing the Stone, but the cited hadith only says 'نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ' (the Stone came down from Paradise whiter than milk and was blackened by sins). It says nothing about the young Muhammad ﷺ. That episode is from the sira (Ahmad, Ibn Ishaq) and needs its own reference."
+  },
+  {
+   "h": "1mmlv99",
+   "ref": "quran:37:102-107",
+   "issue": "The title names Isma'il, but the cited verses never name the son: 'يَٰبُنَيَّ إِنِّيٓ أَرَىٰ فِي ٱلۡمَنَامِ أَنِّيٓ أَذۡبَحُكَ' (O my son). Most scholars identify him as Isma'il, reading 37:101 with 37:112, but these verses do not say it. 'the great sacrifice' (بِذِبۡحٍ عَظِيمࣲ) is supported."
+  },
+  {
+   "h": "ohiapz",
+   "ref": "muslim:1337, quran:3:97",
+   "issue": "Minor. The cited texts support 'obligatory' ('قَدْ فَرَضَ اللَّهُ عَلَيْكُمُ الْحَجَّ') and 'able' ('مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلࣰا'), but neither says 'adult'. The puberty condition is right by consensus, but it rests on other evidence, not on these references."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "17tt5gl",
+   "what": "The line cites three Bukhari numbers ({3}, {4} for Aishah, {5} for the waiver), but refs has only bukhari:305 and bukhari:1755. 305 matches the Aishah quote and 1755 matches the waiver ('خُفِّفَ عَنِ الْحَائِضِ'). The narration behind the second Aishah number could not be checked."
+  }
+ ]
+}

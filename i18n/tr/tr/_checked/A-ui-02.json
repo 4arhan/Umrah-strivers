@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "667aqs",
+   "what": "\"Hac türü saçı kazıtma adımına kadar kesinleşmez\" says the Hajj type itself is not settled until the halq step. But the type is fixed by the intention made at the miqat. The English means only that the app has not had the type confirmed yet: the halq step asks what the pilgrim said at the miqat. It now reads \"Hac türü saçı kazıtma adımına kadar teyit edilmez\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1bug5kg",
+   "what": "The English says only \"the Ministry\" and the translation says \"Bakanlık\". A Turkish reader may take it for a Turkish ministry. From the Nusuk card it is most likely Saudi Arabia's Ministry of Hajj and Umrah (Hac ve Umre Bakanlığı), but the line does not name it, and the term sheet allows a country name to be added only for the Ministry of Health. I left it as \"Bakanlık\"."
+  }
+ ]
+}

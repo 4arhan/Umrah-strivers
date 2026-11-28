@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "changed": 5,
+  "serious": [
+    {"h": "zj6lqi", "what": "'Malikis add a dam for the one unable' was 'madhehebu ya Maliki yanaongeza damu kwa asiyeweza', which reads as 'add blood for the one unable'. The term sheet says a ruling always writes 'inalazimu kutoa damu'. Now 'yanaongeza kwamba asiyeweza inamlazimu kutoa damu', the same wording line 1ncn29u uses. In the same line, Fajr was lowercase 'alfajiri' three times: it is now 'Alfajiri', as the term sheet and line 1ezby8y write it. 'Asmaa' is now 'Asma', as the other batches write her name."},
+    {"h": "amudi9", "what": "The same 'yanaongeza damu kwa asiyeweza' ('add blood') problem, fixed to 'inamlazimu kutoa damu'. 'Stone it the next day' was a bare 'Rusha' with no object; now 'Rusha vijiwe siku inayofuata'. 'if you missed the {1}th' was 'ikiwa ulikosa tarehe {1}' ('if you missed the date'); now 'ikiwa ulikosa kurusha tarehe {1}'."},
+    {"h": "dt2oo4", "what": "'a pilgrim with nothing to make up does not fast Arafah' was 'asiye na chochote cha kulipa' ('who has nothing to pay'). That can be read as money, which matters in a line about people who cannot afford the hady. Now 'asiye na saumu ya kulipa' (no fast to make up)."},
+    {"h": "1dc1zen", "what": "'checked against the source text' was 'imehakikiwa dhidi ya maandishi ya chanzo'. 'dhidi ya' means 'against' in the sense of opposing, a calque that reads as machine-made. Now 'imehakikiwa kwa kulinganishwa na maandishi ya chanzo'."},
+    {"h": "1cec9qe", "what": "'for the Ummah' was 'kwa ajili ya umma'. Lowercase umma reads as 'for the public'. Now 'Umma', as A-ui-06 writes it."}
+  ],
+  "source_issues": [
+    {"h": "47m3a1", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. The Arabic has the perfume on the man himself, wearing a jubbah ('رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ'). He is told to wash it off three times and to take off the jubbah: 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ'. The text does not say the cloak was perfumed, and the order was to wash and to remove, not only to remove. The point the line makes still stands: no fidyah is mentioned. The translation follows the English."},
+    {"h": "zj6lqi", "ref": "bukhari:1679", "issue": "The English says 'Asma stoned before Fajr' and cites it for stoning after midnight. The Arabic says she stoned and then went back and prayed Subh in her lodging: 'حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا'. Her servant said 'مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا' (we came in the dark). That supports 'before the Fajr prayer'. It does not say outright that she stoned before dawn, and that is the very point the Hanafis and Malikis dispute. The Swahili keeps 'kabla ya Alfajiri', which is as open as the English."}
+  ],
+  "unsure": [
+    {"h": "1dc1zen", "what": "'imetajwa pamoja na mkusanyiko wake' for 'cited to its collection' is understandable but loose. I left it because it is not wrong, but a native editor may prefer a tighter phrase."},
+    {"h": "1c3cq37", "what": "The line cites '(Bukhari {1}, {2}; Muslim {3})', but refs lists only bukhari:1736 and muslim:1306, so I could not check the second Bukhari narration. Bukhari 1736 does not have 'tawaf before stoning'. Muslim 1306[h] has it: 'أَفَضْتُ إِلَى الْبَيْتِ قَبْلَ أَنْ أَرْمِيَ', so the claim is supported."}
+  ]
+}

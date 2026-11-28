@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {
+   "h": "6p62fe",
+   "what": "«Время посадки в Джидде» for \"Landing in Jeddah at\": время посадки is what a boarding pass calls boarding time, so a pilgrim could enter the departure boarding time and get a wrong miqat estimate. Now «Время прилёта в Джидду», which matches «Прилёт на следующий день» on the toggle next to it."
+  },
+  {
+   "h": "nig3jw",
+   "what": "Same ambiguity: «Укажите время посадки» could be read as boarding time. Now «Укажите время прилёта»."
+  },
+  {
+   "h": "10oddcx",
+   "what": "Gender did not agree: «одно из трёх» (neuter) was followed by «какой из них» (masculine). Now «какое из них соответствует вашему пакету»."
+  },
+  {
+   "h": "kus8dk",
+   "what": "Missing no-break space between the year placeholder and г. (also fixed in 1bcpdt0 and 1731pbr), so г. could wrap onto a line of its own."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

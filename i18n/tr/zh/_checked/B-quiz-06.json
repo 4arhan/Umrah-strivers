@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "izq4el", "what": "In the tawhid dhikr, 'ala (عَلَى) was written 阿拉, which Chinese readers commonly take as a rendering of Allah, so 宛乎宛，阿拉 read as 'and He is Allah'. Now 阿俩, following the sheet's 俩 for la. A-rites-06 (tvpy4m, uc6ek2) has the same 阿拉 and should be changed to match."},
+  {"h": "1xuily1", "what": "礼了晌礼、晡礼…… doubled the verb (礼 + 晌礼). The term sheet says pray {P1} = 做{P1}, never 礼…礼. Now 做了晌礼、晡礼、昏礼、宵礼和晨礼."},
+  {"h": "dvbuhk", "what": "'Not at all' (answer to 在阿拉法特，晌礼和晡礼的做法是……) was 根本不礼, which is not a natural verb. Now 根本不做."},
+  {"h": "17lmpqb", "what": "'from Mina' as the place where ihram starts was 从米纳, which reads badly after the stem 受戒是在……. Now 在米纳, as the sheet writes 在戒关受戒."},
+  {"h": "jphyb7", "what": "只能回到家乡，在朝觐结束之后 read as 'you can only go back home' and lost the sense of where the hady is slaughtered (stem: 献牲可以在哪里宰？). Now 只能在家乡，且在朝觐结束之后."}
+ ],
+ "source_issues": [
+  {"h": "c6u07r", "ref": "tirmidhi:889", "issue": "The cited hadith says only الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ, which supports 'the Hajj is missed' by implication. The remedy the line states ('he leaves ihram by an Umrah and repeats Hajj later') is not in it. The quiz explanation credits it to Umar's ruling, which no ref cites."},
+  {"h": "1xuily1", "ref": "muslim:1218, bukhari:1653, bukhari:1655", "issue": "Muslim 1218 says only فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ; Bukhari 1653 says the place (بِمِنًى); Bukhari 1655 says he prayed two rakahs (رَكْعَتَيْنِ). None of them says 'each in its own time'. That is inferred: unlike Arafah and Muzdalifah, no combining is reported here. It is a minor point, but no cited text states it."}
+ ],
+ "unsure": [
+  {"h": "gti3ap", "what": "Medjool as 梅德乔尔 is a reasonable transliteration, but I could not confirm which Chinese name for this date variety is established. The term sheet has no entry for it."},
+  {"h": "181zetq", "what": "Kept 黑石（哈杰尔·艾斯沃德）角, which follows the English. The same option in A-ui-03 (9ctx43) is just 黑石角, and the term sheet maps Hajar al-Aswad to 黑石. Someone should decide whether the transliterated gloss stays."}
+ ]
+}

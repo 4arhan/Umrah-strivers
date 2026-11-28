@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1gj9zu4",
+   "what": "Button label used the polite imperative (Bu noktayı kaydedin); the term sheet makes a button action the bare stem, as in the batch’s other buttons (Umrenizi kaydet, Tamamlanan umreyi kaydet ve sıfırla): now Bu noktayı kaydet — kampınızın kapısında durun."
+  },
+  {
+   "h": "yhu38o",
+   "what": "Filter chip Unvisited was a dangling singular participle (Ziyaret edilmeyen, ‘unvisited …’ with no noun); a filter of places reads as a plural noun in Turkish: Ziyaret edilmeyenler."
+  },
+  {
+   "h": "1kr85d2",
+   "what": "Same chip with its count: Ziyaret edilmeyen · {1} changed to Ziyaret edilmeyenler · {1}, so it matches its piece yhu38o."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1g9kdd1",
+   "what": "Brother = Bey (with Sister = Hanım, Both = İkisi de) answers the Settings question ‘I am a…’ (Ben…). It matches the term sheet’s Hanımlar for Sisters, but a Turkish gender picker would more often say Erkek / Kadın. Left as written; the term sheet could fix the pair."
+  }
+ ]
+}

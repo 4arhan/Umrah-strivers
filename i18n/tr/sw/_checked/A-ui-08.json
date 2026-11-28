@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  { "h": "1je9skq", "what": "'Follow it if you can' was 'Ufuate ukiweza', with no object marker for the order (mpangilio) being followed; now 'Uufuate ukiweza'." },
+  { "h": "fytlbd", "what": "This English line only shows when exactly one Umrah is completed, but the Swahili used the plural relative 'Umra zilizokamilika: {2}'; now 'Umra {2} imekamilika', matching the one form in A-rites-06." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

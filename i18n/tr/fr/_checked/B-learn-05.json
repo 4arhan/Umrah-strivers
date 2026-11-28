@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "4pqslw", "what": "« fait sept fois le tawaf » reads in French as performing seven whole tawafs; the Arabic أُسْبُوعًا is one set of seven rounds. Now « fait sept tours de tawaf », as the same hadith is already rendered in A-ui-10."},
+  {"h": "1p2l9mc", "what": "« puis se découvraient de nouveau » left unsaid what was uncovered. The Arabic كَشَفْنَاهُ refers to the face. Now « se découvraient de nouveau le visage »."},
+  {"h": "nwpqr5", "what": "Clumsy French: « va de tard dans la nuit jusqu'avant le Fajr », and « les tours sont plus longs, mais bien plus confortables pour faire le tawaf » called the rounds comfortable for tawaf. Reworded to say the upper floors are more comfortable, with the meaning unchanged."},
+  {"h": "18oh371", "what": "Typography: removed the English-style comma before « et » in « Supprimez, bloquez et prévenez »."}
+ ],
+ "source_issues": [
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English opens with 'Leaving for the Hijrah', but the cited text gives a different setting. The narrator says he saw the Prophet ﷺ standing at al-Hazwarah: رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ. Nothing in the text mentions the Hijrah or the moment of leaving; only لَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ. Also, 'I would never have left' strengthens مَا خَرَجْتُ, which means 'I would not have left'."}
+ ],
+ "unsure": [
+  {"h": "12zoj5s", "what": "Anas's quoted answer lists four Umrahs, ending with 'the Umrah with his Hajj'. The Arabic of bukhari:1778 in refs names only three after أَرْبَعٌ: عُمْرَةُ الْحُدَيْبِيَةِ، وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ، وَعُمْرَةُ الْجِعْرَانَةِ. The name '(al-Qada)' is not in that text either. The fourth Umrah is presumably in Bukhari 1780, which the app cites as {2}, but refs has no text for it, so I could not check it. Refs should add bukhari:1780. The translation follows the English."}
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {
+   "h": "yrkllh",
+   "what": "The keyboard hint for the flashcards called the Again button «Ещё раз», but the button itself reads «Повторить» (A-ui-07, and the swipe hint says «Повторить»). A reader looking for a button named «Ещё раз» would not find one. Now «◀или {1} Повторить»."
+  },
+  {
+   "h": "1svcpe7",
+   "what": "«Бросание камешков в три джамарата после полудня» added words the English does not have. It also differed from the same phrase in this batch (1hpxk5x) and in A-ui-13/A-ui-15, which all say «Три джамарата после полудня». Brought into line."
+  },
+  {
+   "h": "mozs04",
+   "what": "Same addition («Бросание камешков в три джамарата…») where the English and the other batches have «Три джамарата после полудня · ночь в Мине». Brought into line."
+  },
+  {
+   "h": "p2rrkj",
+   "what": "«привычко-дней» is a made-up word that reads as machine output. The same count is «Отмечено дней привычек: {1} из {2}» in A-ui-07. Now matches it."
+  },
+  {
+   "h": "1hspb3",
+   "what": "«Изменить тип» was vague, and the pack's word for the Hajj type is «Вид хаджа» (A-ui-11, A-ui-12, B-quiz). Now «Изменить вид хаджа». «Изменить вид» alone would read as «change view»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "835n4m",
+   "what": "«смотрите {1}-е для вашего мазхаба» (after «Мазхабы расходятся во мнениях о сокращении намазов —») follows the English closely, and the link opens the 8 Dhul Hijjah step. A bare «8-е» is the usual Russian short form for the day of the month, so I left it. A native reviewer may still prefer «{1}-е число» to make that clearer."
+  }
+ ],
+ "other_changes": [
+  {
+   "h": "18a1wy2",
+   "what": "«Поделиться моей готовностью» is a calque («готовность» can read as willingness). Now «Поделиться степенью готовности»."
+  },
+  {
+   "h": "1rlut98",
+   "what": "Added « г.» after the year, as every other short-month date in the ru pack has it ({2} {m1} {3} г.)."
+  },
+  {
+   "h": "afk7hq",
+   "what": "«с отмеченными поклонениями» changed to «с отмеченным поклонением» to match A-ui-04 (дн. с отмеченным поклонением) and to read naturally."
+  }
+ ]
+}

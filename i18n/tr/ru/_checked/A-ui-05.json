@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "zj6lqi", "what": "The pronouns его / оно pointed back to «Время бросания камешков», so the line read as if the time itself were allowed after midnight and «valid» from Fajr, and «тогда оно действительно для всех» was unclear. Now it names the act: разрешают бросать камешки уже после полуночи; бросание действительно только с наступлением времени намаза Фаджр; бросание с этого времени действительно для всех."},
+  {"h": "u3rf7y", "what": "«на своём браслете или карте»: карта in Russian means a map (or a bank card), which misleads a lost pilgrim about where the maktab / camp number is printed. Changed to карточке, the word for the ID card."},
+  {"h": "amudi9", "what": "«Если {2}-е число закончится, а какое-либо бросание так и не выполнено, искупительная жертва полагается по мнению всех мазхабов»: the tenses did not agree and the parenthetical had no commas. Now: «Если {2}-е число пройдёт, а какое-либо бросание так и не будет выполнено, то, по мнению всех мазхабов, полагается искупительная жертва»."},
+  {"h": "47m3a1", "what": "The parenthetical по мнению всех мазхабов had no commas, which the term sheet requires. The list item сшитая одежда now reads ношение сшитой одежды so that it parallels покрытие головы as an act."},
+  {"h": "dt2oo4", "what": "«так же гласит прежнее мнение аш-Шафии» is unidiomatic (гласит is used for a text or a law). Changed to «как и прежнее мнение аш-Шафии», which also matches the next clause, «основное мнение шафиитского мазхаба этого не допускает»."}
+ ],
+ "source_issues": [
+  {"h": "47m3a1", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the man himself was perfumed (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he was told two things: to wash the perfume off three times (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ) and to take off the cloak (وَانْزِعْ عَنْكَ الْجُبَّةَ). The point the line makes still holds, since no fidyah is mentioned. But 'simply told to remove it' leaves out the washing and puts the perfume on the cloak. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "dt2oo4", "what": "'Many groups can also sponsor a voucher' is ambiguous: the group could pay for a hady (sacrifice) voucher itself, or arrange one for you. The translation keeps «могут оплатить ваучер». Someone who knows the group practice the app means should confirm the wording."}
+ ]
+}

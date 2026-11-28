@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "plg651", "what": "«Cambiarte la ropa del ihram» can be read as changing out of the ihram clothes into ordinary ones, the opposite of the English, which means changing one set of ihram garments for another (allowed). Now «Cambiar tu ropa del ihram por otra del ihram», the same wording as B-learn-02."},
+  {"h": "1xnbo2i", "what": "The quoted hadith (Abu Dawud 1984: لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ) was worded differently from the same quotation in B-learn-05. It is now «no es un deber impuesto a las mujeres» in both, so the narration reads the same everywhere in the app. The meaning was already right."},
+  {"h": "1ynel1r", "what": "«ya que no hicieron Umra» needs a determiner in Spanish. Now «ya que no hicieron ninguna Umra»."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "37tx20", "what": "The 'one' form («en la primera vuelta») leaves {1} out. BRIEF.md allows that and the checker accepts it, but the term sheet says to keep {1} in both forms. With {1}=1 no natural wording keeps it, and the app always shows 3, so I left it. The term sheet and the brief disagree here and should be made to agree."}
+ ]
+}

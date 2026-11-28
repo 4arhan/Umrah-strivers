@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "81e7hz",
+   "what": "The translation follows the English, and the line has no refs to check it against. The English may have the two Hanbali views the wrong way round. Later Hanbali texts (al-Insaf, al-Iqna, al-Muntaha) give a mudd, or the feeding of one poor person, for a single missed Mina night (\"ما في حلق شعرة\") as the relied-upon view, and a dam only for missing all the nights. The English calls a dam the relied-upon view and a mudd the other view. This is the same concern raised for ikiaas in A-rites-11; it needs a check against the Hanbali sources."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same wording as 81e7hz, without the leading «از دستش دادید؟». It has the same possible reversal of the Hanbali relied-upon view (dam against a mudd for one night). The translation is faithful to the English."
+  }
+ ]
+}

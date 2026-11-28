@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "bt83ee",
+   "what": "'terjemahan terbitan yang dinyatakan namanya' is an incomplete Malay phrase: terbitan as a modifier needs a publisher, so it could be read as 'published by someone whose name is given'. Changed it to 'terjemahan yang telah diterbitkan dan dinyatakan namanya' (a named, published translation), the same wording as the SRC_LANG note."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

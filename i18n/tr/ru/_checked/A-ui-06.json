@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "b09exx", "what": "The app tile for the dua book was left in Latin letters (\"Hisnul Muslim\"). The term sheet says Arabic phrases are never written in Latin letters, and other batches translate app titles (\"Жизнь с Аллахом\"). Changed it to the name Russian readers know the book by: «Крепость мусульманина»."},
+  {"h": "3r95m0", "what": "\"Нажмите, чтобы учиться→\" read like a machine translation (учиться means studying in general, like at school). Changed it to \"Нажмите, чтобы изучить→\", which matches \"Изучить карточку знаний на сегодня\" in A-ui-15."}
+ ],
+ "source_issues": [
+  {"h": "1wkj4wp", "ref": "tirmidhi:877", "issue": "The heading 'Young Muhammad ﷺ and the Black Stone' introduces the story of the Prophet ﷺ placing the Stone. The only source cited is about where the Stone came from: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ». It does not mention the Prophet ﷺ as a young man or the placing of the Stone. That story comes from the sira (for example the Musnad of Ahmad), so the section needs that source."},
+  {"h": "1mmlv99", "ref": "quran:37:102-107", "issue": "The heading names Isma'il as the son who was to be sacrificed. The cited verses do not name him; they say only «يَٰبُنَيَّ إِنِّيٓ أَرَىٰ فِي ٱلۡمَنَامِ أَنِّيٓ أَذۡبَحُكَ» and «وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمࣲ». Naming him Isma'il is the view of most scholars of tafsir (from the context of 37:101 and 37:112), not the wording of the cited text. This is minor, but the page should cite a tafsir if it wants a source for the name."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1uvel1u", "what": "Baqi' was written 'Baki tarafı'. The term sheet and every other Turkish batch use Cennetü'l-Baki, so a pilgrim picking a hotel area would see the cemetery under a different name. Now 'Cennetü'l-Baki tarafı (doğu)'."},
+  {"h": "o8ijjh", "what": "'Later▶' on the Hijri-day correction row was 'Sonraki gün▶' ('the next day'), which does not match its partner '◀Bir gün önce' (A-ui-07). The button moves the date one day later, so it is now 'Bir gün sonra▶'."},
+  {"h": "176ohzb", "what": "'Hanımlar rehberinin tamamını oku' read as a guide called 'Hanımlar'. The guide is 'Hanımlar için' / 'Hanımlar için hac' everywhere else, so it is now 'Hanımlar için rehberin tamamını oku'."}
+ ],
+ "source_issues": [
+  {"h": "1wkj4wp", "ref": "tirmidhi:877", "issue": "The heading 'Young Muhammad ﷺ and the Black Stone' is about him setting the Stone back in place when the Kaaba was rebuilt. The only source cited, Tirmidhi 877, says nothing about that. It says only that the Stone came down from Paradise whiter than milk and was blackened by sins: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ». The rebuilding story needs its own reference (it comes from the sira and Ahmad)."},
+  {"h": "1mmlv99", "ref": "quran:37:102-107", "issue": "The heading names the son as Isma'il, but the cited verses never name him: «فَلَمَّا بَلَغَ مَعَهُ ٱلسَّعۡيَ قَالَ يَٰبُنَيَّ إِنِّيٓ أَرَىٰ فِي ٱلۡمَنَامِ أَنِّيٓ أَذۡبَحُكَ» ('O my son'). The story body itself says 'most scholars say it was Isma'il', so the heading states as fact what the app elsewhere gives as the majority view. Quran 22:37 does not name him either."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1g8kvda", "what": "'do not cut your hair' was rendered «حلق یا تقصیر نمی‌کنید», using the rite names as verbs; تقصیر نمی‌کنید also reads as 'you are not at fault'. The term sheet says to use «موی خود را کوتاه …» for the act, as the pack does elsewhere (A-ui-03), so it is now «اما موی خود را کوتاه نمی‌کنید»."},
+  {"h": "1v5v7n7", "what": "'you are in the second tahallul' was the calque «در تحلل دوم هستید» (tahallul is the act of leaving ihram, not a place you are in). It is now «به تحلل دوم رسیده‌اید», the form A-rites-04 uses for the same sentence."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

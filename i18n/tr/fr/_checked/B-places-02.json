@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  { "h": "viva9n", "what": "Broken grammar: « il a fermé pendant la pandémie et l'est peut-être encore » joins an active verb to a pronoun that needs an adjective; now « il a été fermé ... et l'est peut-être encore »." },
+  { "h": "q5fmgh", "what": "« Il se voit de l'extérieur » said 'it can be seen from outside', not 'it is viewed from outside'; now « À voir de l'extérieur »." },
+  { "h": "zt94yz", "what": "« Essayez le Hijr » is a calque ('try out the Hijr'); the English means try to get into the Hijr; now « Tentez d'accéder au Hijr » in both plural forms." },
+  { "h": "kblsuu", "what": "Zeugma « pour voir les conseils, la carte et le marquer comme visité » joined nouns and an infinitive under one verb; now « pour voir ses conseils et la carte, et pour le marquer comme visité »." },
+  { "h": "aduyt3", "what": "Salam was called « la salutation » here but « le salam » in every other line of the batch; now « Adressez le salam de la Sunna aux gens des tombes »." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

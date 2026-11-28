@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 10,
+ "serious": [
+  {"h": "10ldh5w", "what": "The seven PLACES.q lines (10ldh5w, 1224g2o, 1t2vb3s, 1fbn4el, 1im2uln, 1nhu4f9, h62zuk) are Google Maps search queries (mapsSearch puts them in the Open in Maps link). They had been translated (« Mosquée de Qouba Médine », « Puits de Zamzam La Mecque »…), while all 40 PLACES.q lines in fr B-places-02 keep the English query. A French query can only find these places less reliably. All seven are back to the English query, the same as the rest of the fr pack (and es, pt)."},
+  {"h": "1vnmu0h", "what": "« Sultana / rue Abou Bakr as-Siddiq » called the road « rue », but the stop chip the pilgrim sees for this same stop (B-places-02 14dwkhk) and the place name (gzf3jk) both say « route Abou Bakr as-Siddiq ». Now « Sultana / route Abou Bakr as-Siddiq »."},
+  {"h": "1r74mut", "what": "« Porte As-Salam » gave the bus stop a different name from the stop chip shown on screen (B-places-02 jkm9ni « Porte Al-Salam ») and the place title (apsi44 « Bab as-Salam (porte Al-Salam) »). Now « Porte Al-Salam », so the stop has one name."},
+  {"h": "1dy3ing", "what": "« Le champ de bataille de la Tranchée » added an article that the stop chip for the same stop (B-places-02 238iqx) and the parallel stop name in this batch (1vz6nxv « Champ de bataille d'Ouhoud ») don't have. Now « Champ de bataille de la Tranchée »."},
+  {"h": "1im2uln", "what": "« Rue Sultana Médine » turned the Maps query 'Sultanah Road' into « Rue », which disagrees with « route » everywhere else for this road and would search Maps for a street name that doesn't exist. The English query is restored."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1r74mut", "what": "The bus stop is now « Porte Al-Salam », to match the checked B-places-02 lines jkm9ni and apsi44, which follow the operator's English 'Al Salam Gate'. The term sheet assimilates sun letters in the names it lists (Ach-Chafi'i, An-Nawawi, Jabal ar-Rahma), which would give « Porte As-Salam ». If the sheet's pattern is preferred, change all three lines together."},
+  {"h": "1vnmu0h", "what": "This line keeps « Sultana », as B-places-02 does (gzf3jk, 14dwkhk). A-ui-06 1adcxfz writes the same district « Soultana », which follows term-sheet rule 1(d) (ou for u). The two batches disagree, so the term sheet should pick one form for السلطانة."},
+  {"h": "10ldh5w", "what": "PLACES.q lines never appear on screen, and i18n.js does not translate links, so either choice changes nothing today. The fr pack now treats all 47 the same way (English). One rule should still be set for every language: id translated these, es and pt kept English."},
+  {"h": "2vx83x", "what": "'G{1}' and 'R{1}' are the PLACES.stop codes for the Green and Red routes, and they are not shown on any screen. 'V{1}' (vert) and 'R{1}' (rouge) are correct and distinct, so I left them. But because the key is only a letter and a number, any future on-screen text such as 'G2' would also turn into 'V2'."}
+ ]
+}

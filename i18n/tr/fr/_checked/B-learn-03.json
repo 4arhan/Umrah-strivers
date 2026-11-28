@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1i0c5a",
+   "what": "The aside 'l'une des trois seules mosquées pour lesquelles il vaut la peine de voyager' hung off 'Visiter Médine est un voyage', so it read as if Médine itself were one of the three mosques. It now names the mosque: 'sa mosquée est l'une des trois seules mosquées…', which is what the English and Bukhari 1189 (لاَ تُشَدُّ الرِّحَالُ إِلاَّ إِلَى ثَلاَثَةِ مَسَاجِدَ) mean."
+  },
+  {
+   "h": "8vpk0f",
+   "what": "'La plupart des pèlerins prient simplement tout en assemblée' is not idiomatic French ('prier tout'). It now reads 'font simplement toutes leurs prières en assemblée', in both plural forms."
+  },
+  {
+   "h": "y6629v",
+   "what": "'(hanafites : …)' did not follow the term sheet, which writes 'Hanafis:' as 'les hanafites'. It is now '(les hanafites : …)'. The awkward subject 'un long séjour ou du commerce l'annule' is now 'un long séjour ou une activité commerciale l'annule'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "wxgxcx",
+   "ref": "bukhari:1757",
+   "issue": "The narration is about Safiyya, who had already done ifadah: «أَحَابِسَتُنَا هِيَ» … قَالُوا إِنَّهَا قَدْ أَفَاضَتْ … «فَلاَ إِذًا». This supports 'wait', since she would have held the group back. It says nothing about doing tawaf al-ifadah after the {1}th, about the Hajj being complete, or about nothing being owed for the delay, yet the citation follows those claims."
+  },
+  {
+   "h": "pvjfa0",
+   "ref": "bukhari:1755",
+   "issue": "The text exempts only the menstruating woman: «إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ». Postnatal bleeding (النفساء) and the residents of Makkah are not in it. Those exemptions come from analogy and fiqh, but the line cites Bukhari for 'menstruating or postnatal sisters'."
+  },
+  {
+   "h": "1f49yrx",
+   "ref": "bukhari:1755",
+   "issue": "The quoted words 'No one should depart until the last thing he does is the House' are the Prophet's ﷺ words in Ibn Majah 3070: «لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ». Bukhari 1755 is Ibn Abbas's report in other words: «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ». The meaning is the same, but citing Bukhari for the quotation is loose."
+  },
+  {
+   "h": "1skkf76",
+   "ref": "bukhari:4083",
+   "issue": "Minor. The quotation opens 'Uhud is a mountain…', but this narration reads «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» ('This is a mountain…'). The name Uhud comes from the chapter and the context, and other narrations have «أُحُدٌ جَبَلٌ», but it is not in the quoted words cited."
+  },
+  {
+   "h": "1vf02r7",
+   "ref": "quran:9:108",
+   "issue": "The verse says «لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ». It does not name Quba and does not call it 'the first mosque of Islam'. Applying the verse to Quba is a tafsir view; a narration in Muslim applies it to the Prophet's Mosque."
+  },
+  {
+   "h": "1vf02r7",
+   "ref": "ibnmajah:1412",
+   "issue": "Minor. The Arabic is «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ» ('he has LIKE the reward of an Umrah'), and the prayer is «فَصَلَّى فِيهِ صَلاَةً» ('prays a prayer there'). The English quotation 'has the reward of an Umrah' drops the 'like' (كَـ). The French follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "lxt8ts",
+   "what": "'no backs turned in dua towards other worshippers' is ambiguous. The French keeps the literal reading, 'pas de dos tourné aux autres fidèles pendant l'invocation'. If the author meant facing the qibla rather than the grave while making dua, the line should say so."
+  },
+  {
+   "h": "1pex6bs",
+   "what": "Ibn Abbas's words «celui qui omet un rite, ou l'oublie, qu'il verse du sang» are in quotation marks, but the line has no ref, so I could not check them against the Muwatta Arabic. The French follows the English, which matches the meaning of the wording usually given: «مَنْ نَسِيَ مِنْ نُسُكِهِ شَيْئًا أَوْ تَرَكَهُ فَلْيُهْرِقْ دَمًا»."
+  }
+ ]
+}

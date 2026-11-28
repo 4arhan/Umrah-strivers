@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "v9i6me",
+   "what": "\"Check for updates\" was rendered \"अपडेट देखें\" (view updates), which can be read as opening the update notes; the row runs an update check, so it now reads \"अपडेट जाँचें\", matching the row button (Check = जाँचें) and the progress line (अपडेट की जाँच हो रही है…)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

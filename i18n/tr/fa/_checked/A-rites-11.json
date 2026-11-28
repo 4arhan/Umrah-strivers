@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "amahbk",
+   "what": "«پس از نظر آنان، رفتن پس از نیمه‌شب …» first reads as «after their view», because پس از is \"after\", and the same clause uses پس از again for \"after midnight\". The Hanafi ruling (leaving after midnight without an excuse also owes a dam) could be misparsed. Now «بنابراین از نظر آنان، …». No other line needed a change: rulings, qualifiers (most, many, a few, some, the majority), schools, days and placeholders all match the English."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says \"a man in a perfumed cloak was simply told to remove it\". In the Arabic the perfume is on the man (\"وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\"), and he is given two orders: \"اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ\" (wash off the perfume three times, and take off the cloak). The cloak is not called perfumed, and \"simply … remove it\" leaves out the washing. The text also does not say he acted forgetfully or without knowing; it only mentions no fidyah. The translation follows the English."
+  },
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "Cited for \"many contemporary scholars excuse all forgetting\". The hadith is about a man who asks how to act after entering ihram for Umrah while perfumed (\"كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\"). He is told to wash it off and remove the cloak, and no fidyah is mentioned. Nothing in it mentions forgetting (no نسي). At most it supports excusing someone who did not know, so forgetting comes in only by analogy. The translation follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "The translation follows the English, and this line has no refs to check it against. But the English may have the two Hanbali views the wrong way round. The later relied-upon Hanbali texts (al-Iqna, al-Muntaha) give a mudd or the feeding of one poor person for a single missed Mina night (\"ما في ترك شعرة\"), and a dam only for all the nights. The English says the relied-upon view is a dam and the other view is a mudd. Worth a check by someone with the Hanbali sources."
+  }
+ ]
+}

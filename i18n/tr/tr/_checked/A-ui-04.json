@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1wlyn60",
+   "what": "The toggle read \"{1} Zilhicce'ye kalıyorum\". The prompt that leads to it (1fmyjk9) and every rami line in the pack say \"stay for the {1}th\" as \"{1} Zilhicce için kalın / kalıyorsunuz\", so the pilgrim saw one choice worded two ways. It now reads \"{1} Zilhicce için kalıyorum (nefr-i sani — Peygamberimizin ﷺ yaptığı)\"."
+  },
+  {
+   "h": "1bm7lb6",
+   "what": "This line completes 1hs386f (\"...işaretledikçe ve\"). \"haccınızı kaydettiğinizde\" (when you record) broke the parallel with \"işaretledikçe\" and the Umrah form \"saydıkça\". The English is \"as you ... record your Hajj\", so it now reads \"Hac sekmesinde haccınızı kaydettikçe\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "ro3blk",
+   "what": "The gloss \"— 'The Elephant'\" after al-Fil is left out. In Turkish the surah's name, Fil suresi, already means \"elephant\", so repeating it would be redundant. I left the line as it was. Someone should confirm that dropping the gloss is acceptable."
+  },
+  {
+   "h": "1qfxp4j",
+   "what": "The day unit after the Fajr streak number (5<small>d</small>) is \"g\", following the sa/dk convention on the term sheet. A reader could take \"5g\" for grams. The term sheet does not list an abbreviation for gün, and one should be added."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "changed": 0,
+  "serious": [],
+  "source_issues": [
+    {
+      "h": "1yx9eyj",
+      "ref": "bukhari:1755",
+      "issue": "Inside the quotation marks the English has 'ordered to make the tawaf of the House the last thing'. The Arabic says only 'أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ' ('that their last contact be with the House'). The word طواف is not in this text. 'who were excused' paraphrases 'إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ' ('except that it was made lighter for the menstruating woman'). This is the standard reading, but the quotation marks present it as the narration's own wording. The Hindi follows the English."
+    },
+    {
+      "h": "1b5tdl9",
+      "ref": "bukhari:1736",
+      "issue": "Inside the quotation marks the English has 'Slaughter now' and 'Stone now'. The Arabic is just 'اذْبَحْ وَلاَ حَرَجَ' and 'ارْمِ وَلاَ حَرَجَ'. 'now' is a gloss (the published English puts it in brackets), not a word of the narration. Minor. The Hindi follows the English (अब ज़बह करो / अब रमी करो)."
+    },
+    {
+      "h": "8v7xno",
+      "ref": "Sahih Muslim (the line has no refs; the text is muslim:1336)",
+      "issue": "The line quotes a hadith but cites no number and has no refs, so its Arabic is not shown. The narration is Muslim 1336: 'فَرَفَعَتْ إِلَيْهِ امْرَأَةٌ صَبِيًّا فَقَالَتْ أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ'. The quoted part matches it. The hadith is about Hajj (أَلِهَذَا حَجٌّ). The next sentence, 'A child's Umrah is valid and rewarded', is the app's own extension and is not in the text. muslim:1336 should be added to refs. The Hindi follows the English."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "pr37ia",
+      "what": "Quran 22:27 is copied exactly from the Suhel Farooq Khan and Saifur Rahman Nadwi text that refs shows. That text has '(ज़ूक दर ज़ूक) ज्यादा' where the Arabic 'يَأْتُوكَ رِجَالًا' means 'on foot', so it looks like a misprint of 'प्यादा'. As printed, a reader sees 'more' instead of 'on foot'. The rule says not to correct the published text, so I left it. Please check it against a printed copy (B-learn-01 13jroww and B-quiz-02 1da7o9o quote the same words)."
+    },
+    {
+      "h": "4bw7sf",
+      "what": "'Little Pilgrim' is 'नन्हा हाजी'. The badge comes from the kids' daily stars, which also cover Umrah trips, and the term sheet uses हाजी only for Hajj. 'Hajji' (6jl8nh) is a separate badge. I left it unchanged because A-ui-14 1oxi94e (the badge's aria-label) uses the same name, and a badge needs one word. Someone needs to decide (e.g. 'नन्हा ज़ायर') and change both lines together."
+    }
+  ]
+}

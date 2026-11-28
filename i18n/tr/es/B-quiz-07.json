@@ -61,12 +61,24 @@
  "ybqzif": "yannah (el Paraíso)",
  "193j395": "mulk (la soberanía)",
  "igh4w": "rahmah (la misericordia)",
- "1vqzznq": {"one": "{1} Umra", "other": "{1} Umras"},
+ "1vqzznq": {
+  "one": "{1} Umra",
+  "other": "{1} Umras"
+ },
  "9dn1nc": "{1} en cualquier otro lugar",
  "1xdxohj": "{1} en cualquier otro lugar (excepto la Mezquita Sagrada)",
- "a1kqdj": {"one": "{1} rak'a detrás del Maqam Ibrahim", "other": "{1} rak'as detrás del Maqam Ibrahim"},
- "1q4mhdb": {"one": "{1} rak'a del Duha", "other": "{1} rak'as del Duha"},
- "1asxw2": {"one": "{1} año de oración", "other": "{1} años de oración"},
+ "a1kqdj": {
+  "one": "{1} rak'a detrás del Maqam Ibrahim",
+  "other": "{1} rak'as detrás del Maqam Ibrahim"
+ },
+ "1q4mhdb": {
+  "one": "{1} rak'a del Duha",
+  "other": "{1} rak'as del Duha"
+ },
+ "1asxw2": {
+  "one": "{1} año de oración",
+  "other": "{1} años de oración"
+ },
  "me8xde": "«¿Acaso no sabes que el Islam borra lo que hubo antes, que la Hégira borra lo que hubo antes y que ___ borra lo que hubo antes?»",
  "vf2oih": "«Que ninguno de ustedes parta hasta que su último acto sea en la Casa» — esto se refiere a…",
  "ho0an6": "«La mejor dua es la dua del día de Arafat, y lo mejor que hemos dicho yo y los profetas anteriores a mí es…»",
@@ -83,7 +95,10 @@
  "1y5774c": "A un peregrino en ihram se le impide llegar a la Casa. El Corán {1} dice…",
  "d7k0mk": "Un peregrino está demasiado enfermo para llegar a las Yamarat. Puede…",
  "514wqm": "Un peregrino se pierde por completo el wuquf en Arafat — llega después del Fayr del día {1}. ¿Qué ocurre entonces?",
- "76kbzt": {"one": "El autobús de un peregrino se queda atascado y llega a Arafat a la {1} a. m., la noche anterior al día {2}. ¿Ha alcanzado el wuquf?", "other": "El autobús de un peregrino se queda atascado y llega a Arafat a las {1} a. m., la noche anterior al día {2}. ¿Ha alcanzado el wuquf?"},
+ "76kbzt": {
+  "one": "El autobús de un peregrino se queda atascado y llega a Arafat a la {1} a. m., la noche anterior al día {2}. ¿Ha alcanzado el wuquf?",
+  "other": "El autobús de un peregrino se queda atascado y llega a Arafat a las {1} a. m., la noche anterior al día {2}. ¿Ha alcanzado el wuquf?"
+ },
  "s7pc2": "Una mujer en ihram no debe…",
  "169adk6": "A una mujer le viene la menstruación después de entrar en ihram. Ella…",
  "d1p2le": "Después de su Hajj, Aisha (RA) — a quien la menstruación le había impedido hacer su Umra — hizo una Umra desde…",
@@ -149,7 +164,7 @@
  "1sgpprf": "Verdadero o falso: cada vuelta del tawaf tiene su propia dua fija y prescrita.",
  "1nl5k3s": "Verdadero o falso: para los hombres, afeitarse la cabeza (halq) tiene más recompensa que recortarse el cabello (taqsir).",
  "qtabza": "Verdadero o falso: según la mayoría, el peregrino que sigue en Mina cuando se pone el sol el día {1} pernocta allí y lapida el día {2}.",
- "un7jo5": "Verdadero o falso: si incumples una norma del ihram por un error genuino o por olvido, tu Umra se echa a perder.",
+ "un7jo5": "Verdadero o falso: si incumples una norma del ihram por un verdadero error o por olvido, tu Umra se echa a perder.",
  "87lznr": "Verdadero o falso: en ihram puedes lavarte con agua sola y ponerte un juego limpio de ropa del ihram.",
  "49iz5n": "Verdadero o falso: en ihram, los hombres pueden llevar un cinturón para el dinero o una bolsa en la cintura.",
  "dpm1mh": "Verdadero o falso: rezar dentro del Hiyr Ismail cuenta como rezar dentro de la Kaaba.",
@@ -158,7 +173,7 @@
  "1d1wekn": "Verdadero o falso: el tawaf al-ifada hecho después de los días de Tashriq — porque la menstruación te obligó a esperar — sigue siendo válido.",
  "1skqcgh": "Verdadero o falso: la Piedra Negra descendió del Paraíso más blanca que la leche.",
  "198ov0u": "Verdadero o falso: el Dayyal y la peste pueden entrar en Medina.",
- "laitm9": "Verdadero o falso: el Profeta ﷺ llamó al Hajj y a la Umra el yihad de los ancianos, los jóvenes, los débiles y las mujeres.",
+ "laitm9": "Verdadero o falso: el Profeta ﷺ llamó al Hajj y a la Umra el yihad de los ancianos, los pequeños, los débiles y las mujeres.",
  "o4l5mk": "Verdadero o falso: el Profeta ﷺ llamó a La Meca la tierra de Allah más amada por Allah.",
  "blvg6r": "Verdadero o falso: el Profeta ﷺ declaró Medina santuario sagrado (haram).",
  "sy2svn": "Verdadero o falso: el Profeta ﷺ permitió a los débiles salir de Muzdalifa durante la noche, antes que la multitud.",

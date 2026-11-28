@@ -1,0 +1,55 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "242jrj",
+   "what": "\"mahali simu inapoonyesha si sahihi vya kutosha\" left the verb without its object (where the phone shows … what?) and read as broken Swahili on the boundary warning. Now: \"simu haionyeshi mahali ulipo kwa usahihi wa kutosha karibu na mpaka\" (a phone does not show where you are exactly enough at the edge)."
+  },
+  {
+   "h": "9zwvrg",
+   "what": "\"— si kingine\" is not idiomatic for \"nothing else\" and blurs the warning that the pin shows only the saved spot. Now \"— hakuna kingine\"."
+  },
+  {
+   "h": "1rpq50n",
+   "what": "\"uko tayari kuyapitia\" had an object marker that pointed back to the citations/source texts, so it asked the scholar to review the citations rather than the app. Now \"uko tayari kufanya mapitio\" (willing to review), matching the English."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "2qk9z8",
+   "ref": "bukhari:1728",
+   "issue": "The English says \"He said it three times, and the fourth: …and those who shorten.\" In Abu Hurayrah's Arabic the Companions ask each time (قَالُوا وَلِلْمُقَصِّرِينَ), and then the text says قَالَهَا ثَلاَثًا. قَالَ وَلِلْمُقَصِّرِينَ (\"he said it three times; he said: and those who shorten\"). It never says \"the fourth\", and the published English reads it as \"at the third time\". The words فِي الرَّابِعَةِ come from other narrations (Ibn Umar), not this one. The Swahili follows the English (mara ya nne)."
+  },
+  {
+   "h": "1yx9eyj",
+   "ref": "bukhari:1755",
+   "issue": "Inside the quotation marks the English has \"ordered to make the tawaf of the House the last thing … who were excused\". The Arabic is أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ، إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ (\"that their last contact be with the House, except that it was made lighter for the menstruating woman\"). There is no طواف in this text, and \"excused\" paraphrases خُفِّفَ. This is the standard reading, but the quotation marks present it as the narration's own words. The Swahili follows the English."
+  },
+  {
+   "h": "1b5tdl9",
+   "ref": "bukhari:1736",
+   "issue": "Minor. \"Slaughter now\" and \"Stone now\" are inside quotation marks, but the Arabic is only اذْبَحْ وَلاَ حَرَجَ and ارْمِ وَلاَ حَرَجَ. \"now\" is a gloss (the published English puts it in brackets). The Swahili follows the English (Chinja sasa / Rusha vijiwe sasa)."
+  },
+  {
+   "h": "8v7xno",
+   "ref": "Sahih Muslim (no number and no refs; the text is muslim:1336 in hadith.json)",
+   "issue": "The line quotes a hadith but has no refs, so refs showed no Arabic. The quoted words match Muslim 1336: فَرَفَعَتْ إِلَيْهِ امْرَأَةٌ صَبِيًّا فَقَالَتْ أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ, and muslim:1336 should be added to the line's refs. The hadith is about حَجٌّ. The next sentence, \"A child's Umrah is valid and rewarded\", is the app's own extension and is not in the text."
+  },
+  {
+   "h": "1bcvlc2",
+   "ref": "muslim:121",
+   "issue": "The prayer label \"Jumu'ah\" cites Muslim 121, Amr ibn al-As's narration (إِنَّ الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ ... وَأَنَّ الْحَجَّ يَهْدِمُ مَا كَانَ قَبْلَهُ), which says nothing about Jumu'ah. The ref comes from a quiz question (data.js) where Jumu'ah is one of the wrong options, so the extractor attached it to the wrong line. \"Ijumaa\" is right either way."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1bvqlqe",
+   "what": "The badge names in this batch (Mwenye Bidii, Umra ya Kwanza, Maandalizi Kamili, Hujaji Mdogo, Usiku Ndani ya Haram, Bingwa wa Maswali, Mwandani wa Qur'ani) are in Title Case. The term sheet asks for sentence case for labels, and A-ui-09 scnr61 writes \"Tena na tena\". I left them unchanged because the same names appear in Title Case in the badge aria-labels in A-ui-14 and A-ui-15, and in A-packs-01 abmtkw (\"beji ya Hujaji Mdogo\"), which are outside this batch. If the case changes, it has to change in all of those lines together."
+  },
+  {
+   "h": "h4tkbf",
+   "what": "\"ihram garments\" is \"nguo za ihramu\" here, the same as the identical phrase in A-rites-03 74q33b and A-ui-12 cntla2. A-rites-05 wxg17y, A-ui-14 and most other batches write \"mavazi ya ihramu\". The term sheet does not fix the generic phrase. I left it, because it matches the other renderings of this exact line, but one form should be chosen everywhere."
+  }
+ ]
+}

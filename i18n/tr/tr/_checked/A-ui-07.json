@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1sp6n0", "what": "The first sentence put a semicolon between the subject and the rest ('E-posta uygulamanız; bu öğe, ... açılır'), which is not TDK punctuation and reads awkwardly. Rewritten to follow the English: 'E-posta uygulamanızı açar; bu öğe, uygulama sürümü ve notunuz önceden doldurulmuş olur.'"},
+  {"h": "cy7ia9", "what": "The button used the polite imperative 'sayın', but the term sheet makes buttons the bare verb stem. 'bir taş' also became 'tek taş', which says 'as one' more clearly: '−{1} — hepsini tek taş say'."},
+  {"h": "1i1m2nt", "what": "'Şavt {1}/{2}' had a capital after the · separator, unlike the English ('round') and the rest of the pack ('şavt {1}/{2}' in A-rites-06 and A-ui-13). Lowercased."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

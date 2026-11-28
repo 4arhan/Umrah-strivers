@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "pj60xi", "what": "\"the official start can differ by a day\" was rendered «آغاز رسمی آن», where آن most naturally points back to the Umm al-Qura calendar rather than to Ramadan, and «یک روز متفاوت باشد» is awkward. Now «آغاز رسمی ماه ممکن است یک روز تفاوت داشته باشد», in line with the same sentence in the other batches."},
+  {"h": "667aqs", "what": "\"Type unconfirmed until the halq step\" was in the present perfect («تا مرحلهٔ حلق تأیید نشده است»), which reads as a statement about the past. Now «نوع حج تا مرحلهٔ حلق تأیید نمی‌شود»: the type stays unconfirmed until the halq gate asks."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "emhp3w",
+   "what": "The quoted status label \"recorded on arrival\" was rendered «ثبت‌شده پس از رسیدن» (recorded after arrival); changed to «ثبت‌شده هنگام رسیدن», which keeps the English meaning and matches how every other Persian line renders \"on arrival\" (هنگام رسیدن)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
