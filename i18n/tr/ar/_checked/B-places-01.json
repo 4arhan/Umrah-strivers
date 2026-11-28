@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1gbkblt",
+   "what": "«ويُروى في المتوارث» turned a folk tradition into a transmitted report (يُروى) and read awkwardly; the English only says \"held by tradition\". Now «وبحسب المتوارث هو أول جبل…»."
+  },
+  {
+   "h": "1025e87",
+   "what": "«ليؤدي ثمن عتقه» left it unclear whose manumission was meant (the nearest antecedent is النبي ﷺ). Now «ليؤدي عن سلمان ثمن عتقه»."
+  },
+  {
+   "h": "1xk6auq",
+   "what": "«رسم الجمرات» can be read as \"the Jamarat fee\", and it did not match the same button elsewhere (A-ui-02: «رسم توضيحي للجمرات»). Now matches."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The English says the jinn came to the Prophet ﷺ, heard him recite and \"pledged allegiance\" (cf. Muslim). Muslim 450 says only «أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ»: the jinn caller came, the Prophet went with him and recited. There is no pledge (بيعة), and the place is given only as «مِنْ قِبَلِ حِرَاءٍ»."
+  },
+  {
+   "h": "w88bna",
+   "ref": "quran:2:144",
+   "issue": "The verse gives the command «فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». It does not name Jerusalem and does not say the command came during a prayer or that the congregation turned. Those details come from hadith reports that are not cited."
+  },
+  {
+   "h": "crp3eh",
+   "ref": "bukhari:4083",
+   "issue": "The English quote says \"Uhud is a mountain that loves us…\". The cited narration reads «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» (\"This is a mountain…\"), and the name أحد is not in the quoted words. Other narrations have «أُحُدٌ جَبَلٌ…», so the reference or the wording should be aligned. The Arabic line uses the cited text."
+  },
+  {
+   "h": "y9mym5",
+   "ref": "bukhari:3364",
+   "issue": "The English says the angel dug \"with his heel\". The narration keeps the narrator doubt: «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ» (with his heel, or he said: with his wing)."
+  }
+ ],
+ "unsure": []
+}
