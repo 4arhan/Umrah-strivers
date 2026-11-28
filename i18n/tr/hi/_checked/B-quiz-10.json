@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "xlrw17",
+   "what": "“It must be within the Haram” (the hady: the question asks where the hady may be slaughtered) had been written as क़ुर्बानी हरम के अंदर होनी ज़रूरी है. This pack uses क़ुर्बानी for sacrifice in general, and a Hindi reader takes it as the Eid udhiyah, so the ruling read as if any sacrifice must be made inside the Haram. The term sheet keeps हदी for this. Now: हदी का ज़बह हरम के अंदर होना ज़रूरी है।"
+  },
+  {
+   "h": "1mkcn8o",
+   "what": "“then lay down until dawn” had been written as फ़ज्र तक. The term sheet fixes dawn as सुबह सादिक़, and Muslim 1218 has «حَتَّى طَلَعَ الْفَجْرُ». Now: फिर सुबह सादिक़ तक लेटे रहे।"
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English says the same thing twice: “Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.” (data.js QUIZ_LEVELS, the question on stoning on the 11th–13th). The second sentence drops the “most scholars” qualifier and reads as a plain permission. The Hindi keeps both sentences, faithful to the English. The English should keep only the first."
+  }
+ ]
+}

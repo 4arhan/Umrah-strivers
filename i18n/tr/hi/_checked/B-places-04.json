@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fx63ib",
+   "what": "Quran 3:96 here, and 9:108 in 18pscid, are quoted exactly from al-Umari, the edition refs now shows. The term sheet and the pack note in _meta.json still name Suhel Farooq Khan & Saifur Rahman Nadwi, and older batches quote that text, so the pack mixes two translations. The note, the term sheet and the older quotes need to be reconciled (see B-learn-07 dxc9tw)."
+  }
+ ]
+}

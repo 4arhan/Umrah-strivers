@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "The bold clause cited to Bukhari 305 and 1650 says she “delays tawaf — and the sa'i after it — until she is pure”. Both narrations hold back only the tawaf of the House: «افْعَلِي كَمَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». 1650 only records that Aishah had not yet done it either («وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»). Sa'i is not in the exception, so delaying it is a fiqh conclusion (sa'i follows a tawaf), not the words of these texts. These texts also do not show her assuming ihram at the miqat while menstruating: in 305 her period began at Sarif, after ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). The Hindi follows the English as written."
+  },
+  {
+   "h": "160ekxd",
+   "ref": "abudawud:1984, abudawud:1985",
+   "issue": "“Trim, never shave (Abu Dawud {1}, {2})”: the cited Arabic «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» says shaving is not due from women and only trimming is. It does not forbid shaving, so “never” is stronger than the cited text. The ban on women shaving comes from the schools, not these words. The Hindi follows the English (सर कभी न मुँडवाएँ)."
+  },
+  {
+   "h": "a6q837",
+   "ref": "abudawud:1984, abudawud:1985",
+   "issue": "“Women never shave:” introduces the same narration («لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ»), which says shaving is not required of women. It does not say they may never shave. The quoted wording itself is accurate. The Hindi follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "dxc9tw",
+   "what": "The verses here are quoted exactly from Maulana Azizul Haque al-Umari, which is what refs and tools/i18n-sources.js now give for Hindi. But the term sheet (_style.notes 4) and the pack note in i18n/tr/hi/_meta.json (quran: \"Suhel Farooq Khan & Saifur Rahman Nadwi\") still name the old translation, and older batches quote it (B-learn-01 1b022n4 has Quran 105:5 as “उन्हें चबाए हुए भूस की (तबाह) कर…”, while 1y8sxx3 here has al-Umari “जैसे खाने का भूसा”). So the pack now mixes two translations and its note is no longer true. The note, the term sheet and the older Quran quotes need to be brought into line. That is outside these batch files."
+  }
+ ]
+}
