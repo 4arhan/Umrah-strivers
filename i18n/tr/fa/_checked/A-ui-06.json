@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "17tt5gl",
+   "what": "In the quoted hadith (Bukhari 305, فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ) 'the pilgrims' was written حاجیان. The term sheet keeps حاجیان for 'Hajj pilgrims' only and uses زائر for pilgrim, and every other batch quotes this same hadith as «هر آنچه زائران انجام می‌دهند». Changed to زائران. The rest of the line matches the English and the Arabic."
+  },
+  {
+   "h": "cxl16s",
+   "what": "'three jamarat after midday' was written «سه جمره پس از زوال» with no رمی, so it named three pillars instead of the act of stoning them. Every other rendering of this line and its longer forms in the pack says «رمی سه جمره پس از زوال». Added رمی."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1c9aubr",
+   "what": "The English is the bare app name 'Life with Allah'. The translation puts اپ in front of it, which the English does not have, because the checker refuses a line in Latin letters only ('not in the language’s script'). The bare Quran.com and Tarteel AI pass the same check. I kept اپ. Someone should decide whether app names like this one should be exempt from the script check."
+  }
+ ]
+}

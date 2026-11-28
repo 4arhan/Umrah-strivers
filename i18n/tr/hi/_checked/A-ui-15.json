@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1ainbd9",
+   "what": "Screen-reader label of the phrase card used गेट while the visible card title (A-ui-04 1kls2m5) says “हरम का कौन-सा दरवाज़ा सबसे नज़दीक है?”; aligned to the visible title so voice control and screen readers name the card as it is shown."
+  },
+  {
+   "h": "mtetnx",
+   "what": "Screen-reader label of the phrase card said “सहरी कितने बजे है?” while the visible card title (A-ui-04 kghhzx) says “सहरी किस वक़्त है? (रमज़ान)”; aligned to the visible title."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

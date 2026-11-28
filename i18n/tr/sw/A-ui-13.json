@@ -11,7 +11,7 @@
  "p4hdgc": "Hatua za Hija · {1} Dhul Hijja · Arafa",
  "lqdgzs": "Hatua za Hija · {1} Dhul Hijja · Siku ya kwanza ya Tashriq",
  "1p7pqrz": "Imetumika katika",
- "o4vmg5": "Mwongozo wa hatua kwa hatua wenye kila dua kwa Kiarabu, matamshi yake kwa herufi za Kilatini na sauti, pamoja na \"Kwa nini?\" nyuma ya kila hatua. Vihesabio vikubwa vya kugusa kwa tawafu na sa'yi, vyenye hali ya umakini ya skrini nzima ili usipoteze hesabu kamwe, ramani ya mataf, na mfuatano wa nyakati unaojiandika wenyewe na kugeuka kuwa kumbukumbu.",
+ "o4vmg5": "Mwongozo wa hatua kwa hatua wenye kila dua kwa Kiarabu, matamshi yake kwa herufi za Kilatini na sauti, pamoja na \"Kwa nini?\" kwa kila hatua. Vihesabio vikubwa vya kugusa kwa tawafu na sa'yi, vyenye hali ya umakini ya skrini nzima ili usipoteze hesabu kamwe, ramani ya mataf na mfuatano wa nyakati unaojiandika wenyewe na kugeuka kuwa kumbukumbu.",
  "1kl3xfd": "Kudumisha mazoea kwa siku {1}: swala kwa wakati wake, Qur'ani na dhikri kila siku, pamoja na shajara ya tafakari — ili yule mtu aliyerudi kutoka Haram abaki.",
  "ugmfds": "Anza na nia yako — kisha orodha za kukagua za hati, mizigo na afya, hesabu ya siku hadi kuondoka na ratiba ya safari ya siku kwa siku inayotengenezwa kwa ajili yako. Kisha jifunze: historia ya Al-Kaaba na Madina, fadhila, maswali na majibu ya fiqhi, mwongozo wa kujihadhari na utapeli — na uthibitishe ulichojifunza katika Maswali yenye ngazi {1}.",
  "d4lvb9": "Kila eneo takatifu na la kihistoria pamoja na sababu ya umuhimu wake, dokezo la adabu na Google Maps kwa mguso mmoja. Hifadhi hoteli yako ili uone umbali wa kutembea, yapange maeneo kwa ukaribu nawe, tengeneza njia inayoanzia eneo lililo karibu zaidi, na uweke nafasi ya basi la kupanda na kushuka upendavyo la Madina.",
@@ -33,7 +33,10 @@
  "1u5kmd9": "Jiandae kwa ihsani",
  "p25r11": "Umra kwanza→Mina→Arafa→Muzdalifa→tarehe {1}→Tashriq",
  "x2hg7p": "Ziara yenye lengo",
- "6d7lcf": {"one": "Eneo {1}, Makka na Madina", "other": "Maeneo {1}, Makka na Madina"},
+ "6d7lcf": {
+  "one": "Eneo {1}, Makka na Madina",
+  "other": "Maeneo {1}, Makka na Madina"
+ },
  "y4rrq8": "Mfululizo",
  "nqzq0y": "Mfululizo · siku zinazofuatana",
  "17031f8": "siku zinazofuatana",
@@ -59,8 +62,14 @@
  "7inou0": "Umra yako katika Ramadhani",
  "akes6h": "∞ · gusa",
  "ar09rv": "<1>Vifurushi vya Umra vya Nusuk</1>Weka nafasi ya viza na vifurushi kutoka kwa watoa huduma wenye leseni ya wizara tu",
- "93h5r5": {"one": "<1>Misingi ya Hija</1>Nguzo, wajibu, sunna na aina zake tatu · swali {1} · ukipata {2}%, ngazi inayofuata inafunguka", "other": "<1>Misingi ya Hija</1>Nguzo, wajibu, sunna na aina zake tatu · maswali {1} · ukipata {2}%, ngazi inayofuata inafunguka"},
- "li4x0k": {"one": "<1>Misingi ya Umra</1>Umra ni nini na mtiririko wake · swali {1} · ukipata {2}%, ngazi inayofuata inafunguka", "other": "<1>Misingi ya Umra</1>Umra ni nini na mtiririko wake · maswali {1} · ukipata {2}%, ngazi inayofuata inafunguka"},
+ "93h5r5": {
+  "one": "<1>Misingi ya Hija</1>Nguzo, wajibu, sunna na aina zake tatu · swali {1} · ukipata {2}%, ngazi inayofuata inafunguka",
+  "other": "<1>Misingi ya Hija</1>Nguzo, wajibu, sunna na aina zake tatu · maswali {1} · ukipata {2}%, ngazi inayofuata inafunguka"
+ },
+ "li4x0k": {
+  "one": "<1>Misingi ya Umra</1>Umra ni nini na mtiririko wake · swali {1} · ukipata {2}%, ngazi inayofuata inafunguka",
+  "other": "<1>Misingi ya Umra</1>Umra ni nini na mtiririko wake · maswali {1} · ukipata {2}%, ngazi inayofuata inafunguka"
+ },
  "lxxpzj": "<1>Ehsan</1>Jukwaa rasmi la michango la Saudi Arabia — sadaka bila utapeli",
  "4fnnfp": "<1>Reli ya Mwendo Kasi ya Haramain</1>Tiketi za Jeddah↔Makka↔Madina",
  "m12dsb": "<1>Life with Allah</1>Adhkari za kila siku na dua kutoka katika Sunna",
@@ -87,7 +96,10 @@
  "x7nb07": "<1>Makka</1>Kuwasili · ihramu kwenye miqati (ndani ya ndege) · tawafu ya kuwasili (na sa'yi ukiifanya sasa) ukishapumzika — unabaki katika ihramu hadi tarehe {1}",
  "1kievju": "<1>Makka</1>Tawafu ya sunna · kupumzika — hifadhi nguvu zako kwa ajili ya tarehe {1}",
  "16o6hd1": "<1>Makka</1>Qur'ani ukielekea Al-Kaaba · Hijr Ismail usiku sana · makumbusho ya Mnara wa Saa",
- "1bubuqo": {"one": "<1>Makka</1>Tawafu ya kuaga — jambo la mwisho unalofanya · mzunguko {1} · inaondolewa kwa akina dada walio katika hedhi · kisha treni kwenda Madina", "other": "<1>Makka</1>Tawafu ya kuaga — jambo la mwisho unalofanya · mizunguko {1} · inaondolewa kwa akina dada walio katika hedhi · kisha treni kwenda Madina"},
+ "1bubuqo": {
+  "one": "<1>Makka</1>Tawafu ya kuaga — jambo la mwisho unalofanya · mzunguko {1} · inaondolewa kwa akina dada walio katika hedhi · kisha treni kwenda Madina",
+  "other": "<1>Makka</1>Tawafu ya kuaga — jambo la mwisho unalofanya · mizunguko {1} · inaondolewa kwa akina dada walio katika hedhi · kisha treni kwenda Madina"
+ },
  "1lgci47": "Sasa: mzunguko wa {1} kati ya {2} · Endelea na mwendo wako (raml kwa wanaume).",
  "1pei32n": "Sasa: mzunguko wa {1} kati ya {2} · Mzunguko wa mwisho wa raml kwa wanaume.",
  "heirw6": "Kijiwe cha {1} kati ya {2} · \"Allahu akbar\"",
@@ -120,7 +132,10 @@
  "194bp0b": "Kibali cha Hija na kanuni ya umri vimeangaliwa kwa kila mtoto",
  "19suvz9": "Afya · ikiwezekana wiki {1} kabla",
  "ex1tlv": "Mizigo · ikiwezekana wiki {1} kabla",
- "1qloi7q": {"one": "Pasipoti za watoto halali kwa mwezi {1} au zaidi", "other": "Pasipoti za watoto halali kwa miezi {1} au zaidi"},
+ "1qloi7q": {
+  "one": "Pasipoti za watoto halali kwa mwezi {1} au zaidi",
+  "other": "Pasipoti za watoto halali kwa miezi {1} au zaidi"
+ },
  "1l489dn": "Hati na nafasi ulizoweka · ikiwezekana wiki {1} kabla",
  "1wznfbg": "Misingi ya Hija · {1}% ili kufaulu",
  "azbjcm": "Misingi ya Umra · {1}% ili kufaulu",
@@ -141,7 +156,7 @@
  "16jyyq5": "Imehamishwa hadi Siku ya {1} kati ya {2}",
  "1yqcje8": "Tumia \"Save as PDF\" (Hifadhi kama PDF) kwenye dirisha la kuchapisha ili kubaki na nakala",
  "4ehgs0": "Ewe Allah, Wewe ni Msamehevu na unapenda kusamehe, basi nisamehe.",
- "1n8jdt0": "Kiu imeondoka, mishipa imelowa, na thawabu imethibiti, Inshallah.",
+ "1n8jdt0": "Kiu imeondoka, mishipa imelowa na thawabu imethibiti, Inshallah.",
  "1toz114": "✓Bure",
  "1pgd5hx": "✓Hadithi zimelinganishwa na vyanzo vyake",
  "6s19yb": "✓Faragha — bila akaunti",
@@ -157,7 +172,7 @@
  "13yslb3": "Labbayk Allahumma",
  "17gpzt5": "Mahali vitu vilipo: Tarehe ya kuondoka→<1>Mpango▶Maandalizi</1> · Mji wa nyakati za swala na vikumbusho→<2>Kila siku▶Leo</2> · Hoteli→<3>Mpango▶Maandalizi</3> / <4>Maeneo</4>",
  "1u5k8j6": "Ukaguzi wa udhu — tawafu inahitaji udhu",
- "1hyrfum": "\"Tawafu kuzunguka Nyumba ni kama swala\" (Tirmidhi {1}). Tawadha kabla ya kuanza. Udhu ukitenguka katikati ya tawafu, tawadha upya: kwa madhehebu ya Hanafi na Shafii unaendelea pale ulipoishia, kwa madhehebu ya Maliki na Hanbali unaanza tawafu upya. Fuata mwanazuoni wa kikundi chako.",
+ "1hyrfum": "\"Tawafu ya kuizunguka Nyumba ni kama swala\" (Tirmidhi {1}). Tawadha kabla ya kuanza. Udhu ukitenguka katikati ya tawafu, tawadha upya: kwa madhehebu ya Hanafi na Shafii unaendelea pale ulipoishia, kwa madhehebu ya Maliki na Hanbali unaanza tawafu upya. Fuata mwanazuoni wa kikundi chako.",
  "1xijjjm": "Fungua siku ya {1}→",
  "1i18pw9": "Hariri→",
  "1j8v54a": "Miqati {1}→",

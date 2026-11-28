@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1tinjfp",
+   "what": "« Le {1}, il a lapidé dans la matinée, et ensuite « lorsque le soleil avait décliné » »: with the date put first, it covered both clauses, so the line read as if he stoned a second time after the sun declined on the same day. In the English, and in the Arabic «يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ», the date belongs only to the forenoon stoning. Now: « Il a lapidé le {1} dans la matinée, et par la suite « lorsque le soleil avait décliné » »."
+  },
+  {
+   "h": "4rhd6z",
+   "what": "The button « ▶Passer le niveau {1} » sits under « Réussissez d'abord le niveau {1} », where « passer » can be read as skipping the level. Changed to « ▶Faire le niveau {1} » (take, that is, start, the level)."
+  },
+  {
+   "h": "1opk4p7",
+   "what": "« l'ordre du jour du Sacrifice » reads as the set phrase « l'ordre du jour » (agenda). Changed to « l'ordre des rites du jour du Sacrifice » in both plural forms, the wording B-quiz-02 already uses for the same title (3wdrlb)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "vdq6av",
+   "ref": "bukhari:1753",
+   "issue": "Says there is a long dua 'after the small and the middle'. Bukhari 1753 mentions length only at the first jamrah («فَوَقَفَ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو، وَكَانَ يُطِيلُ الْوُقُوفَ»). At the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو», with nothing about length. The long standing at both is in Bukhari 1751 («فَيَقُومُ طَوِيلاً» after each), which the other lines of this question cite but this line does not. Adding bukhari:1751 to this line's refs would cover it. This is minor. The French follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1m9spnb",
+   "what": "This option and 7uxs81 (« Le jour de Qarr ») belong to the question 'The 8th of Dhul Hijjah is called…'. Its other two options are translated in other batches: 'Yawm at-Tarwiyah' as « Le jour de Tarwiya » (B-quiz-07), and 'Yawm an-Nahr' as the label « Jour du Sacrifice », with no article (A-rites-05 60adwa). So one option of the four will show without « Le ». This could not be fixed from this file."
+  }
+ ]
+}

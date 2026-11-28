@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  { "h": "1lgy6n8", "what": "'Il approche' came straight after '… le jour d'Arafat.', so it read as 'the day is approaching'. The Arabic 'وَإِنَّهُ لَيَدْنُو' means Allah draws near. Now 'Il Se rapproche, puis fait leur éloge devant les anges'." },
+  { "h": "klpo93", "what": "'les rapports conjugaux attendent le tawaf al-ifada — et … le sa'y aussi' copied the English word for word and never actually said that intimacy is forbidden, although that is the answer to the question. Now 'les rapports conjugaux restent interdits jusqu'au tawaf al-ifada — et, pour la plupart des écoles, jusqu'au sa'y aussi', the term sheet's wording for 'intimacy stays forbidden'." },
+  { "h": "e8jb9e", "what": "'the safe course' was 'la voie la plus sûre', a superlative that also departs from the term sheet's word for precaution in a ruling ('safer' = plus prudent). Now 'est la voie prudente'." }
+ ],
+ "source_issues": [
+  { "h": "myyqkc", "ref": "bukhari:1556", "issue": "The quotation says 'performed another tawaf (between Safa and Marwah) after returning from Mina', but the Arabic reads 'ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى' ('one tawaf', not 'another'). It does not name Safa and Marwah: that is the English translator's gloss, printed inside the quotation marks. The second sa'y is supported by bukhari:1572 ('فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ'). data.js already reads 'one tawaf [between Safa and Marwah]', so this batch's English is out of date." },
+  { "h": "1fsal6v", "ref": "muslim:1305, muslim:1218", "issue": "The line puts 'and then rode to the House' under 'Anas (RA):', but Anas's narration (muslim:1305) ends with the barber ('ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ'). The riding is in Jabir's narration (muslim:1218: 'ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ'). data.js already separates it as 'Jabir (RA): then he rode to the House'." },
+  { "h": "1rtikte", "ref": "bukhari:1190", "issue": "'exceeded only by Masjid al-Haram': the Arabic 'خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ' only leaves al-Masjid al-Haram out of the comparison. It does not say that a prayer there is worth more. data.js now adds Ibn Majah 1406 for that." },
+  { "h": "1g76795", "ref": "bukhari:4083", "issue": "'Bukhari {1} — at its foot rest Hamza (RA) and the seventy martyrs of Uhud' reads as if Bukhari reports this, but the cited Arabic is only 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ'. Neither Hamza nor seventy martyrs appears in it. data.js now puts a full stop after the reference." },
+  { "h": "ux53ym", "ref": "bukhari:1542", "issue": "The quotation closes after 'leather socks' with no ellipsis. It drops the exception in the same sentence ('إِلاَّ أَحَدٌ لاَ يَجِدُ نَعْلَيْنِ فَلْيَلْبَسْ خُفَّيْنِ وَلْيَقْطَعْهُمَا أَسْفَلَ مِنَ الْكَعْبَيْنِ'), so leather socks read as forbidden with no exception. Minor." },
+  { "h": "1q0hm66", "ref": "bukhari:1536", "issue": "'A man in a perfumed cloak': in the cited Arabic the perfume is on the man ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ', 'اغْسِلِ الطِّيبَ الَّذِي بِكَ'), and taking off the cloak is a separate order ('وَانْزِعْ عَنْكَ الْجُبَّةَ'). This narration does not say the cloak was perfumed; other narrations do. Minor." }
+ ],
+ "unsure": []
+}

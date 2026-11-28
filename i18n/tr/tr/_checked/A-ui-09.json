@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "13oigvf",
+   "what": "'A protected sanctuary' was 'Korunan bir harem bölgesi' with a lower-case harem, which in Turkish reads first as a palace or household harem. The term sheet writes the sacred territory as 'Harem bölgesi', so it is now 'Korunan bir Harem bölgesi'. The Learn title this link points to (B-learn-06, #madContainer) still has the lower-case form and should get the same fix."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1pjrs9l",
+   "what": "'Drink Zamzam water' = 'Zemzem suyu için'. The imperative için (drink) is spelled like the postposition için (for), so the label can read as 'for Zamzam water'. 'Zemzem suyundan için' would be clear. I left it as it is because it has to match the step title in A-rites-09 (#rw-zamzam). Both should be changed together if that wording is wanted."
+  }
+ ]
+}

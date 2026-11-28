@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "k2rmka", "what": "Jamrat as-Sughra, a named jamrah like Jamrat al-Aqabah on the line beside it, was rendered as the description 'Jamra ndogo'; the term sheet's name is Jamra ya Kwanza, which the same counter uses elsewhere (A-ui-01, A-ui-10, A-ui-15). Now 'Sasa: Jamra ya Kwanza · {1} kati ya {2}'."},
+  {"h": "1u4iz6a", "what": "'habit keeper' was rendered 'Ufuatiliaji wa mazoea', but the same feature is called 'Kudumisha mazoea' everywhere else in the pack (A-ui-07, A-ui-13). Made it consistent."},
+  {"h": "1gdnplb", "what": "'Easier to read' lost the comparative ('Ni rahisi kusoma', 'it is easy to read'). Now 'Ni rahisi zaidi kusoma bila miwani'."},
+  {"h": "iygvb", "what": "'fiqh' written as English 'fiqh'; the rest of the Swahili pack writes 'fiqhi'. Now 'fiqhi yake'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

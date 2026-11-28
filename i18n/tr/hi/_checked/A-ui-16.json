@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1u5vv8u",
+   "what": "'the big one' / 'the small one' / 'the middle one' (1u5vv8u, 102qlsb, bd2fnl) are rendered बड़ा वाला / छोटा वाला / बीच वाला. The term sheet asks for बड़ा जमरा / छोटा जमरा / बीच वाला जमरा, but the full lines the rami tiles actually show (A-ui-10 ndg2mm, i5s1xj, ygjlsi) already use the वाला forms under the bold jamrah name, so I left these pieces matching them. If the term sheet is to win, change both batches together."
+  }
+ ]
+}

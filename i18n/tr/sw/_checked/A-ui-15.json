@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "vm20ow",
+   "what": "Badge condition 'Quran on {3} days' was 'Qur'ani katika siku {3}', which reads as 'the Quran in {3} days' (finishing it in that many days). Changed to 'Qur'ani katika siku {3} tofauti', the wording the badge's own description uses (A-ui-07 30tjgt)."
+  },
+  {
+   "h": "102aniz",
+   "what": "Placeholder examples for a cared-for person's name kept the Urdu kinship words 'Ammi, Abbu, Nana', which mean nothing to a Swahili reader, while the sister line 19tdlaw rendered 'Mum' as 'Mama'. Changed to 'k.m. Mama, Baba, Babu' (mum, dad, grandfather)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

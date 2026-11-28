@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  { "h": "e6rpoc", "what": "'Set aside today — you are excused' was rendered literally as 'अलग रखा गया है' (physically put aside); the app's excused-day sheet calls the set-aside deeds 'रुके हुए', so the toast now uses the same term: 'आज यह रुका हुआ है — आप माज़ूर हैं'." },
+  { "h": "1og7f5p", "what": "Spelled 'क़ुबूल' while the rest of the Hindi pack writes 'क़बूल' (34 times); made consistent." },
+  { "h": "1bahnj1", "what": "Same spelling inconsistency, 'क़ुबूल हो' changed to 'क़बूल हो'." }
+ ],
+ "source_issues": [],
+ "unsure": [
+  { "h": "5is6ge", "what": "The toast names the Android shortcuts in Hindi (“मुझे रास्ता नहीं मिल रहा”, “मदद के नंबर”), as the in-app buttons are named, but the long-press shortcuts come from manifest.json, which is not translated, so the phone shows 'I'm lost' and 'Help' in English. A Hindi reader may not match the two. Left as translated; it needs a decision at app level (translate the manifest or quote the English labels)." },
+  { "h": "162b17p", "what": "refs gave no text for Muslim 2733. Checked against the known wording of the hadith of Abu al-Darda (… قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ آمِينَ وَلَكَ بِمِثْلٍ): the line and its translation match it, but this could not be confirmed from the refs output." }
+ ]
+}

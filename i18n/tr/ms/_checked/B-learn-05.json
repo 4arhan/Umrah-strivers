@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "1bpeyp", "what": "Hadith of Aisyah at Sarif: 'kecuali bertawaf mengelilingi Kaabah sehingga kamu suci' could be read as 'except tawaf' with the 'until' hanging loose; the Arabic is ghayra an la tatufi bil-bayt hatta tathuri (except that you do NOT do tawaf until you are pure). Now 'kecuali jangan bertawaf mengelilingi Kaabah sehingga kamu suci'."},
+  {"h": "1p2l9mc", "what": "'either way, a tied niqab is not worn' was rendered 'walau bagaimanapun' (however), which loses that the point holds under both views. Now 'apa pun pendapat yang diikuti'."},
+  {"h": "1qcsn2u", "what": "'If bleeding ends in time' was 'dalam masa yang sempat', which is not idiomatic Malay and reads unclearly. Now 'sebelum terlambat'."},
+  {"h": "1phjo2h", "what": "'maka mengelakkannya adalah lebih berhati-hati' put adalah before an adjective (not standard DBP grammar); now 'maka lebih berhati-hati untuk mengelakkannya', the same wording as sj7no. The quoted hadith after a colon now starts with a capital (Wanita)."},
+  {"h": "1h1mrdb", "what": "'di mana pun anda berdiri' is the Indonesian-leaning form; now 'di mana sahaja anda berdiri', matching 'ke mana sahaja' elsewhere in the batch."}
+ ],
+ "source_issues": [
+  {"h": "12zoj5s", "ref": "bukhari:1778", "issue": "Anas says arba' (four) but the cited Arabic lists only three: 'umrat al-Hudaybiyah ... wa 'umratun min al-'am al-muqbil ... wa 'umrat al-Ji'ranah', then qultu kam hajja? qala wahidah. 'The Umrah with his Hajj' (wa 'umratun ma'a hajjatihi) is not in this text; it comes from another narration of Qatada from Anas (e.g. Bukhari 1780). The name '(al-Qada)' is also not in the text, which says haythu salahahum, but it is printed inside the quotation marks. The line also has three references ({1}, {2}, {3}) while refs lists only two (1778 and 1784), so the second Bukhari number has no text to check against."},
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English says this was said 'Leaving for the Hijrah'. The Arabic says only ra'aytu Rasul Allah waqifan 'ala al-Hazwarah (I saw him standing at al-Hazwarah). The moment of leaving is inferred from lawla anni ukhrijtu minki ma kharajtu, but neither the Hijrah nor his departure is named in the cited text."},
+  {"h": "13putpl", "ref": "muslim:1350", "issue": "Minor. The quoted words 'returns as the day his mother bore him' follow Bukhari's wording (ka-yawmi waladathu ummuhu). The cited Muslim text has raja'a kama waladathu ummuhu, with no 'day'. Also bukhari:1773 has kaffaratun lima baynahuma (for what is between them); 'the sins committed' is the app's gloss, printed inside the quotation marks."}
+ ],
+ "unsure": [
+  {"h": "1p2l9mc", "what": "The Muwatta report (women in ihram with Asma bint Abi Bakr, sound chain) and the grading by al-Albani are not in refs. The translation follows the English, but these claims could not be checked against a source text."},
+  {"h": "15gnuqd", "what": "'graded hasan by al-Albani' could not be checked: refs gives the text of ibnmajah:2893 but no grading."}
+ ]
+}

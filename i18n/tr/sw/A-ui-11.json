@@ -1,5 +1,8 @@
 {
- "8mttlm": {"one": "Bado · Faili {1} kati ya {2} imehifadhiwa — fungua programu mara moja ukiwa na mtandao", "other": "Bado · Faili {1} kati ya {2} zimehifadhiwa — fungua programu mara moja ukiwa na mtandao"},
+ "8mttlm": {
+  "one": "Bado · Faili {1} kati ya {2} imehifadhiwa — fungua programu mara moja ukiwa na mtandao",
+  "other": "Bado · Faili {1} kati ya {2} zimehifadhiwa — fungua programu mara moja ukiwa na mtandao"
+ },
  "1tzk3m5": "Programu imehifadhiwa kwa matumizi nje ya mtandao",
  "1kmh9fp": "Hoteli na mwenzako vimehifadhiwa",
  "1nn23iu": "Hoteli, mwenzako na kambi vimehifadhiwa",
@@ -10,7 +13,10 @@
  "2e7zqz": "Bado · Inafunguka kama programu na inaendelea kufanya kazi bila mtandao",
  "1xlimb1": "Bado · Nafasi ikipungua, simu inaweza kuifuta",
  "tvnskk": "Hifadhi inayotunzwa na simu",
- "1k8xu2o": {"one": "Bado · Siku {1} kati ya {2} haijahifadhiwa — nyakati zilizokokotolewa (dakika ±{3}) zinaziba pengo", "other": "Bado · Siku {1} kati ya {2} hazijahifadhiwa — nyakati zilizokokotolewa (dakika ±{3}) zinaziba pengo"},
+ "1k8xu2o": {
+  "one": "Bado · Siku {1} kati ya {2} haijahifadhiwa — nyakati zilizokokotolewa (dakika ±{3}) zinaziba pengo",
+  "other": "Bado · Siku {1} kati ya {2} hazijahifadhiwa — nyakati zilizokokotolewa (dakika ±{3}) zinaziba pengo"
+ },
  "muls6p": "Nyakati za swala zimehifadhiwa hadi utakaporudi",
  "1pjwjee": "Tayari · Nyakati za Umm al-Qura kwa kila siku ya safari",
  "1jo0mwi": "Sauti ya Kiarabu kwa ajili ya dua",
@@ -30,7 +36,7 @@
  "da11h6": "Mazoea",
  "j27kqw": "Umejiandaa",
  "363wsd": "Sasa: Jamra ya Aqaba · {1} kati ya {2}",
- "k2rmka": "Sasa: Jamra ndogo · {1} kati ya {2}",
+ "k2rmka": "Sasa: Jamra ya Kwanza · {1} kati ya {2}",
  "afxo4e": "Kabla",
  "4gaiqp": "Kabla · Sehemu ya {1} — Umra yako kwa hatua {2}",
  "o5lpeg": "Kabla · tawafu ya kuwasili (na sa'yi, ukiifanya sasa) — bila kukata nywele, unabaki katika ihramu",
@@ -55,11 +61,17 @@
  "1gq0z4l": "Kuaga",
  "10353aw": "Kunyoa / kupunguza nywele",
  "utafb6": "Ihramu kwenye miqati",
- "6hjti8": {"one": "Sa'yi — mzunguko {1}", "other": "Sa'yi — mizunguko {1}"},
+ "6hjti8": {
+  "one": "Sa'yi — mzunguko {1}",
+  "other": "Sa'yi — mizunguko {1}"
+ },
  "kv922p": "Hatua ya {1} · kazi {2}",
  "1p0000a": "Tarwiya",
  "1564ipm": "Tashriq",
- "53mxec": {"one": "Tawafu — mzunguko {1}", "other": "Tawafu — mizunguko {1}"},
+ "53mxec": {
+  "one": "Tawafu — mzunguko {1}",
+  "other": "Tawafu — mizunguko {1}"
+ },
  "kb107c": "Tarehe {1}",
  "1r5tg86": "Tarehe {1} · Arafa",
  "h9tri7": "Tarehe {1} · Idd (siku ya kuchinja)",
@@ -84,7 +96,7 @@
  "t80k5l": "{1} Dhul Hijja · Tashriq · siku ya {2}",
  "p636r0": "{1} Dhul Hijja · Tashriq · siku ya {2}",
  "1pj0b90": "siku zilizotimizwa kati ya {1} · baki kama ulivyokuwa ukiwa Haram",
- "iygvb": "Unachojua kuhusu ibada na fiqh yake",
+ "iygvb": "Unachojua kuhusu ibada na fiqhi yake",
  "suz4cm": "Sikiliza",
  "dbbxmt": "Jaribu",
  "br6gp2": "Soma kwa sauti",
@@ -108,7 +120,10 @@
  "12nu5vr": "Orodha yangu ya dua",
  "1k17xct": "Basi la kupanda na kushuka na vituo vya huduma",
  "h7eadb": "Maeneo ya Hija",
- "un7r01": {"one": "Eneo {1} · umetembelea {2} · gusa ili kuonyesha", "other": "Maeneo {1} · umetembelea {2} · gusa ili kuonyesha"},
+ "un7r01": {
+  "one": "Eneo {1} · umetembelea {2} · gusa ili kuonyesha",
+  "other": "Maeneo {1} · umetembelea {2} · gusa ili kuonyesha"
+ },
  "1yiryzm": "Makumbusho na utamaduni",
  "1705m93": "{1} Dhul Hijja · Siku ya kuchinja",
  "u2ujgw": "{1} {M1} {2} · Kurusha vijiwe Jamra ya Aqaba · hadyi · kunyoa nywele · tawafu ya Ifadha na sa'yi · kurudi Mina",
@@ -127,7 +142,10 @@
  "1pzlla4": "Usiku wa kuamkia tarehe {1} · Muzdalifa",
  "1hkamer": "{1} {M1} {2} · usiku · Magharibi + Isha pamoja · kulala · vijiwe · watu dhaifu wanaondoka baada ya nusu ya usiku",
  "zv6jf2": "Kabla ya kuondoka Makka · Tawafu ya kuaga",
- "10dr480": {"one": "Jambo la mwisho unalofanya · mzunguko {1} · inaondolewa kwa akina dada walio katika hedhi", "other": "Jambo la mwisho unalofanya · mizunguko {1} · inaondolewa kwa akina dada walio katika hedhi"},
+ "10dr480": {
+  "one": "Jambo la mwisho unalofanya · mzunguko {1} · inaondolewa kwa akina dada walio katika hedhi",
+  "other": "Jambo la mwisho unalofanya · mizunguko {1} · inaondolewa kwa akina dada walio katika hedhi"
+ },
  "5rz172": "Kukitokea tatizo katika siku za Hija",
  "1cwuc0i": "Kukosa kurusha vijiwe · hedhi kabla ya tawafu ya Ifadha · udhaifu mkubwa · kupotea Mina · kukosea mpangilio",
  "1g8o6yy": "Maarifa na mambo ya kiroho",
@@ -157,11 +175,11 @@
  "1wurx01": "Je, umeshafanya Umra yako ya Tamattu?",
  "6z0k32": "Tawafu, sa'yi na kukata nywele ulipowasili",
  "4mpoxs": "Ni siku ya ngapi ya safari yako?",
- "1gdnplb": "Ni rahisi kusoma bila miwani",
+ "1gdnplb": "Ni rahisi zaidi kusoma bila miwani",
  "2zz4md": "Maandishi makubwa zaidi",
  "7lpvkr": "Hurekebisha ihramu, mizigo na hatua za kunyoa/kupunguza nywele",
  "h3qoz0": "Hurekebisha ihramu, mizigo na hatua za kukata nywele",
- "1u4iz6a": "Ufuatiliaji wa mazoea kwa siku {1} + tafakari",
+ "1u4iz6a": "Kudumisha mazoea kwa siku {1} + tafakari",
  "t9m7ju": "Zamzam / maji leo",
  "j0z6ae": "Yeyote unayemwonyesha kadi anaweza kuisoma",
  "8fwna0": "Onyesha sehemu ya taarifa za kiafya kwenye kadi ya \"Nimepotea\"",

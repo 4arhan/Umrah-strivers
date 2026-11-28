@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1m3dsu8", "what": "The order of stoning the three jamrah was rendered with the everyday word urutan; the fiqh term used for it throughout the pack is tertib (Tertib mengikut sunnah, mengikut tertib). Changed to tertib for consistency."},
+  {"h": "h53sy5", "what": "'ask Allah for exactly what you need' read awkwardly as 'mohonlah kepada Allah tepat apa yang anda perlukan'; changed to 'mohonlah kepada Allah dengan tepat apa yang anda perlukan'. The hadith wording was checked against the Arabic (ماء زمزم لما شرب له; إنها مباركة إنها طعام طعم) and is right."}
+ ],
+ "source_issues": [
+  {"h": "12rilp", "ref": "bukhari:305", "issue": "The line cites Bukhari 305 for 'delays tawaf — and the sa'i after it — until she is pure'. The Prophet's words in this narration name tawaf only: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. Sa'i is not mentioned in it. The narration also does not show her entering ihram at the miqat while menstruating: Aisha got her period later, at Sarif (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ). The sa'i point would be supported by Aisha's own report elsewhere in Bukhari (وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ), but that is not the narration cited."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1hyrfum", "what": "Hadith quote \"Tawafu kuzunguka Nyumba ni kama swala\" put a bare infinitive straight after the noun, which reads as broken Swahili inside a quoted hadith. Now \"Tawafu ya kuizunguka Nyumba ni kama swala\", which follows al-tawafu hawla al-bayti mithlu al-salah. The fiqh part (Hanafi/Shafii continue, Maliki/Hanbali restart) was already right and is unchanged."},
+  {"h": "o4vmg5", "what": "\"Kwa nini?\" nyuma ya kila hatua translated 'behind each step' literally, as a physical position. Now \"Kwa nini?\" kwa kila hatua. Also removed the comma before na in the list (ramani ya mataf na mfuatano wa nyakati), as the term sheet says."},
+  {"h": "1n8jdt0", "what": "Iftar dua: removed the comma before na in the three-part list (mishipa imelowa na thawabu imethibiti), as the term sheet says. The wording already matched dhahaba al-zama'u wabtallat al-'uruqu wa thabata al-ajru in sha Allah."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

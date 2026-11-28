@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "wg75o1",
+   "what": "The repeat label for a tawaf dua, '↻Every round', read '↻Каждый круг', a bare nominative that looks like a heading rather than saying when to recite. It now reads '↻В каждом круге', which matches the labels beside it: '↻В начале каждого круга' and '↻На Сафе · затем в каждом заходе'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

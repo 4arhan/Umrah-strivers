@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "gx9ue3", "what": "The source-list label for the step 'The sunnah order: rami→hady→halq→tawaf al-ifadah' read «Сунна — такой порядок: …», while the step itself is titled «Порядок по Сунне: …» in A-rites-04 and A-rites-07, so a pilgrim could not match the label to the step. Now it uses the step's own title."},
+  {"h": "1k47cxb", "what": "'Fajr early' was the bare «Фаджр пораньше», while the same Muzdalifah step reads «намаз Фаджр пораньше» in A-rites-04. Now it matches the step title."},
+  {"h": "fn7hww", "what": "'The dua of the Day of Arafah' was «Дуа в день Арафа» ('a dua on the Day of Arafah'). The app writes «дуа дня Арафа» everywhere else (A-ui-13, B-quiz-07), so this now matches. The same fix was made in the part_of piece 1m8pg3c."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

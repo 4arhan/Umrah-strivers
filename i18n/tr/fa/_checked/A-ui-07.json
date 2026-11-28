@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "tjhm8g", "what": "'the last ten' was written «دهٔ آخر», an archaic form; the pack elsewhere (A-plan-01, A-ui-03) and standard Persian use «دههٔ آخر»: now «یکی از شب‌های فرد دههٔ آخر»."},
+  {"h": "jt53a4", "what": "Same piece of tjhm8g: «دهٔ آخر» changed to «دههٔ آخر» so the piece and the full line match."},
+  {"h": "28uep3", "what": "'with your own duas between' was «در میان آن» ('in the middle of it'), which reads as interrupting the dhikr itself; now «در فاصلهٔ هر بار» (between repetitions)."},
+  {"h": "1kqmmax", "what": "The Hijri-day correction button ('No, it is one day earlier') said «زودتر» ('sooner'), which does not pair with its twin «بعدتر▶» (A-ui-06 o8ijjh); now «◀قبل‌تر»."},
+  {"h": "182qyp", "what": "'{1} habit-days logged of {2}' was the calque «روز عادت»; aligned with the same phrase in A-ui-08 p2rrkj: «{1} از {2} مورد عادت روزانه ثبت شده»."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1sp6d09", "what": "The flashcard button '✓Got it' is «✓بلدم» here (and in yreolh and g994lj), but the keyboard hint in the same paragraph (A-ui-08 yrkllh) calls it «متوجه شدم». One of the two batches should be aligned; «بلدم» fits a flashcard better."},
+  {"h": "1rd1ss5", "what": "Footer 'May Allah invite you to His House and accept your' is followed by a separate element (Umrah/Hajj). Persian puts the verb last, so the line ends «… و این عبادت را از شما بپذیرد:» and the word follows the colon. It works, but 'this worship' is added to make it read; a reviewer may prefer another workaround."}
+ ]
+}

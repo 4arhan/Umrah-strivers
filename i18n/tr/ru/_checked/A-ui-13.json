@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "4ehgs0",
+   "what": "The dua's meaning read «Ты — Прощающий и любишь прощать, так прости же меня». It dropped the second «Ты» of \"and You love to pardon\" and added an emphatic «же» that neither the English nor the Arabic (فَاعْفُ عَنِّي) has. The same dua reads «О Аллах, Ты — Прощающий, и Ты любишь прощать, так прости меня» in the Laylat al-Qadr hadith line of another batch, and a pilgrim memorising the meaning should see one wording. It now matches that line."
+  },
+  {
+   "h": "1n8jdt0",
+   "what": "The iftar dua had «и награда утверждена», which in modern Russian reads as \"the reward has been approved\", like a document. The Arabic is ثَبَتَ الأَجْرُ (the reward is made firm), and the English says \"is certain\". It now reads «и награда утвердилась», which is also how the same hadith is rendered in the Abu Dawud line of another Russian batch."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "6x5w9c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says one prayer in the Haram \"is worth {1} prayers elsewhere\". The Arabic says وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ: better than (أَفْضَلُ مِنْ) a hundred thousand prayers, not equal to them. The Russian keeps the English (стоит). app.js already reads \"is better than 100,000 prayers elsewhere\" for this card, so this inventory line looks stale. The next extract will give a new line, and that line needs «лучше, чем … намазов»."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "m12dsb",
+   "what": "The product name \"Life with Allah\" is translated as «Жизнь с Аллахом». Every other language keeps the name in Latin letters, as this batch does for Ehsan, Nusuk, Tarteel AI and Ramadan Strivers. The Russian A-ui-06 (1c9aubr) also translates it, so I left it alone to keep the two consistent. Both lines could change together to «Life with Allah»."
+  }
+ ]
+}

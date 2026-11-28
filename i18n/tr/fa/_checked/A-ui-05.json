@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1ncn29u",
+   "what": "'A guardian also stones for a small child' was written «ولی کودک خردسال نیز از طرف او رمی می‌کند»: a Persian reader takes the opening ولی as 'but' and reads 'but the small child also stones on his behalf', which reverses who stones for whom. Rewritten as «از طرف کودک خردسال نیز ولی او رمی می‌کند»."
+  },
+  {
+   "h": "zj6lqi",
+   "what": "'electric carts' was «اسکوتر برقی», which a Persian reader takes for a stand-up e-scooter. Changed to «ماشین برقی», the word B-learn-02 already uses for the Haram's electric carts."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. The Arabic says the man was «مُتَضَمِّخٌ بِطِيبٍ», drenched in perfume himself, and he was given two commands: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ», wash off the perfume on you three times, and take off the cloak. The point the line makes still holds, since no fidyah is mentioned. But 'simply told to remove it' leaves out the order to wash, and 'perfumed cloak' puts the perfume on the cloak, where this wording does not."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679",
+   "issue": "The English says 'Asma stoned before Fajr'. The Arabic says she left when the moon had set, «حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا», and her servant said «مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا». So she stoned before she prayed Subh, while it was still dark. That she stoned before the time of Fajr began is an inference, not something the text states. Other lines in the app say 'stoned before praying Fajr', which is the wording the text supports. This is a minor point."
+  }
+ ],
+ "unsure": []
+}

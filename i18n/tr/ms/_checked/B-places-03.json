@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "changed": 0,
+  "serious": [],
+  "source_issues": [],
+  "unsure": [
+    {
+      "h": "10ldh5w",
+      "what": "PLACES.q (10ldh5w, 1224g2o, 1t2vb3s, 1fbn4el, 1im2uln, 1nhu4f9, h62zuk) is the Google Maps search query built by mapsSearch() and is never shown on screen (i18n.js does not translate href). These seven are translated into correct Malay, but the 40 PLACES.q lines in ms/B-places-02 are kept verbatim in English. I left them as they are, since they are right as Malay and have no effect today. The owner should decide one policy for map queries so the pack is consistent."
+    }
+  ]
+}

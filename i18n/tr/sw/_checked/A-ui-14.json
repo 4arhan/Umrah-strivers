@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "10cokfx", "what": "The pebble button for Jamrat as-Sughra was read out as 'Jamra ndogo', but the visible title of the same counter (A-ui-01) is 'Jamra ya Kwanza'. A screen-reader or voice-control user would hear a different name from the one on screen. Changed to 'Jamra ya Kwanza'."},
+  {"h": "17q5k06", "what": "'Hop-on hop-off' was rendered as 'basi la kupanda na kushuka' ('a bus you get on and off'), which says nothing, since every bus works that way. Added 'upendavyo' ('as you like'), as A-plan-02 writes it for the same City Sightseeing bus."},
+  {"h": "1e7uhhq", "what": "The level title 'Madinah — City of the Prophet ﷺ' had 'mji wa Mtume ﷺ', while the quiz screen (B-quiz-05) shows the same title as 'Mji wa Mtume ﷺ'. Capitalised it so the spoken label matches the visible title."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

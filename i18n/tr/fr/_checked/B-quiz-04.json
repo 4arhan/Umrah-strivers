@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1dkiied", "what": "'Malikis, once Dhul Hijjah ends' was rendered 'à la fin de Dhoul-Hijja', which can be read as 'at the end of Dhul Hijjah' (during its last days) rather than once it has ended; now 'une fois le mois de Dhoul-Hijja terminé', as in A-rites-01/11. 'les jours du sacrifice' also takes the capital of the named day: 'les jours du Sacrifice'."},
+  {"h": "1yq788r", "what": "'de nombreux groupes hanafites prient chacune à son heure' left 'chacune' with no clear antecedent in its clause (it could not refer to 'groupes'); now 'font chaque prière à son heure'."}
+ ],
+ "source_issues": [
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "The cited hadith speaks only of the reward of a prayer in Quba ('مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ'); nothing about visiting Quba every Saturday (that is Bukhari 1193 / Muslim 1399, 'كان يأتي قباء كل سبت'). The current data.js already adds '(Bukhari 1193)', so this chunk line is stale."},
+  {"h": "c8nqj5", "ref": "bukhari:305", "issue": "The hadith excludes only the tawaf: 'غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي'. It says nothing of sa'i, and the line's '(and its sa'i) wait for purity' implies sa'i needs purity. The current data.js already says 'its sa'i waits for the tawaf (Bukhari 305, 1650)', so this chunk line is stale."},
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The verse commands the change of qibla ('فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ'). It does not mention Jerusalem, a congregation, or turning in a single prayer, which come from hadith and tradition. The current data.js already says 'By tradition, … in the middle of a single prayer, when the qibla was changed (Quran 2:144)', so this chunk line is stale."},
+  {"h": "j30mzi", "ref": "tirmidhi:889", "issue": "Neither cited text has Ibn Umar's words. tirmidhi:889 is Abd al-Rahman ibn Ya'mar's hadith ('أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ'). The quotation ('من غربت له الشمس من أوسط أيام التشريق وهو بمنى فلا ينفرن حتى يرمي الجمار من الغد') is in al-Muwatta, which the app's src names but refs does not carry."},
+  {"h": "1xjipfn", "ref": "bukhari:1840", "issue": "The hadith shows only the washing of the head in ihram (Abu Ayyub pours water, moves his hands over his head: 'هَكَذَا رَأَيْتُهُ صلى الله عليه وسلم يَفْعَلُ'). Nothing in it covers changing a soiled set of ihram garments. The current data.js attributes that to Ibrahim al-Nakha'i in a chapter heading, so this chunk line is stale."}
+ ],
+ "unsure": [
+  {"h": "j30mzi", "what": "The Ibn Umar quotation could not be read against Arabic from refs, because al-Muwatta is not among them. The French ('ne doit pas partir avant d'avoir lapidé les stèles le lendemain') matches the Muwatta wording as I know it ('فلا ينفرن حتى يرمي الجمار من الغد'), but the Arabic should be added to refs and the line checked again."}
+ ]
+}

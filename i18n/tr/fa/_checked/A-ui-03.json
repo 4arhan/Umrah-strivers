@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1r8ku4f", "what": "\"the last ten\" (of Ramadan) was «دهٔ آخر»: ده alone also reads as 'village', and Persian says «دههٔ آخر» for the last ten nights, as every other batch of this pack does. Now «یکی از شب‌های فرد دههٔ آخر»."},
+  {"h": "126fsi", "what": "Same as 1r8ku4f: «یکی از شب‌های دهٔ آخر» is now «یکی از شب‌های دههٔ آخر»."},
+  {"h": "myot76", "what": "\"Three foundations\" was «سه پایه», which a Persian reader first sees as سه‌پایه (a tripod). Now «سه بنیان»; the rest of the line is unchanged."},
+  {"h": "1a3su02", "what": "The Umrah twin of myot76: «سه پایه» (reads as 'tripod') is now «سه بنیان»."},
+  {"h": "jf3vpq", "what": "\"every first-timer\" was the spoken «هر کسی که بار اولش است», against the pack's written register. Now «هر کس در نخستین سفرش»."}
+ ],
+ "source_issues": [
+  {"h": "drloe2", "ref": "bukhari:1773", "issue": "After quoting \"Umrah to Umrah is an expiation for what is between them\", the English adds as a flat fact \"— minor sins; major sins need sincere tawbah.\" The Arabic says only «الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا»: «لِمَا بَيْنَهُمَا» is unrestricted, and limiting it to minor sins is how the majority of scholars read it, not something the hadith says. The app's current index.html already qualifies it (\"minor sins, as most scholars read it\"), but this batch's English line does not. The translation follows the English as given."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1iehjj3",
+   "what": "The list item \"dört rekâtlılar kısaltılarak\" ended on a dangling gerund (\"by shortening the four-rakah ones\") with no verb, so the fragment read as unfinished; now \"dört rekâtlılar kısaltılır\" (the four-rakah ones are shortened), matching the English participle."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

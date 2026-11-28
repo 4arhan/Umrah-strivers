@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "4a517w",
+   "what": "\"✓बैकअप रख लिया\" is a subjectless transitive perfective that reads as \"(I/you) kept the backup\"; a toast confirming the Keep choice after a backup import should be the passive \"✓बैकअप रख लिया गया\", as the batch's other toasts are (सेव किया गया, रखी गई, हटा दिया गया)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

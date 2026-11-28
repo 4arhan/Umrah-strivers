@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "lxt8ts", "what": "Word order: 'di hadapan makam yang diberkati dengan tenang' let 'calmly' attach to the grave ('the grave blessed with calm'); moved to 'Berdirilah dengan tenang di hadapan makam yang diberkati' so it is the pilgrim who stands calmly."},
+  {"h": "qql1y7", "what": "Grammar: 'bilangan yang anda yakin' needs the transitive 'yakini'; 'pusingan yang kurang memudaratkan' read as 'a lacking round harms' rather than 'a missing round'; now 'pusingan yang tertinggal memudaratkan'."},
+  {"h": "1ytyrru", "what": "'jika tempoh anda tinggal mengizinkan' is awkward Malay for 'if your stay allows'; now 'jika tempoh penginapan anda mengizinkan'."},
+  {"h": "exccdf", "what": "'Kawasan kecil ini hari ini ditandai' doubled 'ini' and read clumsily; now 'Ia ialah kawasan kecil yang hari ini ditandai dengan permaidani hijau', matching 'It is the small area marked today by green carpets'."}
+ ],
+ "source_issues": [
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The English cites this hadith for 'The Hajj is complete and nothing is owed'. The Arabic only has the Prophet asking about Safiyyah 'أَحَابِسَتُنَا هِيَ' (will she hold us back?), being told 'إِنَّهَا قَدْ أَفَاضَتْ', and answering 'فَلاَ إِذًا'. It shows that the group would wait for a woman who has not yet done ifadah, which supports 'wait'. It says nothing about the Hajj being complete, about doing it after the 13th, or about nothing being owed for the delay."},
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "The cited text exempts only the menstruating woman: 'إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ'. It does not mention women with postnatal bleeding (nifas), which scholars add by analogy, or the residents of Makkah. The line cites Bukhari for 'not menstruating or postnatal sisters'."},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "The quoted words 'No one should depart until the last thing he does is the House' are the wording of Ibn Majah 3070: 'لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ'. Bukhari 1755 is Ibn Abbas reporting the command, 'أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ' (the people were ordered...). It has the same meaning but not the quoted words, and it is not in the Prophet's own speech."}
+ ],
+ "unsure": []
+}

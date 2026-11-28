@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1tmc2v4", "what": "'un parent décédé' reads in French as 'a deceased relative', which is wider than the English 'parent' (father or mother). Changed to 'l'un de vos parents décédé'."},
+  {"h": "fhptm6", "what": "French typography: the second quotation is part of the sentence, so its full stop goes after the closing », not before it. Changed to « … lieu de sacrifice ». Cela doit…"},
+  {"h": "97ukar", "what": "'raccourcissent leurs cheveux d'un tout petit bout' is awkward and close to spoken French. Changed to 'raccourcissent un tout petit peu leurs cheveux'."},
+  {"h": "bqmiok", "what": "Same awkward wording as 97ukar ('d'un tout petit bout'). Changed to 'raccourcissent un tout petit peu leurs cheveux'."}
+ ],
+ "source_issues": [
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quotation \"We used to wait till the sun declined, then do the rami\" is Ibn Umar's wording in Bukhari 1746: كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا. Tirmidhi 894 is a different report, from Jabir about the Prophet's ﷺ own practice: كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ. It supports the ruling but not the quoted words, so '(Bukhari {1}; Tirmidhi {2})' after the quotation overstates the Tirmidhi citation."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "Minor. The Arabic restricts the statement to that day: فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ. The English quotation \"Whenever he was asked about anything done before or after…\" drops يَوْمَئِذٍ ('on that day', the Day of Sacrifice)."},
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The quoted \"Begin with what Allah began with\" is hadith wording, but the line cites only the verse. In Jabir's narration (Muslim 1218, cited elsewhere in this batch) it is first person: أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ ('I begin with…'). The imperative form ابْدَءُوا comes from another narration (an-Nasa'i), which the line does not cite."}
+ ],
+ "unsure": []
+}
