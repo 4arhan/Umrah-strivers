@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1h209m0",
+   "ref": "quran:2:196",
+   "issue": "The English says the hady is owed by a pilgrim doing Tamattu' or Qiran (Quran {1}). The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». Qiran is included by the majority's reading of the verse, not by its wording. The Hindi stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

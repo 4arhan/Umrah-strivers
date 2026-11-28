@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1qxfd8v",
+   "ref": "bukhari:1556",
+   "issue": "The English quotes Aishah: \"after returning from Mina they performed one tawaf [between Safa and Marwah]\" and concludes \"Qiran and Ifrad = one\". The Arabic says only «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» (one tawaf, place not named; the bracket is a reading) and «وَأَمَّا الَّذِينَ جَمَعُوا الْحَجَّ وَالْعُمْرَةَ فَإِنَّمَا طَافُوا طَوَافًا وَاحِدًا», which speaks of those who combined Hajj and Umrah (Qiran) only. Nothing in it is about Ifrad. The Hindi stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "q4jbey",
+   "what": "Only Muslim 1218 and Quran 2:198 are in refs. The Ibn Abi Shaybah report from Ibn Mas'ud, the al-Bukhari chapter heading on Ibn Umar and Quran {3} (2:203) have no text and could not be checked. The Muslim 1218 part is supported (فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ at al-Mash'ar al-Haram)."
+  },
+  {
+   "h": "zgiy4k",
+   "what": "The school positions are cited to al-Mughni, al-Mudawwanah and al-Hidayah, which refs does not provide, so they could not be checked. The Russian follows the English."
+  },
+  {
+   "h": "1n8lnmu",
+   "what": "The dua attributed to Ibn Abbas (al-Daraqutni, Sunan) has no text in refs. The Ibn Majah 3062 part matches (مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ; the Russian follows the Arabic and the term sheet with «Вода Замзам»)."
+  }
+ ]
+}

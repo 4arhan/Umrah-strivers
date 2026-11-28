@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "gk0zh6",
+   "what": "The al-Bukhari chapter heading on Ibn Umar's takbir in Mina has no text in refs and could not be checked. The Muslim 1141 part is supported by narration [b] (وَذِكْرٍ لِلَّهِ)."
+  }
+ ]
+}
