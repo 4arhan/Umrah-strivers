@@ -1,0 +1,45 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "e8jb9e",
+   "what": "Badal and 'a proxy pilgrimage' were written as bare بدل (بدل ثابت ہے، کسی اور کی طرف سے بدل صحیح ہے), which an Urdu reader does not take as the rite; now حجِ بدل, the Urdu name, as in B-quiz-05."
+  },
+  {
+   "h": "2qxcnn",
+   "what": "Case error inside the quoted hadith: حج اور عمرہ دونوں کا needs the oblique before کا; now حج اور عمرے دونوں کا."
+  },
+  {
+   "h": "to6crr",
+   "what": "Case error: عمرہ یا حج کے مناسک needs the oblique before کے; now عمرے یا حج کے مناسک."
+  },
+  {
+   "h": "1n88b0r",
+   "what": "Double punctuation after the quoted question (؟”، یہاں تک کہ); the stray comma is removed."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "myyqkc",
+   "ref": "bukhari:1556",
+   "issue": "The line quotes Aishah (RA) as saying they 'performed another tawaf (between Safa and Marwah) after returning from Mina'. The Arabic says ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى: 'one tawaf', not 'another', and it does not mention Safa and Marwah. The words in brackets are the English translator's gloss, but the app prints them inside the quotation. The second sa'i for the Tamattu' pilgrim is stated outright in bukhari:1572 by Ibn Abbas (جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ), not in Aishah's words."
+  },
+  {
+   "h": "1fsal6v",
+   "ref": "muslim:1305",
+   "issue": "The line has Anas (RA) say that the Prophet came to the Jamrah and stoned it, sacrificed at his place in Mina, called the barber, 'and then rode to the House'. The muslim:1305 text in refs is the بِهَذَا الإِسْنَادِ variant, and it has only the barber and the sharing of the hair (لِلْحَلاَّقِ هَا ... فَقَسَمَ شَعَرَهُ); it has no stoning and no sacrifice. Riding to the House is in Jabir's hadith (muslim:1218: ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ), not in Anas's narration, and muslim:1218 is not cited on this line."
+  },
+  {
+   "h": "1g76795",
+   "ref": "bukhari:4083",
+   "issue": "The cited Arabic is only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ. Hamza (RA) and 'the seventy martyrs of Uhud' are not in it, but the line puts them straight after 'Bukhari {1} —' as if the hadith said so."
+  },
+  {
+   "h": "z3qb1w",
+   "ref": "bukhari:1778",
+   "issue": "The Arabic says أَرْبَعٌ but names only three: عُمْرَةُ الْحُدَيْبِيَةِ، وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ، وَعُمْرَةُ الْجِعْرَانَةِ. 'The one with his Hajj' is not in this text. The line has a second number {2}, but refs has no entry for it, so the fourth Umrah cannot be checked here."
+  }
+ ],
+ "unsure": []
+}

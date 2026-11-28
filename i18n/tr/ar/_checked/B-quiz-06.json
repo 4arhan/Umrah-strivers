@@ -1,0 +1,45 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1axmrne",
+   "what": "The option was a verbal noun («حلق الرأس كله، والبقاء على الإحرام…») under the stem «أمر النبي ﷺ الذين ليس معهم هدي أن…». That does not complete the stem, and the sibling options are verbs. It is now «يحلقون رؤوسهم كلها، ويبقون مُحرِمين حتى يوم {1}»."
+  },
+  {
+   "h": "xe5drs",
+   "what": "The same stem mismatch: «ترك الشعر دون قص، والتحلل مع ذلك» was a verbal noun after «أن…». It is now «يتركون شعرهم دون قص، ويتحللون مع ذلك», matching the sibling options elk7be and i11t1c."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "c6u07r",
+   "ref": "tirmidhi:889",
+   "issue": "The cited text says only «الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ». So a late arrival has missed the Hajj, but the text says nothing about leaving ihram by an Umrah or doing the Hajj again later. The app's own explanation gives that as Umar's ruling, which is not among the refs."
+  },
+  {
+   "h": "1w4iysx",
+   "ref": "muslim:1305",
+   "issue": "The Arabic loaded for Muslim 1305 is the variant narration (Hafs ibn Ghiyath from Hisham, «بِهَذَا الإِسْنَادِ … لِلْحَلاَّقِ ‏\"‏ هَا ‏\"‏ … فَقَسَمَ شَعَرَهُ»). It only describes the shaving and the sharing of the hair, and gives no order of the rites. Jabir (muslim:1218) has «فَرَمَاهَا بِسَبْعِ حَصَيَاتٍ … ثُمَّ انْصَرَفَ إِلَى الْمَنْحَرِ فَنَحَرَ … ثُمَّ رَكِبَ … فَأَفَاضَ إِلَى الْبَيْتِ», with no shave. So neither cited text puts the shave between the sacrifice and the tawaf. The first narration of Muslim 1305 (Anas: «أَتَى الْجَمْرَةَ فَرَمَاهَا ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ») is the one needed."
+  },
+  {
+   "h": "1dokd0r",
+   "ref": "muslim:1337",
+   "issue": "The Arabic loaded is the variant chain «ذَرُونِي مَا تَرَكْتُكُمْ … ثُمَّ ذَكَرُوا نَحْوَ حَدِيثِ الزُّهْرِيِّ», while the English loaded is the first narration. The Arabic therefore lacks the 'every year?' exchange («لَوْ قُلْتُ نَعَمْ لَوَجَبَتْ وَلَمَا اسْتَطَعْتُمْ»). Neither this text nor quran:3:97 («وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلۡبَيۡتِ مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلࣰا») says 'once in a lifetime'."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1axmrne",
+   "what": "I used the indicative so that these two options match the siblings elk7be and i11t1c (in another batch). Strictly, all four options of this question would take the subjunctive after the stem's «أن…» (يحلقوا، يبقوا، يتركوا، يتحللوا، يقصروا، يقصوا). The question should be aligned as a whole."
+  },
+  {
+   "h": "1d3dl42",
+   "what": "«جدد الوضوء» (also 1qvh5uv): in fiqh usage, تجديد الوضوء means renewing a wudu that is still valid, but here the wudu has broken, so «توضأ» or «أعد الوضوء» is exact. I left it because the quiz explanations in other batches use «جدد وضوءك» and everyday usage accepts it."
+  },
+  {
+   "h": "1te6ewa",
+   "what": "'cut' is «التقصير» here and in 1p1f1x6, but the sibling option u8ux24 (another batch) has «الحلق أو التقصير». The options of one question then differ in more than the order being tested, so they should be made consistent."
+  }
+ ]
+}

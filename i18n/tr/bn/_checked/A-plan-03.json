@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "4wfz2l",
+   "what": "\"broken-in\" was rendered আগে থেকে পরে অভ্যস্ত, which a reader can parse as \"from before to after\" (পরে = later); now আগে থেকে ব্যবহার করে পায়ে সইয়ে নেওয়া (worn in beforehand)."
+  },
+  {
+   "h": "18gh9vq",
+   "what": "Verb placed mid-sentence (প্রত্যেক হাজী পান শুধু একটি ...), unnatural Bengali word order; verb moved to the end of the clause."
+  },
+  {
+   "h": "1hrz6qi",
+   "what": "ধীরে ধীরে না থেমে read as \"walk slowly without stopping\" instead of \"build up gradually\"; adverb moved to the verb (অভ্যাস ধীরে ধীরে গড়ে তুলুন)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "a680dq", "what": "'in round {1}' (the fifth round) was written as a label, طوافِ زیارت کے چکر {1} میں ('in round 5'), which reads unnaturally in a sentence. Changed to the ordinal the term sheet prescribes: {1}ویں چکر میں."},
+  {"h": "51recl", "what": "Same as a680dq: طواف کے چکر {1} میں changed to طواف کے {1}ویں چکر میں (term sheet: ordinals take ویں straight after the placeholder)."}
+ ],
+ "source_issues": [
+  {"h": "1o8wsau", "ref": "quran:2:197", "issue": "The question calls one violation 'the only one that can spoil the Hajj itself' (the answer is marital intimacy) and cites only 2:197. The verse forbids it, «فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي ٱلۡحَجِّ», alongside fusuq and jidal, but says nothing about any of them spoiling the Hajj. That ruling comes from the Companions' rulings and the agreement of the schools, as the app's explanation says ('in all four schools'), not from the words of the verse. Minor."}
+ ],
+ "unsure": []
+}

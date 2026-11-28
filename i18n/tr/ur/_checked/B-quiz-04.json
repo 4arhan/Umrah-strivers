@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1h4nxbk", "what": "'and to Aishah (RA):' was rendered as bare 'عائشہ رضی اللہ عنہا سے:', which an Urdu reader can take as 'from Aishah', putting the Prophet's words 'jihad in which there is no fighting' in Aishah's mouth. Now 'عائشہ رضی اللہ عنہا سے فرمایا:'."},
+  {"h": "1p52gcx", "what": "'the small and the middle' jamarat were written as چھوٹے اور درمیانی جمرے; the term sheet fixes them as جمرۂ اولیٰ and جمرۂ وسطیٰ. Now 'جمرۂ اولیٰ اور جمرۂ وسطیٰ کے بعد'."},
+  {"h": "1l907n6", "what": "The rida was spelled رداء with the Arabic final hamza. Urdu writes ردا, just as it writes دعا. Now ردا."},
+  {"h": "3evoj3", "what": "The negative imperative 'گھبرائیں نہیں' broke the style rule (negative with نہ). Now 'نہ گھبرائیں'."},
+  {"h": "1bohcv4", "what": "'اس کی بجائے' is the colloquial form; the standard 'اس کے بجائے' is what the rest of the pack uses."}
+ ],
+ "source_issues": [
+  {"h": "s7kxhl", "ref": "muslim:1333", "issue": "The English says the part of the Hijr that lay inside the original Kaaba is 'roughly six cubits deep'. The cited text says five: 'لَكُنْتُ أَدْخَلْتُ فِيهِ مِنَ الْحِجْرِ خَمْسَ أَذْرُعٍ' and 'فَزَادَ فِيهِ خَمْسَ أَذْرُعٍ مِنَ الْحِجْرِ'. Six (ستة أذرع) is in other narrations, not this one."},
+  {"h": "j30mzi", "ref": "tirmidhi:889", "issue": "The English quotes Ibn Umar (RA): 'Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day.' The cited Tirmidhi 889 is a different hadith, from Abd al-Rahman ibn Ya'mar: 'الْحَجُّ عَرَفَةُ ... أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ'. It has no words of Ibn Umar and nothing about sunset on the middle day. The quoted words match Ibn Umar's statement in the Muwatta (من غربت له الشمس من أوسط أيام التشريق وهو بمنى فلا ينفرن حتى يرمي الجمار من الغد), which is not cited."},
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "The line cites Ibn Majah 1412 and adds 'and the Prophet ﷺ visited Quba every Saturday'. The cited text only gives the reward of praying there: 'مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ'. It says nothing about Saturdays (كل سبت is in Bukhari and Muslim, which are not cited)."},
+  {"h": "18u2wtu", "ref": "muslim:1374", "issue": "The English says 'between its two lava plains' (لابتيها). The cited narration says 'حَرَّمْتُ الْمَدِينَةَ حَرَامًا مَا بَيْنَ مَأْزِمَيْهَا': between its two mountain passes, which its English gives as 'the area between the two mountains'. 'Lava plains' comes from other narrations (ما بين لابتيها)."},
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The English says 'The congregation turned from Jerusalem to the Kaaba in a single prayer (Quran {1})'. The verse orders the turn 'فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ' but says nothing of a congregation turning partway through one prayer. That detail comes from the hadith of Masjid al-Qiblatayn, which is not cited."},
+  {"h": "1p52gcx", "ref": "bukhari:1753", "issue": "The English says there is 'a long dua' after both the small and the middle jamrah. In the cited text, length is mentioned only after the first: 'فَوَقَفَ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو، وَكَانَ يُطِيلُ الْوُقُوفَ'. After the second it says only 'فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو'. A small point: other narrations (Bukhari 1751) do give a long standing after both."}
+ ],
+ "unsure": []
+}

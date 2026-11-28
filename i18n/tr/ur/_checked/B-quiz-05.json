@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "14w3she",
+   "what": "\"He fasted both the {1}th and the {2}th\" was rendered with آپ نے, which in a quiz that addresses the reader as آپ reads as \"you fasted\"; the other options of the same question (B-quiz-06/07) say نبی کریم نے. Also تاریخوں کا روزہ رکھا is unidiomatic for two fasts. Now: نبی کریم نے {1} اور {2} دونوں تاریخوں کے روزے رکھے (no ﷺ added, as the English has none)."
+  },
+  {
+   "h": "1ch462y",
+   "what": "The explanation opened with ام الفضل نے آپ کے پاس دودھ کا ایک پیالہ بھیجا, with no antecedent in the line, so an Urdu reader takes آپ کے پاس as \"sent you\". The first reference now names him (نبی کریم کے پاس, no ﷺ added) and the following آپ نے refers back to him; the rest of the line is unchanged."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

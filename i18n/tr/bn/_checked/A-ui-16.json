@@ -1,0 +1,9 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "lmr0hg", "what": "\"Jamrat al-Wusta\" (JAM.wusta, the name the rami focus title, toasts and the order sheet show) was transliterated as জামরাতুল উসতা, while the same slot for the first jamrah, \"Jamrat as-Sughra\", is ছোট জামরা (A-ui-01 #focusTitle), and the aria-labels for this jamrah already say মধ্যম জামরা (A-ui-14 wdwts0, A-ui-15 1lnvh2x). The term sheet's middle jamrah is মধ্যম জামরা, so it now says that. The rami card keeps its own unit \"{1}. Jamrat al-Wusta\" = {1}. জামরাতুল উসতা, so nothing is shown twice."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

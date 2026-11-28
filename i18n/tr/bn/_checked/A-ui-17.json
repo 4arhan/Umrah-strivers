@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "7ytgh3",
+   "what": "\"also notify while the app is open\" was rendered অ্যাপ খোলা থাকলেও (\"even when the app is open\"), which tells the pilgrim that medicine reminders also come when the app is closed. They do not: they work only while the app is open. Now: অ্যাপ খোলা থাকার সময় ... নোটিফিকেশনও দেবে."
+  },
+  {
+   "h": "15oml4e",
+   "what": "\"Switch to the Hajj journey first\" was আগে হজের সফরে চলে যান, which reads as \"first set off on your Hajj journey\" and not as changing the app's journey setting. Now: আগে হজের সফর বেছে নিন."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "162b17p",
+   "what": "refs has no text for muslim:2733, so I could not check this line against the Arabic. The line matches the wording I remember for this hadith (قال الملك الموكل به: آمين ولك بمثل), but I have not verified it. That narration is about dua made for a brother in his absence (بظهر الغيب), and this tip line leaves that condition out; someone should check it against the text."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "4wmiy4",
+   "what": "The level label 'Tashreeq & farewell' was «التشريق والوداع». On its own, «التشريق» does not read as the days of the rite. The app's other lines for the same level and the same days say «أيام التشريق»: 'Quiz · Tashreeq & the farewell' is «الاختبار · أيام التشريق والوداع» and 'Tashreeq' is «أيام التشريق». The label is now «أيام التشريق والوداع»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "izu29c",
+   "ref": "(none cited)",
+   "issue": "The English puts the Prophet's ﷺ words \"an Umrah in Ramadan\" in quotation marks, but the line has no refs, so there is no Arabic text to copy. Following BRIEF.md, the translation gives it as reported speech without quotation marks («ماذا تعدل العمرة في رمضان، كما أخبر النبي ﷺ؟»). The app's explanation cites Bukhari 1782 and 1863 and Muslim 1256 («فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ» / «تَعْدِلُ حَجَّةً»). Adding one of these as a ref would let the phrase be quoted exactly."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 12,
+ "serious": [
+  {"h": "4jwxt3", "what": "«لا تعيده» is the indicative after لا الناهية (a grammar error), and unvowelled it can be read as «لا تعدّه» (do not count it), the opposite of what the line means. Corrected to «لا تُعِده»."},
+  {"h": "opg9fg", "what": "«تسعى مرتين أخريين» was a statement ('you do two more'), while the other answers to the same question are commands («أعده»، «لا تُعِده»). Changed to «اسعَ سعيين آخرين، واحدًا لكل طواف» so it is clear that it means two more sa'i, and so it matches the other answers."},
+  {"h": "i11t1c", "what": "After the stem «أمر النبي ﷺ الذين ليس معهم هدي أن…» the indicative plurals («يقصون… ويبقون محرمين») were ungrammatical, did not match the sibling answers (which are verbal nouns: «حلق الرأس كله، والبقاء على الإحرام»), and left «محرمين» unvowelled, so it could be read as مَحرَم. Changed to «قص ثلاث شعرات فقط، والبقاء على الإحرام». The same fix was made in elk7be: «تقصير الشعر، والتحلل من الإحرام»."},
+  {"h": "malgaq", "what": "The correct answer was a verbal noun with «أي» («الإفاضة… أي الوقوف بعرفة») while the three wrong answers are commands («ابق في مزدلفة»، «قف في منى»), so the right one stood out by its form. Changed to «أفِض من حيث يفيض الناس جميعًا: قف بعرفة مع الجميع». It stays a paraphrase, not the verse's wording."},
+  {"h": "1lqht9o", "what": "«قص شعرة واحدة» was a bare verbal noun, while the sibling answers about the woman are in the feminine third person («تحلق رأسها»، «تقصر من شعرها قدر أنملة»). Changed to «تقص شعرة واحدة»."}
+ ],
+ "source_issues": [
+  {"h": "113kwlu", "ref": "(none in refs; data.js gives Bukhari 4083 in the explanation)", "issue": "The English quotes the Prophet ﷺ («It is a mountain that loves us and we love it»), but the line has no refs, so no Arabic text was available. It is translated as reported speech without quotation marks («إنه جبل يحبنا ونحبه»). Add bukhari:4083 (هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ / أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ) so the exact wording can be quoted."},
+  {"h": "1xnbo2i", "ref": "abudawud:1984", "issue": "The English says women must 'never shave' and cites the hadith as its support, but the cited text only says that shaving is not what is due from women and that trimming is: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It does not forbid shaving. 'Never' is the scholars' ruling, which is stronger than the quoted words."}
+ ],
+ "unsure": [
+  {"h": "oycerf", "what": "In the English, the four answers to «فقال…» (oycerf, 1oc9oa7, 1bmhhal, 1kndocf) are in quotation marks as the Prophet's ﷺ words. They were left without « » so the app's own wrong answers are not set out as narrated speech and all four look alike. The correct one uses the hadith's words unvowelled (افعل ولا حرج; Bukhari 1736: «افْعَلْ وَلاَ حَرَجَ»). A reviewer may prefer to quote that one exactly, with its marks, even though it would then stand out from the others."},
+  {"h": "1sgriuu", "what": "The quoted wording of Bukhari 45, Abu Dawud 1984 (1xnbo2i) and Bukhari 3364 (1rr7ozp) was already right, but the vowel marks came after the shadda in a different code-point order from the source. They were re-copied from refs so the text matches letter for letter. In 1sgriuu, «صلى الله عليه وسلم» is written as ﷺ because the English has ﷺ and the checker counts it."}
+ ]
+}

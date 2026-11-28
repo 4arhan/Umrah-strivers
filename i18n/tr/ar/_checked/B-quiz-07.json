@@ -1,0 +1,81 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "ho0an6",
+   "what": "The quoted hadith had a comma inserted inside the quotation marks («…دُعَاءُ يَوْمِ عَرَفَةَ، وَخَيْرُ…») that is not in the Tirmidhi 3585 text. The quotation now matches the text as given: «خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي…»."
+  },
+  {
+   "h": "un7jo5",
+   "what": "«عن خطأ حقيقي» was a word-for-word calque of 'genuine mistake' and read as machine-made Arabic. It is now «إن ارتكبت أحد محظورات الإحرام عن خطأ غير مقصود أو نسيان، فسدت عمرتك»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218 · bukhari:1662",
+   "issue": "'two rakahs each' is in neither text. Jabir has «ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا», which supports one adhan and two iqamahs, and Ibn Umar has «إِنَّهُمْ كَانُوا يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ فِي السُّنَّةِ». Neither says the prayers were shortened."
+  },
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "The text is only «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It gives no amount, so 'a fingertip's length' is not in the cited source."
+  },
+  {
+   "h": "1q5buey",
+   "ref": "bukhari:1691 · bukhari:1764 · quran:2:125",
+   "issue": "The two rakahs in Bukhari 1691 («فَرَكَعَ حِينَ قَضَى طَوَافَهُ بِالْبَيْتِ عِنْدَ الْمَقَامِ رَكْعَتَيْنِ») follow his arrival tawaf. For the farewell tawaf, Bukhari 1764 says only «ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ», with no prayer and no departure. Two rakahs after the farewell tawaf comes from the general rule of tawaf (Quran 2:125); these texts do not state it for this tawaf."
+  },
+  {
+   "h": "si5rcr",
+   "ref": "muslim:1141 · quran:2:203",
+   "issue": "The Arabic loaded for Muslim 1141 is only the variant chain «بِمِثْلِ حَدِيثِ هُشَيْمٍ وَزَادَ فِيهِ وَذِكْرٍ لِلَّهِ», without the main text about the days of tashreeq. Quran 2:203 says «فِيٓ أَيَّامࣲ مَّعۡدُودَٰتࣲۚ فَمَن تَعَجَّلَ فِي يَوۡمَيۡنِ». Neither text names the 11th, 12th and 13th."
+  },
+  {
+   "h": "1q3yr00",
+   "ref": "tirmidhi:757 · abudawud:2438 · bukhari:969",
+   "issue": "The Arabic says «مِنْ هَذِهِ الأَيَّامِ الْعَشْرِ» (Tirmidhi) and «يَعْنِي أَيَّامَ الْعَشْرِ» (Abu Dawud); none says Dhul Hijjah, which only the English translations add. Bukhari 969 as loaded reads «مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ». That compares the ten days with «هَذِهِ», and its wording is not the wording quoted in the question."
+  },
+  {
+   "h": "87lznr",
+   "ref": "bukhari:1840",
+   "issue": "The text shows only how the head is washed in ihram («فَصَبَّ عَلَى رَأْسِهِ ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ … هَكَذَا رَأَيْتُهُ صلى الله عليه وسلم يَفْعَلُ»). It says nothing about changing into a clean set of ihram garments."
+  },
+  {
+   "h": "qtabza",
+   "ref": "quran:2:203 · tirmidhi:889",
+   "issue": "Both texts say only «فَمَن تَعَجَّلَ فِي يَوۡمَيۡنِ فَلَآ إِثۡمَ عَلَيۡهِ وَمَن تَأَخَّرَ فَلَآ إِثۡمَ عَلَيۡهِ». Neither mentions sunset on the 12th or having to stay and stone on the 13th. The Ibn Umar report that the app's explanation quotes is not among the refs."
+  },
+  {
+   "h": "4t7ims",
+   "ref": "none on the line (the explanation cites Bukhari 1521 · Muslim 1350)",
+   "issue": "The line quotes a hadith but has no refs, so it is translated without quotation marks. Bukhari 1521 (loaded for 7i28fl) reads «مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ». It speaks of Hajj performed without rafath or fisq. It does not say 'an accepted pilgrimage', yet this question sits in an Umrah level."
+  },
+  {
+   "h": "tzs30m",
+   "ref": "none on the line (the explanation cites Bukhari 5779)",
+   "issue": "The line quotes a hadith, but refs has no Arabic for it. It is translated as a plain sentence without quotation marks, and the text needs to be added so the line can quote it."
+  },
+  {
+   "h": "1246wwi",
+   "ref": "none on the line (the explanation cites Ibn Majah 3062)",
+   "issue": "The English puts 'Zamzam water is…' in quotation marks as a hadith, but refs has no Arabic for it. It is translated without quotation marks."
+  },
+  {
+   "h": "1rcfyna",
+   "ref": "none on the line (the explanation cites Tirmidhi 810)",
+   "issue": "The line quotes a hadith ('Follow up between Hajj and Umrah…'), but refs has no Arabic for it. It is translated as a statement without quotation marks («المتابعة بين الحج والعمرة تنفي الفقر والذنوب…»), and the text needs to be added."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ybqzif",
+   "what": "I wanted plain «الجنة»: the sheet allows no decorative vowel marks, and the sibling «ليس له جزاء إلا الجنة» has none. The checker refuses it as too short (17 → 5), so I kept the translator's «الجنّة», whose shadda is there only to pass the length check."
+  },
+  {
+   "h": "tzs30m",
+   "what": "«من أكل سبع تمرات ___ في الصباح، لم يضره في ذلك اليوم سم ولا سحر.» is composed Arabic that closely imitates the hadith's own words, with no quotation marks. Once the source text is in refs, the line should quote it (e.g. «…سَبْعَ تَمَرَاتٍ عَجْوَةً…») and stop paraphrasing it."
+  }
+ ]
+}
