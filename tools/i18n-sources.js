@@ -58,9 +58,13 @@ for (const c of CITES) {
   for (const [lang, ed] of [['ar', 'ara-' + b], ['en', 'eng-' + b]]) {
     const list = book(ed);
     // Muslim: the app cites Abdul Baqi numbers, which the API keeps as arabicnumber; the other books match on hadithnumber
-    // (a number in Muslim can cover several narrations; the fullest one is the one a sentence in the app is most likely drawn from)
-    const hit = b === 'muslim' ? list.filter(h => Math.floor(h.arabicnumber) === num && h.text).sort((x, y) => y.text.length - x.text.length)[0] : list.find(h => h.hadithnumber === num);
-    if (hit && hit.text) e[lang] = String(hit.text).replace(/\s+/g, ' ').trim();
+    // A number in Muslim can cover several narrations (1218 is Jabir's long account and the short reports after it). The app may
+    // quote any of them, so all are kept, in order and labelled [a], [b] …; keeping only one sent checkers to the wrong narration.
+    const clean = t => String(t).replace(/\s+/g, ' ').trim();
+    if (b === 'muslim') {
+      const hits = list.filter(h => Math.floor(h.arabicnumber) === num && h.text).sort((x, y) => x.arabicnumber - y.arabicnumber);
+      if (hits.length) e[lang] = hits.length === 1 ? clean(hits[0].text) : hits.map((h, i) => '[' + String.fromCharCode(97 + i) + '] ' + clean(h.text)).join('  ');
+    } else { const hit = list.find(h => h.hadithnumber === num); if (hit && hit.text) e[lang] = clean(hit.text); }
   }
   if (!e.ar) hMiss.push(key);
   hadith[key] = e;
