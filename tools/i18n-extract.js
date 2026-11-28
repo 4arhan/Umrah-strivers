@@ -199,7 +199,9 @@ function walkData(toasts) {
     const list = [...missed].sort(); fs.writeFileSync(path.join(OUT, 'missed-' + CHECK + '.json'), JSON.stringify(list, null, 1));
     console.log(CHECK + ': ' + list.length + ' runs were left in English (i18n/src/missed-' + CHECK + '.json)');
   } else {
-    const junk = u => /Qz[a-z]|\bundefined|\bNaN\b/.test(u.k) || (u.kind === 'data' && /^[a-z0-9_-]+$/.test(u.k));
+    // also web addresses, CSS media queries and script calls taken from data fields: not prose
+    const junk = u => /Qz[a-z]|\bundefined|\bNaN\b/.test(u.k) || (u.kind === 'data' && /^[a-z0-9_-]+$/.test(u.k))
+      || /^(?:https?:\/\/\S+|\([a-z-]+:\s*[a-z-]+\)|[A-Za-z_$][\w$.]*\([^()]*\))$/.test(u.k.trim());
     const all = [...units.values()].filter(u => !junk(u)).sort((a, b) => a.k < b.k ? -1 : 1), hs = new Map(), clash = [];
     all.forEach(u => { if (hs.has(u.h) && hs.get(u.h) !== u.k) clash.push(u.k); hs.set(u.h, u.k); });
     const chars = all.reduce((n, u) => n + u.k.length, 0), by = {}; all.forEach(u => by[u.kind] = (by[u.kind] || 0) + 1);

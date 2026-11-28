@@ -72,7 +72,10 @@ function tagsOK(s, want) {
   while ((m = re.exec(s))) { if (m[1]) { if (st.pop() !== m[2]) return false; } else { st.push(m[2]); seen.push(m[2]); } }
   return !st.length && multiset(seen) === multiset(want);
 }
+// a web address, a CSS media query or a script call that the crawler took from a data field: not prose, so it must come through as it is
+const notProse = s => /^(?:https?:\/\/\S+|\([a-z-]+:\s*[a-z-]+\)|[A-Za-z_$][\w$.]*\([^()]*\))$/.test(s.trim());
 function check(lang, src, tr) {
+  if (notProse(src)) return tr === src ? '' : 'a web address or code must stay exactly as it is';
   const forms = tr && typeof tr === 'object' ? Object.keys(tr).map(k => [k, tr[k]]) : [['', tr]];
   if (!forms.length) return 'empty';
   const wantTok = tokens(src), wantTags = (src.match(/<(\d+)>/g) || []).map(x => x.slice(1, -1)), wantG = glyphs(src), wantH = hosts(src);

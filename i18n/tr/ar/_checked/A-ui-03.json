@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "19j0eqv", "what": "«وحين يدعوك الله مرة أخرى، فقوائم التحقق…» put the linking ف after حين, which is not a conditional word, so the sentence was ungrammatical. Now «وإذا دعاك الله مرة أخرى، فقوائم التحقق…». The hadith quote was already letter for letter and is unchanged."},
+  {"h": "hhg2zp", "what": "Same «وحين … ف» error as 19j0eqv. Now «وإذا دعاك الله مرة أخرى، فقوائم التحقق…». The quote is unchanged."},
+  {"h": "15q8cet", "what": "The heading above this line (r0c2e2) is «ما نويته», which is masculine, but this line pointed back to it with a feminine pronoun («لم تكتبها بعد، فاضغط لكتابتها»). Now «لم تكتبه بعد، فاضغط لكتابته». The heading could not be shortened to «نيتك» because the checker refuses a line that short."}
+ ],
+ "source_issues": [
+  {"h": "17iqgsa", "ref": "muslim:1350", "issue": "The text that refs shows for muslim:1350 is a variant chain. It reads only «مَنْ حَجَّ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ» ('whoever performs Hajj'). It has neither 'comes to this House' (مَنْ أَتَى هَذَا الْبَيْتَ) nor 'returns as the day his mother bore him' (رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ), and the English quotes both. The words the English quotes belong to the main narration of Muslim 1350, so the reference text should be replaced with that narration. Until then the Arabic line keeps the app's wording as reported speech, without quotation marks."},
+  {"h": "drloe2", "ref": "bukhari:1773", "issue": "The English adds '— minor sins; major sins need sincere tawbah' straight after the quote, as if it were the hadith's meaning. The hadith says only «كَفَّارَةٌ لِمَا بَيْنَهُمَا» and does not limit it to minor sins. That limit is how most scholars read the hadith, not the hadith's own words. Consider saying so, for example 'according to most scholars'. The translation stays faithful to the English («أي الصغائر»)."}
+ ],
+ "unsure": [
+  {"h": "u9i5ar", "what": "«من {1} أماكن زرتها» sits after the big visited number. Read as a predicate it means '5 of 12 places, you visited them'. Read as a relative clause it means 'of 12 places that you visited'. Both readings are grammatical. I left it, because the readings are close and the plural forms are correct, but a native editor might prefer a clearer wording for the hero label. The same applies to 1c5mcxg («من {1} بنود جاهزة»)."},
+  {"h": "9kba1y", "what": "«متى يقدم الإفطار؟» uses الإفطار for hotel breakfast. That is common in Saudi hotels, but the term sheet uses الإفطار for iftar, and الفطور would be unambiguous, especially in Ramadan. I kept it because another batch already has «متى يقدم الإفطار؟ — عرض بملء الشاشة», and the two should change together."}
+ ]
+}
