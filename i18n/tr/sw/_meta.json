@@ -49,16 +49,16 @@
   "H": [
    "Muharram",
    "Safar",
-   "Rabiʻ I",
-   "Rabiʻ II",
-   "Jumada I",
-   "Jumada II",
+   "Rabiul Awwal",
+   "Rabiul Akhir",
+   "Jumadal Ula",
+   "Jumadal Akhira",
    "Rajab",
-   "Shaʻban",
-   "Ramadan",
+   "Shaabani",
+   "Ramadhani",
    "Shawwal",
-   "Dhuʻl-Qiʻdah",
-   "Dhuʻl-Hijjah"
+   "Dhul Qaada",
+   "Dhul Hijja"
   ],
   "P": [
    "Alfajiri",
@@ -68,7 +68,7 @@
    "Isha"
   ]
  },
- "note": "",
+ "note": "Imetafsiriwa na programu ya kompyuta na kukaguliwa mstari kwa mstari kwa kulinganisha na maandishi ya Kiingereza na maandishi ya Kiarabu ya hadithi na ya Qur'ani. Bado hakuna mwanazuoni wala mhariri ambaye lugha yake ya kwanza ni Kiswahili aliyeipitia. Mstari usio na tafsiri unabaki kwa Kiingereza.",
  "quran": "Ali Muhsin Al-Barwani",
  "checked": ""
 }

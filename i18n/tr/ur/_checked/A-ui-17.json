@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1f5ffno",
+   "what": "\"Already counted\" was rendered یہ گنتی ہو چکی, which reads as \"the counting is finished\"; the toast means this tap was already counted (a double tap). Now پہلے ہی گنا جا چکا ہے."
+  },
+  {
+   "h": "1mfy9r1",
+   "what": "Same misreading of \"Already counted\" on the rami counter toast; now پہلے ہی گنا جا چکا ہے."
+  },
+  {
+   "h": "dsmurh",
+   "what": "\"Home city removed\" used a reflexive اپنا with no subject (اپنا شہر ہٹا دیا گیا); now آپ کا اپنا شہر ہٹا دیا گیا, matching the Use my home city label (میرا اپنا شہر)."
+  },
+  {
+   "h": "1fghm08",
+   "what": "Counters written کاؤنٹرز; the term sheet fixes کاؤنٹر."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "162b17p",
+   "what": "refs has no text for Muslim 2733, so the quoted words of the angel could not be checked against the Arabic. The translation follows the English and matches the wording already used in A-plan-02. From memory the Arabic is آمين ولك بمثل, which supports it, but that is not from refs."
+  }
+ ]
+}

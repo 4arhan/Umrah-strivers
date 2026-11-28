@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1ebtoib",
+   "what": "Kids tile \"Patient in the crowd\" (KD_TILES @title) was بھیڑ میں صبر, a bare noun, while the same tile is spoken by its aria-label (A-ui-15 1q81psn) as رش میں صبر کیا and the other tiles read as things the child did (ہمارے ساتھ نماز پڑھی، ایک بات سیکھی). Changed to رش میں صبر کیا so the tile shows and speaks the same words."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
