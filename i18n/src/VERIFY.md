@@ -17,6 +17,8 @@ Read `i18n/src/BRIEF.md` first; every rule there applies. Then, for the batch yo
      (wrong narration, wrong number of times, a detail that is not in the text, the wrong collection), do not
      "correct" it in translation: keep the translation faithful to the English and report it under `source_issues`,
      quoting the Arabic words that matter.
+   - **Arabic only**: every quoted verse or narration is letter for letter the Arabic text from `refs`, not a
+     translation back from English; nothing the app wrote itself is inside quotation marks as if it were narrated.
    - **Terms**: the term sheet is followed; the same thing is called the same name throughout.
    - **Language**: grammar, spelling, agreement, natural word order; nothing that reads as machine-made; labels and
      buttons short; right direction of quotation marks and punctuation for the language.

@@ -77,6 +77,20 @@ Miqah never puts its own translation of a verse into a pilgrim's hands.
 - A reference such as `(Muslim {1})` stays in the line with its placeholder. Write the collection's name the way your
   language does (the term sheet has them).
 
+## If you are translating into Arabic
+
+Arabic is the language of the sources, so the rule is stricter: never compose Arabic and present it as revealed or
+narrated text.
+
+- Where the English **quotes** a verse, write the verse from the Arabic text shown by `refs`, exactly, with its
+  vowel marks. Where it quotes the words of the Prophet ﷺ or a Companion, use the words of the Arabic hadith text
+  shown by `refs` for the part quoted, exactly as given. Do not translate the English quotation back into Arabic.
+- Where the English **summarises or explains** a hadith in the app's own words, translate the summary in plain
+  modern Arabic, and do not put it in quotation marks.
+- If the English quotes a source and `refs` has no Arabic text for it, translate the sentence as reported speech
+  without quotation marks, and list the line under `source_issues` so the text can be found.
+- Duas already appear in Arabic elsewhere in the app; a line that only explains a dua stays an explanation.
+
 ## Finishing a batch
 
 Run `node tools/i18n-build.js check <lang> <batch>`. Fix every line under `missing`, `extra` and `refused`, and run
