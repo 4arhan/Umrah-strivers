@@ -416,7 +416,7 @@
  {
   "h": "1syp1d9",
   "k": "\"The guests of Allah are three: the warrior, the Hajj pilgrim, and the Umrah pilgrim.\" — Nasai {1}",
-  "c": ".note < #homeArea",
+  "c": "#quoteLine",
   "refs": [
    "nasai:2625"
   ]

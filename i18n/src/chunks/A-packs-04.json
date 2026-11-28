@@ -169,7 +169,7 @@
  {
   "h": "70jsxg",
   "k": "On Eid day, after the pebbles at the big pillar, what do pilgrims do?",
-  "c": "KIDSQ.q",
+  "c": ".kq-q < #kidsArea",
   "refs": [
    "muslim:1305"
   ]
@@ -182,7 +182,7 @@
  {
   "h": "xqfz48",
   "k": "What is the name of the black cube we walk around?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "1w58pbl",
@@ -192,7 +192,7 @@
  {
   "h": "1azegq1",
   "k": "Which prophet did Allah tell to call all the people to Hajj?",
-  "c": ".kq-q < #kidsArea",
+  "c": "KIDSQ.q",
   "refs": [
    "quran:22:26-27"
   ]

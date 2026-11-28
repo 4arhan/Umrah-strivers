@@ -571,9 +571,9 @@
   "id": "B-quiz-10",
   "tier": "B",
   "group": "quiz",
-  "units": 25,
-  "chars": 3488,
-  "refs": 22
+  "units": 24,
+  "chars": 3254,
+  "refs": 21
  },
  {
   "id": "B-quiz-11",
@@ -582,5 +582,13 @@
   "units": 4,
   "chars": 1009,
   "refs": 4
+ },
+ {
+  "id": "B-quiz-12",
+  "tier": "B",
+  "group": "quiz",
+  "units": 1,
+  "chars": 197,
+  "refs": 1
  }
 ]

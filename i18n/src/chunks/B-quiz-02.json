@@ -326,7 +326,7 @@
  {
   "h": "12ooei4",
   "k": "A goodbye tawaf around the Kaaba",
-  "c": "KIDSQ.o",
+  "c": "#kqo-0",
   "refs": [
    "muslim:1327"
   ]
@@ -339,7 +339,7 @@
  {
   "h": "q16i5d",
   "k": "Buying lots of sweets",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "muslim:1327"
   ]
@@ -347,7 +347,7 @@
  {
   "h": "lga2ba",
   "k": "Climbing a big mountain",
-  "c": "KIDSQ.o",
+  "c": "#kqo-2",
   "refs": [
    "muslim:1327"
   ]
@@ -372,12 +372,12 @@
  {
   "h": "1jk68pl",
   "k": "Happy birthday!",
-  "c": "KIDSQ.o"
+  "c": "#kqo-1"
  },
  {
   "h": "fj492u",
   "k": "In a hotel room",
-  "c": "KIDSQ.o",
+  "c": "#kqo-0",
   "refs": [
    "muslim:1218"
   ]
@@ -385,22 +385,22 @@
  {
   "h": "bb6cco",
   "k": "Labbayk Allahumma labbayk!",
-  "c": "KIDSQ.o"
+  "c": "#kqo-0"
  },
  {
   "h": "hdjsw",
   "k": "Lemonade",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o"
  },
  {
   "h": "1cd8bkw",
   "k": "Let's go, let's go!",
-  "c": "KIDSQ.o"
+  "c": "#kqo-2"
  },
  {
   "h": "gh942d",
   "k": "Mina & Arafat",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "1elr0v5",
@@ -413,7 +413,7 @@
  {
   "h": "98irhh",
   "k": "On a big boat",
-  "c": "KIDSQ.o",
+  "c": "#kqo-2",
   "refs": [
    "muslim:1218"
   ]
@@ -429,12 +429,12 @@
  {
   "h": "11nl1yq",
   "k": "Rainwater",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "p8b9im",
   "k": "Safa & Marwah",
-  "c": "#kqo-0"
+  "c": "KIDSQ.o"
  },
  {
   "h": "gbksmc",
@@ -460,12 +460,12 @@
  {
   "h": "1xrzxn9",
   "k": "Uhud & Thawr",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o"
  },
  {
   "h": "10w9r1v",
   "k": "Under the open sky",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "muslim:1218"
   ]
@@ -486,7 +486,7 @@
  {
   "h": "1ddt23i",
   "k": "At Muzdalifah, where do pilgrims sleep?",
-  "c": "KIDSQ.q",
+  "c": ".kq-q < #kidsArea",
   "refs": [
    "muslim:1218"
   ]
@@ -502,7 +502,7 @@
  {
   "h": "nfzatb",
   "k": "How many little pebbles are thrown at each pillar (jamarah)?",
-  "c": ".kq-q < #kidsArea",
+  "c": "KIDSQ.q",
   "refs": [
    "bukhari:1753",
    "muslim:1299"
@@ -524,12 +524,12 @@
  {
   "h": "po4ex0",
   "k": "We walk {1} times between two small hills. What are they called?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "1dwauvd",
   "k": "What do pilgrims keep saying on the way to Makkah?",
-  "c": "KIDSQ.q"
+  "c": ".kq-q < #kidsArea"
  },
  {
   "h": "v11y21",
@@ -539,7 +539,7 @@
  {
   "h": "2s20xj",
   "k": "What is the very last thing pilgrims do in Makkah before going home?",
-  "c": "KIDSQ.q",
+  "c": ".kq-q < #kidsArea",
   "refs": [
    "muslim:1327"
   ]
@@ -547,7 +547,7 @@
  {
   "h": "743f13",
   "k": "What special water do we drink in Makkah?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "yjpw7q",

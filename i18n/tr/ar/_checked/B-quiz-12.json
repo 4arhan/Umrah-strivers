@@ -1,0 +1,8 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [],
+ "note": "The English dropped a sentence it repeated. This line is the checked translation of the earlier line (B-quiz-10, ioi44q) with that last sentence removed; nothing else changed."
+}

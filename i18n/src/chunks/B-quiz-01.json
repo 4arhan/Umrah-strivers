@@ -262,7 +262,7 @@
  {
   "h": "1ycyzvu",
   "k": "Every five years",
-  "c": "#qzo-0",
+  "c": "#qzo-1",
   "refs": [
    "muslim:1337",
    "quran:3:97"
@@ -271,7 +271,7 @@
  {
   "h": "78rpt9",
   "k": "Every year",
-  "c": "#qzo-3",
+  "c": "#qzo-2",
   "refs": [
    "muslim:1337",
    "quran:3:97"
@@ -327,7 +327,7 @@
  {
   "h": "95ozv6",
   "k": "Only for those who live near Makkah",
-  "c": "#qzo-1",
+  "c": "#qzo-3",
   "refs": [
    "muslim:1337",
    "quran:3:97"
@@ -390,7 +390,7 @@
  {
   "h": "147aeo1",
   "k": "The farewell pilgrimage",
-  "c": "#qzo-3"
+  "c": "#qzo-1"
  },
  {
   "h": "1jxyj5",
@@ -404,7 +404,7 @@
  {
   "h": "5slo23",
   "k": "The greater pilgrimage",
-  "c": "#qzo-1"
+  "c": "#qzo-0"
  },
  {
   "h": "5l0nzd",
@@ -427,7 +427,7 @@
  {
   "h": "18kosta",
   "k": "The night journey",
-  "c": "#qzo-0"
+  "c": "#qzo-2"
  },
  {
   "h": "l7xsmg",

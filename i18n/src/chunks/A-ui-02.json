@@ -646,7 +646,7 @@
  {
   "h": "1dwiiwz",
   "k": "Get a haircut!",
-  "c": "KIDSQ.o",
+  "c": "#kqo-0",
   "refs": [
    "muslim:1305"
   ]
@@ -654,7 +654,7 @@
  {
   "h": "c5ri3t",
   "k": "Prophet Ibrahim",
-  "c": "#kqo-0",
+  "c": "KIDSQ.o",
   "refs": [
    "quran:22:26-27"
   ]
@@ -662,7 +662,7 @@
  {
   "h": "1gdy5o2",
   "k": "The Kaaba",
-  "c": "#kqo-0"
+  "c": "KIDSQ.o"
  },
  {
   "h": "1bkkvvm",
@@ -672,12 +672,12 @@
  {
   "h": "1wkts5s",
   "k": "A castle",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o"
  },
  {
   "h": "exbbsc",
   "k": "Go swimming",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "muslim:1305"
   ]
@@ -694,7 +694,7 @@
  {
   "h": "181azep",
   "k": "Prophet Yunus",
-  "c": "#kqo-1",
+  "c": "KIDSQ.o",
   "refs": [
    "quran:22:26-27"
   ]
@@ -710,7 +710,7 @@
  {
   "h": "16ih0hf",
   "k": "A big tent",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "ws43l1",
@@ -720,7 +720,7 @@
  {
   "h": "16icgia",
   "k": "Prophet Isa",
-  "c": "#kqo-2",
+  "c": "KIDSQ.o",
   "refs": [
    "quran:22:26-27"
   ]
@@ -733,7 +733,7 @@
  {
   "h": "64g1uh",
   "k": "Sleep all day",
-  "c": "KIDSQ.o",
+  "c": "#kqo-2",
   "refs": [
    "muslim:1305"
   ]
