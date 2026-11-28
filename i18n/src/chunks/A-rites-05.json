@@ -106,7 +106,8 @@
   "k": "As you move from Mina to Arafah on the morning of the {1}th, keep up the talbiyah. Saying the takbir is also fine: Anas (RA) said that on this journey with the Prophet ﷺ some said the talbiyah and some said the takbir, and no one objected to either (Bukhari {2}, {3}).",
   "c": "#rulB",
   "refs": [
-   "bukhari:970"
+   "bukhari:970",
+   "bukhari:1659"
   ]
  },
  {
@@ -130,7 +131,8 @@
   "refs": [
    "bukhari:1667",
    "muslim:1218",
-   "bukhari:1673"
+   "bukhari:1673",
+   "bukhari:1674"
   ]
  },
  {
@@ -157,6 +159,8 @@
   "c": "#rulB",
   "refs": [
    "bukhari:1653",
+   "bukhari:1655",
+   "bukhari:1656",
    "muslim:1218"
   ]
  },
@@ -172,7 +176,8 @@
   "refs": [
    "bukhari:1990",
    "muslim:1141",
-   "bukhari:1997"
+   "bukhari:1997",
+   "bukhari:1998"
   ]
  },
  {
@@ -186,7 +191,8 @@
   "c": "#rulB",
   "refs": [
    "muslim:1218",
-   "bukhari:1739"
+   "bukhari:1739",
+   "bukhari:1741"
   ]
  },
  {
@@ -205,15 +211,6 @@
    "muslim:1124",
    "tirmidhi:751",
    "tirmidhi:750"
-  ]
- },
- {
-  "h": "1a9dxde",
-  "k": "The hady is the sacrifice of Hajj. It is owed by a pilgrim doing Tamattu' or Qiran (Quran {1}) and is slaughtered within the Haram: \"all of Mina is a place of sacrifice\" (Abu Dawud {2}). A pilgrim doing Ifrad owes none. Cannot afford it? Fast three days during the Hajj and seven when you are home (Quran {3}). Its time: until sunset on the {4}th according to the Hanafis, Malikis and Hanbalis, or the {5}th according to many contemporary scholars; the Shafi'is set no last day, though the {6}th is best.",
-  "c": "#rulB",
-  "refs": [
-   "quran:2:196",
-   "abudawud:1936"
   ]
  },
  {

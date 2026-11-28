@@ -205,31 +205,6 @@
   "c": "CITE_ALIAS.tirmidhi"
  },
  {
-  "h": "tphz08",
-  "k": "https://haj.gov.sa/en/FAQ",
-  "c": "CK_SRC.hajfaq"
- },
- {
-  "h": "fjrji",
-  "k": "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Documents/Health-Regulations-Umrah-EN.pdf",
-  "c": "CK_SRC.moh"
- },
- {
-  "h": "zbh6h3",
-  "k": "https://www.moh.gov.sa/HealthAwareness/Pilgrims-Health/Documents/Hajj-Health-Requirements-English-language.pdf",
-  "c": "CK_SRC.mohh"
- },
- {
-  "h": "4eozsy",
-  "k": "https://www.nusuk.sa/",
-  "c": "CK_SRC.nusuk"
- },
- {
-  "h": "r8rtoz",
-  "k": "https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men-Women",
-  "c": "CK_SRC.rawdah"
- },
- {
   "h": "1r8s74g",
   "k": "Tashriq · {1}st day",
   "c": "DH_NAME.11"
@@ -818,26 +793,6 @@
   "h": "986x7q",
   "k": "{1} rakahs anywhere in the mosque, then Zamzam.",
   "c": "NAFL_TIPS"
- },
- {
-  "h": "ezb3vf",
-  "k": "goSheet('go-walking')",
-  "c": "PL_WAY.jamarat"
- },
- {
-  "h": "timn3l",
-  "k": "jamSheet()",
-  "c": "PL_WAY.jamarat"
- },
- {
-  "h": "1bzm16h",
-  "k": "campWaySheet()",
-  "c": "PL_WAY.mina"
- },
- {
-  "h": "1plufmw",
-  "k": "showCampCard()",
-  "c": "PL_WAY.mina"
  },
  {
   "h": "1hjrm2o",

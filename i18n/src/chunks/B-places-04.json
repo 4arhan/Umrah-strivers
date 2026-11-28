@@ -1,0 +1,62 @@
+[
+ {
+  "h": "fx63ib",
+  "k": "The House of Allah, qibla of the world, site of your tawaf. \"The first House established for mankind\" (Quran {1}); every prayer here is better than {2} elsewhere (Ibn Majah {3}).",
+  "c": ".place-t < .place-h < #pl-haram",
+  "refs": [
+   "quran:3:96",
+   "ibnmajah:1406"
+  ]
+ },
+ {
+  "h": "19yeg6z",
+  "k": "By tradition the place where the Prophet ﷺ went with a caller of the jinn and recited the Quran to them (cf. Muslim {1}); later reports add that they pledged allegiance there — hence its other name, the Mosque of Allegiance. Surah al-Jinn ({2}) tells of jinn believing on hearing the Quran.",
+  "c": ".place-t < .place-h < #pl-jinn",
+  "refs": [
+   "muslim:450"
+  ]
+ },
+ {
+  "h": "d4qtdp",
+  "k": "By tradition, where a prayer begun facing Jerusalem was finished facing the Kaaba when the qibla was changed (Quran {1}) — the congregation turned as one.",
+  "c": ".place-t < .place-h < #pl-qiblatain",
+  "refs": [
+   "quran:2:144"
+  ]
+ },
+ {
+  "h": "18pscid",
+  "k": "The first mosque of Islam, \"founded on taqwa\" (Quran {1}, as many commentators read it). Praying here with wudu from home earns the reward of an Umrah (Ibn Majah {2}).",
+  "c": ".place-t < .place-h < #pl-quba",
+  "refs": [
+   "quran:9:108",
+   "ibnmajah:1412"
+  ]
+ },
+ {
+  "h": "1cvbcgq",
+  "k": "The {1} km palm-lined pedestrian avenue from the Haram to Masjid Quba — walk it, as the Prophet ﷺ sometimes did on his Saturday visits (Bukhari {2}).",
+  "c": ".place-t < .place-h < #pl-qubasq",
+  "refs": [
+   "bukhari:1193"
+  ]
+ },
+ {
+  "h": "2su08x",
+  "k": "Site of the Battle of Uhud ({1} AH) — resting place of Hamza (RA) and seventy martyrs. \"This is a mountain that loves us and we love it\" (Bukhari {2}).",
+  "c": ".place-t < .place-h < #pl-uhud",
+  "refs": [
+   "bukhari:4083"
+  ]
+ },
+ {
+  "h": "1vkbydi",
+  "k": "Gushed out where an angel dug the ground with his heel — at the spot where baby Isma'il had been left — after Hajar's seventh run between the hills (Bukhari {1}, {2}). \"Zamzam water is for whatever it is drunk for\" (Ibn Majah {3}).",
+  "c": ".place-t < .place-h < #pl-zamzam",
+  "refs": [
+   "bukhari:3364",
+   "bukhari:3365",
+   "ibnmajah:3062"
+  ]
+ }
+]

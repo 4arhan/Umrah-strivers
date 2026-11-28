@@ -11,9 +11,9 @@
   "id": "A-packs-02",
   "tier": "A",
   "group": "packs",
-  "units": 35,
-  "chars": 8856,
-  "refs": 10
+  "units": 34,
+  "chars": 8368,
+  "refs": 9
  },
  {
   "id": "A-packs-03",
@@ -27,9 +27,9 @@
   "id": "A-packs-04",
   "tier": "A",
   "group": "packs",
-  "units": 128,
-  "chars": 8634,
-  "refs": 7
+  "units": 125,
+  "chars": 8440,
+  "refs": 6
  },
  {
   "id": "A-packs-05",
@@ -38,6 +38,14 @@
   "units": 6,
   "chars": 3834,
   "refs": 0
+ },
+ {
+  "id": "A-packs-06",
+  "tier": "A",
+  "group": "packs",
+  "units": 3,
+  "chars": 597,
+  "refs": 1
  },
  {
   "id": "A-plan-01",
@@ -51,105 +59,113 @@
   "id": "A-plan-02",
   "tier": "A",
   "group": "plan",
-  "units": 119,
-  "chars": 8968,
-  "refs": 5
+  "units": 117,
+  "chars": 8810,
+  "refs": 3
  },
  {
   "id": "A-plan-03",
   "tier": "A",
   "group": "plan",
-  "units": 56,
-  "chars": 4585,
+  "units": 52,
+  "chars": 4496,
   "refs": 1
+ },
+ {
+  "id": "A-plan-04",
+  "tier": "A",
+  "group": "plan",
+  "units": 2,
+  "chars": 200,
+  "refs": 2
  },
  {
   "id": "A-rites-01",
   "tier": "A",
   "group": "rites",
-  "units": 13,
-  "chars": 7454,
-  "refs": 7
+  "units": 9,
+  "chars": 4364,
+  "refs": 3
  },
  {
   "id": "A-rites-02",
   "tier": "A",
   "group": "rites",
-  "units": 24,
-  "chars": 8676,
-  "refs": 4
+  "units": 22,
+  "chars": 7483,
+  "refs": 2
  },
  {
   "id": "A-rites-03",
   "tier": "A",
   "group": "rites",
-  "units": 25,
-  "chars": 8778,
-  "refs": 4
+  "units": 24,
+  "chars": 7973,
+  "refs": 3
  },
  {
   "id": "A-rites-04",
   "tier": "A",
   "group": "rites",
-  "units": 29,
-  "chars": 8980,
-  "refs": 4
+  "units": 26,
+  "chars": 7665,
+  "refs": 3
  },
  {
   "id": "A-rites-05",
   "tier": "A",
   "group": "rites",
-  "units": 54,
-  "chars": 8970,
-  "refs": 10
+  "units": 53,
+  "chars": 8466,
+  "refs": 9
  },
  {
   "id": "A-rites-06",
   "tier": "A",
   "group": "rites",
-  "units": 111,
-  "chars": 8968,
+  "units": 110,
+  "chars": 8459,
   "refs": 18
  },
  {
   "id": "A-rites-07",
   "tier": "A",
   "group": "rites",
-  "units": 65,
-  "chars": 8939,
-  "refs": 14
+  "units": 61,
+  "chars": 7659,
+  "refs": 10
  },
  {
   "id": "A-rites-08",
   "tier": "A",
   "group": "rites",
-  "units": 47,
-  "chars": 8974,
-  "refs": 4
+  "units": 45,
+  "chars": 8026,
+  "refs": 3
  },
  {
   "id": "A-rites-09",
   "tier": "A",
   "group": "rites",
-  "units": 64,
-  "chars": 8879,
-  "refs": 30
+  "units": 61,
+  "chars": 8303,
+  "refs": 27
  },
  {
   "id": "A-rites-10",
   "tier": "A",
   "group": "rites",
-  "units": 59,
-  "chars": 8701,
-  "refs": 37
+  "units": 51,
+  "chars": 6504,
+  "refs": 30
  },
  {
   "id": "A-rites-11",
   "tier": "A",
   "group": "rites",
-  "units": 17,
-  "chars": 8186,
-  "refs": 8
+  "units": 12,
+  "chars": 4989,
+  "refs": 3
  },
  {
   "id": "A-rites-12",
@@ -168,12 +184,28 @@
   "refs": 1
  },
  {
+  "id": "A-rites-14",
+  "tier": "A",
+  "group": "rites",
+  "units": 16,
+  "chars": 8684,
+  "refs": 14
+ },
+ {
+  "id": "A-rites-15",
+  "tier": "A",
+  "group": "rites",
+  "units": 20,
+  "chars": 8622,
+  "refs": 20
+ },
+ {
   "id": "A-ui-01",
   "tier": "A",
   "group": "ui",
-  "units": 168,
-  "chars": 8045,
-  "refs": 7
+  "units": 167,
+  "chars": 7960,
+  "refs": 6
  },
  {
   "id": "A-ui-02",
@@ -187,9 +219,9 @@
   "id": "A-ui-03",
   "tier": "A",
   "group": "ui",
-  "units": 146,
-  "chars": 6204,
-  "refs": 10
+  "units": 124,
+  "chars": 5338,
+  "refs": 8
  },
  {
   "id": "A-ui-04",
@@ -203,9 +235,9 @@
   "id": "A-ui-05",
   "tier": "A",
   "group": "ui",
-  "units": 17,
-  "chars": 8290,
-  "refs": 8
+  "units": 13,
+  "chars": 4518,
+  "refs": 4
  },
  {
   "id": "A-ui-06",
@@ -243,8 +275,8 @@
   "id": "A-ui-10",
   "tier": "A",
   "group": "ui",
-  "units": 170,
-  "chars": 5949,
+  "units": 169,
+  "chars": 5723,
   "refs": 16
  },
  {
@@ -267,16 +299,16 @@
   "id": "A-ui-13",
   "tier": "A",
   "group": "ui",
-  "units": 164,
-  "chars": 7931,
-  "refs": 11
+  "units": 163,
+  "chars": 7648,
+  "refs": 10
  },
  {
   "id": "A-ui-14",
   "tier": "A",
   "group": "ui",
-  "units": 170,
-  "chars": 7343,
+  "units": 158,
+  "chars": 6500,
   "refs": 0
  },
  {
@@ -291,17 +323,17 @@
   "id": "A-ui-16",
   "tier": "A",
   "group": "ui",
-  "units": 170,
-  "chars": 5383,
+  "units": 161,
+  "chars": 4983,
   "refs": 0
  },
  {
   "id": "A-ui-17",
   "tier": "A",
   "group": "ui",
-  "units": 170,
-  "chars": 6448,
-  "refs": 2
+  "units": 166,
+  "chars": 6302,
+  "refs": 1
  },
  {
   "id": "A-ui-18",
@@ -315,65 +347,89 @@
   "id": "A-ui-19",
   "tier": "A",
   "group": "ui",
-  "units": 34,
-  "chars": 1711,
+  "units": 9,
+  "chars": 998,
   "refs": 0
+ },
+ {
+  "id": "A-ui-20",
+  "tier": "A",
+  "group": "ui",
+  "units": 29,
+  "chars": 5727,
+  "refs": 10
  },
  {
   "id": "B-learn-01",
   "tier": "B",
   "group": "learn",
-  "units": 34,
-  "chars": 8949,
-  "refs": 15
+  "units": 27,
+  "chars": 6338,
+  "refs": 9
  },
  {
   "id": "B-learn-02",
   "tier": "B",
   "group": "learn",
-  "units": 48,
-  "chars": 8782,
-  "refs": 13
+  "units": 44,
+  "chars": 7006,
+  "refs": 9
  },
  {
   "id": "B-learn-03",
   "tier": "B",
   "group": "learn",
-  "units": 33,
-  "chars": 8597,
-  "refs": 17
+  "units": 27,
+  "chars": 7076,
+  "refs": 11
  },
  {
   "id": "B-learn-04",
   "tier": "B",
   "group": "learn",
-  "units": 22,
-  "chars": 8752,
-  "refs": 11
+  "units": 18,
+  "chars": 6761,
+  "refs": 8
  },
  {
   "id": "B-learn-05",
   "tier": "B",
   "group": "learn",
-  "units": 38,
-  "chars": 8889,
-  "refs": 14
+  "units": 36,
+  "chars": 8295,
+  "refs": 12
  },
  {
   "id": "B-learn-06",
   "tier": "B",
   "group": "learn",
-  "units": 82,
-  "chars": 3378,
-  "refs": 3
+  "units": 81,
+  "chars": 3074,
+  "refs": 2
+ },
+ {
+  "id": "B-learn-07",
+  "tier": "B",
+  "group": "learn",
+  "units": 23,
+  "chars": 8949,
+  "refs": 23
+ },
+ {
+  "id": "B-learn-08",
+  "tier": "B",
+  "group": "learn",
+  "units": 1,
+  "chars": 309,
+  "refs": 1
  },
  {
   "id": "B-places-01",
   "tier": "B",
   "group": "places",
-  "units": 65,
-  "chars": 8983,
-  "refs": 27
+  "units": 58,
+  "chars": 7794,
+  "refs": 20
  },
  {
   "id": "B-places-02",
@@ -392,6 +448,14 @@
   "refs": 0
  },
  {
+  "id": "B-places-04",
+  "tier": "B",
+  "group": "places",
+  "units": 7,
+  "chars": 1320,
+  "refs": 7
+ },
+ {
   "id": "B-quiz-01",
   "tier": "B",
   "group": "quiz",
@@ -403,25 +467,25 @@
   "id": "B-quiz-02",
   "tier": "B",
   "group": "quiz",
-  "units": 125,
-  "chars": 8977,
-  "refs": 67
+  "units": 120,
+  "chars": 8209,
+  "refs": 62
  },
  {
   "id": "B-quiz-03",
   "tier": "B",
   "group": "quiz",
-  "units": 55,
-  "chars": 8989,
-  "refs": 43
+  "units": 51,
+  "chars": 8388,
+  "refs": 39
  },
  {
   "id": "B-quiz-04",
   "tier": "B",
   "group": "quiz",
-  "units": 56,
-  "chars": 8935,
-  "refs": 46
+  "units": 49,
+  "chars": 7858,
+  "refs": 39
  },
  {
   "id": "B-quiz-05",
@@ -443,17 +507,17 @@
   "id": "B-quiz-07",
   "tier": "B",
   "group": "quiz",
-  "units": 167,
-  "chars": 8961,
+  "units": 166,
+  "chars": 8877,
   "refs": 87
  },
  {
   "id": "B-quiz-08",
   "tier": "B",
   "group": "quiz",
-  "units": 60,
-  "chars": 2742,
-  "refs": 32
+  "units": 58,
+  "chars": 2668,
+  "refs": 30
  },
  {
   "id": "B-quiz-09",
@@ -462,5 +526,13 @@
   "units": 1,
   "chars": 44,
   "refs": 1
+ },
+ {
+  "id": "B-quiz-10",
+  "tier": "B",
+  "group": "quiz",
+  "units": 25,
+  "chars": 3488,
+  "refs": 22
  }
 ]

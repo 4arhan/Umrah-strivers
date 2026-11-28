@@ -90,11 +90,6 @@
   "c": "READY_CORE"
  },
  {
-  "h": "1s0w1dt",
-  "k": "(prefers-reduced-motion: reduce)",
-  "c": "RM.media"
- },
- {
   "h": "8ir966",
   "k": "Ask for yourself, your family and everyone who asked you.",
   "c": "SAI_TIPS"
@@ -175,31 +170,13 @@
   "c": "SAI_TIPS"
  },
  {
-  "h": "162b17p",
-  "k": "The angel says \"Amin, and for you the same\" (Muslim {1}).",
-  "c": "SAI_TIPS",
-  "refs": [
-   "muslim:2733"
-  ]
- },
- {
   "h": "fnh9mt",
   "k": "Then halq / taqsir.",
   "c": "SAI_TIPS"
  },
  {
-  "h": "11y1idw",
-  "k": "waySheet('bound-arafah')",
-  "c": "STEP_WAY.h9arrive"
- },
- {
   "h": "1xiy0hg",
   "k": "Where Muzdalifah begins and ends",
-  "c": "STEP_WAY.h9nstay"
- },
- {
-  "h": "1sdz9ye",
-  "k": "waySheet('bound-muzdalifah-mina')",
   "c": "STEP_WAY.h9nstay"
  },
  {

@@ -167,24 +167,11 @@
   "c": ".kd-h < .card < #kidsDay"
  },
  {
-  "h": "zjyhn1",
-  "k": "tap what they did · {1} of {2} =",
-  "c": ".kd-h < .card < #kidsDay"
- },
- {
   "h": "70jsxg",
   "k": "On Eid day, after the pebbles at the big pillar, what do pilgrims do?",
   "c": "KIDSQ.q",
   "refs": [
    "muslim:1305"
-  ]
- },
- {
-  "h": "1rkoq08",
-  "k": "On the biggest day of Hajj, everyone stands on a huge plain and makes dua. What is it called?",
-  "c": ".kq-q < #kidsArea",
-  "refs": [
-   "tirmidhi:889"
   ]
  },
  {
@@ -200,12 +187,12 @@
  {
   "h": "1w58pbl",
   "k": "Which city has the Prophet's ﷺ beautiful mosque with the green dome?",
-  "c": "KIDSQ.q"
+  "c": ".kq-q < #kidsArea"
  },
  {
   "h": "1azegq1",
   "k": "Which prophet did Allah tell to call all the people to Hajj?",
-  "c": ".kq-q < #kidsArea",
+  "c": "KIDSQ.q",
   "refs": [
    "quran:22:26-27"
   ]
@@ -486,11 +473,6 @@
  {
   "h": "1nnt3tc",
   "k": "One card per child, in Arabic and English. Set boy or girl so the Arabic is right; the name in Arabic is optional.",
-  "c": ".say-lead < #sayBody"
- },
- {
-  "h": "1lcjwot",
-  "k": "Tap a phrase, then show the screen. Arabic first, English underneath.",
   "c": ".say-lead < #sayBody"
  },
  {

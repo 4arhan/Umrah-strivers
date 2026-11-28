@@ -15,11 +15,6 @@
   "c": ".acc-b < .acc < #ramiProb"
  },
  {
-  "h": "162nxub",
-  "k": "Avoid pebbles from inside the basin, because they have already been thrown. The Hanbalis say a used pebble does not count (al-Mughni). The Shafi'is count it (al-Mughni). The Hanafis and the Malikis count it but dislike it: Malik told Ibn al-Qasim, who had lost a pebble and thrown one of the Jamarat pebbles instead, \"That is disliked, and I see nothing owed by you\" (al-Mudawwanah). The Hanafis also dislike taking pebbles from beside the jamrah (al-Hidayah). A pebble from anywhere else counts for everyone.",
-  "c": ".acc-b < .acc < #ramiProb"
- },
- {
   "h": "11cbshl",
   "k": "Found out later that a pebble was certainly missed? The schools differ. According to al-Mughni, Imam Ahmad's apparent view is that nothing is owed for one or two pebbles. The evidence given is Sa'd ibn Abi Waqqas (RA): coming back from the Hajj with the Prophet ﷺ, some said \"I threw seven\" and others \"six\", and none faulted the other (al-Nasa'i {1}; al-Albani: chain sahih; Zubair Ali Zai: da'if). Ibn Baz also excused a doubt about a single pebble. The Malikis owe a dam even for one pebble; the Shafi'is a dam for three, and a mudd of food for each pebble below that; the Hanafis half a sa' of food for each pebble, up to the value of a dam (al-Mughni). While the days of stoning last it can still be made up, and the order of the jamarat matters, so tell your group leader / ask a scholar.",
   "c": ".acc-b < .acc < #ramiProb"
@@ -333,42 +328,42 @@
  {
   "h": "aulz4j",
   "k": "Hajj · Tawaf al-Wada",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "113457r",
   "k": "Hajj · live",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "1r641ux",
   "k": "Hajj · {1} Dhul Hijjah · Arafah",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "1a8l39d",
   "k": "Hajj · {1} Dhul Hijjah · First day of tashriq",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "3smbob",
   "k": "Hajj · {1} Dhul Hijjah · Rami",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "yq5yeb",
   "k": "Hajj · {1} Dhul Hijjah · Second day of tashriq",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "zd33h3",
   "k": "Hajj · {1} Dhul Hijjah · Tarwiyah",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "1lcbmgc",
   "k": "Hajj · {1} Dhul Hijjah · Tawaf al-Wada",
-  "c": ".k < .hero-t < #riteHero"
+  "c": "#riteHeroK"
  },
  {
   "h": "pazfnb",

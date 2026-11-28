@@ -29,14 +29,6 @@
   ]
  },
  {
-  "h": "drloe2",
-  "k": "Define your specific spiritual goals for this journey — what you are asking Allah for, what you want to leave behind. \"Umrah to Umrah is an expiation for what is between them\" (Bukhari {1}) — minor sins; major sins need sincere tawbah. Go purely for Allah, not for the photos.",
-  "c": "#niyB1",
-  "refs": [
-   "bukhari:1773"
-  ]
- },
- {
   "h": "15q8cet",
   "k": "Not written yet — tap to write it",
   "c": "#niyColF"
@@ -376,16 +368,6 @@
   "part_of": "Umm al-Qura · local Makkah/Madinah time"
  },
  {
-  "h": "uokhjt",
-  "k": "✓Umm al-Qura (live) · Duha from ~{1} · Madinah time",
-  "c": "#ptNote"
- },
- {
-  "h": "72aw8u",
-  "k": "✓Umm al-Qura (live) · Duha from ~{1} · Makkah time",
-  "c": "#ptNote"
- },
- {
   "h": "137epa2",
   "k": "Common questions (fiqh Q&A)",
   "c": "#qaCard"
@@ -424,14 +406,6 @@
   ]
  },
  {
-  "h": "p1uj3u",
-  "k": "\"Perform Umrah in Ramadan, for an Umrah in Ramadan is equal to a Hajj.\" — Bukhari {1}",
-  "c": "#quoteLine",
-  "refs": [
-   "bukhari:1782"
-  ]
- },
- {
   "h": "w15ouf",
   "k": "\"The accepted Hajj has no reward except Paradise.\" — Bukhari {1}",
   "c": "#quoteLine",
@@ -442,7 +416,7 @@
  {
   "h": "1syp1d9",
   "k": "\"The guests of Allah are three: the warrior, the Hajj pilgrim, and the Umrah pilgrim.\" — Nasai {1}",
-  "c": "#quoteLine",
+  "c": ".note < #homeArea",
   "refs": [
    "nasai:2625"
   ]
@@ -454,96 +428,6 @@
   "refs": [
    "muslim:1350"
   ]
- },
- {
-  "h": "1fzwok9",
-  "k": "A. Every five years",
-  "c": "#qzo-0"
- },
- {
-  "h": "jmbpg7",
-  "k": "A. Only for mothers",
-  "c": "#qzo-0"
- },
- {
-  "h": "9ctx43",
-  "k": "A. The Black Stone (Hajar al-Aswad) corner",
-  "c": "#qzo-0"
- },
- {
-  "h": "1pge184",
-  "k": "A. The greater pilgrimage",
-  "c": "#qzo-0"
- },
- {
-  "h": "1gxmy7j",
-  "k": "B. Every year",
-  "c": "#qzo-1"
- },
- {
-  "h": "1u4ckdg",
-  "k": "B. Only for those who live near Makkah",
-  "c": "#qzo-1"
- },
- {
-  "h": "kpqvy8",
-  "k": "B. The night journey",
-  "c": "#qzo-1"
- },
- {
-  "h": "xxz6ze",
-  "k": "B. {1} elsewhere",
-  "c": "#qzo-1"
- },
- {
-  "h": "lflw5f",
-  "k": "C. Every five years",
-  "c": "#qzo-2"
- },
- {
-  "h": "18a5kwz",
-  "k": "C. Only during Hajj season",
-  "c": "#qzo-2"
- },
- {
-  "h": "1bivipp",
-  "k": "C. Only for those who live near Makkah",
-  "c": "#qzo-2"
- },
- {
-  "h": "1ky8xy7",
-  "k": "C. The minor pilgrimage",
-  "c": "#qzo-2"
- },
- {
-  "h": "1yguv5l",
-  "k": "D. Adam alone",
-  "c": "#qzo-3"
- },
- {
-  "h": "oscudp",
-  "k": "D. Every year",
-  "c": "#qzo-3"
- },
- {
-  "h": "1dbgvyj",
-  "k": "D. Once in a lifetime",
-  "c": "#qzo-3"
- },
- {
-  "h": "krk53e",
-  "k": "D. The Kaaba door",
-  "c": "#qzo-3"
- },
- {
-  "h": "pmsr6p",
-  "k": "D. The farewell pilgrimage",
-  "c": "#qzo-3"
- },
- {
-  "h": "ogmfnc",
-  "k": "D. {1} elsewhere",
-  "c": "#qzo-3"
  },
  {
   "h": "x83b9b",

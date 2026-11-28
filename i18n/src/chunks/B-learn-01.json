@@ -44,23 +44,6 @@
   "c": ".acc-b < .acc < #histContainer"
  },
  {
-  "h": "qah78l",
-  "k": "For about {1} months in Madinah the Muslims prayed towards Jerusalem, while the Prophet ﷺ longed for the Kaaba. Then mid-prayer the revelation came: <1>\"Turn your face toward al-Masjid al-Haram\"</1> (Quran {2}) — and the congregation turned as one. Masjid al-Qiblatayn (\"the mosque of the two qiblas\") in Madinah marks that moment.",
-  "c": ".acc-b < .acc < #histContainer",
-  "refs": [
-   "quran:2:144"
-  ]
- },
- {
-  "h": "46gt3k",
-  "k": "On Jabal an-Nour above Makkah, in the cave of Hira, Jibril (AS) came to the Prophet ﷺ with the first words of the Quran: <1>\"Iqra — Read, in the name of your Lord who created\"</1> (Quran {1}, Bukhari {2}). Everything — every mushaf, every masjid, every Muslim — traces back to that night in that cave, a few kilometres from the Haram.",
-  "c": ".acc-b < .acc < #histContainer",
-  "refs": [
-   "quran:96:1",
-   "bukhari:3"
-  ]
- },
- {
   "h": "13mo23a",
   "k": "Persecuted by Quraysh, the Prophet ﷺ left his beloved city, hiding three nights in the cave of Thawr with Abu Bakr (RA): <1>\"Do not grieve; indeed Allah is with us\"</1> (Quran {1}). Eight years later he returned with ten thousand companions and conquered Makkah <2>almost without bloodshed</2> (only a brief clash on Khalid ibn al-Walid's flank), forgave his persecutors, and cleansed the Kaaba of its {2} idols while reciting: \"Truth has come and falsehood has vanished\" (Quran {3}).",
   "c": ".acc-b < .acc < #histContainer",
@@ -70,32 +53,11 @@
   ]
  },
  {
-  "h": "t8lbv0",
-  "k": "The Kaaba has been rebuilt several times — by Quraysh in the Prophet's ﷺ youth (when funds ran short, they left out part of the original foundation, which is why the <1>Hijr Isma'il</1> semicircle stands outside the walls today). The Prophet ﷺ told Aishah: <2>\"Do you not know that when your people rebuilt the Kaaba, they decreased it from the original foundations of Ibrahim?\"</2> (Bukhari {1}). The black kiswah covering is renewed every year, embroidered with gold calligraphy — a tradition of honouring the House that is centuries old.",
-  "c": ".acc-b < .acc < #histContainer",
-  "refs": [
-   "bukhari:1583"
-  ]
- },
- {
   "h": "r262qf",
   "k": "The Prophet ﷺ said the Black Stone <1>descended from Paradise whiter than milk, and the sins of the children of Adam blackened it</1> (Tirmidhi {1}). Years before prophethood, when Quraysh rebuilt the Kaaba, the tribes nearly fought over who would set the Stone in place. The young Muhammad ﷺ — already called al-Amin, the Trustworthy — laid it on a cloth so every tribe could lift a corner together, and he set it with his own hands.",
   "c": ".acc-b < .acc < #histContainer",
   "refs": [
    "tirmidhi:877"
-  ]
- },
- {
-  "h": "1b022n4",
-  "k": "The year the Prophet ﷺ was born (~{1} CE), Abrahah marched an army with a war elephant to demolish the Kaaba. Allah sent flocks of birds with stones of baked clay and made the army \"like eaten straw\" — the whole of <1>Surah al-Fil ({2})</1> tells it. The House has a Protector; armies could not touch what He guards, and you are walking towards it as His invited guest.",
-  "c": ".acc-b < .acc < #histContainer"
- },
- {
-  "h": "1uzsdu",
-  "k": "When Ibrahim (AS) left Hajar and baby Isma'il in the barren valley by Allah's command, Hajar asked: \"Has Allah commanded you to do this?\" He said yes. She replied: <1>\"Then He will not abandon us.\"</1> She ran seven times between Safa and Marwah searching for water — and Allah sent the angel Jibril, who struck the ground with his heel near where her baby lay, and Zamzam gushed out (Bukhari {1}, {2}). Your sa'i re-enacts her tawakkul, step for step, and Zamzam still flows for you today.",
-  "c": ".acc-b < .acc < #histContainer",
-  "refs": [
-   "bukhari:3364"
   ]
  },
  {
@@ -137,7 +99,8 @@
   "c": ".acc-b < .acc < #knowContainer",
   "refs": [
    "bukhari:1988",
-   "bukhari:1997"
+   "bukhari:1997",
+   "bukhari:1998"
   ]
  },
  {
@@ -192,23 +155,6 @@
   "h": "1dr0loz",
   "k": "<1>Madinah ziyarah:</1> the City Sightseeing hop-on hop-off bus ({1} routes, {2}- to {3}-hour tickets) reaches Quba, Qiblatayn and Uhud with commentary (check the current route map) — <2>book it from the Places tab</2>.",
   "c": ".acc-b < .acc < #knowContainer"
- },
- {
-  "h": "18ajgtm",
-  "k": "<1>Muzdalifah:</1> leave after midnight / moonset with your carer — the Prophet ﷺ sent the weak of his family ahead (Bukhari {1}); nothing is owed. The time of the stoning that follows differs: Shafi'is and Hanbalis allow it from after midnight (Asma stoned before Fajr, Bukhari {2}); Hanafis and Malikis hold it is valid only from Fajr. Follow your group's school; if unsure, wait for Fajr — that is valid for everyone.",
-  "c": ".acc-b < .acc < #knowContainer",
-  "refs": [
-   "bukhari:1678",
-   "bukhari:1679"
-  ]
- },
- {
-  "h": "by06j6",
-  "k": "<1>Nights in Mina:</1> the sick and their carers are excused (the Prophet ﷺ excused those with a duty elsewhere — Bukhari {1}).",
-  "c": ".acc-b < .acc < #knowContainer",
-  "refs": [
-   "bukhari:1745"
-  ]
  },
  {
   "h": "wd19q",

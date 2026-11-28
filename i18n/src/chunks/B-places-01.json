@@ -128,15 +128,6 @@
   "c": ".place-t < .place-h < #pl-ghamamah"
  },
  {
-  "h": "1ij0w3c",
-  "k": "The House of Allah, qibla of the world, site of your tawaf. \"The first House established for mankind\" (Quran {1}); every prayer here is worth {2} (Ibn Majah {3}).",
-  "c": ".place-t < .place-h < #pl-haram",
-  "refs": [
-   "quran:3:96",
-   "ibnmajah:1406"
-  ]
- },
- {
   "h": "hogoma",
   "k": "The {1} Ottoman terminus of the Damascus–Madinah line, built to carry pilgrims to the Haramain. The restored station is now a museum of Madinah's history and the railway.",
   "c": ".place-t < .place-h < #pl-hijazrail"
@@ -189,14 +180,6 @@
   "h": "1bax21f",
   "k": "The UNESCO-listed old town that was the sea gate of pilgrims to Makkah for thirteen centuries — coral-stone houses, wooden rawashin balconies, ancient mosques.",
   "c": ".place-t < .place-h < #pl-jeddah"
- },
- {
-  "h": "1saffq8",
-  "k": "By tradition the place where a group of jinn came to the Prophet ﷺ, heard him recite the Quran and pledged allegiance (cf. Muslim {1}) — hence its other name, the Mosque of Allegiance. Surah al-Jinn ({2}) tells of jinn believing on hearing the Quran.",
-  "c": ".place-t < .place-h < #pl-jinn",
-  "refs": [
-   "muslim:450"
-  ]
  },
  {
   "h": "15iau47",
@@ -295,31 +278,6 @@
   "c": ".place-t < .place-h < #pl-noormall"
  },
  {
-  "h": "w88bna",
-  "k": "Where the revelation to turn the qibla from Jerusalem to Makkah came mid-prayer (Quran {1}) — the congregation turned as one.",
-  "c": ".place-t < .place-h < #pl-qiblatain",
-  "refs": [
-   "quran:2:144"
-  ]
- },
- {
-  "h": "19a2npj",
-  "k": "The first mosque of Islam, \"founded on taqwa\" (Quran {1}). Praying here with wudu from home earns the reward of an Umrah (Ibn Majah {2}).",
-  "c": ".place-t < .place-h < #pl-quba",
-  "refs": [
-   "quran:9:108",
-   "ibnmajah:1412"
-  ]
- },
- {
-  "h": "xuw87i",
-  "k": "The {1} km palm-lined pedestrian avenue from the Haram to Masjid Quba — walk it as the Prophet ﷺ did on his Saturday visits (Bukhari {2}).",
-  "c": ".place-t < .place-h < #pl-qubasq",
-  "refs": [
-   "bukhari:1193"
-  ]
- },
- {
   "h": "15ey8s",
   "k": "Two museums beside the Haram: rare mushafs and the science of the Quran, and a sensory walk through the seerah.",
   "c": ".place-t < .place-h < #pl-quranmuseum"
@@ -377,23 +335,6 @@
   "c": ".place-t < .place-h < #pl-thawr",
   "refs": [
    "quran:9:40"
-  ]
- },
- {
-  "h": "crp3eh",
-  "k": "Site of the Battle of Uhud ({1} AH) — resting place of Hamza (RA) and seventy martyrs. \"Uhud is a mountain that loves us and we love it\" (Bukhari {2}).",
-  "c": ".place-t < .place-h < #pl-uhud",
-  "refs": [
-   "bukhari:4083"
-  ]
- },
- {
-  "h": "y9mym5",
-  "k": "Gushed out where an angel dug the ground with his heel — at the spot where baby Isma'il had been left — after Hajar's seventh run between the hills (Bukhari {1}). \"Zamzam water is for whatever it is drunk for\" (Ibn Majah {2}).",
-  "c": ".place-t < .place-h < #pl-zamzam",
-  "refs": [
-   "bukhari:3364",
-   "ibnmajah:3062"
   ]
  },
  {

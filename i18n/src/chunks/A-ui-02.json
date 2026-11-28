@@ -653,7 +653,7 @@
  {
   "h": "c5ri3t",
   "k": "Prophet Ibrahim",
-  "c": "#kqo-0",
+  "c": "KIDSQ.o",
   "refs": [
    "quran:22:26-27"
   ]
@@ -684,7 +684,7 @@
  {
   "h": "13vjwzl",
   "k": "Jeddah",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "muslim:1218"
   ]
@@ -692,7 +692,7 @@
  {
   "h": "181azep",
   "k": "Prophet Yunus",
-  "c": "#kqo-1",
+  "c": "KIDSQ.o",
   "refs": [
    "quran:22:26-27"
   ]
@@ -700,7 +700,7 @@
  {
   "h": "1hpuumx",
   "k": "Uhud",
-  "c": "#kqo-1",
+  "c": "KIDSQ.o",
   "refs": [
    "tirmidhi:889"
   ]
@@ -718,7 +718,7 @@
  {
   "h": "16icgia",
   "k": "Prophet Isa",
-  "c": "#kqo-2",
+  "c": "KIDSQ.o",
   "refs": [
    "quran:22:26-27"
   ]
@@ -726,7 +726,7 @@
  {
   "h": "1ohhkpa",
   "k": "Riyadh",
-  "c": "KIDSQ.o"
+  "c": "#kqo-2"
  },
  {
   "h": "64g1uh",
@@ -739,7 +739,7 @@
  {
   "h": "1790b41",
   "k": "Taif",
-  "c": "#kqo-2",
+  "c": "KIDSQ.o",
   "refs": [
    "tirmidhi:889"
   ]

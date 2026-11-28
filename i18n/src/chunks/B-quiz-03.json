@@ -148,15 +148,6 @@
   ]
  },
  {
-  "h": "myyqkc",
-  "k": "Aishah (RA): those who had done Umrah first \"performed another tawaf (between Safa and Marwah) after returning from Mina.\" The four schools require this second sa'i of the Tamattu' pilgrim, normally after tawaf al-ifadah; a minority (e.g. Ibn Taymiyyah) held the first sa'i suffices.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:1556",
-   "bukhari:1572"
-  ]
- },
- {
   "h": "18890kg",
   "k": "Ajwa dates of Madinah (Bukhari {1}) — the perfect gift to bring home.",
   "c": "QUIZ_LEVELS.e",
@@ -191,15 +182,6 @@
   ]
  },
  {
-  "h": "1fsal6v",
-  "k": "Anas (RA): he came to the Jamrah and stoned it, went to his place in Mina and sacrificed, then called the barber — and then rode to the House. Ifrad has no hady: stone, cut, tawaf.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "muslim:1305",
-   "muslim:1218"
-  ]
- },
- {
   "h": "ux53ym",
   "k": "Asked what the muhrim wears, the Prophet ﷺ said: \"He should not wear a shirt, a turban, trousers, a hooded cloak or leather socks\" — nor clothes scented with saffron or wars.",
   "c": "QUIZ_LEVELS.e",
@@ -216,27 +198,11 @@
   ]
  },
  {
-  "h": "1rtikte",
-  "k": "Bukhari {1} — a thousand-fold, exceeded only by Masjid al-Haram.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:1190"
-  ]
- },
- {
   "h": "dhhvie",
   "k": "Bukhari {1} — and the accepted Hajj has no reward but Paradise.",
   "c": "QUIZ_LEVELS.e",
   "refs": [
    "bukhari:1773"
-  ]
- },
- {
-  "h": "1g76795",
-  "k": "Bukhari {1} — at its foot rest Hamza (RA) and the seventy martyrs of Uhud.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:4083"
   ]
  },
  {
@@ -371,7 +337,8 @@
   "k": "Four: Hudaybiyyah, al-Qada, al-Ji'ranah, and the one with his Hajj (Bukhari {1}, {2}).",
   "c": "QUIZ_LEVELS.e",
   "refs": [
-   "bukhari:1778"
+   "bukhari:1778",
+   "bukhari:1780"
   ]
  },
  {

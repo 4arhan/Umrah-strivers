@@ -17,7 +17,6 @@
  "q08ac6": "data.js",
  "1uk6a76": "index.html",
  "v5srig": "manifest.json",
- "1s0w1dt": "(prefers-reduced-motion: reduce)",
  "8ir966": "Omba kwa ajili yako mwenyewe, familia yako na kila aliyekuomba umwombee.",
  "131sj9e": "Rudi Safa.",
  "188paz9": "Dua kwa ajili ya umma.",
@@ -33,11 +32,8 @@
  "1apb3cc": "Salawati na istighfari.",
  "78570m": "Kunywa kidogo maji ya Zamzam kutoka kwenye vyombo vya maji baridi ukihitaji.",
  "f2wwlp": "Mtume ﷺ aliomba dua juu ya Safa na Marwa — mimina yaliyo moyoni mwako.",
- "162b17p": "Malaika anasema: \"Amin, na wewe upate vivyo hivyo\" (Muslim {1}).",
  "fnh9mt": "Kisha kunyoa / kupunguza nywele.",
- "11y1idw": "waySheet('bound-arafah')",
  "1xiy0hg": "Muzdalifa inapoanzia na inapoishia",
- "1sdz9ye": "waySheet('bound-muzdalifah-mina')",
  "g3entk": "Usisukume kwenye Jiwe Jeusi — liashirie kwa mkono na useme Allahu Akbar.",
  "u2z3tw": "Istighfari.",
  "srj1ec": "Hakikisha unakiona kikundi chako — kubaliana nao sasa mahali pa kukutania.",
@@ -165,7 +161,10 @@
  "17be8jt": "Umra — weka tarehe yako mpya ya kuondoka",
  "1nuadsj": "Hadi dawa nane",
  "19nnwjb": "Hadi watu wanne kwa siku",
- "l8rmmh": {"one": "Hadi mtoto {1}", "other": "Hadi watoto {1}"},
+ "l8rmmh": {
+  "one": "Hadi mtoto {1}",
+  "other": "Hadi watoto {1}"
+ },
  "6942el": "Sasisho limepatikana — linasakinishwa…",
  "zynjkz": "Sasisho liko tayari — gusa kibandiko ili kupakia upya",
  "qu3uq6": "Tumia Madina (takriban {1}°)"

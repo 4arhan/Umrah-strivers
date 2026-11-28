@@ -70,7 +70,8 @@
   "k": "Women trim about a fingertip's length (~{1} cm) from the ends — never shave: \"Shaving is not a duty laid on women; only clipping the hair is incumbent on them.\"",
   "c": "QUIZ_LEVELS.e",
   "refs": [
-   "abudawud:1984"
+   "abudawud:1984",
+   "abudawud:1985"
   ]
  },
  {
@@ -224,7 +225,9 @@
   "refs": [
    "quran:2:125",
    "bukhari:1691",
-   "bukhari:1764"
+   "bukhari:1755",
+   "bukhari:1764",
+   "muslim:1211"
   ]
  },
  {
@@ -253,7 +256,9 @@
   "refs": [
    "quran:2:125",
    "bukhari:1691",
-   "bukhari:1764"
+   "bukhari:1755",
+   "bukhari:1764",
+   "muslim:1211"
   ]
  },
  {
@@ -349,7 +354,7 @@
  {
   "h": "k1ps9l",
   "k": "Adam alone",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-2"
  },
  {
   "h": "18waywj",
@@ -427,6 +432,7 @@
   "k": "After the small and the middle only",
   "c": "QUIZ_LEVELS.o",
   "refs": [
+   "bukhari:1751",
    "bukhari:1753"
   ]
  },
@@ -461,7 +467,7 @@
  {
   "h": "11j9y2t",
   "k": "Al-Juhfah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-0"
  },
  {
   "h": "1cj5vdx",
@@ -475,7 +481,7 @@
  {
   "h": "1xlhyee",
   "k": "All future sins",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-3"
  },
  {
   "h": "1hmu50k",
@@ -563,6 +569,7 @@
   "c": "QUIZ_LEVELS.o",
   "refs": [
    "muslim:1218",
+   "abudawud:1936",
    "abudawud:1937"
   ]
  },
@@ -742,7 +749,8 @@
   "k": "Cut a single strand",
   "c": "QUIZ_LEVELS.o",
   "refs": [
-   "abudawud:1984"
+   "abudawud:1984",
+   "abudawud:1985"
   ]
  },
  {
@@ -775,7 +783,7 @@
  {
   "h": "haxwkd",
   "k": "Debts",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-0"
  },
  {
   "h": "malgaq",
@@ -803,7 +811,7 @@
  {
   "h": "1cgpt7d",
   "k": "Dhul-Hulayfah (Abyar Ali)",
-  "c": "QUIZ_LEVELS.o",
+  "c": "#qzo-2",
   "refs": [
    "bukhari:1524",
    "muslim:1218"
@@ -904,7 +912,8 @@
   "refs": [
    "muslim:1218",
    "muslim:1288",
-   "bukhari:1673"
+   "bukhari:1673",
+   "bukhari:1675"
   ]
  },
  {
@@ -1174,7 +1183,7 @@
  {
   "h": "hjq0wr",
   "k": "Ibrahim & Isma'il",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-0"
  },
  {
   "h": "a17rdg",

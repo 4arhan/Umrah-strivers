@@ -11,9 +11,15 @@
  "1lm9fiq": "Carte du camp",
  "1m4s1tz": "Camp {1} · maktab {2} · {U1} · +{3} {4} {5} {6}",
  "1o4w7vq": "Pas encore enregistré — à {1} du matin, toutes les tentes se ressemblent.",
- "1jia0yz": {"one":"<1>{1}</1> étape du {2} non cochée","other":"<1>{1}</1> étapes du {2} non cochées"},
+ "1jia0yz": {
+  "one": "<1>{1}</1> étape du {2} non cochée",
+  "other": "<1>{1}</1> étapes du {2} non cochées"
+ },
  "86gbd5": "Mettre à jour",
- "1ymlc7s": {"one":"<1>{1}</1> étape de la nuit à Mouzdalifa non cochée","other":"<1>{1}</1> étapes de la nuit à Mouzdalifa non cochées"},
+ "1ymlc7s": {
+  "one": "<1>{1}</1> étape de la nuit à Mouzdalifa non cochée",
+  "other": "<1>{1}</1> étapes de la nuit à Mouzdalifa non cochées"
+ },
  "19ct9pn": "Dernières vérifications — passeport, ihram, liste d'invocations.",
  "utb9pr": "Préparez-vous avec excellence — le compte à rebours est lancé.",
  "boa25a": "Indiquez votre date et regardez les jours défiler",
@@ -72,10 +78,19 @@
  "1kp1upc": "Écrivez-les avant de prendre l'avion ; cochez-les à mesure que vous les faites au Haram.",
  "cln8nl": "Écrivez-les avant de prendre l'avion ; cochez-les à mesure que vous les faites — à Arafat avant tout.",
  "1ww7q3i": "Votre liste est vide. Commencez par les personnes qui vous ont demandé de prier pour elles — ou touchez une suggestion :",
- "t5mxw2": {"one":"Ma liste d'invocations · {1} sur {2} faite","other":"Ma liste d'invocations · {1} sur {2} faites"},
- "yjh4p6": {"one":"{1} fiche prête.","other":"{1} fiches prêtes."},
+ "t5mxw2": {
+  "one": "Ma liste d'invocations · {1} sur {2} faite",
+  "other": "Ma liste d'invocations · {1} sur {2} faites"
+ },
+ "yjh4p6": {
+  "one": "{1} fiche prête.",
+  "other": "{1} fiches prêtes."
+ },
  "8feojr": "{1} à revoir aujourd'hui.",
- "2f59zo": {"one":"{1} sur {2} maîtrisée","other":"{1} sur {2} maîtrisées"},
+ "2f59zo": {
+  "one": "{1} sur {2} maîtrisée",
+  "other": "{1} sur {2} maîtrisées"
+ },
  "1u0j9hg": "Quelques minutes par jour — une répétition espacée de tout ce qui précède et de vos erreurs au quiz, à un rythme calé sur votre départ.",
  "d9vk2v": "Quelques minutes par jour — une répétition espacée, d'abord des niveaux du Hajj, puis de tout ce qui précède et de vos erreurs au quiz, à un rythme calé sur votre départ et sur les jours du Hajj.",
  "uvas28": "l'écran reste allumé",
@@ -88,7 +103,10 @@
  "1nsxx4t": "{1} aujourd'hui",
  "av80cf": "sans objectif",
  "1qb0wow": "sans objectif · aujourd'hui : {1}",
- "1rvcdk5": {"one":"sur {1} caillou · {2} sur {3}","other":"sur {1} cailloux · {2} sur {3}"},
+ "1rvcdk5": {
+  "one": "sur {1} caillou · {2} sur {3}",
+  "other": "sur {1} cailloux · {2} sur {3}"
+ },
  "1qs3tcr": "sur {1} · aujourd'hui : {2}",
  "ezu89t": "aujourd'hui : {1}",
  "72twxb": "Annoncer le compte",
@@ -98,7 +116,6 @@
  "lbioiz": "Ablutions ?",
  "t543pb": "Ablutions✓",
  "otrgia": "Hajj et Omra",
- "fezy8r": "« Le tawaf autour de la Maison est comme la prière » (At-Tirmidhi {1}) — il requiert les ablutions. Le sa'y, non.",
  "t1ojed": "Vous avez déjà accompli votre Omra ?",
  "16pa7ol": "Déjà réglé ?",
  "1opot4n": "Lapider aussi pour…",
@@ -165,6 +182,9 @@
  "ofob10": "Version {1}",
  "tdi9bu": "Où se trouve votre hôtel ?",
  "1ngln50": "Votre ihram reste valide — restez en état d'ihram.",
- "6dx7i6": {"one":"{1} ligne, la plus récente en premier. Enregistrée uniquement sur ce téléphone ; exportez une sauvegarde dans Plus▶Paramètres pour la conserver.","other":"{1} lignes, les plus récentes en premier. Enregistrées uniquement sur ce téléphone ; exportez une sauvegarde dans Plus▶Paramètres pour les conserver."},
+ "6dx7i6": {
+  "one": "{1} ligne, la plus récente en premier. Enregistrée uniquement sur ce téléphone ; exportez une sauvegarde dans Plus▶Paramètres pour la conserver.",
+  "other": "{1} lignes, les plus récentes en premier. Enregistrées uniquement sur ce téléphone ; exportez une sauvegarde dans Plus▶Paramètres pour les conserver."
+ },
  "en24k3": "{U1} · point de rendez-vous : {U2}"
 }

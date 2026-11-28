@@ -73,7 +73,8 @@
   "c": ".t < .fc-face < .fc-in",
   "refs": [
    "muslim:1218",
-   "bukhari:1662"
+   "bukhari:1662",
+   "bukhari:1081"
   ]
  },
  {
@@ -94,6 +95,7 @@
   "k": "On the {1}th and {2}th, after which jamarat do you stop for a long dua?",
   "c": ".t < .fc-face < .fc-in",
   "refs": [
+   "bukhari:1751",
    "bukhari:1753"
   ]
  },
@@ -272,7 +274,8 @@
   "k": "Seven tiny pebbles, each about as big as a chickpea — and you say \"Allahu Akbar\" with every throw.",
   "c": "KIDSQ.e",
   "refs": [
-   "bukhari:1753"
+   "bukhari:1753",
+   "muslim:1299"
   ]
  },
  {
@@ -317,12 +320,12 @@
  {
   "h": "10jfi4w",
   "k": "A black suit",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "12ooei4",
   "k": "A goodbye tawaf around the Kaaba",
-  "c": "#kqo-0",
+  "c": "KIDSQ.o",
   "refs": [
    "muslim:1327"
   ]
@@ -330,12 +333,12 @@
  {
   "h": "jwelmu",
   "k": "A superhero cape",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o"
  },
  {
   "h": "q16i5d",
   "k": "Buying lots of sweets",
-  "c": "#kqo-1",
+  "c": "KIDSQ.o",
   "refs": [
    "muslim:1327"
   ]
@@ -343,7 +346,7 @@
  {
   "h": "lga2ba",
   "k": "Climbing a big mountain",
-  "c": "#kqo-2",
+  "c": "KIDSQ.o",
   "refs": [
    "muslim:1327"
   ]
@@ -373,7 +376,7 @@
  {
   "h": "fj492u",
   "k": "In a hotel room",
-  "c": "KIDSQ.o",
+  "c": "#kqo-0",
   "refs": [
    "muslim:1218"
   ]
@@ -396,7 +399,7 @@
  {
   "h": "gh942d",
   "k": "Mina & Arafat",
-  "c": "KIDSQ.o"
+  "c": "#kqo-2"
  },
  {
   "h": "1elr0v5",
@@ -409,7 +412,7 @@
  {
   "h": "98irhh",
   "k": "On a big boat",
-  "c": "KIDSQ.o",
+  "c": "#kqo-2",
   "refs": [
    "muslim:1218"
   ]
@@ -430,7 +433,7 @@
  {
   "h": "p8b9im",
   "k": "Safa & Marwah",
-  "c": "KIDSQ.o"
+  "c": "#kqo-0"
  },
  {
   "h": "gbksmc",
@@ -451,17 +454,17 @@
  {
   "h": "tkvh5t",
   "k": "Two white cloths",
-  "c": "#kqo-0"
+  "c": "KIDSQ.o"
  },
  {
   "h": "1xrzxn9",
   "k": "Uhud & Thawr",
-  "c": "KIDSQ.o"
+  "c": "#kqo-1"
  },
  {
   "h": "10w9r1v",
   "k": "Under the open sky",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "muslim:1218"
   ]
@@ -482,7 +485,7 @@
  {
   "h": "1ddt23i",
   "k": "At Muzdalifah, where do pilgrims sleep?",
-  "c": "KIDSQ.q",
+  "c": ".kq-q < #kidsArea",
   "refs": [
    "muslim:1218"
   ]
@@ -498,9 +501,10 @@
  {
   "h": "nfzatb",
   "k": "How many little pebbles are thrown at each pillar (jamarah)?",
-  "c": "KIDSQ.q",
+  "c": ".kq-q < #kidsArea",
   "refs": [
-   "bukhari:1753"
+   "bukhari:1753",
+   "muslim:1299"
   ]
  },
  {
@@ -519,7 +523,7 @@
  {
   "h": "po4ex0",
   "k": "We walk {1} times between two small hills. What are they called?",
-  "c": "KIDSQ.q"
+  "c": ".kq-q < #kidsArea"
  },
  {
   "h": "1dwauvd",
@@ -529,12 +533,12 @@
  {
   "h": "v11y21",
   "k": "What do the men wear for Umrah and Hajj?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "2s20xj",
   "k": "What is the very last thing pilgrims do in Makkah before going home?",
-  "c": ".kq-q < #kidsArea",
+  "c": "KIDSQ.q",
   "refs": [
    "muslim:1327"
   ]
@@ -672,14 +676,6 @@
   ]
  },
  {
-  "h": "cac7sg",
-  "k": "\"Begin with what Allah began with\" — Quran {1} mentions Safa first; {2} laps ending at Marwah.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "quran:2:158"
-  ]
- },
- {
   "h": "1278bl6",
   "k": "\"Between my house and my minbar is a garden from the gardens of Paradise.\" (Bukhari {1})",
   "c": "QUIZ_LEVELS.e",
@@ -694,14 +690,6 @@
   "refs": [
    "quran:5:95-96",
    "muslim:1218"
-  ]
- },
- {
-  "h": "m8qp8l",
-  "k": "\"Hajj is Arafah\" (Tirmidhi {1}) — standing there on the {2}th is the pillar without which there is no Hajj.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "tirmidhi:889"
   ]
  },
  {
@@ -726,15 +714,6 @@
   "c": "QUIZ_LEVELS.e",
   "refs": [
    "muslim:1218"
-  ]
- },
- {
-  "h": "fhptm6",
-  "k": "\"I sacrificed here, and the whole of Mina is a place of sacrifice\" — and \"all the passes of Makkah are a place of sacrifice.\" It must be within the Haram.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "muslim:1218",
-   "abudawud:1937"
   ]
  },
  {
@@ -815,30 +794,12 @@
   ]
  },
  {
-  "h": "plwy02",
-  "k": "\"We used to wait till the sun declined, then do the rami\" (Bukhari {1}; Tirmidhi {2}). Those who cannot may stone at night.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:1746",
-   "tirmidhi:894"
-  ]
- },
- {
   "h": "1afth82",
   "k": "\"When you depart from Arafat, remember Allah at al-Mash'ar al-Haram\" — at Muzdalifah (also called Jam'), where the Prophet ﷺ stood in dua after Fajr until it was very bright.",
   "c": "QUIZ_LEVELS.e",
   "refs": [
    "quran:2:198",
    "muslim:1218"
-  ]
- },
- {
-  "h": "durgo0",
-  "k": "\"Whenever he was asked about anything done before or after, he said: Do it, and there is no harm.\" Shafi'is and Hanbalis say nothing is owed; Hanafis require a dam for some changes of order, and Malikis a fidyah for shaving before the stoning and a dam for a tawaf al-ifadah done before it.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:1736",
-   "bukhari:1734"
   ]
  },
  {

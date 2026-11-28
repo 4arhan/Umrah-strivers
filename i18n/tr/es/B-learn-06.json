@@ -23,7 +23,10 @@
  "gjat01": "Los cinco días del Hajj de un vistazo",
  "2kzv1n": "El hady — quién lo debe y cómo pagarlo",
  "9rzn79": "Los tres tipos de Hajj — y cuál elegir",
- "thqrje": {"one": "El {1} miqat — donde empieza el ihram", "other": "Los {1} miqat — donde empieza el ihram"},
+ "thqrje": {
+  "one": "El {1} miqat — donde empieza el ihram",
+  "other": "Los {1} miqat — donde empieza el ihram"
+ },
  "cr66jg": "El transporte en detalle: trenes, autobuses, taxis",
  "sv10cv": "El transporte en detalle: trenes, autobuses, taxis, ir a pie",
  "198s15t": "Tu campamento de Mina y los límites de Arafat, Muzdalifa y Mina",
@@ -35,7 +38,10 @@
  "kkm04z": "La Rawda — un jardín del Paraíso",
  "1odrzo6": "La virtud de vivir y morir allí",
  "15575jc": "Uhud y los mártires",
- "1wfmej8": {"one": "{1} oración — la Mezquita del Profeta", "other": "{1} oraciones — la Mezquita del Profeta"},
+ "1wfmej8": {
+  "one": "{1} oración — la Mezquita del Profeta",
+  "other": "{1} oraciones — la Mezquita del Profeta"
+ },
  "1vcnf4l": "¿Son obligatorios el raml y el idtiba?",
  "povotm": "¿Puedo hacer más de una Umra en un mismo viaje?",
  "1jvf0w8": "¿Puedo hacer la Umra en nombre de otra persona?",
@@ -79,6 +85,8 @@
  "1gzkmwb": "La Umra y el Hajj borran los pecados",
  "14n0yx0": "Eres huésped de Allah",
  "16z4wyk": "Zamzam — agua bendita",
- "sxnlsw": {"one": "{1} oración — las matemáticas del Haram", "other": "{1} oraciones — las matemáticas del Haram"},
- "12rilp": "Ella entra en ihram en el miqat como todos (el ihram no requiere pureza), continúa con la talbiya, el dhikr y la dua, y <1>retrasa el tawaf — y el sa'i que va después — hasta que esté pura</1> (Bujari {1}). Orientación completa, incluido el tawaf de despedida y qué hacer si el vuelo sale antes: <2>Ver «Para las hermanas»</2>."
+ "sxnlsw": {
+  "one": "{1} oración — las matemáticas del Haram",
+  "other": "{1} oraciones — las matemáticas del Haram"
+ }
 }

@@ -290,8 +290,8 @@
   "k": "Muslim {1} · Bukhari {2}",
   "c": ".src-chip < .fc-foot < .fc-face",
   "refs": [
-   "muslim:1218",
-   "bukhari:1662"
+   "muslim:1299",
+   "bukhari:1746"
   ]
  },
  {
@@ -437,7 +437,7 @@
  {
   "h": "81m4oc",
   "k": "Hajj rulings · Hady and udhiyah: not the same",
-  "c": ".src-l < .src-u < #src-abudawud-1936"
+  "c": ".src-l < .src-u < #src-bukhari-1691"
  },
  {
   "h": "1hl7yc6",
@@ -530,7 +530,7 @@
  {
   "h": "ezbq7m",
   "k": "Learn · The three kinds of Hajj — and which to choose",
-  "c": ".src-l < .src-u < #src-bukhari-1558"
+  "c": ".src-l < .src-u < #src-bukhari-1551"
  },
  {
   "h": "6af7ro",

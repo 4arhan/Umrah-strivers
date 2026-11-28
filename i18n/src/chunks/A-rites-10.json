@@ -1,14 +1,5 @@
 [
  {
-  "h": "90ynz1",
-  "k": "He ﷺ spent the nights of tashriq in Mina (Aishah, Abu Dawud {1}) and permitted only those with a duty elsewhere to miss them (Bukhari {2}).",
-  "c": ".whyb < .stp-t < #rw-h11night",
-  "refs": [
-   "abudawud:1973",
-   "bukhari:1745"
-  ]
- },
- {
   "h": "1a6ugw8",
   "k": "\"We used to wait till the sun declined, then do the rami\" (Ibn Umar, Bukhari {1}); \"on the days after (Nahr) he stoned after the zenith of the sun\" (Tirmidhi {2}). He ﷺ stoned the first with seven pebbles saying takbir with each, went forward, faced the qibla and made a long dua; the same at the middle one; and did not stop after Aqabah (Bukhari {3}).",
   "c": ".whyb < .stp-t < #rw-h11rami",
@@ -17,11 +8,6 @@
    "tirmidhi:894",
    "bukhari:1753"
   ]
- },
- {
-  "h": "tt5f30",
-  "k": "The days of tashriq are \"days of eating, drinking and the remembrance of Allah\" (Sahih Muslim); takbir after the prayers in these days is the practice of the companions.",
-  "c": ".whyb < .stp-t < #rw-h11worship"
  },
  {
   "h": "d49n9d",
@@ -38,6 +24,7 @@
   "c": ".whyb < .stp-t < #rw-h12rami",
   "refs": [
    "bukhari:1746",
+   "bukhari:1753",
    "tirmidhi:894"
   ]
  },
@@ -57,7 +44,8 @@
   "refs": [
    "tirmidhi:830",
    "bukhari:1539",
-   "muslim:1214"
+   "muslim:1214",
+   "muslim:1218"
   ]
  },
  {
@@ -66,7 +54,8 @@
   "c": ".whyb < .stp-t < #rw-h8mina",
   "refs": [
    "bukhari:1653",
-   "bukhari:1655"
+   "bukhari:1655",
+   "bukhari:1656"
   ]
  },
  {
@@ -75,23 +64,6 @@
   "c": ".whyb < .stp-t < #rw-h8night",
   "refs": [
    "muslim:1218"
-  ]
- },
- {
-  "h": "ad2wjh",
-  "k": "Ihram is the pillar that opens the Hajj — \"actions are but by intentions\" (Bukhari {1}). The companions did exactly this on the Day of Tarwiyah: \"we assumed ihram for Hajj from al-Abtah\" (Jabir, Muslim {2}).",
-  "c": ".whyb < .stp-t < #rw-h8niyyah",
-  "refs": [
-   "bukhari:1",
-   "muslim:1214"
-  ]
- },
- {
-  "h": "12hnbmv",
-  "k": "Those who had a sacrificial animal with them did not leave ihram after the arrival tawaf and sa'i: \"I cannot finish my ihram till I slaughter my hady\" (Bukhari {1}).",
-  "c": ".whyb < .stp-t < #rw-h8stay",
-  "refs": [
-   "bukhari:1725"
   ]
  },
  {
@@ -158,16 +130,6 @@
   ]
  },
  {
-  "h": "1jz1xk6",
-  "k": "The Prophet ﷺ sent the weak of his family ahead on the night of Muzdalifah (Bukhari {1}); Ibn Umar (RA) would send them ahead by night (Bukhari {2}); Asma (RA) left when the moon set and stoned the Jamrah before Fajr (Bukhari {3}).",
-  "c": ".whyb < .stp-t < #rw-h9nweak",
-  "refs": [
-   "bukhari:1678",
-   "bukhari:1676",
-   "bukhari:1679"
-  ]
- },
- {
   "h": "1bz4kuy",
   "k": "He ﷺ prayed Dhuhr and Asr together at Dhuhr time with one adhan and two iqamahs (Jabir, Muslim {1}), shortened to two rakahs each. Salim told al-Hajjaj, and Ibn Umar (RA) confirmed it: \"if you want to follow the sunnah, pray early, just after midday, on the Day of Arafah\" (Bukhari {2}).",
   "c": ".whyb < .stp-t < #rw-h9salah",
@@ -192,15 +154,6 @@
    "tirmidhi:889",
    "nasai:3011",
    "muslim:1218"
-  ]
- },
- {
-  "h": "hjsjow",
-  "k": "The Prophet ﷺ ordered it as the last act before leaving (Bukhari {1}, Muslim). He ﷺ himself did it at night, after Isha and a short sleep at al-Muhassab, before setting out for Madinah (Anas, Bukhari {2}).",
-  "c": ".whyb < .stp-t < #rw-hwada",
-  "refs": [
-   "bukhari:1755",
-   "bukhari:1764"
   ]
  },
  {
@@ -257,14 +210,6 @@
   "refs": [
    "bukhari:1",
    "bukhari:1524"
-  ]
- },
- {
-  "h": "87jvif",
-  "k": "Seven is the number the Prophet ﷺ performed; keeping count is itself part of the reward (Tirmidhi {1}).",
-  "c": ".whyb < .stp-t < #rw-rounds",
-  "refs": [
-   "tirmidhi:959"
   ]
  },
  {
@@ -424,18 +369,8 @@
   "k": "Cannot afford a hady? The Quran's own alternative: fast three days during Hajj and seven days when you are home. Best the {1}th–{2}th (Shafi'i) or the {3}th–{4}th (Hanafi / Hanbali — the {5}th is allowed for the one who owes this fast). Missed them? Malikis and Hanbalis allow the days of tashriq (Bukhari {6}–{7}), as does al-Shafi'i's old view; the relied-upon Shafi'i view does not, so the three days are made up later; Hanafis say the hady is then owed instead. Forgot to arrange it? It may be slaughtered until sunset on the {8}th according to Hanafis, Malikis and Hanbalis, or the {9}th according to many contemporary scholars (Shafi'is set no last day, though the {10}th is best); after that most scholars say it is still owed and must be made up. Tell your group leader / ask a scholar.",
   "c": "HAJJ_RITES.miss",
   "refs": [
-   "bukhari:1997"
-  ]
- },
- {
-  "h": "34n0n4",
-  "k": "Changed into normal clothes before cutting? Put the ihram back on if you can and cut now. Whether a fidyah is owed differs: Shafi'is and Hanbalis excuse clothing worn forgetfully or unknowingly, but not cutting hair or nails; Hanafis require it regardless, and so do Malikis unless you had already stoned (for them the stoning alone opens the first tahallul); some Hanbalis and many contemporary scholars say nothing is owed for forgetting or not knowing (Bukhari {1}) — a fast of {2} days, feeding {3} poor, or a sheep (Quran {4}; the amounts are from Bukhari {5}). Shaved before the hady or before the rami? \"No harm\" (Bukhari {6}) for Shafi'is and Hanbalis; Hanafis: a dam; Malikis: a fidyah for shaving before the rami. Left Makkah without ever cutting? Cut as soon as you remember, wherever you are — until then intimacy stays forbidden. Hanafis and Malikis say a dam is owed; Shafi'is and Hanbalis say nothing is owed for the delay. Tell your group leader / ask a scholar.",
-  "c": "HAJJ_RITES.miss",
-  "refs": [
-   "bukhari:1536",
-   "quran:2:196",
-   "bukhari:1814",
-   "bukhari:1736"
+   "bukhari:1997",
+   "bukhari:1998"
   ]
  },
  {

@@ -1,13 +1,5 @@
 [
  {
-  "h": "qwjg4u",
-  "k": "<1>Missed it?</1> Missed after midday and left? Stone before sunset if you can get back; after sunset of the {1}th the days of stoning are over and a dam is owed for a day's stoning left undone (for a pebble or two the schools differ). Unable? Delegate (permitted by all four schools — Ibn Majah {2} has a weak chain, its meaning is accepted; Malikis add a dam for the one unable). Tell your group leader / ask a scholar.",
-  "c": "#miss-h13rami",
-  "refs": [
-   "ibnmajah:3038"
-  ]
- },
- {
   "h": "19cdn0q",
   "k": "<1>Missed it?</1> Forgot the ghusl or the perfume? Nothing is owed — both are sunnah. Just make the intention and carry on. If in doubt, tell your group leader or ask a scholar.",
   "c": "#miss-h8ghusl"
@@ -21,16 +13,6 @@
   "h": "2znfuu",
   "k": "<1>Missed it?</1> Not yet in ihram and already in Mina or Arafah? Make the intention now, wherever you are — the Hajj is valid as long as you are in ihram before your standing at Arafah ends; whether a dam is owed for assuming it outside Makkah differs between the schools (the Hanbali school: none; others require one, some only outside the Haram boundary, which Mina is inside). If Fajr of the {1}th comes and you never entered ihram, there is no Hajj this year. Tell your group leader / ask a scholar.",
   "c": "#miss-h8niyyah"
- },
- {
-  "h": "23u22j",
-  "k": "<1>Missed it?</1> If you cut your hair or changed into ordinary clothes after the arrival tawaf by mistake, your ihram still stands — put the ihram back on, stop the act, and carry on. Whether a fidyah is owed differs: Shafi'is and Hanbalis excuse perfume and clothing done forgetfully or unknowingly, but not cutting hair or nails; Hanafis and Malikis require the fidyah regardless; some Hanbalis and many contemporary scholars say nothing is owed for anything done forgetfully or unknowingly (Bukhari {1} — a man in a perfumed cloak was simply told to remove it). The fidyah is a fast of {2} days, feeding {3} poor, or a sheep (Quran {4}; the amounts are from the hadith of Ka'b ibn Ujrah, Bukhari {5}). Tell your group leader / ask a scholar whether one applies to you.",
-  "c": "#miss-h8stay",
-  "refs": [
-   "bukhari:1536",
-   "quran:2:196",
-   "bukhari:1814"
-  ]
  },
  {
   "h": "rnuele",
@@ -105,7 +87,8 @@
   "k": "<1>Arrive and check you are inside Arafah</1> (sunnah) — Large signs mark the boundary; Wadi Uranah and part of Masjid Namirah lie outside it. Your camp will be inside — but if you walk, stay within the signs. Rest in the shade until Dhuhr; do not fast today — the Prophet ﷺ drank milk at Arafah in front of the people (Bukhari {1}, {2}).",
   "c": "#printSheet",
   "refs": [
-   "bukhari:1988"
+   "bukhari:1988",
+   "bukhari:1989"
   ]
  },
  {

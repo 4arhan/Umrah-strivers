@@ -1,7 +1,10 @@
 {
  "cl9clp": "Passe primeiro no Nível {1} · Virtudes do Hajj e do Haram — {2} de {3} respostas certas ({4}%). Já foi antes ou quer os níveis mais difíceis agora? Desbloqueie todos; o certificado continua exigindo aprovação em todos os níveis.",
  "m4a119": "Passe primeiro no Nível {1} · Virtudes da Umrah e do Haram — {2} de {3} respostas certas ({4}%). Já foi antes ou quer os níveis mais difíceis agora? Desbloqueie todos; o certificado continua exigindo aprovação em todos os níveis.",
- "lcftu7": {"one": "Falta {1} para passar", "other": "Faltam {1} para passar"},
+ "lcftu7": {
+  "one": "Falta {1} para passar",
+  "other": "Faltam {1} para passar"
+ },
  "szyeo5": "\"Uma Umrah até a próxima é uma expiação por…\"",
  "1tmc2v4": "Pode fazer a Umrah em nome de um dos pais que já faleceu?",
  "1n8lrpe": "Uma oração na Mesquita do Profeta é melhor do que…",
@@ -70,13 +73,19 @@
  "1xrzxn9": "Uhud e Thawr",
  "10w9r1v": "A céu aberto",
  "1knr5cn": "Sim, até o topo",
- "1r8rk8q": {"one": "{1} vez", "other": "{1} vezes"},
+ "1r8rk8q": {
+  "one": "{1} vez",
+  "other": "{1} vezes"
+ },
  "1ddt23i": "Em Muzdalifa, onde os peregrinos dormem?",
  "1srsltk": "Os peregrinos precisam subir o monte em Arafat para que o Hajj deles valha?",
  "nfzatb": "Quantas pedrinhas são lançadas em cada jamrah?",
  "rymzlb": "Quantas vezes andamos ao redor da Caaba?",
  "zsprb9": "Em que dia de Dhul Hijjah é o Dia de Arafat?",
- "po4ex0": {"one": "Andamos {1} vez entre dois pequenos montes. Como eles se chamam?", "other": "Andamos {1} vezes entre dois pequenos montes. Como eles se chamam?"},
+ "po4ex0": {
+  "one": "Andamos {1} vez entre dois pequenos montes. Como eles se chamam?",
+  "other": "Andamos {1} vezes entre dois pequenos montes. Como eles se chamam?"
+ },
  "1dwauvd": "O que os peregrinos ficam repetindo a caminho de Meca?",
  "v11y21": "O que os homens vestem na Umrah e no Hajj?",
  "2s20xj": "Qual é a última coisa que os peregrinos fazem em Meca antes de voltar para casa?",
@@ -103,14 +112,11 @@
  "129q0q7": "O que é a Umrah e como ela se desenrola",
  "1win7ya": "\"Uma Umrah no Ramadan equivale a um Hajj\" (Bukhari {1}) — e, em uma narração: \"um Hajj comigo\" (Bukhari {2}, Muslim {3}).",
  "eq95d0": "\"E quando Abraão e Ismael levantaram os alicerces da Casa…\" (Alcorão {1}).",
- "cac7sg": "\"Comecem por aquilo com que Allah começou\" — o Alcorão {1} menciona o Safa primeiro; {2} percursos, terminando no Marwa.",
  "1278bl6": "\"Entre a minha casa e o meu minbar há um jardim dentre os jardins do Paraíso.\" (Bukhari {1})",
  "1it8qrr": "\"Não mateis animais de caça quando estiverdes com as vestes da peregrinação\" — enquanto a \"caça aquática\" continua permitida. O próprio Profeta ﷺ mandou armar uma tenda para si em Namirah no Dia de Arafat.",
- "m8qp8l": "\"O Hajj é Arafat\" (Tirmidhi {1}) — permanecer lá no dia {2} é o pilar sem o qual não há Hajj.",
  "ae67b9": "\"O Hajj é Arafat\" — nenhum dam o substitui. Ele sai do ihram fazendo os atos de uma Umrah (tawaf, sa'i e o corte) e faz o Hajj em outro ano; isso é relatado como a decisão de Umar (RA) para companheiros que chegaram no Dia do Sacrifício. A maioria dos estudiosos acrescenta um sacrifício; para os hanafitas, nenhum é devido.",
  "q86rug": "\"O Hajj é Arafat. Quem chegar na noite de Jam', antes do Fajr, alcançou o Hajj.\" Ele permanece por um instante e depois segue para Muzdalifa.",
  "1556ial": "\"Ele continuou ali, em pé, até o sol se pôr… e o disco do sol desaparecer\", e então seguiu com calma para Muzdalifa. Fique dentro de Arafat até o pôr do sol; as escolas divergem sobre o que é devido por quem sai mais cedo.",
- "fhptm6": "\"Sacrifiquei aqui, e toda Mina é lugar de sacrifício\" — e \"todas as passagens de Meca são lugar de sacrifício.\" Deve ser feito dentro do Haram.",
  "wfme6c": "\"Se fordes impedidos disso, dedicai uma oferenda do que vos seja possível.\" Em Hudaybiyyah, o Profeta ﷺ abateu o seu hady e raspou a cabeça. As escolas divergem nos detalhes — se a doença conta como impedimento e o que deve ser compensado depois — por isso, consulte um estudioso.",
  "1xte8db": "\"Iqra — Lê!\" (Alcorão {1}) foi revelado em Hira, a caverna acima de Meca (Bukhari {2}).",
  "ug1phs": "\"Gabriel veio até mim e me ordenou que mandasse os meus companheiros elevarem a voz na talbiyah.\" As irmãs a recitam em voz baixa.",
@@ -120,8 +126,6 @@
  "1o1u578": "\"A delegação de Allah é formada por três: quem combate na Sua causa, quem faz o Hajj e quem faz a Umrah.\" (Nasai {1})",
  "1qow4ao": "\"A primeira Casa (Sagrada), erigida para o gênero humano, é a de Bakka, onde reside a bênção servindo de orientação à humanidade.\" (Alcorão {1})",
  "15vhin5": "\"A mulher em ihram não deve usar niqab nem luvas.\" Quanto ao niqab, há acordo; a maior parte dos estudiosos também proíbe as luvas, enquanto os hanafitas as permitem. O ihram dela é a roupa recatada que ela usa normalmente, de qualquer cor.",
- "plwy02": "\"Esperávamos até o sol declinar e então fazíamos o rami\" (Bukhari {1}; Tirmidhi {2}). Quem não conseguir pode apedrejar à noite.",
  "1afth82": "\"Quando descerdes do monte Arafat, recordai-vos de Deus perante o Monumento Sagrado\" — em Muzdalifa (também chamada Jam'), onde o Profeta ﷺ permaneceu em súplica depois do Fajr até ficar bem claro.",
- "durgo0": "\"Sempre que lhe perguntavam sobre algo feito antes ou depois, ele dizia: Faça, e não há mal nisso.\" Os shafiitas e os hanbalitas dizem que nada é devido; os hanafitas exigem um dam por algumas mudanças na ordem, e os malikitas, uma fidyah por raspar a cabeça antes do apedrejamento e um dam por um tawaf al-ifadah feito antes dele.",
  "1y5jw0w": "\"Quem não estiver em condições de fazê-lo, deverá jejuar três dias, durante a peregrinação, e sete, depois do seu regresso, totalizando dez dias.\" Quais dias contam varia um pouco conforme a escola — pergunte antes do dia {1}."
 }

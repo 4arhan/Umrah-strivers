@@ -9,14 +9,6 @@
   ]
  },
  {
-  "h": "o98lft",
-  "k": "Ibn Majah {1} — and the Prophet ﷺ visited Quba every Saturday.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "ibnmajah:1412"
-  ]
- },
- {
   "h": "ffnl5",
   "k": "Ibn Majah {1} — drink it with a specific dua: knowledge, cure, forgiveness, whatever you need.",
   "c": "QUIZ_LEVELS.e",
@@ -30,14 +22,6 @@
   "c": "QUIZ_LEVELS.e",
   "refs": [
    "bukhari:1691"
-  ]
- },
- {
-  "h": "c8nqj5",
-  "k": "Ihram, talbiyah, dhikr and dua all continue; only the tawaf (and its sa'i) wait for purity (Bukhari {1}).",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:305"
   ]
  },
  {
@@ -66,16 +50,6 @@
   "h": "ns2gcj",
   "k": "Men walk briskly with short steps in rounds {1}–{2} of the tawaf of arrival — the Umrah tawaf, or tawaf al-qudum for Qiran and Ifrad. Hanafis and Shafi'is also do it in a later tawaf that is followed by sa'i (such as a Tamattu' pilgrim's tawaf al-ifadah); Hanbalis do not, and Malikis do so only for a pilgrim who did no arrival tawaf. Women walk normally.",
   "c": "QUIZ_LEVELS.e"
- },
- {
-  "h": "1xz2ohw",
-  "k": "On arrival he prayed Maghrib (three rakahs) and Isha (two) together, with no voluntary prayer between them, then lay down until dawn. Jabir (RA) reports one adhan and two iqamahs; Ibn Umar and Ibn Mas'ud (RA) describe the calls a little differently, and the schools follow different reports.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "muslim:1218",
-   "muslim:1288",
-   "bukhari:1673"
-  ]
  },
  {
   "h": "aa4s0j",
@@ -164,7 +138,9 @@
   "refs": [
    "quran:2:125",
    "bukhari:1691",
-   "bukhari:1764"
+   "bukhari:1755",
+   "bukhari:1764",
+   "muslim:1211"
   ]
  },
  {
@@ -173,14 +149,6 @@
   "c": "QUIZ_LEVELS.e",
   "refs": [
    "ibnmajah:3029"
-  ]
- },
- {
-  "h": "1p52gcx",
-  "k": "Takbir with each pebble, then a long dua facing the qibla after the small and the middle — and none after Aqabah (Bukhari {1}).",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:1753"
   ]
  },
  {
@@ -223,14 +191,6 @@
   "refs": [
    "bukhari:1556",
    "bukhari:1784"
-  ]
- },
- {
-  "h": "xln660",
-  "k": "The congregation turned from Jerusalem to the Kaaba in a single prayer (Quran {1}).",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "quran:2:144"
   ]
  },
  {
@@ -354,14 +314,6 @@
   ]
  },
  {
-  "h": "1xjipfn",
-  "k": "True — Abu Ayyub (RA) showed how the Prophet ﷺ washed his head while in ihram. Swapping a soiled set for a clean one is fine; only scented products are avoided.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "bukhari:1840"
-  ]
- },
- {
   "h": "sknzh8",
   "k": "True — Allah warns against \"deviation to wrongdoing\" in the Haram (Quran {1}). Guard your tongue and gaze doubly.",
   "c": "QUIZ_LEVELS.e",
@@ -406,7 +358,8 @@
   "k": "True — after her Hajj, the Prophet ﷺ sent Aishah (RA) with her brother to Tan'eem for an Umrah (Bukhari {1}, {2}). Most scholars allow it; Malikis dislike more than one Umrah a year, and some (e.g. Ibn Taymiyyah) prefer extra tawaf instead.",
   "c": "QUIZ_LEVELS.e",
   "refs": [
-   "bukhari:1784"
+   "bukhari:1784",
+   "bukhari:1785"
   ]
  },
  {
@@ -421,14 +374,6 @@
   "h": "1l2pir2",
   "k": "True — crossing your miqat without ihram when intending Umrah requires returning to it, or else, for most scholars, a dam (a sheep slaughtered in the Haram).",
   "c": "QUIZ_LEVELS.e"
- },
- {
-  "h": "18u2wtu",
-  "k": "True — he declared sacred what lies between its two lava plains, as Ibrahim declared Makkah sacred (Muslim {1}). Most scholars forbid hunting and cutting its trees, though its rules are lighter than Makkah's; Hanafis do not give it Makkah's rulings.",
-  "c": "QUIZ_LEVELS.e",
-  "refs": [
-   "muslim:1374"
-  ]
  },
  {
   "h": "1oc5fih",

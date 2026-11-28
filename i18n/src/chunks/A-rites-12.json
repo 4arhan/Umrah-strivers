@@ -143,6 +143,7 @@
   "c": "HAJJ_TYPES.d",
   "refs": [
    "bukhari:1551",
+   "bukhari:1691",
    "bukhari:1562"
   ]
  },
@@ -151,7 +152,8 @@
   "k": "The way the Prophet ﷺ told his companions without a sacrificial animal to do it (Bukhari {1}, {2}): Umrah on arrival, a few free days in Makkah, then ihram again for Hajj. The easiest for the family and the one most packages assume. A hady is owed.",
   "c": "HAJJ_TYPES.d",
   "refs": [
-   "bukhari:1572"
+   "bukhari:1572",
+   "bukhari:1651"
   ]
  },
  {

@@ -4,28 +4,8 @@
   "k": "<1>Missed it?</1> Cannot afford a hady? The Quran's own alternative: fast three days during Hajj and seven days when you are home. Best the {1}th–{2}th (Shafi'i) or the {3}th–{4}th (Hanafi / Hanbali — the {5}th is allowed for the one who owes this fast). Missed them? Malikis and Hanbalis allow the days of tashriq (Bukhari {6}–{7}), as does al-Shafi'i's old view; the relied-upon Shafi'i view does not, so the three days are made up later; Hanafis say the hady is then owed instead. Forgot to arrange it? It may be slaughtered until sunset on the {8}th according to Hanafis, Malikis and Hanbalis, or the {9}th according to many contemporary scholars (Shafi'is set no last day, though the {10}th is best); after that most scholars say it is still owed and must be made up. Tell your group leader / ask a scholar.",
   "c": "#miss-h10hady",
   "refs": [
-   "bukhari:1997"
-  ]
- },
- {
-  "h": "fj65oi",
-  "k": "<1>Missed it?</1> Changed into normal clothes before cutting? Put the ihram back on if you can and cut now. Whether a fidyah is owed differs: Shafi'is and Hanbalis excuse clothing worn forgetfully or unknowingly, but not cutting hair or nails; Hanafis require it regardless, and so do Malikis unless you had already stoned (for them the stoning alone opens the first tahallul); some Hanbalis and many contemporary scholars say nothing is owed for forgetting or not knowing (Bukhari {1}) — a fast of {2} days, feeding {3} poor, or a sheep (Quran {4}; the amounts are from Bukhari {5}). Shaved before the hady or before the rami? \"No harm\" (Bukhari {6}) for Shafi'is and Hanbalis; Hanafis: a dam; Malikis: a fidyah for shaving before the rami. Left Makkah without ever cutting? Cut as soon as you remember, wherever you are — until then intimacy stays forbidden. Hanafis and Malikis say a dam is owed; Shafi'is and Hanbalis say nothing is owed for the delay. Tell your group leader / ask a scholar.",
-  "c": "#miss-h10halq",
-  "refs": [
-   "bukhari:1536",
-   "quran:2:196",
-   "bukhari:1814",
-   "bukhari:1736"
-  ]
- },
- {
-  "h": "cpplf6",
-  "k": "<1>Missed it?</1> Forgot to cut? Cut now. Your ordinary clothes were never a problem — women wear them in ihram — and the delay itself owes nothing if you cut by the {1}th. If you did something else forbidden before cutting (perfume, cutting nails, niqab or gloves): Shafi'is and Hanbalis excuse perfume used forgetfully but not cutting nails; Hanafis require the fidyah regardless; Malikis owe nothing once you had stoned (the stoning alone opens their first tahallul); many contemporary scholars excuse all forgetting (Bukhari {2}) — a fast of {3} days, feeding {4} poor, or a sheep (Quran {5}; the amounts are from Bukhari {6}). Left Makkah without cutting? Cut as soon as you remember. Hanafis and Malikis say a dam is owed; Shafi'is and Hanbalis say nothing is owed for the delay. Tell your group leader / ask a scholar.",
-  "c": "#miss-h10halqw",
-  "refs": [
-   "bukhari:1536",
-   "quran:2:196",
-   "bukhari:1814"
+   "bukhari:1997",
+   "bukhari:1998"
   ]
  },
  {
@@ -65,25 +45,9 @@
   "c": "#miss-h10udhiyah"
  },
  {
-  "h": "1b6gku2",
-  "k": "<1>Missed it?</1> Missed today? Stone it tomorrow before that day's three, in order: today's three first, then tomorrow's — the stoning is made up. Shafi'is and Hanbalis: nothing more is owed; Hanafis and Malikis: a dam is owed for the delay. Stoned before midday? The majority count it as not done — repeat it after midday (Hanafis allow before midday only on the {1}th; a few contemporary scholars permit it on the {2}th for the weak in severe crowding — ask before relying on it). Unable to go? Delegate to someone who has stoned for themselves (permitted by all four schools — Ibn Majah {3} has a weak chain, its meaning is accepted; Malikis add a dam for the one unable). If the {4}th passes with any day undone, a dam is owed by all. Tell your group leader / ask a scholar.",
-  "c": "#miss-h11rami",
-  "refs": [
-   "ibnmajah:3038"
-  ]
- },
- {
   "h": "nevfin",
   "k": "<1>Missed it?</1> Sun set while you were still in the camp with your bags, and you left anyway without stoning on the {1}th? The majority say a dam is owed; some scholars excuse those who had already begun to leave and were only held up. Still in Mina now? Simply stay — the {2}th's stoning is after midday tomorrow. Tell your group leader / ask a scholar.",
   "c": "#miss-h12leave"
- },
- {
-  "h": "188wgbm",
-  "k": "<1>Missed it?</1> Missed or done before midday? Repeat after midday, or stone tomorrow in order (the {1}th's three, then the {2}th's) — the stoning is made up; Shafi'is and Hanbalis: nothing more is owed, Hanafis and Malikis: a dam for the delay. If the {3}th passes with it undone, a dam is owed by all. Unable? Delegate (permitted by all four schools — Ibn Majah {4} has a weak chain, its meaning is accepted; Malikis add a dam for the one unable). Tell your group leader / ask a scholar.",
-  "c": "#miss-h12rami",
-  "refs": [
-   "ibnmajah:3038"
-  ]
  },
  {
   "h": "1nhbb2y",

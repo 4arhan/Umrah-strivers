@@ -115,15 +115,6 @@
   ]
  },
  {
-  "h": "1vt6ie4",
-  "k": "Wording reported from Ibn Mas'ud (RA) (Ibn Abi Shaybah); the Prophet ﷺ made takbir and tahlil here (Muslim {1}); Quran {2}",
-  "c": ".src < .dua < .duacard",
-  "refs": [
-   "muslim:1218",
-   "quran:2:198"
-  ]
- },
- {
   "h": "br0i04",
   "k": "hasan (al-Albani)",
   "c": ".src < .dua < .duacard",
@@ -133,9 +124,7 @@
   "h": "v5jvqz",
   "k": "\"Zamzam is for whatever it is drunk for\" — Ibn Majah {1}",
   "c": ".src < .dua < .stp-t",
-  "refs": [
-   "ibnmajah:3062"
-  ]
+  "part_of": "\"Zamzam is for whatever it is drunk for\" — Ibn Majah {1} · the dua: Ibn Abbas's (RA) own words, al-Daraqutni (Sunan, Hajj)"
  },
  {
   "h": "19tavan",
@@ -234,11 +223,6 @@
   "c": ".stp-t < #rw-h10night"
  },
  {
-  "h": "nbq6l2",
-  "k": "Follow it if you can. If the group's schedule or the crowds change the order, nothing is lost — the Prophet ﷺ was asked about every variation that day and answered \"no harm\".",
-  "c": ".stp-t < #rw-h10order"
- },
- {
   "h": "op5wkq",
   "k": "The sunnah order: rami→hady→halq→tawaf al-ifadah",
   "c": ".stp-t < #rw-h10order"
@@ -247,14 +231,6 @@
   "h": "158gsw3",
   "k": "Stone Jamrat al-Aqabah only — {1} pebbles, takbir with each",
   "c": ".stp-t < #rw-h10rami"
- },
- {
-  "h": "cmsqa7",
-  "k": "Walk from Muzdalifah or your Mina camp to the big pillar (the one nearest Makkah, on the level of the bridge your group is assigned). One pebble at a time — never a handful — each with \"Allahu akbar\"; it must land inside the basin. Stop the talbiyah at the first pebble. Do not stop for dua here. Time: from sunrise until sunset; most scholars allow those who could not make it to stone at night (the Hanbali school has it done the next day after midday instead). The weak who left Muzdalifah early: Shafi'is and Hanbalis allow the stoning from after midnight (Bukhari {1}), Hanafis and Malikis only from Fajr — if unsure, wait for Fajr, which is valid for everyone. Too frail or in a wheelchair? Delegate it — see \"Missed it?\".",
-  "c": ".stp-t < #rw-h10rami",
-  "refs": [
-   "bukhari:1679"
-  ]
  },
  {
   "h": "rk72bt",
@@ -360,14 +336,6 @@
   "h": "1xjlpc8",
   "k": "After midday: small→middle→Aqabah, {1} each — then leave Mina",
   "c": ".stp-t < #rw-h13rami"
- },
- {
-  "h": "1h8c67x",
-  "k": "Your last {1} pebbles, in order, with takbir and the two dua stops. Then collect your bags and leave Mina; the days of Mina are over. The Prophet ﷺ rested at al-Muhassab (al-Abtah) on the way into Makkah (Bukhari {2}) — a sunnah of convenience, not a rite.",
-  "c": ".stp-t < #rw-h13rami",
-  "refs": [
-   "bukhari:1765"
-  ]
  },
  {
   "h": "12qscg8",

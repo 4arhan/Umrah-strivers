@@ -2,7 +2,6 @@
  "gsr0hj": "Shaka inayokujia tu baada ya kumaliza haifanyiwi kazi (Ibn Baz; kanuni hiyohiyo imetolewa katika al-Mughni kwa tawafu).",
  "b9beoo": "Baada ya jua kuzama tarehe {1}, siku za kurusha vijiwe zimekwisha, na kwa madhehebu yote inalazimu kutoa damu kwa kuacha kurusha vijiwe vya siku moja (kwa kijiwe kimoja au viwili madhehebu yametofautiana: tazama \"Huna uhakika umerusha vijiwe vingapi\"). Mwambie kiongozi wa kikundi chako / muulize mwanazuoni.",
  "dj4t6h": "Usiku: wanazuoni walio wengi wameruhusu kurusha usiku kwa wale ambao hawakuweza kurusha vijiwe mchana: madhehebu ya Hanafi (hadi Alfajiri, isipokuwa tarehe {1}), madhehebu ya Shafii, na madhehebu ya Maliki, ambayo yanauhesabu usiku kuwa wakati wa kulipa, na kwao inalazimu kutoa damu kwa kuchelewa (Mukhtasar Khalil). Madhehebu ya Hanbali hayahesabu kurusha vijiwe usiku: kurusha huko hufanywa siku inayofuata baada ya adhuhuri, kwa kuanza na siku iliyokupita (al-Shinqiti, Adwa' al-Bayan).",
- "162nxub": "Epuka vijiwe vya ndani ya hodhi, kwa sababu vimekwisha kurushwa. Madhehebu ya Hanbali yanasema kijiwe kilichotumika hakihesabiki (al-Mughni). Madhehebu ya Shafii yanakihesabu (al-Mughni). Madhehebu ya Hanafi na Maliki yanakihesabu, lakini yanaona ni makruhu: Malik alimwambia Ibn al-Qasim, ambaye alikuwa amepoteza kijiwe na akarusha badala yake kimojawapo cha vijiwe vya Jamarat, \"Hilo ni makruhu, na sioni kitu kinachokulazimu\" (al-Mudawwanah). Madhehebu ya Hanafi pia yanaona ni makruhu kuchukua vijiwe kutoka kando ya jamra (al-Hidayah). Kijiwe kutoka mahali pengine popote kinahesabika kwa madhehebu yote.",
  "11cbshl": "Uligundua baadaye kwa uhakika kwamba kijiwe kimoja kilipungua? Madhehebu yametofautiana. Kwa mujibu wa al-Mughni, kauli ya dhahiri ya Imam Ahmad ni kwamba hakuna kinachokulazimu kwa kijiwe kimoja au viwili. Dalili inayotolewa ni ya Sa'd bin Abi Waqqas (r.a.): walipokuwa wakirudi kutoka Hija pamoja na Mtume ﷺ, baadhi yao walisema \"Nilirusha saba\" na wengine \"sita\", na hakuna aliyemlaumu mwenzake (al-Nasai {1}; al-Albani: sanadi sahihi; Zubair Ali Zai: dhaifu). Ibn Baz pia aliona kwamba shaka kuhusu kijiwe kimoja inasamehewa. Maliki: inalazimu kutoa damu hata kwa kijiwe kimoja; Shafii: damu kwa vijiwe vitatu, na kibaba kimoja cha chakula kwa kila kijiwe chini ya idadi hiyo; Hanafi: nusu pishi ya chakula kwa kila kijiwe, hadi kufikia thamani ya damu (al-Mughni). Maadamu siku za kurusha vijiwe bado hazijaisha, kijiwe hicho bado kinaweza kulipwa, na mpangilio wa jamarat ni muhimu, kwa hiyo mwambie kiongozi wa kikundi chako / muulize mwanazuoni.",
  "gc8s70": "Fuata idadi uliyo na uhakika nayo, na urushe vilivyobaki. Huna uhakika kama vilikuwa vitano au sita? Hesabu vitano, na urushe viwili zaidi (Ibn Baz). Mtume ﷺ alitoa kanuni hii kwa shaka katika swala: \"aitupilie mbali shaka, na ajenge juu ya kile alicho na uhakika nacho\" (Muslim {1}), na katika al-Mughni kanuni hiyohiyo inatumika katika kuhesabu mizunguko ya tawafu.",
  "1tjwp95": "Hanafi: kijiwe kinachoangukia karibu kabisa na jamra pia kinahesabika; kinachoangukia mbali nayo hakihesabiki (al-Hidayah). Lenga ndani ya hodhi, na madhehebu yote yatakihesabu.",
@@ -108,6 +107,9 @@
  "5ecm6i": "wajibu",
  "h87szn": "kijiwe cha {1} kati ya {2}",
  "1haoxgp": "mzunguko wa {1} kati ya {2}",
- "1dt4pak": {"one": "Umra {1} imekamilika", "other": "Umra {1} zimekamilika"},
+ "1dt4pak": {
+  "one": "Umra {1} imekamilika",
+  "other": "Umra {1} zimekamilika"
+ },
  "w6xr24": "Kuanzia jua kuchomoza ≈ {1} · gusa ili kufungua kihesabio cha kurusha vijiwe"
 }

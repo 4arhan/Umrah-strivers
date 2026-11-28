@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "eiefmw",
+   "what": "«همان‌گونه که در هر روز عرفه» left the conjunction همان‌گونه که without a verb, which is ungrammatical in Persian; rewritten as «مانند هر روز عرفه», which keeps the English ellipsis ('as on every day of Arafah') without adding anything."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "The English says 'two rakahs each'. Neither cited text gives the number of rakahs at Arafah. Muslim 1218 has only «ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا», which supports one adhan and two iqamahs. Bukhari 1662 has only «كَانُوا يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ», which supports combining at Dhuhr time («فَهَجِّرْ بِالصَّلاَةِ»). The shortening needs another source."
+  },
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "The English says 'a fingertip's length'. The cited hadith says only «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It supports trimming rather than shaving, but it gives no amount. The measure (قدر الأنملة) comes from elsewhere."
+  },
+  {
+   "h": "4yxnn3",
+   "ref": "bukhari:1736, bukhari:1734",
+   "issue": "The English says 'On the {1}th' (the Day of Nahr). Neither cited text names the day. Bukhari 1736 says only «وَقَفَ فِي حَجَّةِ الْوَدَاعِ ... فَمَا سُئِلَ يَوْمَئِذٍ». Bukhari 1734 says only «قِيلَ لَهُ فِي الذَّبْحِ وَالْحَلْقِ وَالرَّمْىِ وَالتَّقْدِيمِ وَالتَّأْخِيرِ». The texts do not contradict the day, but a narration that names يوم النحر would support it. The rest of the line («حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ»، «نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ») matches."
+  }
+ ],
+ "unsure": []
+}

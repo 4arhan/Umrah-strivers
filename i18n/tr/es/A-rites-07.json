@@ -16,7 +16,6 @@
  "1krl0ir": "Corán {1}-{2} · Muslim {3}",
  "1yktrkq": "Tirmidhi {1}",
  "jcgq1s": "Tirmidhi {1} · hasan (al-Albani)",
- "1vt6ie4": "Fórmula transmitida de Ibn Mas'ud (RA) (Ibn Abi Shayba); el Profeta ﷺ dijo aquí el takbir y el tahlil (Muslim {1}); Corán {2}",
  "br0i04": "hasan (al-Albani)",
  "v5jvqz": "«El agua de Zamzam es para aquello para lo que se bebe» — Ibn Mayah {1}",
  "19tavan": "Hombres: aféitate la cabeza (halq) o recórtate el cabello por toda la cabeza (taqsir)",
@@ -40,13 +39,11 @@
  "fa52g5": "El pilar que completa tu Hajj. Ve al Haram (hacerlo hoy es sunna; cualquier día de Tashriq está bien — los hanafíes: a más tardar a la puesta del sol del día {1} — y más tarde sigue siendo válido). El mismo número de vueltas ({2}) que en el tawaf de tu Umra, pero con ropa normal y sin el paso rápido (los hanafíes y los shafi'íes: raml en las tres primeras si después viene un sa'i) — luego dos rak'as y Zamzam. Abre el contador — no afectará a tu registro de la Umra. <1>Hermanas con la menstruación:</1> espera a estar pura y luego haz el ghusl, el tawaf y el sa'i; tu Hajj sigue intacto y, mientras tanto, permaneces en el primer tahallul. Si tu vuelo sale antes, mira «¿Se te pasó?».",
  "14mqn1y": "Después del Haram, vuelve a tu campamento y pernocta en Mina (la mayor parte de la noche). Reza las oraciones acortadas (cuatro rak'as si tu escuela te considera residente de La Meca — mira el día {1}), sigue diciendo el takbir de Tashriq después de cada una y descansa — la lapidación de mañana es después del mediodía.",
  "1ud4h9i": "De vuelta a Mina — pernocta allí esta noche",
- "nbq6l2": "Síguelo si puedes. Si el horario del grupo o las aglomeraciones cambian el orden, no se pierde nada — ese día le preguntaron al Profeta ﷺ por cada variante y respondió «no hay inconveniente».",
  "op5wkq": "El orden de la Sunna: lapidación→hady→halq→tawaf al-ifada",
  "158gsw3": {
   "one": "Lapida solo la Yamrat al-Aqaba — {1} piedrecita, con un takbir",
   "other": "Lapida solo la Yamrat al-Aqaba — {1} piedrecitas, con un takbir en cada una"
  },
- "cmsqa7": "Ve a pie desde Muzdalifa o desde tu campamento de Mina hasta la Yamra grande (la más cercana a La Meca, en el nivel del puente que le corresponde a tu grupo). Una piedrecita cada vez — nunca un puñado — y cada una con «Allahu akbar»; debe caer dentro del foso. Deja de recitar la talbiya con la primera piedrecita. Aquí no te detengas para hacer dua. Tiempo: desde la salida del sol hasta la puesta del sol; la mayor parte de los sabios permiten a quien no pudo llegar a tiempo lapidar de noche (la escuela hanbalí dice que, en su lugar, se haga al día siguiente después del mediodía). Los débiles que salieron pronto de Muzdalifa: los shafi'íes y los hanbalíes permiten la lapidación desde pasada la medianoche (Bujari {1}); los hanafíes y los malikíes, solo desde el Fayr — si tienes dudas, espera al Fayr, que es válido para todos. ¿Demasiado frágil o en silla de ruedas? Delega la lapidación — mira «¿Se te pasó?».",
  "rk72bt": {
   "one": "Si hiciste el sa'i después del tawaf de llegada, no hace falta nada más y ya estás en el segundo tahallul. Si no, hazlo ahora, justo después del tawaf al-ifada: el dhikr en Safa, {1} trayecto y termina en Marwa.",
   "other": "Si hiciste el sa'i después del tawaf de llegada, no hace falta nada más y ya estás en el segundo tahallul. Si no, hazlo ahora, justo después del tawaf al-ifada: el dhikr en Safa, {1} trayectos y termina en Marwa."
@@ -79,10 +76,6 @@
  "tv2xc6": "El mismo orden, el mismo ritmo, las mismas paradas para la dua. Si hoy sales de Mina, lleva primero tu equipaje a los autobuses, luego lapida y después vete — o lapida y vuelve a buscar el equipaje, pero vigila la hora. Piedrecitas: {1}.",
  "1647s4h": "Igual que las otras noches — la mayor parte de la noche en el campamento.",
  "1xjlpc8": "Después del mediodía: pequeña→mediana→al-Aqaba, {1} en cada una — luego sal de Mina",
- "1h8c67x": {
-  "one": "Tu última piedrecita ({1}), en orden, con el takbir y las dos paradas para la dua. Luego recoge tu equipaje y sal de Mina; los días de Mina han terminado. El Profeta ﷺ descansó en al-Muhassab (al-Abtah) de camino a La Meca (Bujari {2}) — una sunna por comodidad, no un rito.",
-  "other": "Tus últimas {1} piedrecitas, en orden, con el takbir y las dos paradas para la dua. Luego recoge tu equipaje y sal de Mina; los días de Mina han terminado. El Profeta ﷺ descansó en al-Muhassab (al-Abtah) de camino a La Meca (Bujari {2}) — una sunna por comodidad, no un rito."
- },
  "12qscg8": "La mañana del día {1} (o la noche anterior, si tu autobús sale temprano). Dúchate y córtate las uñas; los hombres se perfuman el cuerpo, no la tela, y se ponen el izar y el rida. Mujeres: ropa normal y recatada. Este ihram no tiene miqat — entras en ihram allí donde te alojas en La Meca, incluida Aziziya.",
  "167vkd3": "Ve a Mina"
 }

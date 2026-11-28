@@ -225,7 +225,7 @@
  {
   "h": "nhvhep",
   "k": "Major sins only",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-2"
  },
  {
   "h": "1nxew13",
@@ -238,7 +238,7 @@
  {
   "h": "1gjvxno",
   "k": "Maqam Ibrahim",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-2"
  },
  {
   "h": "o6c2x3",
@@ -284,7 +284,7 @@
  {
   "h": "ea8kfx",
   "k": "Musa & Harun",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-1"
  },
  {
   "h": "v9eojy",
@@ -294,7 +294,7 @@
  {
   "h": "1dny5gp",
   "k": "Never",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-3"
  },
  {
   "h": "1fu20bx",
@@ -394,7 +394,8 @@
   "k": "Nothing required",
   "c": "QUIZ_LEVELS.o",
   "refs": [
-   "abudawud:1984"
+   "abudawud:1984",
+   "abudawud:1985"
   ]
  },
  {
@@ -526,7 +527,8 @@
   "refs": [
    "muslim:1218",
    "muslim:1288",
-   "bukhari:1673"
+   "bukhari:1673",
+   "bukhari:1675"
   ]
  },
  {
@@ -540,7 +542,7 @@
  {
   "h": "1dokd0r",
   "k": "Once in a lifetime",
-  "c": "QUIZ_LEVELS.o",
+  "c": "#qzo-1",
   "refs": [
    "muslim:1337",
    "quran:3:97"
@@ -567,7 +569,9 @@
   "refs": [
    "quran:2:125",
    "bukhari:1691",
-   "bukhari:1764"
+   "bukhari:1755",
+   "bukhari:1764",
+   "muslim:1211"
   ]
  },
  {
@@ -581,18 +585,19 @@
   "c": "QUIZ_LEVELS.o",
   "refs": [
    "muslim:1218",
+   "abudawud:1936",
    "abudawud:1937"
   ]
  },
  {
   "h": "nth4qc",
   "k": "Only during Hajj season",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-2"
  },
  {
   "h": "1wiohm8",
   "k": "Only for mothers",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-1"
  },
  {
   "h": "140il7j",
@@ -627,6 +632,7 @@
   "c": "QUIZ_LEVELS.o",
   "refs": [
    "muslim:1218",
+   "abudawud:1936",
    "abudawud:1937"
   ]
  },
@@ -636,6 +642,7 @@
   "c": "QUIZ_LEVELS.o",
   "refs": [
    "muslim:1218",
+   "abudawud:1936",
    "abudawud:1937"
   ]
  },
@@ -672,7 +679,8 @@
   "refs": [
    "muslim:1218",
    "muslim:1288",
-   "bukhari:1673"
+   "bukhari:1673",
+   "bukhari:1675"
   ]
  },
  {
@@ -729,7 +737,7 @@
  {
   "h": "e85f4v",
   "k": "Qarn al-Manazil",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-1"
  },
  {
   "h": "1wqmo2m",
@@ -743,7 +751,7 @@
  {
   "h": "5ib7ta",
   "k": "Quraysh",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-3"
  },
  {
   "h": "19jjckl",
@@ -840,7 +848,8 @@
   "k": "Shave her head",
   "c": "QUIZ_LEVELS.o",
   "refs": [
-   "abudawud:1984"
+   "abudawud:1984",
+   "abudawud:1985"
   ]
  },
  {
@@ -1070,7 +1079,7 @@
  {
   "h": "181zetq",
   "k": "The Black Stone (Hajar al-Aswad) corner",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-3"
  },
  {
   "h": "150ce40",
@@ -1098,7 +1107,7 @@
  {
   "h": "rcxgkq",
   "k": "The Kaaba door",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-1"
  },
  {
   "h": "1w62jsy",
@@ -1108,7 +1117,7 @@
  {
   "h": "1kw047q",
   "k": "The Yamani corner",
-  "c": "QUIZ_LEVELS.o"
+  "c": "#qzo-0"
  },
  {
   "h": "eqvrbu",

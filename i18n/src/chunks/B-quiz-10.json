@@ -1,0 +1,219 @@
+[
+ {
+  "h": "u0v1r6",
+  "k": "On the most important day of Hajj, everyone stands on a huge plain and makes dua. What is it called?",
+  "c": "KIDSQ.q",
+  "refs": [
+   "tirmidhi:889"
+  ]
+ },
+ {
+  "h": "alr6va",
+  "k": "\"Hajj is Arafah\" (Tirmidhi {1}) — standing there on the {2}th, or in the night after it until Fajr, is the pillar without which there is no Hajj.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "tirmidhi:889"
+  ]
+ },
+ {
+  "h": "10a4pao",
+  "k": "\"I begin with what Allah began with\" (Muslim {1}) — Quran {2} mentions Safa first; {3} laps ending at Marwah.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "quran:2:158"
+  ]
+ },
+ {
+  "h": "xlrw17",
+  "k": "\"I sacrificed here, and the whole of Mina is a place of sacrifice\" — and \"all the passes of Makkah are a way and a place of sacrifice.\" It must be within the Haram.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1936",
+   "abudawud:1937"
+  ]
+ },
+ {
+  "h": "2pfqh",
+  "k": "\"That day, whenever he was asked about anything done before or after, he said: Do it, and there is no harm.\" Shafi'is and Hanbalis say nothing is owed; Hanafis require a dam for some changes of order, and Malikis a fidyah for shaving before the stoning and a dam for a tawaf al-ifadah done before it.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1736",
+   "bukhari:1734"
+  ]
+ },
+ {
+  "h": "ioi44q",
+  "k": "\"We used to wait till the sun declined, then do the rami\" (Ibn Umar, Bukhari {1}), and the Prophet ﷺ stoned after it declined (Tirmidhi {2}). Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1746",
+   "tirmidhi:894"
+  ]
+ },
+ {
+  "h": "ynw32a",
+  "k": "Aishah (RA): those who had done Umrah first \"performed one tawaf [between Safa and Marwah] after returning from Mina.\" The four schools require this second sa'i of the Tamattu' pilgrim, normally after tawaf al-ifadah; a minority (e.g. Ibn Taymiyyah) held the first sa'i suffices.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1572"
+  ]
+ },
+ {
+  "h": "14a1t0r",
+  "k": "Anas (RA): he came to the Jamrah and stoned it, went to his place in Mina and sacrificed, then called the barber. Jabir (RA): then he rode to the House. Ifrad has no hady: stone, cut, tawaf.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218"
+  ]
+ },
+ {
+  "h": "182vf6x",
+  "k": "Bukhari {1} — a thousand-fold, exceeded only by Masjid al-Haram (Ibn Majah {2}).",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1190",
+   "ibnmajah:1406"
+  ]
+ },
+ {
+  "h": "5lqpzn",
+  "k": "Bukhari {1}. At its foot rest Hamza (RA) and the seventy martyrs of Uhud.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:4083"
+  ]
+ },
+ {
+  "h": "1cl5alb",
+  "k": "By tradition, the congregation here turned from Jerusalem to the Kaaba in the middle of a single prayer, when the qibla was changed (Quran {1}).",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:2:144"
+  ]
+ },
+ {
+  "h": "1ozul70",
+  "k": "Ibn Majah {1} — and the Prophet ﷺ visited Quba every Saturday (Bukhari {2}).",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "ibnmajah:1412",
+   "bukhari:1193"
+  ]
+ },
+ {
+  "h": "3b420k",
+  "k": "Ihram, talbiyah, dhikr and dua all continue; only the tawaf waits for purity, and its sa'i waits for the tawaf (Bukhari {1}, {2}).",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:305",
+   "bukhari:1650"
+  ]
+ },
+ {
+  "h": "1mkcn8o",
+  "k": "On arrival he prayed Maghrib (three rakahs) and Isha (two) together, with no voluntary prayer between them, then lay down until dawn. Jabir (RA) reports one adhan and two iqamahs; Ibn Umar (RA) describes the calls a little differently, and Ibn Mas'ud (RA) had an adhan and an iqamah called for each prayer; the schools follow different reports.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "muslim:1288",
+   "bukhari:1673",
+   "bukhari:1675"
+  ]
+ },
+ {
+  "h": "1kl8da5",
+  "k": "Takbir with each pebble, then a long dua facing the qibla after the small and the middle — and none after Aqabah (Bukhari {1}, {2}).",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1751",
+   "bukhari:1753"
+  ]
+ },
+ {
+  "h": "ll1urt",
+  "k": "True — Abu Ayyub (RA) showed how the Prophet ﷺ washed his head while in ihram. Swapping a soiled set for a clean one is fine (Ibrahim al-Nakha'i, reported by al-Bukhari in a chapter heading, without its chain); only scented products are avoided.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1840"
+  ]
+ },
+ {
+  "h": "1oq14a5",
+  "k": "True — he declared sacred what lies between its two mountains, as Ibrahim declared Makkah sacred (Muslim {1}). Most scholars forbid hunting and cutting its trees, though its rules are lighter than Makkah's; Hanafis do not give it Makkah's rulings.",
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1374"
+  ]
+ },
+ {
+  "h": "1ugfnaw",
+  "k": "True or false: a pilgrimage without obscenity or sin returns you \"as the day your mother bore you\".",
+  "c": "QUIZ_LEVELS.q"
+ },
+ {
+  "h": "2l16vl",
+  "k": "Abu Dawud {1} · Abu Dawud {2}",
+  "c": "QUIZ_LEVELS.src",
+  "refs": [
+   "abudawud:1984",
+   "abudawud:1985"
+  ]
+ },
+ {
+  "h": "fm0r49",
+  "k": "Ibn al-Mundhir, al-Ijma'",
+  "c": "QUIZ_LEVELS.src",
+  "part_of": "Quran {1} · Umar, Ali and Abu Hurayrah in al-Muwatta' (Hajj; reported without a chain) · Ibn al-Mundhir, al-Ijma'"
+ },
+ {
+  "h": "1ajv1o0",
+  "k": "Muslim {1} · Abu Dawud {2} · Abu Dawud {3}",
+  "c": "QUIZ_LEVELS.src",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1936",
+   "abudawud:1937"
+  ]
+ },
+ {
+  "h": "1tkqocw",
+  "k": "Muslim {1} · Muslim {2} · Bukhari {3} · Bukhari {4}",
+  "c": "QUIZ_LEVELS.src",
+  "refs": [
+   "muslim:1218",
+   "muslim:1288",
+   "bukhari:1673",
+   "bukhari:1675"
+  ]
+ },
+ {
+  "h": "5w9eg4",
+  "k": "Quran {1} · Bukhari {2} · Bukhari {3} · Bukhari {4} · Muslim {5}",
+  "c": "QUIZ_LEVELS.src",
+  "refs": [
+   "quran:2:125",
+   "bukhari:1691",
+   "bukhari:1755",
+   "bukhari:1764",
+   "muslim:1211"
+  ]
+ },
+ {
+  "h": "n3u9eo",
+  "k": "Quran {1} · Umar, Ali and Abu Hurayrah in al-Muwatta' (Hajj; reported without a chain) · Ibn al-Mundhir, al-Ijma'",
+  "c": "QUIZ_LEVELS.src",
+  "refs": [
+   "quran:2:197"
+  ]
+ },
+ {
+  "h": "ivy8si",
+  "k": "Umar, Ali and Abu Hurayrah in al-Muwatta' (Hajj; reported without a chain)",
+  "c": "QUIZ_LEVELS.src",
+  "part_of": "Quran {1} · Umar, Ali and Abu Hurayrah in al-Muwatta' (Hajj; reported without a chain) · Ibn al-Mundhir, al-Ijma'"
+ }
+]

@@ -19,10 +19,22 @@
  "jzwrgz": "La colección clásica de duas — para cada ocasión, con sus referencias — se abre en el navegador, necesita internet",
  "7bzwwp": "Activar los recordatorios de oración",
  "1eoulzx": "Zamzam + una dua",
- "16jbmt9": {"one": "Racha de {1} día de tawaf voluntario", "other": "Racha de {1} días de tawaf voluntario"},
- "14609tu": {"one": "Racha de {1} día de Corán", "other": "Racha de {1} días de Corán"},
- "hsvz16": {"one": "Racha de {1} día de tahayyud", "other": "Racha de {1} días de tahayyud"},
- "1nafqwy": {"one": "Racha de {1} día del {P1}", "other": "Racha de {1} días del {P1}"},
+ "16jbmt9": {
+  "one": "Racha de {1} día de tawaf voluntario",
+  "other": "Racha de {1} días de tawaf voluntario"
+ },
+ "14609tu": {
+  "one": "Racha de {1} día de Corán",
+  "other": "Racha de {1} días de Corán"
+ },
+ "hsvz16": {
+  "one": "Racha de {1} día de tahayyud",
+  "other": "Racha de {1} días de tahayyud"
+ },
+ "1nafqwy": {
+  "one": "Racha de {1} día del {P1}",
+  "other": "Racha de {1} días del {P1}"
+ },
  "g4ylfz": "cG",
  "imv0oq": "cL",
  "4sbsol": "cLm",
@@ -40,11 +52,6 @@
  "6bl324": "sunan an-nasa'i nasaai",
  "y47ho3": "qur'an koran surah ayah verse",
  "3h2lyu": "jami at-tirmidhi tirmizi",
- "tphz08": "https://haj.gov.sa/en/FAQ",
- "fjrji": "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Documents/Health-Regulations-Umrah-EN.pdf",
- "zbh6h3": "https://www.moh.gov.sa/HealthAwareness/Pilgrims-Health/Documents/Hajj-Health-Requirements-English-language.pdf",
- "4eozsy": "https://www.nusuk.sa/",
- "r8rtoz": "https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men-Women",
  "1r8s74g": "Tashriq · día {1}",
  "klf19l": "Tashriq · día {1}",
  "1i128jh": "Tashriq · día {1}",
@@ -153,12 +160,14 @@
  "ddg8o8": "Guarda tu mirada y tu lengua.",
  "aqogqw": "No pierdas de vista a tu grupo.",
  "gunzqy": "Tawaf voluntario completado.",
- "1bblkw4": {"one": "Luego, {1} rak'a en cualquier lugar de la mezquita.", "other": "Luego, {1} rak'as en cualquier lugar de la mezquita."},
- "986x7q": {"one": "{1} rak'a en cualquier lugar de la mezquita, y luego Zamzam.", "other": "{1} rak'as en cualquier lugar de la mezquita, y luego Zamzam."},
- "ezb3vf": "goSheet('go-walking')",
- "timn3l": "jamSheet()",
- "1bzm16h": "campWaySheet()",
- "1plufmw": "showCampCard()",
+ "1bblkw4": {
+  "one": "Luego, {1} rak'a en cualquier lugar de la mezquita.",
+  "other": "Luego, {1} rak'as en cualquier lugar de la mezquita."
+ },
+ "986x7q": {
+  "one": "{1} rak'a en cualquier lugar de la mezquita, y luego Zamzam.",
+  "other": "{1} rak'as en cualquier lugar de la mezquita, y luego Zamzam."
+ },
  "1hjrm2o": "catTiles",
  "jfovug": "cdCard",
  "1mczgbb": "hotelCard",

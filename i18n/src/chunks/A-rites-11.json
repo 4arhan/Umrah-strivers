@@ -23,26 +23,6 @@
   "c": "HAJJ_RITES.miss"
  },
  {
-  "h": "uo7y7k",
-  "k": "Forgot to cut? Cut now. Your ordinary clothes were never a problem — women wear them in ihram — and the delay itself owes nothing if you cut by the {1}th. If you did something else forbidden before cutting (perfume, cutting nails, niqab or gloves): Shafi'is and Hanbalis excuse perfume used forgetfully but not cutting nails; Hanafis require the fidyah regardless; Malikis owe nothing once you had stoned (the stoning alone opens their first tahallul); many contemporary scholars excuse all forgetting (Bukhari {2}) — a fast of {3} days, feeding {4} poor, or a sheep (Quran {5}; the amounts are from Bukhari {6}). Left Makkah without cutting? Cut as soon as you remember. Hanafis and Malikis say a dam is owed; Shafi'is and Hanbalis say nothing is owed for the delay. Tell your group leader / ask a scholar.",
-  "c": "HAJJ_RITES.miss",
-  "refs": [
-   "bukhari:1536",
-   "quran:2:196",
-   "bukhari:1814"
-  ]
- },
- {
-  "h": "jj2klp",
-  "k": "If you cut your hair or changed into ordinary clothes after the arrival tawaf by mistake, your ihram still stands — put the ihram back on, stop the act, and carry on. Whether a fidyah is owed differs: Shafi'is and Hanbalis excuse perfume and clothing done forgetfully or unknowingly, but not cutting hair or nails; Hanafis and Malikis require the fidyah regardless; some Hanbalis and many contemporary scholars say nothing is owed for anything done forgetfully or unknowingly (Bukhari {1} — a man in a perfumed cloak was simply told to remove it). The fidyah is a fast of {2} days, feeding {3} poor, or a sheep (Quran {4}; the amounts are from the hadith of Ka'b ibn Ujrah, Bukhari {5}). Tell your group leader / ask a scholar whether one applies to you.",
-  "c": "HAJJ_RITES.miss",
-  "refs": [
-   "bukhari:1536",
-   "quran:2:196",
-   "bukhari:1814"
-  ]
- },
- {
   "h": "6jbqso",
   "k": "If you discover you spent the whole day outside the boundary (in Uranah), move inside now — any moment inside Arafah between Dhuhr of the {1}th (Hanbalis: from Fajr of the {2}th) and Fajr of the {3}th makes the wuquf valid (Malikis: it must include a moment after sunset, so stay inside until the sun has set). Tell your group leader / ask a scholar.",
   "c": "HAJJ_RITES.miss"
@@ -64,30 +44,6 @@
   "h": "p2rsp9",
   "k": "Left without it while pure? If still close, go back and do it; if far away, the majority say a dam is owed (Malikis: nothing). Left while menstruating? Nothing is owed at all. Tell your group leader / ask a scholar.",
   "c": "HAJJ_RITES.miss"
- },
- {
-  "h": "w41o4",
-  "k": "Missed after midday and left? Stone before sunset if you can get back; after sunset of the {1}th the days of stoning are over and a dam is owed for a day's stoning left undone (for a pebble or two the schools differ). Unable? Delegate (permitted by all four schools — Ibn Majah {2} has a weak chain, its meaning is accepted; Malikis add a dam for the one unable). Tell your group leader / ask a scholar.",
-  "c": "HAJJ_RITES.miss",
-  "refs": [
-   "ibnmajah:3038"
-  ]
- },
- {
-  "h": "1xvb2ks",
-  "k": "Missed or done before midday? Repeat after midday, or stone tomorrow in order (the {1}th's three, then the {2}th's) — the stoning is made up; Shafi'is and Hanbalis: nothing more is owed, Hanafis and Malikis: a dam for the delay. If the {3}th passes with it undone, a dam is owed by all. Unable? Delegate (permitted by all four schools — Ibn Majah {4} has a weak chain, its meaning is accepted; Malikis add a dam for the one unable). Tell your group leader / ask a scholar.",
-  "c": "HAJJ_RITES.miss",
-  "refs": [
-   "ibnmajah:3038"
-  ]
- },
- {
-  "h": "s8bd9s",
-  "k": "Missed today? Stone it tomorrow before that day's three, in order: today's three first, then tomorrow's — the stoning is made up. Shafi'is and Hanbalis: nothing more is owed; Hanafis and Malikis: a dam is owed for the delay. Stoned before midday? The majority count it as not done — repeat it after midday (Hanafis allow before midday only on the {1}th; a few contemporary scholars permit it on the {2}th for the weak in severe crowding — ask before relying on it). Unable to go? Delegate to someone who has stoned for themselves (permitted by all four schools — Ibn Majah {3} has a weak chain, its meaning is accepted; Malikis add a dam for the one unable). If the {4}th passes with any day undone, a dam is owed by all. Tell your group leader / ask a scholar.",
-  "c": "HAJJ_RITES.miss",
-  "refs": [
-   "ibnmajah:3038"
-  ]
  },
  {
   "h": "ikiaas",
