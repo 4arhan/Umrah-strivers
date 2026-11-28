@@ -47,28 +47,28 @@
    "déc."
   ],
   "H": [
-   "mouharram",
-   "safar",
-   "rabia al awal",
-   "rabia ath-thani",
-   "joumada al oula",
-   "joumada ath-thania",
-   "rajab",
-   "chaabane",
-   "ramadan",
-   "chawwal",
-   "dhou al qi`da",
-   "dhou al-hijja"
+   "Mouharram",
+   "Safar",
+   "Rabi' al-Awwal",
+   "Rabi' ath-Thani",
+   "Joumada al-Oula",
+   "Joumada ath-Thania",
+   "Rajab",
+   "Chaabane",
+   "Ramadan",
+   "Chawwal",
+   "Dhoul-Qi'da",
+   "Dhoul-Hijja"
   ],
   "P": [
    "Fajr",
-   "Dhuhr",
+   "Dhohr",
    "Asr",
    "Maghrib",
    "Icha"
   ]
  },
- "note": "",
+ "note": "Traduction réalisée par un logiciel et vérifiée ligne par ligne par rapport à l'anglais et aux textes arabes des hadiths et du Coran. Aucun savant ni relecteur de langue maternelle française ne l'a encore révisée. Une ligne sans traduction reste en anglais.",
  "quran": "Muhammad Hamidullah",
  "checked": ""
 }

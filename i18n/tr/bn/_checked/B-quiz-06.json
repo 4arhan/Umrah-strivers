@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "xe5drs", "what": "Written as an infinitive (হালাল হয়ে যেতে) after the Bengali stem '…তাঁদের যা করতে বলেছিলেন, তা হলো…', which needs a verbal noun. That is ungrammatical, and it set this wrong option apart from the correct answer (…হালাল হওয়া), giving the answer away. Now: …ইহরাম থেকে হালাল হয়ে যাওয়া"},
+  {"h": "1axmrne", "what": "Same question, same fault: infinitive থাকতে after 'তা হলো…' while the correct answer uses a verbal noun. Now: …ইহরাম অবস্থায় থাকা"},
+  {"h": "kz0fpq", "what": "Correct answer to 'A pilgrim in ihram is blocked … Quran {1}-এ বলা হয়েছে…' was an আপনি imperative (হাদী দিন … হালাল হোন), so the verse seemed to be speaking to the reader about a third-person pilgrim. The other two options of the question are verbal nouns, and the mismatch singled out two options. Now: সহজলভ্য যেকোনো হাদী দেওয়া, তারপর ইহরাম থেকে হালাল হওয়া"},
+  {"h": "ukd75t", "what": "Same question: imperative থাকুন changed to the verbal noun থাকা to match the stem and the other options"},
+  {"h": "1vcgrfg", "what": "In 'A Tamattu' or Qiran pilgrim cannot afford the hady. Quran {1}-এ বলা হয়েছে…' this was the only imperative (পরিশোধ করুন) among verbal-noun options, the correct one included. Now: …মূল্য পরিশোধ করা"}
+ ],
+ "source_issues": [
+  {"h": "c6u07r", "ref": "tirmidhi:889", "issue": "The cited text supports only that the Hajj is missed: «الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ». The remedy in the line ('he leaves ihram by an Umrah and repeats Hajj later') is not in it. The app's explanation credits it to Umar's ruling, which is not among the refs. Translated faithfully."}
+ ],
+ "unsure": [
+  {"h": "1cby5qz", "what": "Question 'Quran {1}-এ আদেশ দেওয়া হয়েছে…' (2:199): the correct answer, in another batch, is built from Muhiuddin Khan's wording in the তোমরা form (সেখান থেকে ফিরে আস, যেখান থেকে সবাই ফিরে — সবার সঙ্গে আরাফায় অবস্থান করো). This distractor, like u3blwv, follows the term sheet and uses the আপনি imperative (থাকুন, অবস্থান করুন), so the verb form gives the answer away. Making these তোমরা forms would break the style rule. Someone needs to decide this across batches. Left as is."},
+  {"h": "u3blwv", "what": "Same 2:199 question: আপনি imperative (অবস্থান করুন) beside a correct answer in the Quran's তোমরা form. See 1cby5qz."}
+ ]
+}

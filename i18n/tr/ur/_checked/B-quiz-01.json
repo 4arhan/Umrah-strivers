@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1bxar80",
+   "what": "The 'numbered days' of Quran 2:203 was quoted as “گنتی کے (دن)”, a reworded form of Jalandhry's text, which reads 'دنوں میں (جو) گنتی کے (دن میں)'. It now quotes only his exact words “گنتی کے”, with دن outside the quotation marks."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1tinjfp",
+   "ref": "muslim:1299",
+   "issue": "The line quotes the Prophet's stoning on the 10th 'in the forenoon' and afterwards 'when the sun had declined'. The Arabic shown for Muslim 1299 is a different narration about pebble size, 'رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ', and has neither ضُحًى nor فَإِذَا زَالَتِ الشَّمْسُ. The English shown for the same reference does carry that wording, so the stored Arabic looks like the wrong sub-narration under this number. Ibn Umar's words in the line are supported by Bukhari 1746 ('كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا')."
+  },
+  {
+   "h": "atjani",
+   "ref": "muslim:1337",
+   "issue": "The line quotes 'every year?' and 'If I said yes, it would become obligatory — and you would not be able to do it'. The Arabic shown for Muslim 1337 is the variant chain with only 'ذَرُونِي مَا تَرَكْتُكُمْ ... ثُمَّ ذَكَرُوا نَحْوَ حَدِيثِ الزُّهْرِيِّ'. It does not contain أَكُلَّ عَامٍ or لَوْ قُلْتُ نَعَمْ لَوَجَبَتْ وَلَمَا اسْتَطَعْتُمْ, which are in the English shown and in the first narration under this number. The stored Arabic should be the main narration."
+  },
+  {
+   "h": "1bxar80",
+   "ref": "muslim:1141",
+   "issue": "The line quotes 'The days of tashreeq are days of eating, drinking and the remembrance of Allah'. The Arabic shown for Muslim 1141 is the second chain only: 'بِمِثْلِ حَدِيثِ هُشَيْمٍ وَزَادَ فِيهِ وَذِكْرٍ لِلَّهِ'. That supports 'remembrance of Allah', but the main wording أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ is only in Hushaym's narration under the same number, which is not stored."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "vdq6av",
+   "what": "The term sheet gives 'small / first: جمرۂ اولیٰ' and 'middle: جمرۂ وسطیٰ'. This batch says چھوٹا جمرہ and درمیانی for 'the small' and 'the middle' in vdq6av, p6vhtr, 1vwwgzh and w7ja0r. That matches the checked A-ui-10 and A-packs-04 and the same line in B-quiz-04. Writing اولیٰ ('first') in the order options 1vwwgzh and w7ja0r would also give away the answer. I left them as they are. The term sheet should say whether 'small' in a quiz or option may stay چھوٹا."
+  }
+ ]
+}

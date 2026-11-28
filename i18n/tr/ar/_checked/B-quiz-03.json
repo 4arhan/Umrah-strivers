@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1ub30c9", "what": "'clean is expected' was rendered «ويُنتظر أن يكونا نظيفين», a calque ('it is awaited') that no Arabic reader uses for a ruling; now «وينبغي أن يكونا نظيفين». Every other line was checked against the English and the cited Arabic and needed no change; all quoted hadith and verse wording is letter for letter from refs."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The English quotes Aishah as saying they 'performed another tawaf (between Safa and Marwah)'. The Arabic says «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى»: 'one tawaf', not 'another', and it does not name Safa and Marwah. That gloss comes from the English translator (scholars differ over whether this tawaf is the sa'i or tawaf al-ifadah). The Arabic line quotes the Arabic exactly and keeps the gloss outside the quotation marks as «(أي: بين الصفا والمروة)»."},
+  {"h": "1fsal6v", "ref": "muslim:1305, muslim:1218", "issue": "The whole sequence is attributed to Anas, but 'and then rode to the House' is Jabir's wording in Muslim 1218 («ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ»), not part of Anas's narration. Also, the Arabic that refs shows for muslim:1305 is only the follow-on narration of Abu Bakr and Abu Kuraib about the barber and the hair («لِلْحَلاَّقِ \"هَا\"»). It does not contain the stoning, sacrifice and barber sequence the line quotes; that comes from the first narration under the same number."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "'exceeded only by Masjid al-Haram': the Arabic only leaves al-Masjid al-Haram out of the comparison («خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ»). It does not say that al-Masjid al-Haram is greater; that comes from other narrations (Ahmad, Ibn Majah). This is minor, since it is the usual reading of the exception."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited text is only «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ». The added detail 'at its foot rest Hamza (RA) and the seventy martyrs of Uhud' is not in it; neither Hamza nor the number seventy appears in the cited Arabic."}
+ ],
+ "unsure": []
+}

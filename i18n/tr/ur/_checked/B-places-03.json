@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1r74mut",
+   "what": "Kept باب السلام for the bus stop 'Al Salam Gate' (the name Urdu pilgrims use, and the Arabic signage). B-places-02 renders the same stop in the full chip line jkm9ni ('<1></1>{1} · Al Salam Gate') as السلام گیٹ, and that line is the one the tour card shows; one of the two should be aligned."
+  }
+ ]
+}

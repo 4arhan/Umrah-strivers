@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "yjpw7q", "what": "Word order (حاجی سفید خیموں کے ایک بہت بڑے شہر میں کہاں ٹھہرتے ہیں؟) asked where inside the tent city pilgrims stay. The question is which place is the tent city (answer: Mina). Now: سفید خیموں کا وہ بہت بڑا شہر کہاں ہے جس میں حاجی ٹھہرتے ہیں؟"},
+  {"h": "fhptm6", "what": "Grammar in the closing ruling: قربانی حرم کے اندر ہونا ضروری ہے, with a feminine noun as the subject of a bare infinitive. Now: قربانی کا حرم کے اندر ہونا ضروری ہے (the 'must' weight is kept)."}
+ ],
+ "source_issues": [
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The quoted words \"Begin with what Allah began with\" are not in the cited verse. They are the Prophet's words in Jabir's hadith (Muslim 1218, not cited on this line), and there they are in the first person: «أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ» ('I begin with what Allah began with'), followed by «فَبَدَأَ بِالصَّفَا»."},
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quotation is Ibn Umar's wording in Bukhari 1746: «كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا». Tirmidhi 894 is cited for the same quotation but has different words: Jabir describing the Prophet, «كَانَ النَّبِيُّ ﷺ يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ». It supports the timing, not the quoted words."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "\"Whenever he was asked\" leaves out «يَوْمَئِذٍ». The Arabic is «فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ»: on that day, about that day's rites, not at any time."},
+  {"h": "m8qp8l", "ref": "tirmidhi:889", "issue": "The English says the standing \"on the {2}th\" is the pillar. The cited hadith goes further: «مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ», so arriving in the night before Fajr of the 10th also catches the Hajj."},
+  {"h": "7ws2gq", "ref": "muslim:1218", "issue": "\"All of Arafah is a place of standing\" («وَعَرَفَةُ كُلُّهَا مَوْقِفٌ») is not in the Muslim 1218 text the refs supply, which covers the Prophet's own standing only. The wording is in Abu Dawud 1936 (and in a second narration under Muslim 1218 that the supplied text lacks). Suggest citing abudawud:1936."},
+  {"h": "1elr0v5", "ref": "muslim:1218", "issue": "Same gap as 7ws2gq: \"anywhere in Arafah counts\" rests on «وَعَرَفَةُ كُلُّهَا مَوْقِفٌ» (Abu Dawud 1936). That wording is not in the supplied Muslim 1218 text."},
+  {"h": "fhptm6", "ref": "muslim:1218", "issue": "\"I sacrificed here, and the whole of Mina is a place of sacrifice\" («نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ») is not in the supplied Muslim 1218 text. Abu Dawud 1937, also cited, has only «كُلُّ مِنًى مَنْحَرٌ … وَكُلُّ فِجَاجِ مَكَّةَ طَرِيقٌ وَمَنْحَرٌ». The 'I sacrificed here' wording is in Abu Dawud 1936."},
+  {"h": "13rb1za", "ref": "bukhari:1753", "issue": "\"Each about as big as a chickpea\" is not in the cited text, which says only «بِسَبْعِ حَصَيَاتٍ، يُكَبِّرُ كُلَّمَا رَمَى بِحَصَاةٍ». The sources give the size as «مِثْلِ حَصَى الْخَذْفِ» (Muslim 1218, Nasai 3057). 'Chickpea' is the scholars' approximation, not cited text."}
+ ],
+ "unsure": [
+  {"h": "1win7ya", "what": "Muslim {3} (muslim:1256) has no text in refs. \"A Hajj with me\" was checked only against Bukhari 1863 «تَقْضِي حَجَّةً مَعِي»."},
+  {"h": "ae67b9", "what": "No cited text for Umar's (RA) ruling or for 'the majority add a sacrifice; Hanafis owe none', so the translation follows the English. 'The cut' is rendered بال کٹوانا, the term-sheet gloss for taqsir. If the app means halq or taqsir, حلق یا قصر would be the exact form."}
+ ]
+}

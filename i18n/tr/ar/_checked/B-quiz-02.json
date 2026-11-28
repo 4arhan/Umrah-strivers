@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "ae67b9", "what": "'The majority add a sacrifice' was rendered as a calque «ويضيف الجمهور الهدي» (the majority add the hady), which reads as machine-made and does not say the hady is owed; now «وعليه هدي أيضًا عند الجمهور» in parallel with «ولا هدي عليه عند الحنفية»."},
+  {"h": "bqmiok", "what": "'Haircut time!' was «وقت الحلق!» (shaving time), wrong for the girls and women in the same line who only trim; now «حان وقت قص الشعر!». 'girls and women trim a tiny bit' used «منه», which grammatically points back to the men's hair; now «من شعرهن»."},
+  {"h": "97ukar", "what": "'girls trim a tiny bit' used «وتقص البنات منه», whose pronoun points back to the boys' hair; now «من شعرهن»."}
+ ],
+ "source_issues": [
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The English quotes 'Begin with what Allah began with', but the only source cited is Quran 2:158, which does not contain it (the verse has «إِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ مِن شَعَآئِرِ ٱللَّهِ»). The words are in Muslim 1218, which is not cited on this line, and there they are first person, «أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ» ('I begin with...'), not the command 'Begin'. The Arabic line quotes Muslim's wording. Add muslim:1218 to refs, or change the English to 'I begin with what Allah began with'."},
+  {"h": "fhptm6", "ref": "muslim:1218, abudawud:1937", "issue": "Neither cited text, as shown, has 'I sacrificed here, and the whole of Mina is a place of sacrifice'. The Muslim 1218 text shown is the long narration, which has no «نَحَرْتُ هَا هُنَا». Abu Dawud 1937 has only «كُلُّ مِنًى مَنْحَرٌ», without 'I sacrificed here'. The exact words «نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ» are in Abu Dawud 1936 (and in the shorter narration Muslim gives under 1218). The Arabic line quotes Abu Dawud 1936; cite abudawud:1936. Also, the second quote drops 'a road': the Arabic is «كُلُّ فِجَاجِ مَكَّةَ طَرِيقٌ وَمَنْحَرٌ»."},
+  {"h": "7ws2gq", "ref": "muslim:1218", "issue": "'all of Arafah is a place of standing' («وَعَرَفَةُ كُلُّهَا مَوْقِفٌ») is not in the Muslim 1218 text shown, which is the long narration. It is in Abu Dawud 1936 (and in Muslim's shorter narration under the same number). Cite abudawud:1936. The same applies to the option 1elr0v5."},
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quoted words «كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا» are Ibn Umar's, in Bukhari 1746 only. Tirmidhi 894 is Jabir's report in other words («وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ»). It supports the point but does not contain the quote, so the citation reads as if both collections had the quoted wording."},
+  {"h": "szyeo5", "ref": "none", "issue": "The English quotes a hadith ('Umrah to Umrah is an expiation for…', known as «الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا», Bukhari 1773 / Muslim 1349), but the line has no refs, so its Arabic could not be checked. As BRIEF.md says, it is translated without quotation marks. Add bukhari:1773 to refs so the exact text can be quoted."}
+ ],
+ "unsure": [
+  {"h": "1win7ya", "what": "There is no text for muslim:1256 (note only), so 'a Hajj with me' (Muslim {3}) could not be checked against Muslim. The Bukhari parts match bukhari:1782 and bukhari:1863 word for word."}
+ ]
+}

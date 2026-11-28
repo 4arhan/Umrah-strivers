@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "1yq788r", "what": "«واختلفت المذاهب فيمن يقصر» could be read as cutting the hair (التقصير) rather than shortening the prayer at Arafah; made explicit: «فيمن يقصر الصلاة»."},
+  {"h": "1a6qxm0", "what": "«فكن محرمًا» unvowelled reads as مَحرَم or محرّم; the term sheet requires «مُحرِمًا» for the person in ihram (same fix in 1xjipfn: «وهو مُحرِم»)."},
+  {"h": "1xz2ohw", "what": "(RA) for two Companions (Ibn Umar and Ibn Mas'ud) was written in the plural «رضي الله عنهم»; corrected to the dual «رضي الله عنهما»."},
+  {"h": "mfss39", "what": "«مع اقتراب مواعيدك» used the same word as «مواعيد الروضة» (the booking slots), so 'your dates' read as 'your slots'; changed to «مع اقتراب موعد رحلتك»."},
+  {"h": "c8nqj5", "what": "«والذكر» without its marks (term sheet: الذِّكر, to avoid الذَّكَر); also in 1vifw0y the ellipsis sat inside the verse brackets ﴿…فَلَا﴾ and was moved outside: …﴿فَلَا﴾."}
+ ],
+ "source_issues": [
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "The English adds 'the Prophet ﷺ visited Quba every Saturday' after citing Ibn Majah, but the cited text only says «مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ»; nothing about Saturdays (that report is in Bukhari and Muslim, not this hadith)."},
+  {"h": "s7kxhl", "ref": "muslim:1333", "issue": "The English says the Hijr area that lay inside the original Kaaba is 'roughly six cubits deep', but the cited text says five: «لَكُنْتُ أَدْخَلْتُ فِيهِ مِنَ الْحِجْرِ خَمْسَ أَذْرُعٍ» and «فَزَادَ فِيهِ خَمْسَ أَذْرُعٍ مِنَ الْحِجْرِ»."},
+  {"h": "18u2wtu", "ref": "muslim:1374", "issue": "The English says 'between its two lava plains' (لابتيها), but the cited text says «حَرَّمْتُ الْمَدِينَةَ حَرَامًا مَا بَيْنَ مَأْزِمَيْهَا» (between its two mountain passes). The 'two lava plains' wording comes from other narrations, not this one."},
+  {"h": "j30mzi", "ref": "quran:2:203, tirmidhi:889", "issue": "Ibn Umar's quoted words ('Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day') are not in either cited text; no Arabic is available, so the line was translated as reported speech without quotation marks. A reference is needed (the wording is reported from Ibn Umar in the Muwatta)."},
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The verse commands the change of qiblah («فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ») but says nothing about Jerusalem or about a congregation turning in the middle of a single prayer. That detail comes from hadith reports, not the cited verse."},
+  {"h": "1p52gcx", "ref": "bukhari:1753", "issue": "The English says 'a long dua' after both the small and the middle jamrah. The cited text mentions length only after the first («وَكَانَ يُطِيلُ الْوُقُوفَ»). After the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو». Minor."},
+  {"h": "c8nqj5", "ref": "bukhari:305", "issue": "The hadith excepts only tawaf: «غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». The words '(and its sa'i) wait for purity' are the app's own inference (sa'i must follow a tawaf) and are not in the text. Minor."}
+ ],
+ "unsure": [
+  {"h": "ns2gcj", "what": "No refs. The translation follows the English, but the school positions on raml in a later tawaf (Hanafi/Shafi'i yes, Hanbali no, Maliki only for one who did no arrival tawaf) cannot be checked from the sources given."},
+  {"h": "knse9g", "what": "The Maliki point (stop the Umrah talbiyah on entering the Haram) is not in the cited texts. The translation follows the English. Maliki works distinguish by where ihram was made, so a scholar should confirm the English."}
+ ]
+}

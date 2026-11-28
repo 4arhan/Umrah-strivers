@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  { "h": "zbhuad", "what": "'A short ride' was given as تھوڑا سا سفر (a short trip), which does not tell the pilgrim it is by car rather than on foot; now گاڑی سے تھوڑا سا سفر." },
+  { "h": "wq6gcs", "what": "'easily-missed' was rendered نظر سے رہ جاتی ہے, which is not idiomatic Urdu; now نظروں سے اوجھل رہ جاتی ہے." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

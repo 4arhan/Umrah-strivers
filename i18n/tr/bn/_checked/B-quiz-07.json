@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "cwwq6r",
+   "what": "The generic woman in the question took the honorific verb হালাল হন, while the rest of the batch (and the answer options for this question) use the plain forms the term sheet asks for when a ruling speaks of a generic person (সে, ছোট করে). Changed it to হালাল হয়."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "The answer says Dhuhr and Asr were prayed at Arafah \"two rakahs each\". Neither cited text gives a number of rakahs. Muslim 1218 has only ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا, which supports one adhan and two iqamahs. Bukhari 1662 has فَهَجِّرْ بِالصَّلاَةِ and يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ, which supports joining them at Dhuhr time. The shortening is well known, but it needs a different reference. Translated as the English has it."
+  },
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "The answer gives the amount a woman trims: \"a fingertip's length\". The cited text says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ (women do not shave; they trim). It gives no amount. The fingertip measure (أنملة) comes from the scholars, not from this hadith. Translated as the English has it."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1qwxz32",
+   "what": "The term sheet requires রিয়াজুল জান্নাহ for the Rawdah. That name literally means \"gardens of Paradise\", so the question gives away its own correct option (জান্নাতের বাগানসমূহের একটি বাগান, B-quiz-05) to anyone who knows the Arabic. I kept the term sheet form; someone should decide whether the quiz needs a different wording here."
+  }
+ ]
+}

@@ -47,18 +47,18 @@
    "dic"
   ],
   "H": [
-   "muharram",
-   "safar",
-   "rabiʻ I",
-   "rabiʻ II",
-   "jumada I",
-   "jumada II",
-   "rajab",
-   "shaʻban",
-   "ramadán",
-   "shawwal",
-   "dhuʻl-qiʻdah",
-   "dhuʻl-hijjah"
+   "Muharram",
+   "Safar",
+   "Rabi al-Awwal",
+   "Rabi al-Thani",
+   "Yumada al-Ula",
+   "Yumada al-Ajira",
+   "Rayab",
+   "Sha'ban",
+   "Ramadán",
+   "Shawwal",
+   "Dhul Qa'da",
+   "Dhul Hiyya"
   ],
   "P": [
    "Fayr",
@@ -68,7 +68,7 @@
    "Isha"
   ]
  },
- "note": "",
+ "note": "Traducido por software y cotejado línea por línea con el inglés y con los textos árabes de los hadices y del Corán. Ningún sabio ni editor nativo lo ha revisado todavía. Una línea sin traducción permanece en inglés.",
  "quran": "Muhammad Isa García",
  "checked": ""
 }
