@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1t0vz4y",
+   "what": "The note on how the translations were made said «وقد رُوجعت سطرًا سطرًا؛ ولم يراجعها بعد أي عالم أو محرر». It used the same verb (راجع) for 'checked' and for 'reviewed', so it read 'reviewed line by line' and then 'no scholar has reviewed them'. That blurs the one distinction the note exists to make. It now reads «وقد فُحصت سطرًا سطرًا»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "fsmsen",
+   "ref": "muslim:2733",
+   "issue": "The English quotes the angel: \"Amin, and for you the same\". refs has no text for Muslim 2733 (the tool says not to guess its wording), so the quoted words cannot be checked against the Arabic or copied from it. The translation gives them as reported speech without quotation marks («فيؤمّن الملك على دعائك، ويقول إن لك مثل ذلك»). The Arabic text of this number is needed."
+  }
+ ],
+ "unsure": []
+}

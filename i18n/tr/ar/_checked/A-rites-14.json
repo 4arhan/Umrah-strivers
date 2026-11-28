@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1h209m0",
+   "what": "The last day for the hady was «إلى غروب شمس يوم {5} … أو إلى يوم {6} عند كثير من العلماء المعاصرين». Because «إلى» is repeated, the second view reads as 'until the {6}th', which can mean until that day begins. The English means until sunset on the {6}th. It now reads «… أو يوم {6} …», so «يوم {6}» depends on «غروب شمس» just as «يوم {5}» does. This matches the wording of the hady line in A-rites-01 (15bdee1)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1h209m0",
+   "ref": "quran:2:196",
+   "issue": "The English cites the verse for a hady owed by Tamattu' or Qiran. The verse names only Tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». The hady for Qiran comes from the majority's reading of the verse, not from its wording. Earlier batches reported the same point for similar lines."
+  }
+ ],
+ "unsure": []
+}

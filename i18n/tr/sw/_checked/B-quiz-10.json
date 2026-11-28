@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "changed": 2,
+  "serious": [
+    {
+      "h": "u0v1r6",
+      "what": "Unnatural word order in a kids question (\"siku muhimu kuliko zote ya Hija\"); rewritten as \"siku ya Hija iliyo muhimu kuliko zote\", avoiding \"muhimu zaidi ya Hija\", which would read as \"more important than Hajj\"."
+    },
+    {
+      "h": "1mkcn8o",
+      "what": "\"bila swala ya sunna kati yake\" used a singular possessive for the gap between two prayers; changed to \"kati ya swala hizo mbili\". Meaning otherwise matches the English and Muslim 1218 (wa lam yusabbih baynahuma shay'an)."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "1oq14a5",
+      "ref": "muslim:1374",
+      "issue": "The English says the Prophet declared sacred \"what lies between its two mountains\". The cited Muslim 1374 says \"ما بين مأزميها\" (between its two passes, [a]) and \"ما بين لابتي المدينة\" (between the two lava fields of Madinah, [e]); \"its two mountains\" (جبليها) is not in this text. Minor; the translation follows the English (milima yake miwili)."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "ioi44q",
+      "what": "The English repeats the same ruling twice (\"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\"). The translation keeps both sentences faithfully; the English probably needs one of them removed, and the Swahili then with it."
+    }
+  ]
+}

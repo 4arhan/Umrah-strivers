@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "3g9kqi",
+   "what": "\"madhehebu ya Maliki yanaongeza damu kwa asiyeweza\" reads literally as \"the Malikis add blood for the one unable\" (kuongeza damu is the everyday phrase for boosting blood or a transfusion) and does not say a dam is owed; changed to the wording used elsewhere in the pack: \"madhehebu ya Maliki yanaongeza kwamba asiyeweza bado inamlazimu kutoa damu\". Same fix in 70at2c and 1mjac6s."
+  },
+  {
+   "h": "1izjr7f",
+   "what": "\"yanalazimisha damu au fidia\" (they require blood or a fidyah) dropped kutoa, which the term sheet requires so that damu reads as the penalty sacrifice and not as blood; now \"yanalazimisha kutoa damu au fidia\". Same fix in 1rut39b."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1hpu7i4",
+   "what": "\"madhehebu ya Maliki yanaongeza damu kwa asiyeweza\" reads literally as \"the Malikis add blood for the one unable\" (kuongeza damu is the everyday phrase for boosting blood or a transfusion) and does not say a dam is owed; changed to the wording used elsewhere in the pack: \"madhehebu ya Maliki yanaongeza kwamba asiyeweza bado inamlazimu kutoa damu\". Same fix in 1eplxfr."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fsmsen",
+   "what": "muslim:2733 has no text in refs, so the quoted words of the angel could not be checked against the Arabic; the Swahili follows the English faithfully and matches A-plan-04 4i5sji."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "changed": 1,
+  "serious": [
+    {
+      "h": "1cvbcgq",
+      "what": "Word order: \"Barabara ya waenda kwa miguu ya {1} km\" read as \"feet of {1} km\"; moved the length next to the avenue (\"Barabara ya {1} km ya waenda kwa miguu\") and fixed the spelling kando kando to kandokando."
+    }
+  ],
+  "source_issues": [],
+  "unsure": []
+}

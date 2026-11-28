@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "4i5sji",
+   "ref": "muslim:2733",
+   "issue": "The English quotes the angel: \"Amin, and for you the same\". refs has no text for Muslim 2733 (the tool says not to guess its wording), so the quoted words cannot be checked against the Arabic or copied from it. The translation gives them as reported speech without quotation marks («فيؤمّن الملك على دعائك، ويقول إن لك مثل ذلك»). The Arabic text of this number is needed."
+  }
+ ],
+ "unsure": []
+}

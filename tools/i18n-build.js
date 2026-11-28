@@ -19,9 +19,10 @@ const COLL = { 'Bukhari': 'bukhari', 'Muslim': 'muslim', 'Tirmidhi': 'tirmidhi',
 function refsOf(u) {
   const out = (u.sr || []).slice();   // the source field beside the line (a dua's meaning and its verse)
   if (!u.n) return [...new Set(out)];
-  // "Bukhari {1}, {2}" and "Bukhari {1}–{2}" name two hadith of one collection; a Quran range stays one reference (its verses are fetched as a range)
+  // "Bukhari {1}, {2}" and "Bukhari {1}–{2}" name two hadith of one collection; "Quran {1}, {2}" two verses when each
+  // number is a surah:ayah, while "Quran {1}–{2}" (2:196–197) stays one reference: its verses are fetched as a range
   u.k.replace(/(Bukhari|Muslim|Tirmidhi|Abu Dawud|Nasai|Ibn Majah|Muwatta|Ahmad|Quran) \{(\d+)\}((?:\s*(?:,|–|-|and|&)\s*\{\d+\})*)/g, (a, c, i, more) => {
-    [i].concat(c === 'Quran' ? [] : (more.match(/\{(\d+)\}/g) || []).map(x => x.slice(1, -1))).forEach(j => { const n = u.n[+j - 1]; if (n) out.push(COLL[c] + ':' + n); });
+    [i].concat((more.match(/\{(\d+)\}/g) || []).map(x => x.slice(1, -1)).filter(j => c !== 'Quran' || /:/.test(u.n[+j - 1] || ''))).forEach(j => { const n = u.n[+j - 1]; if (n) out.push(COLL[c] + ':' + n); });
     return a;
   });
   return [...new Set(out)];
