@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "smxvrx",
+   "what": "The quoted hadith of Masjid Quba said baginya pahala umrah (he has the reward of an Umrah). The Arabic of Ibn Majah 1412 is كَانَ لَهُ كَأَجْرِ عُمْرَةٍ, like the reward of an Umrah; the quotation now reads baginya pahala seperti pahala umrah, which keeps the English sense and does not put more than the Arabic in the Prophet’s mouth."
+  },
+  {
+   "h": "8lhxz6",
+   "what": "The Hanbali time for those who could not stone, the next day after midday, was given as esok selepas gelincir matahari; esok reads as tomorrow from the moment of reading. Changed to keesokan harinya (the following day)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
