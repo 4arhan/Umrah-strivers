@@ -41,7 +41,12 @@ for (const ref of refs) {
   const s = +m[1], a = +m[2], b = +(m[3] || m[2]); quran.verses[ref] = {};
   for (const l of Object.keys(QURAN)) {
     const parts = [];
-    for (let v = a; v <= b; v++) { const d = J(get('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/' + QURAN[l][0] + '/' + s + '/' + v + '.json')); if (d && d.text) parts.push(String(d.text).replace(/\s+/g, ' ').trim()); else qMiss++; }
+    for (let v = a; v <= b; v++) {
+      let d = J(get('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/' + QURAN[l][0] + '/' + s + '/' + v + '.json'));
+      // the CDN sometimes refuses a single verse that the whole-chapter file has
+      if (!(d && d.text)) { const ch = J(get('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/' + QURAN[l][0] + '/' + s + '.json')); d = ch && (ch.chapter || []).find(x => +x.verse === v); }
+      if (d && d.text) parts.push(String(d.text).replace(/\s+/g, ' ').trim()); else qMiss++;
+    }
     if (parts.length === b - a + 1) quran.verses[ref][l] = parts.join(' ');
   }
 }
