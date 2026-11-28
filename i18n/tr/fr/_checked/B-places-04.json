@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "18pscid",
+   "what": "The quotation of Quran 9:108 was « fondée dès le premier jour, sur la piété »: it added \"dès le premier jour\", which the English quotes do not have (\"founded on taqwa\"). Now Hamidullah shortened to the part the English quotes, with the cut marked: « fondée […] sur la piété »."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1vkbydi",
+   "ref": "bukhari:3364; bukhari:3365",
+   "issue": "Minor. \"at the spot where baby Isma'il had been left\": in 3364 Ibrahim left mother and child «عِنْدَ دَوْحَةٍ، فَوْقَ زَمْزَمَ» (by a large tree, above Zamzam) and the angel appears «عِنْدَ مَوْضِعِ زَمْزَمَ» (at the place of Zamzam); 3365 has «فَوَضَعَهَا تَحْتَ دَوْحَةٍ». The place was near, but neither text says the water came out at the very spot where the child was left. The French follows the English."
+  }
+ ],
+ "unsure": []
+}

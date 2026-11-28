@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305; bukhari:1650",
+   "issue": "The English cites these two narrations for a woman entering ihram at the miqat while menstruating (\"ihram does not require purity\"). Neither shows that: in 305 Aisha got her period at Sarif, after setting out in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), and in 1650 she arrived in Makkah already menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). The command in both excludes only the tawaf of the House («غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي»). Delaying the sa'i is not commanded; 1650 only reports that she had done neither («وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»). The French follows the English."
+  },
+  {
+   "h": "160ekxd",
+   "ref": "abudawud:1984; abudawud:1985",
+   "issue": "\"Trim, never shave\": both narrations say only «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» (1985: «الْحَلْقُ»), that shaving is not incumbent on women and only shortening is. They do not forbid shaving; \"never\" is the ruling of the scholars, not the wording of the text. The French follows the English («ne les rasez jamais»)."
+  },
+  {
+   "h": "a6q837",
+   "ref": "abudawud:1984; abudawud:1985",
+   "issue": "\"Women never shave\" is put on these narrations, but the Arabic says only that shaving is not incumbent on women («لَيْسَ عَلَى النِّسَاءِ حَلْقٌ ... إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ»); the quoted English itself is faithful. Neither narration has the fingertip measure (no «أَنْمُلَة» or any length). The French follows the English."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "xlrw17",
+   "what": "The second hadith quotation is built into the sentence (\"— et « tous les chemins … »\") but its full stop stood inside the guillemets. French puts it after »: « … lieu de sacrifice ». Il doit …"
+  },
+  {
+   "h": "ynw32a",
+   "what": "Same typography error: the quotation of Aisha continues the sentence (\"ceux qui … « ont accompli un tawaf … »\"), so the full stop goes after »: « … revenus de Mina ». Les quatre écoles …"
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

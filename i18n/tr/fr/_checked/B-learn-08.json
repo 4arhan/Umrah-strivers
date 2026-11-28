@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "tlyzsv",
+   "ref": "bukhari:305; bukhari:1650",
+   "issue": "The English cites these two narrations for a woman entering ihram at the miqat while menstruating (\"ihram does not require purity\"). Neither shows that: in 305 Aisha got her period at Sarif, after setting out in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), and in 1650 she arrived in Makkah already menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). The command in both excludes only the tawaf of the House («غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي»). Delaying the sa'i is not commanded; 1650 only reports that she had done neither («وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»). The French follows the English."
+  }
+ ],
+ "unsure": []
+}
