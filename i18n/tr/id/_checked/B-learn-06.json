@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "12rilp", "what": "\"jika jadwal penerbangan tiba lebih dulu\" reads in Indonesian as the arrivals timetable (jadwal penerbangan tiba = arrival flight schedule), which blurs \"if the flight comes first\" (her flight home is due before she is pure). Now \"jika waktu penerbangan datang lebih dulu\"."},
+  {"h": "1jpzmdo", "what": "\"Getting around\" was \"Berkeliling\", which means touring or wandering around. The section is about getting from place to place (the train, taxis, buses, hotel shuttles), so it is now \"Cara bepergian\"."},
+  {"h": "1sv0p8w", "what": "\"Tips keramaian dan waktu\" was too compressed to read naturally (\"tips crowd and time\"). Now \"Tips menghadapi keramaian dan memilih waktu\", which matches the section: when tawaf is least crowded and when to arrive before a prayer."}
+ ],
+ "source_issues": [
+  {"h": "12rilp", "ref": "bukhari:305", "issue": "The English cites Bukhari 305 for \"delays tawaf — and the sa'i after it — until she is pure\". The Arabic of Bukhari 305 names only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». It says nothing about sa'i. Putting sa'i off follows from the ruling that sa'i comes after a valid tawaf, so it is an inference and not words of this narration (the wording «وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ» is in other narrations, such as the Muwatta, not in this one). Also, in this narration she was already in ihram when her period began at Sarif, so the hadith does not itself say that a menstruating woman assumes ihram at the miqat. The translation follows the English as it is."}
+ ],
+ "unsure": [
+  {"h": "h53sy5", "what": "\"another narration adds 'and a cure for illness' (al-Tayalisi, al-Bazzar)\" cites no source that refs shows, so the wording «وشفاء سقم» and its attribution could not be checked. It is translated as given (\"dan obat bagi penyakit\", HR. Ath-Thayalisi, Al-Bazzar). The names Ath-Thayalisi and Al-Bazzar are not on the term sheet; I used the usual Indonesian spelling, which should be confirmed and added."}
+ ]
+}

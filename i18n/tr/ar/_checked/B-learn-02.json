@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "a7ll9d", "what": "\"in ihram or not\" was written محرمين كانوا أو غير محرمين without the marks the term sheet requires, so it reads as مُحرَّمين (forbidden ones); now مُحرِمين كانوا أو غير مُحرِمين."},
+  {"h": "xgttbf", "what": "\"count you a resident and pray four rakahs here\" was rendered ويصلون هنا أربع ركعات (the Hanafis and Shafi'is pray four), which leaves the pilgrim's own ruling unstated; now فتصلي هنا أربع ركعات."},
+  {"h": "uyxg4g", "what": "The imperative \"delegate\" was the bare وكل, which can be read as وكُل (and eat); now وكّل, as in the other stoning lines."},
+  {"h": "a6ksnk", "what": "فهي عبادة طويلة had no antecedent and attached to زمزم (\"Zamzam is a long worship\"); now فرحلتك عبادة طويلة كالماراثون، لا سباق سرعة."},
+  {"h": "1ihcdg1", "what": "\"it disturbs others\" was made stronger as يؤذي الآخرين (harms others); now يشوش على الآخرين."}
+ ],
+ "source_issues": [
+  {"h": "xgttbf", "ref": "bukhari:1653", "issue": "The line says the prayers Dhuhr to Fajr at Mina are \"shortened not combined (Bukhari 1653, 1655)\". Bukhari 1653 says only where he prayed Dhuhr and Asr on Tarwiyah: «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». It says nothing about shortening (قصر), not combining, or praying through to Fajr. The second number, Bukhari 1655, is not listed in refs, so the claim about shortening cannot be checked against a listed source."},
+  {"h": "rwudrb", "ref": "bukhari:1607", "issue": "The line cites Bukhari 1607 for tawaf and sa'i being valid in a wheelchair, in the electric carts and on the upper floors. The text has only tawaf while riding: «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ». Sa'i and the upper floors are not mentioned, so they rest on analogy, not on the text."},
+  {"h": "12014pl", "ref": "bukhari:1691", "issue": "The line cites this narration for Qiran being what the Prophet did. The narrator's own word is «تَمَتَّعَ رَسُولُ اللَّهِ ... بِالْعُمْرَةِ إِلَى الْحَجِّ». In substance it describes Qiran («فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ ... ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ»), so the claim rests on the usual scholarly reading of تمتع here as Qiran. A reader who checks the reference will see تمتع."}
+ ],
+ "unsure": []
+}

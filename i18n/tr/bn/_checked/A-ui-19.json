@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "7w1uhi", "what": "Option for 'One prayer in Masjid an-Nabawi is better than…' added 'নামাজের চেয়ে' ('than'), which repeats the comparison already in the Bengali question ('…যার চেয়ে উত্তম, তা হলো…') and breaks consistency with the sibling options B/D of the same question (A-ui-03, B-quiz-07: 'অন্যত্র {1} নামাজ'). Now 'A. অন্যত্র {1} নামাজ (মসজিদুল হারাম ছাড়া)'."},
+  {"h": "aus3af", "what": "Same doubled 'than' in the option of the same question; now 'C. অন্যত্র {1} নামাজ', matching the other options."},
+  {"h": "bt83ee", "what": "Broken correlative 'যে অনূদিত লাইনে … তার প্রতিটি' (singular relative with 'each of them'); now 'যেসব অনূদিত লাইনে … তার প্রতিটি'."},
+  {"h": "rc28nb", "what": "'computed ±{3} min' rendered as the clumsy 'হিসাব করে বের করা, ±{3} মিনিট'; aligned with the app's other lines for the same phrase: 'হিসাব করা সময় ±{3} মিনিট'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

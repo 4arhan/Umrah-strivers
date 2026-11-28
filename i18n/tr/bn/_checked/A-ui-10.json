@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "vuco",
+   "what": "The Asr button “Standard” read “সাধারণ”, but the line that explains the two Asr settings (A-ui-11 eionq, “Shadow one length (standard) or two (Hanafi)”) calls the same setting “প্রচলিত”. The button now reads “প্রচলিত”, so it matches the explanation shown beside it."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "vuco",
+   "what": "I changed this to “প্রচলিত” so it matches A-ui-11 eionq. But in Bangladesh most mosques use the Hanafi Asr time, so a Bengali reader may take “প্রচলিত” (customary) to mean the method used at home. “স্ট্যান্ডার্ড” or “শাফেয়ী, মালিকী, হাম্বলী” could be clearer. If the wording changes, it has to change in both lines, and eionq is outside this batch."
+  },
+  {
+   "h": "8v7xno",
+   "what": "The line quotes Sahih Muslim (“Is there Hajj for this one?” … “Yes, and you will have a reward”) but has no refs, so I could not check it against the Arabic. The Bengali follows the English and uses the same wording as B-learn-04 4ecaak. From memory the Arabic is أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ (Muslim 1336), which the line matches, but there is no ref to cite."
+  }
+ ]
+}

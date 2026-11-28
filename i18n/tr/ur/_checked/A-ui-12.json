@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "7rwg2w", "what": "\"{1} pebbles\" was a plain string with the plural کنکریاں; the term sheet requires one/other forms when the number changes the noun (کنکری / کنکریاں). Now a plural object."},
+  {"h": "179mj6g", "what": "Same plural problem in \"{1} pebbles each\": made a one/other object (کنکری / کنکریاں)."},
+  {"h": "1xj2zr9", "what": "Same plural problem in \"Collect {1} small pebbles\": made a one/other object (چھوٹی کنکری / چھوٹی کنکریاں)."},
+  {"h": "180bmbl", "what": "\"مؤطا میں ابن عباس\" read as \"Ibn Abbas in the Muwatta\" with nothing to say it is his narration; aligned with the pack's established chip wording (B-quiz-08: مؤطا میں ابن عمر کی روایت): مؤطا میں ابن عباس کی روایت (کتاب الحج؛ موقوف، صحیح)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1mnaxrj", "what": "\"Essentials Home\" is rendered ضروری ہوم, which reads as \"necessary Home\". It is kept because the pack already uses it as the feature's name (A-ui-06 glztpc), but a native editor may prefer a clearer name such as سادہ ہوم; any change must be made in every batch at once."},
+  {"h": "1i41711", "what": "\"I am a…\" is rendered میں ہوں…, ahead of the Brother / Sister / Both buttons. The word order is inverted but understood in UI; left as is."}
+ ]
+}

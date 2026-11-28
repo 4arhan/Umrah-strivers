@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "182qyp",
+   "what": "\"{1} habit-days logged of {2}\" was rendered as \"{2} میں سے {1} دن کی عادتیں درج ہو گئیں\" (habits of {1} days logged, out of {2}), which counts days, not habit-days. It also did not match the full line p2rrkj on the same Home card. Changed to \"عادتوں کے {2} دنوں میں سے {1} درج\"."
+  },
+  {
+   "h": "1gijy6a",
+   "what": "\"Daily tracker\" was \"روزانہ ٹریکر\", but the same feature is \"روزانہ کا ٹریکر\" elsewhere in the pack (yfx24s). Made it the same."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "116w7no",
+   "what": "\"moh.gov.sa (PDF)\" writes PDF as \"پی ڈی ایف\", while the rest of the pack keeps PDF in Latin letters (12xvzys, iduglj, ex89uh). The checker refuses this line when it is in Latin letters only (\"not in the language’s script\"), so it is left as it was. The checker rule or the wording needs a decision."
+  }
+ ]
+}

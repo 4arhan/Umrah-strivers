@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "12agba1",
+   "what": "The camp pin was called «العلامة» (the mark), but the pin sheet title and the next toast call it «الموقع المحفوظ» («موقعي المحفوظ»، «أُزيل الموقع المحفوظ»). Changed to «✓حُفظ الموقع على هذا الهاتف فقط» so it is the same name throughout."
+  },
+  {
+   "h": "4a517w",
+   "what": "«احتفظت بالنسخة الاحتياطية» without vowel marks can be read as «I kept» or «she kept» as well as «you kept». Made it passive and unambiguous, as the other toasts are: «✓احتُفظ بالنسخة الاحتياطية»."
+  },
+  {
+   "h": "1v3eelu",
+   "what": "There was no space after the dash («—الصقه»). Fixed to «✓نُسخ الرابط — الصقه في Safari أو Chrome», which matches the other copied-link toast."
+  },
+  {
+   "h": "1pt2c44",
+   "what": "«فتحت الخزنة» can be read as «I opened» or «you opened». Marked it passive: «فُتحت الخزنة»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

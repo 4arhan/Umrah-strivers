@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "eionq", "what": "The Asr explanation called the one-shadow method (عام) while the button beside it (A-ui-10 vuco, 'Standard') says معیاری; the note now names the button the pilgrim taps: سایہ ایک مثل (معیاری) یا دو مثل (حنفی)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "p636r0", "what": "'{2}st day' of tashriq is written {2}واں دن as the term sheet says, but this line only ever shows 1, and Urdu writes 1st, 2nd and 3rd as پہلا، دوسرا، تیسرا, never 1واں. The same applies to 1fvukv1 ({2}nd, only 2) and t80k5l ({2}rd, only 3). The pack uses the same form everywhere (ایامِ تشریق · {1}واں دن), so I left it. The term sheet should decide, for example ایامِ تشریق · دن {2}."},
+  {"h": "4d9jv8", "what": "'They are a…' (وہ ہیں…) sits before the buttons مرد / خاتون. Urdu puts the verb last, so the prompt reads a little inverted. It is understandable and I left it; a native editor may prefer another prompt."}
+ ]
+}

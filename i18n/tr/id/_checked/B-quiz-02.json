@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1y5jw0w",
+   "what": "'Hari-hari mana yang terhitung sedikit berbeda menurut mazhab' could be read as 'the days that count a little differ'. Rewritten as 'Mazhab-mazhab sedikit berbeda pendapat tentang hari mana saja yang terhitung', so it clearly says the schools differ a little on which days count. The Kemenag verse text is unchanged."
+  },
+  {
+   "h": "cl9clp",
+   "what": "'Lulus dulu Level {1}' had colloquial word order, and 'sertifikat tetap mensyaratkan semua level lulus' said that the levels pass rather than the pilgrim. Now 'Lulus terlebih dahulu di Level {1} … sertifikat tetap memerlukan kelulusan di semua level', which also matches the identical lock lines in B-quiz-01."
+  },
+  {
+   "h": "m4a119",
+   "what": "Same fix as cl9clp, for the Umrah version of the lock line."
+  },
+  {
+   "h": "szyeo5",
+   "what": "The quiz stem rendered كفارة as 'kafarat'. Everywhere else in the app, this same hadith is 'Umrah ke umrah adalah penghapus bagi …' (A-ui-02, A-ui-03, B-quiz-07). Aligned to 'penghapus bagi…' so the stem reads together with its answer option 'Dosa-dosa yang dilakukan di antara keduanya'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "7ws2gq",
+   "ref": "muslim:1218",
+   "issue": "The line says the Prophet ﷺ said all of Arafah is a place of standing. The text of Muslim 1218 shown by refs (Jabir's long narration) has only his own standing at the rocks: فَجَعَلَ بَطْنَ نَاقَتِهِ الْقَصْوَاءِ إِلَى الصَّخَرَاتِ … فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ. It does not contain وَعَرَفَةُ كُلُّهَا مَوْقِفٌ. Those words are in the short narration filed under the same number (1218c), and in Abu Dawud 1936: وَقَفْتُ هَا هُنَا بِعَرَفَةَ وَعَرَفَةُ كُلُّهَا مَوْقِفٌ. Add abudawud:1936, as the related line qff0uu does."
+  },
+  {
+   "h": "1elr0v5",
+   "ref": "muslim:1218",
+   "issue": "'Anywhere in Arafah counts' cites only Muslim 1218, and the text shown has no وَعَرَفَةُ كُلُّهَا مَوْقِفٌ (see 7ws2gq). The supporting wording is in Abu Dawud 1936, or in the short narration Muslim 1218c."
+  },
+  {
+   "h": "fhptm6",
+   "ref": "muslim:1218, abudawud:1937",
+   "issue": "The quotation 'I sacrificed here, and the whole of Mina is a place of sacrifice' (نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ) is in neither cited text. Muslim 1218 as shown only narrates ثُمَّ انْصَرَفَ إِلَى الْمَنْحَرِ فَنَحَرَ ثَلاَثًا وَسِتِّينَ بِيَدِهِ. Abu Dawud 1937 has كُلُّ مِنًى مَنْحَرٌ … وَكُلُّ فِجَاجِ مَكَّةَ طَرِيقٌ وَمَنْحَرٌ, with no 'I sacrificed here'. The exact wording is in Abu Dawud 1936 (and Muslim 1218c). The second quotation also drops طَرِيقٌ ('a road and a place of sacrifice'), but it does not change the point."
+  },
+  {
+   "h": "cac7sg",
+   "ref": "quran:2:158",
+   "issue": "The line puts 'Begin with what Allah began with' in quotation marks as the Prophet's words, but cites only Quran 2:158, which does not contain them. In Jabir's narration (Muslim 1218) the words are first person: أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ, 'I begin with what Allah began with'. The app's own line kq0cv3 quotes it that way. The imperative form comes from a different narration (an-Nasa'i), which is not cited. Either cite that narration or quote 'I begin…' with muslim:1218."
+  },
+  {
+   "h": "plwy02",
+   "ref": "bukhari:1746, tirmidhi:894",
+   "issue": "Both references follow the quotation, but the quoted words are Ibn Umar's in Bukhari 1746 only: كُنَّا نَتَحَيَّنُ فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا. Tirmidhi 894 is a different narration from Jabir about the Prophet ﷺ: كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ. It supports the timing, not the wording."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {"h": "h53sy5", "ref": "al-Tayalisi, al-Bazzar (no refs entry)", "issue": "The English quotes a further narration, 'and a cure for illness' (al-Tayalisi, al-Bazzar), but the line's refs hold only ibnmajah:3062 and muslim:2473, and muslim:2473 has only «إِنَّهَا مُبَارَكَةٌ إِنَّهَا طَعَامُ طُعْمٍ», with no mention of a cure. No Arabic text is available for the addition (it is usually given as «وَشِفَاءُ سُقْمٍ», but that could not be checked against the sources). As BRIEF.md asks, the translation gives it as reported speech without quotation marks: «وتزيد رواية أخرى أنها شفاء من المرض». A ref and its text should be added."},
+  {"h": "12rilp", "ref": "bukhari:305", "issue": "The English cites Bukhari for 'delays tawaf — and the sa'i after it — until she is pure'. The Arabic excludes only tawaf: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Delaying the sa'i follows from the rule that sa'i comes after a tawaf. It is not in the cited text. Also, 'Aishah was already in ihram when her period began («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), so the text does not itself show a menstruating woman entering ihram at the miqat. The translation follows the English."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "13cgkse",
+   "what": "The hadith says الطَّاعُونُ (plague) cannot enter Madinah. It was translated as \"wabah\", which is the general word for any epidemic (Arabic وباء). Scholars keep the two apart, and Madinah has had other epidemics. The line now says \"penyakit taun\". B-learn-03 rdjwcz quotes the same hadith with \"wabah\" and needs the same fix."
+  },
+  {
+   "h": "ee5w4u",
+   "what": "\"the arrival tawaf\" was translated as \"tawaf qudum\". In Indonesian manasik usage that is only the arrival tawaf of a Hajj pilgrim, so an Umrah pilgrim would read raml and idtiba as not sunnah in their own Umrah tawaf. The line now says \"tawaf kedatangan\", which is also what B-learn-04 br9y84 uses for the same ruling."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "myyqkc",
+   "ref": "bukhari:1556",
+   "issue": "The line quotes Aishah as saying they \"performed another tawaf (between Safa and Marwah) after returning from Mina\". The Arabic given reads ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى: \"one tawaf\", not \"another\", and it does not name Safa and Marwah. The bracketed words come from the English translator. The second sa'i of the Tamattu' pilgrim is stated explicitly by Ibn Abbas in bukhari:1572 (فَإِذَا فَرَغْنَا مِنَ الْمَنَاسِكِ جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ), not by Aishah in this narration."
+  },
+  {
+   "h": "1fsal6v",
+   "ref": "muslim:1305",
+   "issue": "The whole sequence is given under \"Anas (RA):\", but \"and then rode to the House\" is from Jabir's hadith (muslim:1218: ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ), not from Anas. The muslim:1305 text supplied here is the Hafs ibn Ghiyath variant, which covers only the barber (لِلْحَلاَّقِ هَا ... فَقَسَمَ شَعَرَهُ). The stoning, the return to his place in Mina and the sacrifice are not in it."
+  },
+  {
+   "h": "1rtikte",
+   "ref": "bukhari:1190",
+   "issue": "\"exceeded only by Masjid al-Haram\" says more than the Arabic. The hadith reads خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ: al-Masjid al-Haram is excepted from the comparison, but the hadith does not say a prayer there is worth more. That comes from other narrations, which are not cited."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1h0b6q4",
+   "what": "The verse is quoted from the Kemenag translation as required: \"janganlah dia berkata jorok (rafaṡ)\". Kemenag gives rafath as \"speaking obscenely\", while the English quote and the point of the line is \"no sexual relations\". The next sentence says \"hubungan suami istri\" outright, so the ruling still comes through. Someone should confirm that following the published wording is acceptable here, and that the ṡ in rafaṡ (Kemenag's own spelling) can stay."
+  },
+  {
+   "h": "mf218e",
+   "what": "The English says the angel \"struck the ground with his heel\". The Arabic of bukhari:3364 is فَبَحَثَ بِعَقِبِهِ (dug or scraped with his heel), and the translation says \"menggali\", which follows the Arabic. I left it, because the two describe the same act. If the English is changed to \"dug\", the Indonesian already matches."
+  }
+ ]
+}

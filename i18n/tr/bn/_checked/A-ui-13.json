@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "o4vmg5",
+   "what": "\"so you never lose count\" was \"যাতে কখনো গণনা না হারান\", a word-for-word calque that does not read as Bengali. Now \"যাতে কখনো হিসাব গুলিয়ে না যায়\", the idiom the pack already uses for losing count of rounds."
+  },
+  {
+   "h": "19q68fl",
+   "what": "\"Hajj help\" was \"হজের সাহায্য\" here, but every other Hajj help line in the pack (A-ui-12) has \"হজে সাহায্য\". Now \"হজে সাহায্য\", so the same section has the same name. The rest of the line already matched the help screen (A-ui-06) and was left alone."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "6x5w9c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says one prayer in the Haram \"is worth {1} prayers elsewhere\". The Arabic says \"وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ\": better than (أَفْضَلُ مِنْ) a hundred thousand prayers, not equal to them. It is a small wording point, and the Bengali (\"{1} নামাজের সমান\") follows the English."
+  }
+ ],
+ "unsure": []
+}

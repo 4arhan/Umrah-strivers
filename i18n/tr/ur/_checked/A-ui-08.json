@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1fhpn9n", "what": "'walking times' was rendered as پیدل چلنے کے اوقات, which reads as a schedule of walking hours; changed to پیدل چلنے کا وقت (how long the walk takes)."},
+  {"h": "1n21qoe", "what": "'Booked and done?' was the clumsy calque پہلے سے بک اور مکمل ہے؟ with an added 'already'; changed to بکنگ ہو گئی اور کام ہو گیا؟"},
+  {"h": "1jyway3", "what": "Missing comma after the bold 'Meanwhile' (<1>اس دوران</1>); added ، as in the English."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

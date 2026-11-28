@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1phjo2h",
+   "what": "Hadith quote said \"jangan ... memakai cadar dan sarung tangan\", which can read as a ban on wearing the two together; the Arabic لاَ تَنْتَقِبِ ... وَلاَ تَلْبَسِ الْقُفَّازَيْنِ forbids each one, so it is now \"cadar atau sarung tangan\" (and the quotation starts with a capital)."
+  },
+  {
+   "h": "ke2rtd",
+   "what": "\"jadwal penerbangan Anda tiba\" reads as the flight landing (penerbangan tiba = arrival); the English means the time of the departing flight comes before purity. Now \"waktu penerbangan Anda tiba\"."
+  },
+  {
+   "h": "1qcsn2u",
+   "what": "\"berhenti pada waktunya\" means \"stops when it is due\" and loses the deadline in \"in time\" (before you must leave). Now \"tepat waktu\"."
+  },
+  {
+   "h": "1h1mrdb",
+   "what": "\"agar keluarga dapat berkumpul\" turned the second condition (when the men's gates are open and the family can meet afterwards) into a purpose clause; now joined with \"dan\" as in the English."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "11zcjum",
+   "ref": "tirmidhi:3925",
+   "issue": "The English sets the saying at the moment of \"Leaving for the Hijrah\". The cited Arabic gives no occasion; it says only that the narrator saw the Prophet standing at al-Hazwarah: رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ. The Hijrah setting is an inference from وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ, not something the text states."
+  }
+ ],
+ "unsure": []
+}

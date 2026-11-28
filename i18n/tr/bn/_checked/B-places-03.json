@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1r74mut",
+   "what": "The bus stop \"Al Salam Gate\" was given as বাবুস সালাম, but the stop chip that actually shows this stop (jkm9ni) and the place heading \"Bab as-Salam (Al Salam Gate)\" (apsi44) render the same name as আল সালাম গেট. Aligned to আল সালাম গেট so the stop is called one name throughout."
+  },
+  {
+   "h": "1vnmu0h",
+   "what": "\"Sultanah / Abu Bakr as-Siddiq Rd\" dropped as- (আবু বকর সিদ্দীক), unlike the displayed stop chip 14dwkhk and the place heading gzf3jk (আবু বকর আস-সিদ্দীক রোড). Aligned."
+  },
+  {
+   "h": "1nhu4f9",
+   "what": "\"Wadi Al Aqiq Madinah\" was আকীক উপত্যকা, while the place heading for the same site (1j9cx5e) and the Places link (ae4h7z) say ওয়াদিয়ে আকীক. Aligned to ওয়াদিয়ে আকীক, মদিনা."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

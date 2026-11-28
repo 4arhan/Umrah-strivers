@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "198ov0u", "what": "\"the plague\" was rendered \"wabah\", which means any epidemic, so the line claimed no epidemic of any kind can enter Madinah. Bukhari 1880 names al-ta'un. Now \"penyakit taun\", the same word B-quiz-03 uses in this question's explanation."},
+  {"h": "d1p2le", "what": "\"yang terhalang haid dari umrahnya\" was ungrammatical and unclear about what the period kept Aisyah from. Now \"yang karena haid tidak dapat mengerjakan umrahnya\" (Bukhari 1556: da'i al-'umrah)."},
+  {"h": "1wrf3xb", "what": "\"pakaian biasanya yang sopan\" reads as \"clothes, usually modest\" and does not say \"her ordinary modest clothes\". Now \"pakaian sehari-harinya yang sopan\", the same wording B-learn-05 uses for women's ihram clothing."},
+  {"h": "t4tohj", "what": "\"Mengikat cadar menutupi wajahnya\" ran two verbs together and was ungrammatical. Now \"Mengikatkan cadar untuk menutupi wajahnya\"."},
+  {"h": "ezfnc6", "what": "\"kacamata resep\" is a calque that Indonesian readers do not use. Now \"kacamata minus atau plus\", the everyday term for prescription glasses."}
+ ],
+ "source_issues": [
+  {"h": "14oby65", "ref": "abudawud:1984", "issue": "The line says to trim \"a fingertip's length\" of hair. The cited text only says \"لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ\" and gives no amount. The fingertip measure is not in it."},
+  {"h": "ajnv8i", "ref": "muslim:1218, bukhari:1662", "issue": "\"two rakahs each\" is not in either cited text. Muslim 1218 has \"ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا\", which supports one adhan and two iqamahs but gives no rakah count. Bukhari 1662 has only \"يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ\"."},
+  {"h": "87lznr", "ref": "bukhari:1840", "issue": "The text supports washing in ihram (\"يَغْسِلُ الْمُحْرِمُ رَأْسَهُ\", \"يَغْتَسِلُ\", \"اصْبُبْ\") but says nothing about changing into a clean set of ihram garments."},
+  {"h": "1q5buey", "ref": "bukhari:1764, bukhari:1691, quran:2:125", "issue": "The line says two rakahs follow the farewell tawaf and then you set off. Bukhari 1764 says only \"ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ\", with no rakahs and no departure. The two rakahs in Bukhari 1691 (\"فَرَكَعَ حِينَ قَضَى طَوَافَهُ بِالْبَيْتِ عِنْدَ الْمَقَامِ رَكْعَتَيْنِ\") come after the arrival tawaf, not the farewell tawaf."}
+ ],
+ "unsure": [
+  {"h": "s7pc2", "what": "\"should not\" is kept as \"janganlah\", a prohibition. That matches the Arabic (\"لاَ تَنْتَقِبِ الْمَرْأَةُ الْمُحْرِمَةُ\", Bukhari 1838) and how B-quiz-02 renders the same hadith. The term sheet maps \"should\" to \"sebaiknya\", which would weaken a hadith prohibition. Left as is; please confirm."}
+ ]
+}

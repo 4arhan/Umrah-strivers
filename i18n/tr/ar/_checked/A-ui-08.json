@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1kstuyc", "what": "Onboarding button 'Skip, I don't know yet' was «تخطي», which reads as the feminine imperative 'skip! (you, woman)'; a bare button action takes the verbal noun, now «تخطٍّ، لا أعرف بعد»."},
+  {"h": "11zocmq", "what": "Safety tip 'stay well away from the Kaaba wall' had lost 'well' («وابق بعيدًا عن جدار الكعبة»); now «وابق بعيدًا عن جدار الكعبة مسافة كافية»."},
+  {"h": "8m6gyw", "what": "The English dash inside the sentence ('±{1} min — not an official timetable') was kept as «— وليست»; the term sheet turns a dash inside a sentence into Arabic punctuation: now «(±{1} د)، وليست جدول مواقيت رسميًا»."},
+  {"h": "1ljqq51", "what": "Dash inside the sentence ('ticks are waiting — record the Hajj') kept as « — »; now a colon: «تنتظرك: سجّل الحج…»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

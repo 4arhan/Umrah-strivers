@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "vy92xi",
+   "what": "\"I missed the stoning time\" was rendered কংকর নিক্ষেপের সময় আমার ছুটে গেছে. That can be read as \"something of mine slipped away while I was stoning\". It now says আমার কংকর নিক্ষেপের সময় পেরিয়ে গেছে (my stoning time has passed)."
+  },
+  {
+   "h": "1td2o9z",
+   "what": "The grading hasan gharib was written হাসান গরীব. গরীব is the everyday Bengali word for \"poor\". It is now হাসান গারীব, the hadith-books spelling already used in A-rites-12."
+  },
+  {
+   "h": "18752pj",
+   "what": "The same হাসান গরীব error in the full grading line for Tirmidhi 3585. It is now হাসান গারীব, so the line matches its part 1td2o9z."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

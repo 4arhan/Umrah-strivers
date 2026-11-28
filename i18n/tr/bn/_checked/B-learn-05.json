@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "1iq2h84",
+   "what": "\"for Hajj, book only through your country’s official Hajj channel\" was rendered ‘সরকারি হজ ব্যবস্থার মাধ্যমেই’. To a Bangladeshi pilgrim ‘সরকারি’ means the government-managed Hajj package (সরকারি ব্যবস্থাপনা) as opposed to licensed private agencies (বেসরকারি ব্যবস্থাপনা), so it told them to book only the government package. It now says ‘অফিসিয়াল হজ ব্যবস্থার মাধ্যমেই’, as the English does."
+  },
+  {
+   "h": "zsy76x",
+   "what": "\"made from the women’s side of the chamber\" was ‘হুজরার নারীদের দিক থেকে’, which also reads as ‘from the women of the chamber’ (or ‘on behalf of the women’). It now reads ‘হুজরার যে পাশটি নারীদের জন্য, সেই পাশ থেকে’."
+  },
+  {
+   "h": "18oh371",
+   "what": "The scam’s pitch \"just pay a small processing fee or share your details\" was written as an আপনি imperative (‘…প্রসেসিং ফি দিন বা আপনার তথ্য দিন’), which a tired reader can take as the app telling them to pay. It is now the message’s demand: ‘…দিতে হবে বা আপনার তথ্য দিতে হবে’."
+  },
+  {
+   "h": "1p2l9mc",
+   "what": "‘ইহরাম অবস্থায় থাকা নারীরা আরোহীরা পাশ দিয়ে যাওয়ার সময়’ put two subjects side by side and was hard to parse. The clause about the riders now comes first. ‘যাকে’, a word for a person, referred to the narration and is now ‘যে বর্ণনাকে’."
+  },
+  {
+   "h": "1em97q6",
+   "what": "\"outweighs ~{2} years of prayers\" had an added ‘even’ (‘নামাজকেও ছাড়িয়ে যায়’). That is removed."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "11zcjum",
+   "ref": "tirmidhi:3925",
+   "issue": "The English says the Prophet ﷺ said this while \"leaving for the Hijrah\". The cited narration does not give that setting. It says رَأَيْتُ رَسُولَ اللَّهِ … وَاقِفًا عَلَى الْحَزْوَرَةِ (‘I saw the Messenger of Allah standing at al-Hazwarah’) and never mentions the Hijrah. وَلَوْلَا أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ fits a departure but does not date it. Also مَا خَرَجْتُ is ‘I would not have left’; the English ‘never’ is a little stronger. The translation follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "12zoj5s",
+   "what": "The quote names four Umrahs, ending with \"the Umrah with his Hajj\". The app cites Bukhari 1778 and 1780 for it, but refs shows only bukhari:1778, whose Arabic names three (عُمْرَةُ الْحُدَيْبِيَةِ … وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ … وَعُمْرَةُ الْجِعْرَانَةِ). bukhari:1780, which should hold وعمرة مع حجته, is not in refs, so the fourth item could not be checked from the sources given. ‘(al-Qada)’ is the app’s own gloss and is not in either text. The translation follows the English and was left as it is."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1mly4c3",
+   "what": "Left as is: “{1} চক্কর পূর্ণ — কাউন্টার ব্যবহার করুন” matches the same step title in A-rites-04 (1euvqt2), and the sa'i step (1hadx4y, A-rites-08 kympnn) reads “পূর্ণ” too. But the on-screen step heading in A-rites-09 (9wd5r8, #rw-rounds) reads “{1} চক্কর পূর্ণ করুন”, so this link label does not match the heading it links to. One wording should be picked for all four lines; the other batches are outside this check."
+  }
+ ]
+}

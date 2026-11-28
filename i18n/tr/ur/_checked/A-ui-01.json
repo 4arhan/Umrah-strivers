@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "emhp3w", "what": "The path to the journeys list said مزید▶سفر کے بعد▶میرے سفر, but the More segment button 'After' is translated واپسی کے بعد (A-ui-10 1akqxyh, and A-ui-13 3lcddk). A pilgrim following the path would look for a button that is not on the screen. Changed it to مزید▶واپسی کے بعد▶میرے سفر."},
+  {"h": "1gvtlol", "what": "'already booked or done' read جو چیز پہلے سے بک ہو چکی ہو یا ہو چکی ہو, the same verb twice, so it was unclear what the second choice was. Now it reads بک ہو چکی ہو یا مکمل ہو چکی ہو، اس پر ٹیپ کریں."},
+  {"h": "1h8vxy6", "what": "The counts sat after their nouns (حدیث کے حوالے {1} اور قرآن کے حوالے {2}), which reads like a table, not an Urdu sentence. Now حدیث کے {1} اور قرآن کے {2} حوالے, the number before the noun, as Urdu writes it."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "emhp3w", "what": "The More segment label 'After' is translated two ways: واپسی کے بعد in A-ui-10 (1akqxyh, the button itself) and سفر کے بعد in A-ui-02 (gzuoe5, p7u44f, in the same More▶After▶My journeys path). I matched the button. A-ui-02 needs the same change, or all three need to agree on one label, so the path matches the screen."},
+  {"h": "blgo2e", "what": "'electrolytes' is given as او آر ایس (ORS) here and in ig9ws6. This is what Pakistani pilgrims buy and what they call it, but it is narrower than the English. I left it as it is. الیکٹرولائٹس would be the literal word if the stricter one is wanted."}
+ ]
+}

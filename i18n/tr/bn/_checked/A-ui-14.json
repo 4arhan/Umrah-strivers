@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "q5ng3b", "what": "\"Keep it alive\" was rendered literally as একে জীবন্ত রাখুন (keep it living), and \"After you return\" as ফেরার পর; the visible card says ফিরে আসার পর and ধরে রাখুন→, so the screen reader heard different words. Now ফিরে আসার পর — ধরে রাখুন."},
+  {"h": "1r04w8w", "what": "\"Before you fly\" was রওনার আগে, but the visible stage card says বিমানে ওঠার আগে; the aria-label now matches it: বিমানে ওঠার আগে — প্রস্তুতি শুরু করুন."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

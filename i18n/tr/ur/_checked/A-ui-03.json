@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {"h": "17iqgsa", "ref": "muslim:1350", "issue": "The Arabic that refs stores for muslim:1350 is the variant chain (وَحَدَّثَنَاهُ سَعِيدُ بْنُ مَنْصُورٍ ... وَفِي حَدِيثِهِمْ جَمِيعًا «مَنْ حَجَّ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ»). It says 'whoever performs Hajj' (مَنْ حَجَّ), not 'whoever comes to this House' (مَنْ أَتَى هَذَا الْبَيْتَ), and it stops before 'returns as the day his mother bore him' (رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ). The English line, and the English that refs shows, follow the first narration under the same number. The stored Arabic should point at that narration. The English line need not change; the Urdu follows the English."},
+  {"h": "drloe2", "ref": "bukhari:1773", "issue": "Straight after the citation the line adds '— minor sins; major sins need sincere tawbah'. The Arabic does not limit what is expiated: الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا. Limiting it to minor sins is how most scholars read the hadith, not its own words. It sits outside the quotation marks, so this is a matter of precision, not a contradiction; saying 'according to most scholars' would make it exact. The Urdu follows the English (یعنی صغیرہ گناہوں کا)."},
+  {"h": "p1uj3u", "ref": "bukhari:1782", "issue": "Precision only. The quotation is a general command, 'Perform Umrah in Ramadan'. In the Arabic the Prophet ﷺ speaks to one Ansari woman who had missed the Hajj, and conditionally: فَإِذَا كَانَ رَمَضَانُ اعْتَمِرِي فِيهِ فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ (اعْتَمِرِي is feminine singular), and the narrator adds أَوْ نَحْوًا مِمَّا قَالَ ('or words to that effect'). 'Equal to a Hajj' for حَجَّةٌ matches the published English ('in reward'). The substance is supported; the Urdu follows the English."}
+ ],
+ "unsure": []
+}

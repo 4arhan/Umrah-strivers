@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "aruvx5",
+   "what": "Quiz section name \"Ihram for Hajj & the talbiyah\" was rendered «الإحرام للحج»; the fiqh idiom and the quiz level title itself (B-quiz-01) are «الإحرام بالحج». Set to «الاختبار · الإحرام بالحج والتلبية» so the link names the section exactly as the quiz shows it."
+  },
+  {
+   "h": "y8k32v",
+   "what": "\"Nearest Haram gate\" on the hotel check-in card was «أقرب أبواب الحرم», while the field the pilgrim fills in and every other screen call it «أقرب باب للحرم». Made it the same name."
+  },
+  {
+   "h": "1u47ca6",
+   "what": "The \"study\" button on a quiz level read «دراسة», while its own screen-reader label (\"Study for Level {1}\") is «مذاكرة المستوى {1}». Changed to «مذاكرة» so the button and its label match."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

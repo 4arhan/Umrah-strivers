@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "2n9uhb", "what": "The correct answer said 'Hajinya tetap berlaku' (the Hajj remains in effect) for 'The Hajj stands'. The other options of the same question and the review screen (A-ui-10 1b6mp3i) say 'Hajinya tetap sah'. 'sah' is the term sheet's word for valid worship, and a different word on the correct option alone hints at the answer. Changed to 'Hajinya tetap sah, dan wajib membayar dam (...)'."},
+  {"h": "dvbuhk", "what": "'Tidak sama sekali' for 'Not at all' (an answer to 'At Arafah, Dhuhr and Asr are prayed…') is not the standard word order and can be misread as 'tidak sama' (not the same at all). Changed to 'Sama sekali tidak dikerjakan', which completes the question 'salat {P1} dan {P2} dikerjakan…'."}
+ ],
+ "source_issues": [
+  {"h": "c6u07r", "ref": "tirmidhi:889", "issue": "The English says the pilgrim who missed Arafah 'leaves ihram by an Umrah and repeats Hajj later'. The cited Arabic says only 'الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ' (Hajj is Arafah; whoever comes on the night of Jam' before dawn has caught the Hajj). It says nothing about leaving ihram by the acts of an Umrah or repeating the Hajj. The question's explanation gives that as Umar's ruling, which is not among the refs."},
+  {"h": "1em4hzv", "ref": "quran:2:196", "issue": "Minor. The line names 'Tamattu' and Qiran pilgrims'. The verse names only 'فَمَنْ تَمَتَّعَ بِالْعُمْرَةِ إِلَى الْحَجِّ' and then 'ذَلِكَ لِمَنْ لَمْ يَكُنْ أَهْلُهُ حَاضِرِي الْمَسْجِدِ الْحَرَامِ'. Including Qiran is the scholars' reading, which the explanation states ('Qiran counts as joining the two'). The verse itself does not name it."}
+ ],
+ "unsure": []
+}

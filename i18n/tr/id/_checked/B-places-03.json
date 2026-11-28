@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1nhu4f9",
+   "what": "The seven PLACES.q lines (10ldh5w, 1224g2o, 1t2vb3s, 1fbn4el, 1im2uln, 1nhu4f9, h62zuk) are Google Maps search queries (mapsSearch builds the Open in Maps link from them). They never appear on screen, and i18n.js does not translate links. This batch translates them correctly as names, but B-places-02 kept its q lines in English. Neither choice affects the app today. If q is ever translated before the Maps link is built, Indonesian forms such as \"Lembah Aqiq Madinah\" or \"Masjid Tujuh Madinah\" may give worse Maps results than the English. One rule should be chosen for all q lines."
+  }
+ ]
+}

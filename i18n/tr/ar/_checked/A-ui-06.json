@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "4j4eu2",
+   "what": "\"Count it anyway\" (count this throw before midday) was \"العد رغم ذلك\": it dropped the \"it\" and could be read as \"keep counting anyway\". Now \"احتسابه رغم ذلك\", where the pronoun points to the throw (الرمي)."
+  },
+  {
+   "h": "1uk6muo",
+   "what": "An English dash had been left in the middle of the sentence, and the verbal noun \"البدء\" came straight after a first-person statement: \"✓نعم، أنا على وضوء — البدء\". The term sheet turns such a dash into ، and first-person lines use a verb. Now \"✓نعم، أنا على وضوء، لنبدأ\"."
+  },
+  {
+   "h": "1dzt68a",
+   "what": "Same dash problem: \"استخدام موقعي — أنا في الفندق الآن\". Now \"استخدام موقعي، فأنا في الفندق الآن\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1wkj4wp",
+   "ref": "tirmidhi:877",
+   "issue": "The heading is about the young Prophet ﷺ and the Black Stone (the story of him setting it in place). The cited text says only «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ». It says nothing about the Prophet ﷺ or his youth, so that story needs its own reference."
+  },
+  {
+   "h": "1mmlv99",
+   "ref": "quran:37:102-107",
+   "issue": "The cited verses do not name the son: «يَٰبُنَيَّ», «وَتَلَّهُۥ لِلۡجَبِينِ», «وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمࣲ». Naming him Isma'il is the majority reading, drawn from the context of 37:101 and 37:112. The cited text does not state it."
+  },
+  {
+   "h": "ohiapz",
+   "ref": "muslim:1337",
+   "issue": "The Arabic stored for muslim:1337 is only the follow-on chain ending «ذَرُونِي مَا تَرَكْتُكُمْ». It does not contain the wording that makes Hajj obligatory, which the reference's English shows (\"Allah has made Hajj obligatory for you\"). quran:3:97 does support \"able\": «وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلۡبَيۡتِ مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلࣰا». But \"adult\" (البالغ) is in neither cited text."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1c9aubr",
+   "what": "The checker refuses \"Life with Allah\" on its own as \"not in the language’s script\", so the translator added the word \"تطبيق\" (app). That is an addition: its siblings \"Quran.com\" and \"Tarteel AI\" pass without it, and A-ui-13 keeps \"Life with Allah\" in Latin with no prefix. Kept for now; it may be better to allow the name in the checker."
+  },
+  {
+   "h": "1wncj85",
+   "what": "\"{1} care\" is the ☎ 1966 button. \"خط العناية {1}\" reads correctly, but the Arabic name the service itself uses could not be confirmed from the repository."
+  },
+  {
+   "h": "o8ijjh",
+   "what": "\"Later▶\" means \"no, today is one Hijri day later\". \"بعده▶\" is terse but matches \"◀قبله\" for \"◀Earlier\" in A-ui-07, so it was kept for consistency. Someone should look at the pair together; \"التالي▶\" with \"◀السابق\" may read more clearly."
+  }
+ ]
+}

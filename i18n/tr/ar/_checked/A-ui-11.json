@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1qy9ky4",
+   "what": "A dash inside a sentence (\"أنت مُحرِم بالفعل — فاستمر في إحرامك\") was kept as an em dash. The term sheet says a dash inside a sentence becomes ، so it is now \"أنت مُحرِم بالفعل، فاستمر في إحرامك\". The meaning was already right."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

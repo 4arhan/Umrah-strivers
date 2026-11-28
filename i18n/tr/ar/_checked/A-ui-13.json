@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "19948fi",
+   "what": "«أي ذكر» had no vowel mark, so it can be read as ذَكَر (a male) instead of ذِكر. The term sheet marks this word for that reason. It is now «أي ذِكر أو دعاء تحبه»."
+  },
+  {
+   "h": "19q68fl",
+   "what": "The prefix «المساعدة في الحج» did not match the name the source page uses for the same section everywhere else («مساعدة في الحج», as in the \"Hajj help\" label and its other lines). It now uses the same name."
+  },
+  {
+   "h": "b7dq9q",
+   "what": "This heading sits over a list of overdue tasks, but «كان ينبغي إنجازه» used a masculine singular pronoun that refers to nothing. It is now «كان ينبغي إنجازها», which agrees with the tasks."
+  },
+  {
+   "h": "9sg4yc",
+   "what": "«الدراسة→» read as the name of a section, not an action. A bare action takes the verbal noun without the article (style rule 2), so it is now «دراسة→», matching «دراسة بطاقة المعرفة لليوم» elsewhere."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

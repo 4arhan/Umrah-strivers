@@ -1,0 +1,52 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1gukkrs",
+   "what": "The Hanafi reading of \"leave the Umrah\" (setting it aside, to be made up afterwards) was rendered as উমরাকে আপাতত স্থগিত রাখা, \"keeping the Umrah suspended for now\". That suggests the Umrah stays pending and is later resumed, which is not the Hanafi view: she leaves it, and a new Umrah is made up later. Most Bengali pilgrims are Hanafi, so this matters. Changed it to উমরাকে তখনকার মতো বাদ দেওয়া, যা পরে কাজা করতে হবে."
+  },
+  {
+   "h": "exccdf",
+   "what": "The \"only\" in \"slots open only a short time ahead\" had been dropped (স্লট খোলে অল্প সময় আগে). Restored it as কেবল অল্প সময় আগে, the same wording B-learn-02 uses."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1vf02r7",
+   "ref": "quran:9:108",
+   "issue": "The English cites the verse for \"The first mosque of Islam, founded on taqwa\". The verse only says لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ, \"a mosque founded on taqwa from the first day\". It does not name Quba and does not call it the first mosque of Islam. \"From the first day\" is not \"first mosque\". Saying the verse means Quba is one tafsir view; another view, based on a hadith in Muslim, says it means the Prophet's Mosque."
+  },
+  {
+   "h": "1gukkrs",
+   "ref": "muslim:1211",
+   "issue": "The quoted words \"Your tawaf suffices for your Hajj and your Umrah\" (in Arabic يَسَعُكِ طَوَافُكِ لِحَجِّكِ وَعُمْرَتِكِ) are not in the Arabic text shown for this reference. The text shown is al-Qasim's narration from Aishah: فَكُونِي فِي حَجِّكِ فَعَسَى اللَّهُ أَنْ يَرْزُقَكِيهَا … اخْرُجْ بِأُخْتِكَ مِنَ الْحَرَمِ فَلْتُهِلَّ بِعُمْرَةٍ. The English shown for the reference is also a different narration from the Arabic. The quoted wording is in another narration under the same hadith number in Muslim, so the reference text needs to be checked."
+  },
+  {
+   "h": "wxgxcx",
+   "ref": "bukhari:1757",
+   "issue": "The hadith is about Safiyyah, whose period came after she had done tawaf al-ifadah: أَحَابِسَتُنَا هِيَ … قَالُوا إِنَّهَا قَدْ أَفَاضَتْ. قَالَ فَلاَ إِذًا. It implies that a woman who has not yet done ifadah would hold the group back, so she waits. It says nothing about staying in the first tahallul, dhikr, ghusl, sa'i, doing the tawaf after the 13th, or that \"nothing is owed\". Those come from the scholars."
+  },
+  {
+   "h": "pvjfa0",
+   "ref": "bukhari:1755",
+   "issue": "Minor. The text excuses only the menstruating woman: إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ. It does not mention postnatal bleeding (nifas) or the residents of Makkah. Those come from the scholars, by analogy."
+  },
+  {
+   "h": "1f49yrx",
+   "ref": "bukhari:1755",
+   "issue": "Minor. The quoted words \"No one should depart until the last thing he does is the House\" are the Prophet's ﷺ words in Ibn Majah 3070: لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ. Bukhari 1755 is Ibn Abbas reporting the command: أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ. The meaning is the same, but it is not the quoted wording."
+  },
+  {
+   "h": "1skkf76",
+   "ref": "bukhari:4083",
+   "issue": "Very minor. The narration cited reads هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ, \"This is a mountain that loves us and we love it\". It does not name Uhud. The English quotes it as \"Uhud is a mountain…\". The mountain meant is Uhud by the context, and that wording is found in other narrations."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "lxt8ts",
+   "what": "\"The blessed grave\" is translated as রওজা মোবারক. That is the phrase Bengali pilgrims use, and \"blessed\" is in the English, so I kept it. But the term sheet says never to add মোবারক beyond its fixed names, and this is the only bn line that uses it. A term-sheet owner should confirm it, or choose a plain alternative such as বরকতময় কবর."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "4rctu7", "what": "'{3} travel-blocking' was written {3} سفر میں رکاوٹ. That puts a singular noun after a count, and Urdu needs رکاوٹیں after any number above one. The count is {3}, so plural forms cannot fix it. Changed to {3} سفر کے لیے ضروری, which reads correctly for any number."},
+  {"h": "m6j3o4", "what": "The same wrong {3} سفر میں رکاوٹ in the plural-days line. Changed to {3} سفر کے لیے ضروری."},
+  {"h": "au62y8", "what": "The same wrong {1} سفر میں رکاوٹ in the piece of the summary line. Changed to {1} سفر کے لیے ضروری so the piece matches the full line."},
+  {"h": "1b8fedz", "what": "The title 'Virtues of Umrah & the Haram' was written عمرہ اور حرم کے فضائل. Before کے, Urdu puts both joined nouns in the oblique, so it should be عمرے اور حرم کے فضائل. The pack already writes it that way in 1p0oc9x and m4a119."},
+  {"h": "1hmvxjn", "what": "The stats label 'Hajj steps ticked' was a relative clause, حج کے مراحل جن پر نشان لگا. That is clumsy for a key-value row. Changed to the short label حج کے نشان زدہ مراحل."}
+ ],
+ "source_issues": [
+  {"h": "ro3blk", "ref": "bukhari:2731, quran:105", "issue": "This is minor. Surah 105 has no text in refs. Bukhari 2731 supports only that the elephant was held back: «حَبَسَهَا حَابِسُ الْفِيلِ». Neither cited text has the other details: the name Abrahah, the year of the Prophet's ﷺ birth, Abrahah's own building, or the people of Makkah leaving to watch from the hills. They come from the sira. The translation follows the English."},
+  {"h": "1s0nkfo", "ref": "tirmidhi:877", "issue": "This is minor. The cited text supports only the opening: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ». It does not have the rest of the story: the rebuilding of the Kaaba, the dispute between the tribes, the name al-Amin, or the cloth that one man from each tribe held. That comes from the sira. The translation follows the English."},
+  {"h": "193t4vo", "ref": "bukhari:1542, abudawud:3878", "issue": "This is minor. The line says 'he told us to wear white clothes' inside the ihram story, so a reader may take it as a ruling on the colour of ihram. Abu Dawud 3878 is general: «الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ وَكَفِّنُوا فِيهَا مَوْتَاكُمْ», which covers everyday clothes and shrouds. Bukhari 1542 only lists what the muhrim does not wear («لاَ يَلْبَسُ الْقُمُصَ وَلاَ الْعَمَائِمَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْبَرَانِسَ وَلاَ الْخِفَافَ»). Neither text mentions white ihram or 'two cloths'. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "1qfxp4j", "what": "'d' is drawn straight after the streak number (n+'<small>d</small>'), so دن sits against the digit with no space (5دن). I could not check how this renders right-to-left. It may need a space, which the app would have to add."}
+ ]
+}

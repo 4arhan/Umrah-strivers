@@ -1,0 +1,42 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "rou1h5",
+   "what": "The line left the Latin acronym PIN («آپ کے PIN سے انکرپٹڈ ہے»). Every other Urdu line about the vault calls it پن کوڈ (A-ui-04, A-ui-15, A-ui-17), so a pilgrim would see two names for the same code. It now reads «آپ کے پن کوڈ سے انکرپٹڈ ہے». The other 16 lines were checked against the English, the term sheet and the Arabic of every ref and were left as they are. The verse in dt2oo4 is Jalandhry's wording, copied exactly."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the perfume is on the man himself (أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and nothing says the cloak was perfumed. He was told two things: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ (wash off the perfume three times, and take off the cloak). So 'simply … remove it' leaves out the washing. The hadith is cited under 'forgetting or not knowing'. The man did not know the ruling, but forgetting is not in the text. 'Nothing is owed' rests only on the fact that no fidyah is mentioned. The Urdu follows the English."
+  },
+  {
+   "h": "amudi9",
+   "ref": "ibnmajah:3038",
+   "issue": "The line cites this narration for delegating the stoning when 'you cannot physically go'. The Arabic speaks only of children: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. The women were there too, and nothing was done on their behalf. Applying it to an unable adult, and to 'someone who has already stoned for themselves', is analogy, not the text. The Urdu follows the English."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679, ibnmajah:3038",
+   "issue": "Minor. (1) 'Asma stoned before Fajr': the text says وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا and قَدْ غَلَّسْنَا. She stoned in the dark, before she prayed Subh. 'Before Fajr' is the usual inference, not the words. Her departure is tied to moonset (هَلْ غَابَ الْقَمَرُ … فَارْتَحِلُوا), and the permission is given لِلظُّعُنِ (to the women). (2) Ibn Majah is cited for an unable adult appointing someone to stone. The text is about children only (فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ), so this is analogy. The Urdu follows the English."
+  },
+  {
+   "h": "dt2oo4",
+   "ref": "quran:2:196",
+   "issue": "Minor. The bold paraphrase of the verse says 'seven when you return home'. The Arabic is وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ ('when you return') and has no word for home. 'Home' is Saheeh International's bracketed gloss. The Urdu quotes Jalandhry («اور سات جب واپس ہو»), so it is not affected."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1c3cq37",
+   "what": "data.js cites Bukhari 1736 and 1722 and Muslim 1306, but refs shows only 1736 and 1306. Those two texts name only shaving before slaughter (حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ) and slaughtering before stoning (نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ). Stoning after shaving and tawaf before stoning are covered only by the general clause فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ. The day is given as يَوْمَئِذٍ in حَجَّةِ الْوَدَاعِ, not named as the Day of Nahr. Bukhari 1722 probably has the missing cases, but its text could not be seen. The Urdu «کر لو، کوئی حرج نہیں» matches افْعَلْ وَلاَ حَرَجَ and the wording already used in A-rites-09."
+  },
+  {
+   "h": "dt2oo4",
+   "what": "'Many groups can also sponsor a voucher — ask.' reads «بہت سے گروپ واؤچر کا خرچ بھی اٹھا سکتے ہیں», which means the group pays. That is the literal sense of 'sponsor'. The English does not say whether the group pays or only arranges the voucher, or that it is a hady voucher. If the app means 'arrange', the Urdu promises more than it should."
+  }
+ ]
+}

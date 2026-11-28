@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "71ophn", "what": "\"kebanyakan ulama membolehkan malam hari\" had no verb (allows night hours for what?); now \"membolehkan melontar pada malam hari\". \"mazhab Maliki menambahkan dam\" read as an odd literal; now \"menambahkan kewajiban dam\" so the Maliki ruling (a dam is owed) is clear."},
+  {"h": "1r4d7eb", "what": "\"Hajar Aswad ... diberi isyarat dari jauh\" was an unnatural passive; now \"Anda dapat memberi isyarat ke arahnya dari jauh\", matching the term sheet's wording for gesturing to the Black Stone (istilam from afar)."},
+  {"h": "1slt3tj", "what": "\"cerita-cerita yang sudah dilatih\" (stories that have been trained) read as machine-made for \"rehearsed stories\"; now \"cerita-cerita yang sudah dihafalkan\"."},
+  {"h": "1514bd", "what": "\"laporkan: kepada petugas ...\" put the colon in the wrong place; now \"laporkan kepada petugas ...\"."},
+  {"h": "1p89t50", "what": "\"lembaga amal yang status terdaftarnya dapat Anda periksa\" was unidiomatic; now \"lembaga amal yang pendaftarannya dapat Anda periksa\"."}
+ ],
+ "source_issues": [
+  {"h": "189lxxb", "ref": "bukhari:305", "issue": "The English says she delays tawaf \"and the sa'i after it\" and cites Bukhari 305, but that narration only excepts tawaf: \"فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي\". It says nothing of sa'i (delaying sa'i is a fiqh inference, since sa'i follows a tawaf, and other reports such as the Muwatta add ولا بين الصفا والمروة). Also, in this narration Aisha's period began at Sarif after she was already in ihram (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ), so it does not itself show entering ihram at the miqat while menstruating."},
+  {"h": "1q2fa7h", "ref": "abudawud:1984", "issue": "The English says \"Trim, never shave (Abu Dawud {1})\". The Arabic says shaving is not required of women and only trimming is: \"لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ\". \"Never\" is a prohibition the hadith's wording does not state; it is the scholars' ruling drawn from it."},
+  {"h": "jvpumz", "ref": "bukhari:1536", "issue": "The English says the man came \"in a perfumed cloak\". In the cited narration the perfume is on his body (\"وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\", \"اغْسِلِ الطِّيبَ الَّذِي بِكَ\") and the cloak is mentioned separately (\"وَانْزِعْ عَنْكَ الْجُبَّةَ\"). It does not say the cloak was perfumed (other narrations of the same event mention traces of khaluq on the jubbah). This is minor; \"nothing more\" agrees with the text, which orders no fidyah."}
+ ],
+ "unsure": [
+  {"h": "1514bd", "what": "\"any Haram security officer\" was given as \"petugas keamanan Masjidilharam\" as the term sheet says for the Haram staff. But the scam section covers both Haramain (Makkah and Madinah), so a reader in Madinah might take it to exclude the Prophet's Mosque. Kept per the sheet; the term sheet may need a rule for scam and safety lines that apply in both cities."},
+  {"h": "1xdz9ou", "what": "\"the mataf ring\" was given as \"lingkar mataf\". It is understandable, but I could not confirm what Indonesian pilgrims call the elevated circular mataf walkway (people also say mataf atas or jembatan mataf). Left unchanged."}
+ ]
+}

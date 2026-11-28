@@ -3,6 +3,7 @@
 //   node tools/site-shots.js              every scene, light and dark
 //   ONLY=home-arafah,lost node tools/site-shots.js
 //   OUT=/some/dir FMT=png DSF=1 node tools/site-shots.js     quick drafts to look at
+//   APP_LANG=ar ...                                          the app in one of its languages
 //
 // Each scene seeds a sample pilgrim, pins the clock (Riyadh time) and opens one screen, so a
 // re-run gives the same picture unless the app itself changed. Nothing here is a mock-up:
@@ -50,15 +51,15 @@ function serve() {
     p.on('pageerror', e => errs.push(id + ' ' + theme + ': ' + e.message));
     await p.clock.setFixedTime(new Date(now + '+03:00'));
     await p.goto(BASE + '/manifest.json');
-    await p.evaluate(([s, t, x, ul, du, jr]) => {
+    await p.evaluate(([s, t, x, ul, du, jr, al]) => {
       localStorage.clear();
-      // the app's language: English unless the scene names one; null means never chosen, so a first run shows the language sheet
-      const lg = x && 'us-lang' in x ? x['us-lang'] : 'en'; if (lg) localStorage.setItem('us-lang', lg);
+      // the app's language: English (or APP_LANG) unless the scene names one; null means never chosen, so a first run shows the language sheet
+      const lg = x && 'us-lang' in x ? x['us-lang'] : al; if (lg) localStorage.setItem('us-lang', lg);
       if (!s.onboarded) return; // a first visit: nothing else stored
       localStorage.setItem('us-settings', JSON.stringify(Object.assign({}, s, { theme: t }, s.journey === 'umrah' && s.name === 'Bilal' && s.umrahs ? { journal: jr } : {})));
       localStorage.setItem('us-umrahlog', JSON.stringify(ul)); localStorage.setItem('us-dualist', JSON.stringify(du));
       Object.keys(x || {}).forEach(k => { if (k !== 'us-lang') localStorage.setItem(k, JSON.stringify(x[k])); });
-    }, [st, theme, extra, ULOG, DUAS, JR]);
+    }, [st, theme, extra, ULOG, DUAS, JR, process.env.APP_LANG || 'en']);
     await p.goto(BASE + '/index.html'); await p.waitForTimeout(700);
     const r = await p.evaluate(async ([g, top]) => {
       try { exitFocus(); } catch (e) { }

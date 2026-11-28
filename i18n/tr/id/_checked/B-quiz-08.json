@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "4wmiy4",
+   "what": "Short level label \"Tashreeq & farewell\" was \"Tasyrik dan tawaf wada\"; the term sheet writes the days of tashreeq as hari Tasyrik, and the same level is already \"Hari Tasyrik dan tawaf wada\" in B-quiz-01, so the label now matches."
+  },
+  {
+   "h": "o0jtjb",
+   "what": "\"Umar's ruling\" was \"Ketetapan Umar\", while B-quiz-02 calls the same ruling \"keputusan Umar\". Changed to \"Keputusan Umar\" so one ruling has one name."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

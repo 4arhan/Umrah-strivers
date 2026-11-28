@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "78njuq",
+   "what": "\"kerajinan untuk memuliakan Baitullah yang telah berusia berabad-abad\" attached \"centuries old\" to the Ka'bah instead of to the craft of weaving the kiswah. Changed to \"kerajinan berusia berabad-abad untuk memuliakan Baitullah\"."
+  },
+  {
+   "h": "1emzylg",
+   "what": "The well was written \"sumur Rumah\". In Indonesian that reads as \"the house well\", and the place title above the card (B-places-02 16xkyat, A-ui-09 vq3rok) calls it \"Sumur Raumah\". Changed to \"sumur Raumah\" so the card and its title use the same name."
+  },
+  {
+   "h": "1dn0kon",
+   "what": "The button was \"Buka di Peta\", but the Places hint (B-places-02 kblsuu) calls it \"Maps\" (\"membuka Maps\"). The button opens Google Maps. Changed to \"Buka di Maps\" so the hint and the button match."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The English says a group of jinn came to the Prophet ﷺ, heard the Quran and pledged allegiance. The cited narration has no pledge of allegiance (no بيعة), and in it the Prophet ﷺ went with the jinn's caller to them: \"أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ\". The line does hedge with \"By tradition\" and \"cf.\", but the cited text supports only the recitation."
+  },
+  {
+   "h": "crp3eh",
+   "ref": "bukhari:4083",
+   "issue": "Inside quotation marks, the English has the Prophet ﷺ say \"Uhud is a mountain that loves us and we love it\". The cited narration says \"هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ\" (\"This is a mountain…\") and does not name Uhud in the quoted words. The meaning is the same, but the wording inside the quotes is not this narration's."
+  },
+  {
+   "h": "1ij0w3c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says every prayer here \"is worth {2}\". The Arabic says a prayer in al-Masjid al-Haram is better than a hundred thousand prayers elsewhere: \"أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ\". That is \"better than\", not \"equal to\". This is minor. The app's line for the Prophet's Mosque (2wfqu9) does say \"better than\"."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1emzylg",
+   "what": "The vowelled Arabic gives the well's name as رُومَة (Rumah), but the Indonesian place title elsewhere has \"Raumah\", so I aligned the description to the title. The term sheet should fix one spelling (Raumah or Rumah) for both batches."
+  }
+ ]
+}

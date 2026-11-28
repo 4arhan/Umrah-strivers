@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "afpynk",
+   "what": "The wrong option \"Ibrahim’s grave\" was rendered \"Makam Ibrahim\", which is how many Indonesians name Maqam Ibrahim itself, so the decoy read as the name of the answer and fed the common makam/maqam confusion. Now \"Kuburan Ibrahim\"."
+  },
+  {
+   "h": "5cwrkj",
+   "what": "\"talbiyah yang baru dimulai pada tanggal {1}\" read as a noun phrase (\"the talbiyah that has only just begun on the 8th\"), losing the point that the talbiyah stops at the Umrah tawaf and starts again for Hajj on the 8th. Now \"talbiyah dimulai lagi pada tanggal {1}\"."
+  },
+  {
+   "h": "malgaq",
+   "what": "The words of Quran 2:199 were reworded (\"Bertolaklah dari…\"); restored to the Kemenag wording \"Bertolaklah kamu dari tempat orang banyak bertolak\"."
+  },
+  {
+   "h": "1rr7ozp",
+   "what": "\"re-enact\" was calqued as \"menghidupkan kembali\" (revive); the Indonesian for re-enacting Hajar’s run is \"menapaktilasi\"."
+  },
+  {
+   "h": "1mqebqz",
+   "what": "\"Pada kerikil pertama di Jumrah Aqabah\" was unnatural; now \"Saat melontar kerikil pertama di Jumrah Aqabah\", matching the other time options."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1xnbo2i",
+   "ref": "abudawud:1984",
+   "issue": "The line says women must \"never shave\" and gives the hadith as its support, but the Arabic only removes the duty: \"لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ\" (shaving is not upon women; only trimming is upon them). It does not forbid shaving. The quotation itself is accurate. Translated faithfully."
+  },
+  {
+   "h": "kz7wvd",
+   "ref": "nasai:3057 · ibnmajah:3029 · muslim:1299",
+   "issue": "The Arabic texts give the size only as \"حَصَى الْخَذْفِ\" (pebbles for flicking between the fingers). \"Chickpea\", \"date stone\" and \"fingertip\" are not in the Arabic; they come from the English gloss of Nasai 3057 and from the fiqh explanation. Also, the Arabic stored for muslim:1299 (\"رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ\") is a different narration from its English, which describes the timing (forenoon on the 10th, after zawal later). Translated faithfully."
+  }
+ ],
+ "unsure": []
+}

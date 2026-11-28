@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "19kfop", "what": "'It cannot measure intention or acceptance' was rendered «ولا يقيس» (it does not measure), which drops 'cannot'. Now «ولا يمكنه أن يقيس النية ولا القبول؛ فذلك عند الله»."},
+  {"h": "1lteiza", "what": "The correct answer to 'The rites of Hajj fall on which days of Dhul Hijjah?' was a bare «✓{1}–{2}». The other options of the same question read «الأيام {1}–{2}», so the right answer stood out and did not follow the term sheet's form for ordinal ranges. Now «✓الأيام {1}–{2}»."},
+  {"h": "rfserh", "what": "'I've been before' was «جئت من قبل» ('I came before'), which speaks as if from Makkah. The pilgrim picking this option is at home planning the next trip. Now «ذهبت من قبل»."}
+ ],
+ "source_issues": [
+  {"h": "8v7xno", "ref": "Sahih Muslim (no number, no refs; the text is muslim:1336, which is in hadith.json)", "issue": "The line quotes a hadith but cites no reference, so refs gave no Arabic. The narration is Muslim 1336: «فَرَفَعَتْ إِلَيْهِ امْرَأَةٌ صَبِيًّا فَقَالَتْ أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ». The translation is kept as reported speech, as BRIEF.md says; muslim:1336 should be added to the line's refs. The hadith is about Hajj (أَلِهَذَا حَجٌّ). The line's next sentence, 'A child's Umrah is valid and rewarded', is the app's own extension and is not in the text."}
+ ],
+ "unsure": [
+  {"h": "4bw7sf", "what": "'Little Pilgrim' is «الحاج الصغير». The badge comes from kids' daily mode, which also covers Umrah trips, and the term sheet uses الحاج only for Hajj. «الحاج والمعتمر الصغير» is too long for a badge name, so the line is unchanged and needs a decision."},
+  {"h": "1bcvlc2", "what": "The label 'Jumu'ah' cites muslim:121 (Amr ibn al-As: «الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ ... وَأَنَّ الْحَجَّ يَهْدِمُ مَا كَانَ قَبْلَهُ»), which has nothing to do with Jumu'ah. The ref looks attached to the wrong line by the extractor. The translation «الجمعة» is right either way."}
+ ]
+}

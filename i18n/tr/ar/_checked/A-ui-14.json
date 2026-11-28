@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1lxjvdr",
+   "what": "'no cutting, you stay in ihram' was rendered «لا تقص شعرك، فتبقى في إحرامك»: the causal فـ makes staying in ihram the result of not cutting, as if cutting after the arrival tawaf would release the Ifrad/Qiran pilgrim. Now two separate facts, matching the visible line in A-ui-11: «دون قص الشعر، وتبقى مُحرِمًا»."
+  },
+  {
+   "h": "e5id5",
+   "what": "'One day earlier' (the −1 button for 'Hajj dates look one day off?') was «قبله بيوم», a masculine pronoun with no antecedent (the heading says «تواريخ الحج», feminine plural). Now «قبل ذلك بيوم»."
+  },
+  {
+   "h": "2hjvtv",
+   "what": "'One day later' (the +1 button) had the same problem: «بعده بيوم». Now «بعد ذلك بيوم»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

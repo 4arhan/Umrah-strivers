@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1e5jf45",
+   "what": "The definition of Maqam Ibrahim was only a relative clause with nothing to complete it (“যে পাথরের ওপর দাঁড়িয়ে ইবরাহীম (আ.) কাবার দেয়াল তুলেছিলেন”), so it read as an unfinished sentence. Changed to “সেই পাথর, যার ওপর দাঁড়িয়ে …”, which is “the stone on which …”, as the English says."
+  },
+  {
+   "h": "r262qf",
+   "what": "“Years before prophethood” was translated as “নবুওয়াতের বহু বছর আগে” (“many years before”), which overstates the time. The Quraysh rebuilding was only a few years before. Changed to “কয়েক বছর আগে”."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "The English says the Prophet ﷺ “excused those with a duty elsewhere”, in the plural, and cites this hadith. The cited text records one man’s request for one duty: «اسْتَأْذَنَ … الْعَبَّاسَ … لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». It is al-Abbas, asking to stay in Makkah for his water-giving, and the Prophet ﷺ gave him permission. Applying it to everyone with a duty, and to the sick and their carers, is an analogy the scholars draw. It is not what the cited text says."
+  },
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "The English says Hajar ran between Safa and Marwah “searching for water”. Both narrations say she was looking for a person: «تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا» in 3364, and «لَعَلِّي أُحِسُّ أَحَدًا» in 3365. In 3364 the angel is unnamed and dug “with his heel, or he said with his wing” («فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ»). Only 3365 names Jibril and the heel («فَإِذَا جِبْرِيلُ … وَغَمَزَ عَقِبَهُ عَلَى الأَرْضِ»). So that part is supported only if {2} is 3365."
+  },
+  {
+   "h": "qah78l",
+   "ref": "quran:2:144",
+   "issue": "The English says “mid-prayer the revelation came” and attaches the verse to it, then says the congregation turned as one. Verse 2:144 says nothing about a prayer in progress or a congregation turning: «قَدۡ نَرَىٰ تَقَلُّبَ وَجۡهِكَ فِي ٱلسَّمَآءِ … فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». The turning during the prayer comes from narrations that are not cited (Quba, Banu Salimah)."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "The English says everything “traces back to that night in that cave”. The cited hadith gives no time of day for the first revelation: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ». It mentions nights only for his retreats («يَتَحَنَّثُ فِيهِ … اللَّيَالِيَ ذَوَاتِ الْعَدَدِ»). It also calls the visitor «الْمَلَكُ», the angel. Jibril is identified only through Waraqa’s «النَّامُوسُ»."
+  },
+  {
+   "h": "t8lbv0",
+   "ref": "bukhari:1583",
+   "issue": "The English gives the reason for the smaller rebuilding as “when funds ran short”. The cited hadith says only «أَنَّ قَوْمَكِ لَمَّا بَنَوُا الْكَعْبَةَ اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ» and gives no reason. The shortage of funds is in other narrations, which are not cited here."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1b022n4",
+   "what": "The line quotes Quran 105:5 (“like eaten straw”) but has no refs, and i18n/src/quran.json holds surah 105 only as a note, with no text. The translation writes “ভক্ষিত তৃণসদৃশ”. That matches Muhiuddin Khan’s 105:5 as I know it (অতঃপর তিনি তাদেরকে ভক্ষিত তৃণসদৃশ করে দেন), but I could not check it against the sources. The line should get a quran:105:5 ref."
+  },
+  {
+   "h": "c565lj",
+   "what": "“Many pilgrims wear ihram from the departure airport to be safe” can mean putting on the garments or entering the state of ihram. The translation picks the garments (“ইহরামের কাপড় পরে নেন”). That fits the sentence before it, but if the app means making the intention early, it should read “ইহরাম বাঁধেন”."
+  }
+ ]
+}

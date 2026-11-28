@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1fu0rk9",
+   "what": "'Tashriq · {4}st day' is '{4}واں دن' as the term sheet prescribes and as the rest of the pack writes it, but with {4} = 1 a reader or screen reader gets '1واں دن', where Urdu says پہلا دن. Kept for consistency; a pack-wide wording without the suffix (e.g. 'ایامِ تشریق کا دن {4}') may read better."
+  },
+  {
+   "h": "1gkemq6",
+   "what": "Same as 1fu0rk9: '{4}nd day' gives '2واں دن' for دوسرا دن. Kept per the term sheet and the pack's other Tashriq lines."
+  }
+ ]
+}

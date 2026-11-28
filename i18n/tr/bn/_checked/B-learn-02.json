@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1ue1yzs",
+   "what": "The line said pointing \"with the hand\" (হাত দিয়ে ইশারা) is the sunnah and cited Bukhari 1613. But the Arabic says he pointed with an object he was holding (أَشَارَ إِلَيْهِ بِشَىْءٍ كَانَ عِنْدَهُ وَكَبَّرَ), and the English only says \"pointing\". Changed it to দূর থেকে তাকবীর বলে এর দিকে ইশারা করাই সুন্নত. This goes against the term sheet (\"gesturing to it from afar: হাত দিয়ে ইশারা করা\") for this one line only, because the line cites this hadith."
+  },
+  {
+   "h": "xt7wz4",
+   "what": "\"Combine where the sunnah combines\" was rendered as সুন্নাহ যেখানে দুই নামাজ একত্রে পড়ে, which makes the sunnah the one who prays, and it reads as machine-made. In the Shafi'i clause the verb came before its time phrase (তা-ই করেন সেখানে পূর্ণ {2} দিন থাকার পর). Rewrote both as natural Bengali (যেখানে সুন্নাহ অনুযায়ী দুই নামাজ একত্রে পড়া হয়; শাফেয়ীগণও … পূর্ণ {2} দিন থাকার পর তা-ই করেন). \"Sit when you must\" is now বাধ্য হলে বসে নামাজ পড়ুন, because বসে পড়ুন alone can be read as \"sit down\"."
+  },
+  {
+   "h": "11jpwz2",
+   "what": "The app's own sentence \"the difference is how Umrah and Hajj are joined\" gained an \"only\" (পার্থক্য শুধু … তাতে) that the English does not have. Removed it."
+  },
+  {
+   "h": "1cefkdh",
+   "what": "The \"only\" in \"slots open only a short time ahead\" had been dropped. Restored it (কেবল অল্প সময় আগে)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "xgttbf",
+   "ref": "bukhari:1653",
+   "issue": "The English says that from Dhuhr to Fajr at Mina on the 8th the prayers are \"shortened not combined (Bukhari {2}, {3})\". The cited text only says where Dhuhr and Asr were prayed: أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى. It says nothing about shortening or not combining, and nothing about Maghrib, Isha or Fajr. The second number (1655 in data.js) has no refs entry, so it could not be checked."
+  },
+  {
+   "h": "rwudrb",
+   "ref": "bukhari:1607",
+   "issue": "The English cites this hadith for \"Tawaf & sa'i: a wheelchair, the electric carts and the upper floors are fully valid\". The text only says that the Prophet ﷺ did tawaf riding a camel and touched the corner with a crooked stick: طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ. That supports riding during tawaf, by analogy. It does not mention sa'i or the upper floors."
+  },
+  {
+   "h": "12014pl",
+   "ref": "bukhari:1691",
+   "issue": "Minor. The English cites this hadith for Qiran as \"what the Prophet ﷺ himself did\", but Ibn Umar calls it tamattu': تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ … فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ. Calling it Qiran is the scholars' interpretation. That he stayed in ihram because of the hady is in the text: ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ."
+  },
+  {
+   "h": "uyxg4g",
+   "ref": "ibnmajah:3038",
+   "issue": "Minor. The hadith is about stoning on behalf of children: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. It does not mention adults who cannot stone, or a deputy who has already stoned for himself. The English only claims that its \"meaning is accepted\", so it does not misquote the text, but those details come from the scholars and not from this narration."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1ue1yzs",
+   "what": "I dropped হাত দিয়ে from the term-sheet phrase হাত দিয়ে ইশারা করা because Bukhari 1613 has بِشَىْءٍ كَانَ عِنْدَهُ. The other bn batches (B-quiz-03, B-quiz-06, A-ui-17) keep হাত দিয়ে where they do not cite this hadith. A term-sheet owner should confirm the exception, or make the sheet entry say plain ইশারা করা wherever this narration is cited."
+  }
+ ]
+}

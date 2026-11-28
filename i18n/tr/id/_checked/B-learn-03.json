@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "dnj3g0", "what": "The heading 'Jadwal penerbangan tiba sebelum Anda suci' can be read as 'the arrival flight schedule' (penerbangan tiba = arriving flight), but the line is about the flight home leaving before the woman is pure. Changed to 'Pesawat berangkat sebelum Anda suci, sedangkan tawaf ifadah belum dilakukan:'."},
+  {"h": "1pex6bs", "what": "'tanyakan kepada ulama mana yang berlaku bagi Anda' reads as 'ask which scholar applies to you' (ulama mana = which scholar). The English means ask a scholar which ruling applies. Changed to 'tanyakan kepada ulama ketentuan mana yang berlaku bagi Anda'."}
+ ],
+ "source_issues": [
+  {"h": "1gukkrs", "ref": "muslim:1211", "issue": "The quoted words \"Your tawaf suffices for your Hajj and your Umrah\" are not in the Arabic shown for muslim:1211. That narration (from al-Qasim) has 'فَكُونِي فِي حَجِّكِ فَعَسَى اللَّهُ أَنْ يَرْزُقَكِيهَا' and the umrah from Tan'im ('فَلْتُهِلَّ بِعُمْرَةٍ'), but no 'طَوَافُكِ ... يَسَعُكِ / يُجْزِئُ عَنْكِ لِحَجِّكِ وَعُمْرَتِكِ'. Those words come from another narration under the same number in Muslim, so the reference should point to that sub-narration. The English gloss shown also belongs to a different narration from the Arabic."},
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The hadith only has the Prophet ﷺ asking 'أَحَابِسَتُنَا هِيَ' (will she hold us back?) and, on hearing 'إِنَّهَا قَدْ أَفَاضَتْ', saying 'فَلاَ إِذًا'. That supports waiting for a woman who has not yet done ifadah. It says nothing about staying in the first tahallul, the timing after the {1}th, or 'The Hajj is complete and nothing is owed', and the citation sits right after that claim."},
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "The Arabic names only the menstruating woman: 'إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ'. Exempting women after childbirth (nifas) is the scholars' analogy, not in the text, and neither is the exemption for the residents of Makkah, although the line cites Bukhari for the exemptions."},
+  {"h": "1thme6g", "ref": "muslim:1378", "issue": "The quotation drops 'أَحَدٌ مِنْ أُمَّتِي' (none of my Ummah): the Arabic is 'لاَ يَصْبِرُ عَلَى لأْوَاءِ الْمَدِينَةِ وَشِدَّتِهَا أَحَدٌ مِنْ أُمَّتِي إِلاَّ كُنْتُ لَهُ شَفِيعًا ... أَوْ شَهِيدًا'. 'None patiently endures' widens the promise beyond what the text says. This is minor."},
+  {"h": "1skkf76", "ref": "bukhari:4083", "issue": "The quotation reads \"Uhud is a mountain...\", but the Arabic of this narration is 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ' ('This is a mountain...'). The name Uhud comes from the context and the chapter heading, not from the quoted words. This is minor."},
+  {"h": "1vf02r7", "ref": "quran:9:108", "issue": "The verse says 'لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَى مِنْ أَوَّلِ يَوْمٍ' (a mosque founded on taqwa from the first day). It does not name Quba or call it 'the first mosque of Islam'. Identifying it with Quba is a tafsir view, and other narrations (e.g. Muslim 1398) identify it with the Prophet's Mosque."},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "The quoted words \"No one should depart...\" ('لاَ يَنْفِرَنَّ أَحَدٌ') are Ibn Majah's. Bukhari 1755 has Ibn Abbas reporting 'أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ', the same meaning but not the Prophet's own words, so citing it for the quotation is loose. This is minor."}
+ ],
+ "unsure": [
+  {"h": "lxt8ts", "what": "'no backs turned in dua towards other worshippers' is ambiguous in English. It might mean not turning one's back on other worshippers, or not turning away from the qiblah to face the grave while making dua. The translation keeps the literal reading ('jangan membelakangi jemaah lain saat berdoa'), which needs the author to confirm what was meant."}
+ ]
+}

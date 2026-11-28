@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "xgttbf",
+   "ref": "bukhari:1653",
+   "issue": "The English says the prayers from Dhuhr to Fajr at Mina on the 8th are \"shortened not combined (Bukhari {2}, {3})\". Bukhari 1653 says only where Dhuhr and Asr were prayed on Tarwiyah: «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». It says nothing about shortening, not combining, or Maghrib, Isha and Fajr. The second number (1655 in data.js) has no refs entry. Its text in i18n/src/hadith.json, «صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم بِمِنًى رَكْعَتَيْنِ», supports shortening at Mina, but does not name the 8th or say the prayers were not combined."
+  },
+  {
+   "h": "rwudrb",
+   "ref": "bukhari:1607",
+   "issue": "The English cites this hadith for tawaf and sa'i being fully valid in a wheelchair, in the electric carts and on the upper floors. The text has only tawaf while riding: «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ». Sa'i and the upper floors are not mentioned. Those rest on analogy, not on the text."
+  },
+  {
+   "h": "12014pl",
+   "ref": "bukhari:1691",
+   "issue": "Minor. The English cites this narration for Qiran as what the Prophet ﷺ himself did, but Ibn Umar's own word is tamattu': «تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ ... فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ». Reading it as Qiran is the scholars' interpretation. The text does support staying in ihram because of the hady: «ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ»."
+  },
+  {
+   "h": "uyxg4g",
+   "ref": "ibnmajah:3038",
+   "issue": "Minor. The narration is about stoning on behalf of children: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». It does not mention adults who are unable, or a deputy who has already stoned for himself. The English only says its \"meaning is accepted\", so it does not misquote the text, but those details come from the scholars, not from this narration."
+  }
+ ],
+ "unsure": []
+}

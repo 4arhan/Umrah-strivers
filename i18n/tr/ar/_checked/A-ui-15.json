@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "vm20ow",
+   "what": "Badge condition \"Quran on {3} days\" was rendered «القرآن في {3} أيام», which reads as \"the (whole) Quran within N days\" (i.e. a khatm); changed to «{3} أيام من قراءة القرآن», matching how the same badge condition is translated elsewhere (\"Quran on {1} days\")."
+  },
+  {
+   "h": "4g0isg",
+   "what": "Flashcard mastery bar label «جديدة {1}، قيد التعلم {2}، أتقنتها {3}» put a verb with a dangling pronoun before a bare number (\"you mastered it 5\"); made it three parallel labels: «جديدة: {1}، قيد التعلم: {2}، متقنة: {3}»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "huyu8u",
+   "what": "\"e.g. {1}, {2} or Arafah\" keeps the Latin word Arafah, against the term-sheet rule on transliteration. This was left unchanged because it is the placeholder of the Sources search, whose index (citeRowHTML data-q) holds only the English text, so typing «عرفة» would find nothing. Owner to confirm, or switch to «عرفة» once that search indexes Arabic."
+  }
+ ]
+}

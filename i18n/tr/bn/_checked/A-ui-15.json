@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1rqju5d", "what": "The places search placeholder gave its example names in Bengali (কুবা, উহুদ, হেরা), but the places search only matches the English names and the Arabic (plSearchable: p.n, p.d, p.tip, p.ar), so a pilgrim who types কুবা finds nothing. The examples are back in Latin letters the way the search needs them, as the Urdu pack has them: স্থান খুঁজুন — Quba, Uhud, Hira, مسجد…"},
+  {"h": "huyu8u", "what": "The reference search placeholder said আরাফা, but the reference search only matches the English text of each source (citeRowHTML data-q), so typing আরাফা gives no results. It now says Arafah, as the Arabic and Urdu packs do: যেমন {1}, {2} বা Arafah"},
+  {"h": "e8qhp1", "what": "\"Play recitation\" on the dua cards was তিলাওয়াত চালান. In Bengali, তিলাওয়াত means reciting the Quran, so the button read as if it played Quran when it plays the Arabic of a dua. It now says পাঠ শুনুন, which also matches the visible button label শুনুন."},
+  {"h": "305f7f", "what": "The overdue aria-label said নিশ্চিত করা (to confirm), but the checklist item it reads out is Nusuk হজ পারমিট / প্যাকেজ নিশ্চিত (A-ui-13 jwl0pj). It now uses the item's own wording."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -194,17 +194,21 @@
     return f;
   }
   function lookup(c) { var e = pack && pack.u[hash(c.key)]; return e == null ? null : fill(e, c.v); }
+  // a line with no words of its own but a weekday, month or prayer in it ("Wednesday 24 March", "Asr"): the pack's own names say it
+  function names(c) { return /\{[DdMmHP]\d+\}/.test(c.key) ? fill(c.key, c.v) : null; }
   function translateRun(nodes, parent, quiet) {
     var fresh = false; for (var i = 0; i < nodes.length; i++) if (nodes[i].nodeType !== 3 || !done.has(nodes[i])) { fresh = true; break; }
     if (!fresh) return;
-    var c = runKey(nodes, true);
-    if (!worth(c.key)) return;
+    var c = runKey(nodes, true), t = null;
     function mine() { nodes.forEach(function (n) { if (n.nodeType === 3) done.add(n); }); }
+    if (!worth(c.key)) { t = names(c); if (t == null) return; }
     if (outs[c.key]) return mine();
-    // the line as written first (a lesson may mention the pilgrim's own name); then with the pilgrim's words taken out
-    var t = lookup(c);
-    if (t == null) { var c2 = runKey(nodes, false); if (c2.key !== c.key) { if (outs[c2.key]) return mine(); if (!worth(c2.key)) return; c = c2; t = lookup(c); } }
-    if (t == null && nodes.length === 1 && nodes[0].nodeType === 3) t = pieces(nodes[0].nodeValue);
+    if (t == null) {
+      // the line as written first (a lesson may mention the pilgrim's own name); then with the pilgrim's words taken out
+      t = lookup(c);
+      if (t == null) { var c2 = runKey(nodes, false); if (c2.key !== c.key) { if (outs[c2.key]) return mine(); if (!worth(c2.key)) { t = names(c2); if (t == null) return; } else t = lookup(c2); c = c2; } }
+      if (t == null && nodes.length === 1 && nodes[0].nodeType === 3) t = pieces(nodes[0].nodeValue);
+    }
     if (t == null) {
       // not known as one line: a bold place name followed by a plan, a label followed by a status. Try each part on its own.
       if (nodes.length > 1 && !quiet) { var any = nodes.some(function (n) { return n.nodeType === 3 ? done.has(n) : !!(n.firstChild && n.firstChild.nodeType === 3 && done.has(n.firstChild)); }); nodes.slice().forEach(function (n) { if (n.parentNode !== parent) return; if (n.nodeType === 3) { if (n.nodeValue.trim()) { var was = n.nodeValue; translateRun([n], parent, true); if (n.parentNode !== parent || n.nodeValue !== was) any = true; } } else if (FMT[n.tagName]) { var h0 = n.innerHTML; walk(n, function (ns, p) { translateRun(ns, p, true); }, translateAttr); if (n.innerHTML !== h0) any = true; } }); if (any) return; }
@@ -219,7 +223,7 @@
   }
   // "Makkah · day 3 · Asr": when the whole line is unknown, its parts may each be known. Parts are split at " · " first;
   // a part that is still unknown is split once more at a dash or a bar.
-  function one(p) { var c = canon(p, true), t = worth(c.key) ? lookup(c) : null; if (t == null) { c = canon(p); t = worth(c.key) ? lookup(c) : null; } return t; }
+  function one(p) { var c = canon(p, true), t = worth(c.key) ? lookup(c) : names(c); if (t == null) { c = canon(p); t = worth(c.key) ? lookup(c) : names(c); } return t; }
   function split(raw, re, deeper) {
     var parts = raw.split(re), hit = 0, out = '';
     if (parts.length < 3) return null;
@@ -234,8 +238,9 @@
   function translateAttr(el, a) {
     var val = el.getAttribute(a); if (!val) return; var prev = aDone.get(el);
     if (prev && prev[a] === val) return;
-    var c = canon(val, true); if (!worth(c.key)) return;
-    var t = lookup(c); if (t == null) { var c2 = canon(val); if (c2.key !== c.key) { if (!worth(c2.key)) return; c = c2; t = lookup(c); } }
+    var c = canon(val, true), t;
+    if (!worth(c.key)) { t = names(c); if (t == null) return; }
+    else { t = lookup(c); if (t == null) { var c2 = canon(val); if (c2.key !== c.key) { c = c2; t = worth(c.key) ? lookup(c) : names(c); if (t == null && !worth(c.key)) return; } } }
     if (t == null) { miss(c.key); return; }
     t = t.replace(/<\/?\d+>/g, '');
     if (!prev) { prev = {}; aDone.set(el, prev); } prev[a] = t; el.setAttribute(a, t);

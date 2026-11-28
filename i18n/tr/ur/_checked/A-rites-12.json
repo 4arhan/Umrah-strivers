@@ -1,0 +1,9 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "7k0jwu", "what": "Bukhari's chapter-heading report of Ibn Umar has no chain, but the translation said امام بخاری نے ... سند کے بغیر، روایت کیا ہے; روایت implies a narration with its chain, so it now says نقل کیا ہے (reported/quoted). Minor precision fix; no ruling or meaning errors were found in the batch."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1i0c5a",
+   "what": "«والقبلتين» stood in a list of nominatives after the colon (الصلاة، وتصريح، وقباء…), where it is a case error and reads as a bare dual rather than the mosque's name. Changed to «ومسجد القبلتين». The rest of the batch was faithful: every quoted hadith is letter for letter the Arabic from refs, the verse fragment ﴿أُسِّسَ عَلَى ٱلتَّقۡوَىٰ﴾ matches the Uthmani text, the Ibn Abbas statement and the Muslim quotation that refs does not carry are rendered as reported speech without quotation marks, the sisters' lines are in the feminine, and every ruling keeps its weight (يجب، يجوز، عند الجمهور، بعضهم، كثير منهم، أحوط)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1gukkrs",
+   "ref": "muslim:1211",
+   "issue": "The English quotes the Prophet ﷺ: \"Your tawaf suffices for your Hajj and your Umrah\" (Muslim {3}). The narration refs gives for Muslim 1211 (al-Qasim from Aishah) has no such words: it has «فَكُونِي فِي حَجِّكِ فَعَسَى اللَّهُ أَنْ يَرْزُقَكِيهَا» and later «فَلْتُهِلَّ بِعُمْرَةٍ». The wording quoted is in other narrations of the same group (e.g. «يَسَعُكِ طَوَافُكِ لِحَجِّكِ وَعُمْرَتِكِ» or «طَوَافُكِ بِالْبَيْتِ وَبَيْنَ الصَّفَا وَالْمَرْوَةِ يَكْفِيكِ لِحَجِّكِ وَعُمْرَتِكِ»). Translated as reported speech without quotation marks; point the ref at the sub-narration that has the words so it can be quoted."
+  },
+  {
+   "h": "1pex6bs",
+   "ref": "Muwatta (no ref on the line)",
+   "issue": "The English quotes Ibn Abbas: \"whoever leaves out a rite, or forgets it, let him shed blood\", but the line carries no ref, so refs gives no Arabic. Translated as reported speech without quotation marks («بأن من ترك نسكًا أو نسيه فليُرق دمًا»). The Muwatta wording is commonly given as «مَنْ نَسِيَ مِنْ نُسُكِهِ شَيْئًا أَوْ تَرَكَهُ فَلْيُهْرِقْ دَمًا»; add the Muwatta ref so the text can be checked and quoted."
+  },
+  {
+   "h": "wxgxcx",
+   "ref": "bukhari:1757",
+   "issue": "The cited hadith is about Safiyyah, who had already done tawaf al-ifadah: «أَحَابِسَتُنَا هِيَ». قَالُوا إِنَّهَا قَدْ أَفَاضَتْ. قَالَ «فَلاَ إِذًا». It implies that a woman who has not done ifadah waits for it and holds the group back, which supports \"wait\". It does not say that the Hajj is complete or that nothing is owed for doing it late (\"even after the 13th\"). Those are the jurists' conclusions, not the text."
+  },
+  {
+   "h": "pvjfa0",
+   "ref": "bukhari:1755",
+   "issue": "The cited text names only the menstruating woman: «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ، إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ». It says nothing of women bleeding after childbirth (النفساء) or of the residents of Makkah. Both are exempt by analogy and by the meaning of 'departing', not by this hadith."
+  },
+  {
+   "h": "1f49yrx",
+   "ref": "bukhari:1755",
+   "issue": "The quotation \"No one should depart until the last thing he does is the House\" is cited to Ibn Majah and Bukhari. Only Ibn Majah 3070 has those words as the Prophet's ﷺ («لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ»). Bukhari 1755 is Ibn Abbas's report in other words: «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ». The meaning is the same, but the wording is not Bukhari's."
+  },
+  {
+   "h": "1skkf76",
+   "ref": "bukhari:4083",
+   "issue": "The English quotes \"Uhud is a mountain that loves us and we love it\". The cited narration says «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» ('This is a mountain…') and does not name Uhud in the words of the hadith. The name comes from the chapter and from other narrations («أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ»). The Arabic line quotes the cited text as it stands."
+  },
+  {
+   "h": "1vf02r7",
+   "ref": "quran:9:108",
+   "issue": "This is a matter of interpretation, not an error. The verse describes «لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ» and does not name Quba. Many commentators apply it to Quba, but a hadith in Sahih Muslim (Abu Sa'id al-Khudri: «هُوَ مَسْجِدُكُمْ هَذَا») applies it to the Prophet's Mosque. The fragment ﴿أُسِّسَ عَلَى ٱلتَّقۡوَىٰ﴾ is quoted exactly."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "5cz4ql",
+   "what": "Tirmidhi 959: 'اس گھر کا سات بار طواف کرے' reads in Urdu as seven complete tawafs. The Arabic طاف بهذا البيت أسبوعا and the English 'tawaf around this House seven times' mean one tawaf of seven circuits. Now: 'اس گھر کے گرد طواف کے سات چکر لگائے اور ان کی گنتی رکھے'."
+  },
+  {
+   "h": "1791t9i",
+   "what": "'Another Umrah? Take ihram from [Masjid Aisha (Tan'eem)]' was 'احرام یہاں سے باندھیں:' ('enter ihram from here'). A pilgrim in Makkah could read that as entering ihram where they stand, but the button that follows names the place. Now: 'احرام باندھنے کی جگہ:'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "pr37ia",
+   "what": "Quran 22:27 is quoted exactly as refs gives Jalandhry ('تمہاری پیدل اور دبلے دبلے اونٹوں پر جو دور دراز رستوں سے چلے آتے ہو (سوار ہو کر) چلے آئیں'). Cut from 'کہ', the quote starts 'تمہاری پیدل' and reads badly. Printed editions seem to have 'تمہاری طرف پیدل … چلے آتے ہوں', so the stored text in i18n/src/quran.json may be missing طرف. I could not check the print offline."
+  }
+ ]
+}

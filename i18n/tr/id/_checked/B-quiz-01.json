@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "14ihgif", "what": "'A missed pillar ... must be done' was rendered with harus (a practical need); the term sheet requires wajib for a ruling. 'A missed wajib' and 'Which rites are wajib' now say wajib haji, so the wajib acts are not read as 'whatever is obligatory' beside rukun."},
+  {"h": "s9slr", "what": "'Duduk di tenda Anda di dalam batasnya' let -nya be read as the tent's own boundary; the point is the boundary of Arafah, so it now says di dalam batas Arafah."},
+  {"h": "2sd3gf", "what": "'The Hajj stands' was rendered as tetap berlaku (stays in force, as a rule or a ticket does); in fiqh it means the Hajj stays valid, tetap sah, as the correct option and A-ui-05 already write it. Same fix in oiohk5."},
+  {"h": "1sbdmiz", "what": "'(for Hanafis ... sa'i a wajib)' was 'sai adalah wajib', which reads as 'sa'i is obligatory' and loses the rukun/wajib contrast; it is now 'sai termasuk wajib haji'. 'menghitung ... sebagai rukun' (a calque of 'count as') is now 'menggolongkan ... sebagai rukun'."},
+  {"h": "zagjpk", "what": "'the three types' (subtitle of Foundations of Hajj) was 'ketiga jenisnya', which reads as the three types of rukun, wajib and sunah; it now says ketiga jenis haji."}
+ ],
+ "source_issues": [
+  {"h": "vdq6av", "ref": "bukhari:1753", "issue": "The line says the long dua comes after both the small and the middle jamrah. Bukhari 1753 says the standing is long only after the first one (وَكَانَ يُطِيلُ الْوُقُوفَ). For the middle one it says only فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو, with no length given. The long standing at the middle jamrah is in Bukhari 1751 (فَيَقُومُ طَوِيلاً وَيَدْعُو), which this line does not cite. Add bukhari:1751 to the refs, or drop 'long' for the middle one."}
+ ],
+ "unsure": [
+  {"h": "atjani", "what": "The Arabic that refs gives for muslim:1337 is a second chain (ذَرُونِي مَا تَرَكْتُكُمْ) and does not contain the quoted words. The published English, and the first narration under the same number (لَوْ قُلْتُ نَعَمْ لَوَجَبَتْ وَلَمَا اسْتَطَعْتُمْ), do support the line. I checked the translation against that first narration from memory, not against text supplied by refs."},
+  {"h": "1tinjfp", "what": "The Arabic that refs gives for muslim:1299 is the 'pebbles like khadhf' narration (رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ) and does not contain 'forenoon ... when the sun had declined'. The published English supports the line, and so does the first narration under that number (يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ). I checked 'di waktu duha' and 'tergelincir' against that narration from memory."},
+  {"h": "1bxar80", "what": "The Arabic that refs gives for muslim:1141 is only the chain that adds وَذِكْرٍ لِلَّهِ. The main wording (أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ) is not in the refs text, so I checked the line against the published English and that known wording."}
+ ]
+}

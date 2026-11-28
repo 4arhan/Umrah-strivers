@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "189lxxb", "what": "The menstruating woman in this ruling was written with honorific তিনি … বাঁধবেন / চালিয়ে যাবেন / পিছিয়ে রাখবেন; the term sheet asks for plain forms for a generic person in a ruling, so it is now সে … বাঁধবে / চালিয়ে যাবে / পিছিয়ে রাখবে. Meaning unchanged."},
+  {"h": "71ophn", "what": "Mixed plain and honorific forms for the same generic people (যারা … পারেননি … তাদের); made plain throughout (যারা দিনে যেতে পারেনি)."},
+  {"h": "1r4d7eb", "what": "Locative of the Rawdah was spelled রিয়াজুল জান্নাহয়, which matches no other line in the pack; changed to রিয়াজুল জান্নাহে, the form the other batches use."}
+ ],
+ "source_issues": [
+  {"h": "jvpumz", "ref": "bukhari:1536", "issue": "The English says the man came 'in a perfumed cloak' and was told to wash off the perfume and take off the cloak, 'nothing more'. In this narration the perfume is on his body (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ, اغْسِلِ الطِّيبَ الَّذِي بِكَ), the cloak is not said to be perfumed, and he was given more than two instructions: wash it three times (ثَلاَثَ مَرَّاتٍ) and also وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ. The point behind 'nothing more' (no fidyah was ordered) is drawn from what the hadith leaves out. The hadith does not say so."},
+  {"h": "189lxxb", "ref": "bukhari:305", "issue": "The cited text covers only tawaf of the House: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. It does not mention sa'i, and Aisha's period began at Sarif after she had set out (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ), so it does not speak of entering ihram at the miqat while menstruating. Putting 'and the sa'i after it' inside the bold text that the reference covers is a fiqh inference (sa'i follows tawaf). It is not in the hadith."},
+  {"h": "1q2fa7h", "ref": "abudawud:1984", "issue": "'Trim, never shave' is stronger than the cited words لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ ('shaving is not upon women; only trimming is upon them'). The hadith lifts shaving from women and sets trimming for them. It contains no 'never' or prohibition. The prohibition is the scholars' ruling."}
+ ],
+ "unsure": [
+  {"h": "189lxxb", "what": "The same English, with an extra link, is 12rilp in B-learn-06, and its Bengali still uses honorific তিনি … বাঁধবেন. I could not edit that file. One of the two should be changed so they match (the term sheet supports the plain সে forms used here)."}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "xt7wz4",
+   "what": "The Hanbali clause stood after a semicolon as '; dan menurut mazhab Hanbali, jika Anda akan tetap tinggal di Makkah lebih dari {4} hari setelah haji'. That left it with no main clause and cut it off from 'demikian pula ... salat dikerjakan empat rakaat', so a reader could not tell what the Hanbalis rule. Changed it to ', serta menurut mazhab Hanbali jika ...', so that 'demikian pula' (they also pray four) covers it, as the English 'so do Shafi'is ..., and Hanbalis if ...' does."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "xgttbf",
+   "ref": "bukhari:1653",
+   "issue": "The English says the prayers from Dhuhr to Fajr at Mina on the 8th are 'shortened not combined (Bukhari {2}, {3})'. The cited text only says where Dhuhr and Asr were prayed: 'أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى'. It says nothing about shortening or not combining, and nothing about Maghrib, Isha or Fajr. The second number {3} has no refs entry, so those details may rest on that narration, but it is not shown."
+  },
+  {
+   "h": "rwudrb",
+   "ref": "bukhari:1607",
+   "issue": "The English cites this hadith for 'a wheelchair, the electric carts and the upper floors are fully valid' for 'Tawaf & sa'i'. The text says only that the Prophet ﷺ did tawaf riding a camel and touched the corner with a crooked staff: 'طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ'. That supports riding in tawaf by analogy. It does not mention sa'i or the upper floors."
+  },
+  {
+   "h": "12014pl",
+   "ref": "bukhari:1691",
+   "issue": "This is minor. The English cites this hadith for Qiran as 'what the Prophet ﷺ himself did'. Ibn Umar's wording calls it tamattu': 'تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ ... فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ'. Reading this as Qiran is the scholars' interpretation, not the text's own word. The rest is supported: he stayed in ihram because of the hady (لَمْ يَحْلِلْ مِنْ شَىْءٍ ... حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "5rt4sw",
+   "what": "'Haramain Rail' is the name of an app. Following the term sheet, the translator wrote 'Kereta Cepat Haramain', which is the train's name. An app store may list the app under another name (the English name is not its exact store name either). I left it, because the word 'Haramain' still finds the app."
+  }
+ ]
+}

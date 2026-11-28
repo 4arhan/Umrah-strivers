@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "4rhd6z",
+   "what": "The button 'Take Level {1}' was 'লেভেল {1} দিন', which reads as 'give level {1}' (Bengali says পরীক্ষা দিন, not লেভেল দিন). Now 'লেভেল {1} শুরু করুন', using the sheet's Start = শুরু করুন."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "vdq6av",
+   "ref": "bukhari:1753",
+   "issue": "The line says a long dua comes after both the small and the middle jamrah. Bukhari 1753 says the standing was long only after the first one (وَكَانَ يُطِيلُ الْوُقُوفَ). For the second one it says only فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو, with no length given. The long standing at the middle jamrah is in Bukhari 1751 (فَيَقُومُ طَوِيلاً وَيَدْعُو), which this line does not cite. Either add bukhari:1751 to the refs or drop 'long' for the middle one."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1tinjfp",
+   "what": "The Arabic that refs gives for muslim:1299 is the narration about pebbles like khadhf (رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ). It does not contain 'forenoon' or 'when the sun had declined'. The published English supports the line, and so does the first narration under that number (يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ). I checked চাশতের সময় and সূর্য ঢলে পড়ার পর against that narration from memory, not against text from refs. The same applies to options 841o31, 17z7txo and 1m4j4id."
+  },
+  {
+   "h": "atjani",
+   "what": "The Arabic that refs gives for muslim:1337 is a second chain (ذَرُونِي مَا تَرَكْتُكُمْ). It does not contain the quoted words. The published English and the first narration under that number (لَوْ قُلْتُ نَعَمْ لَوَجَبَتْ وَلَمَا اسْتَطَعْتُمْ) support the line, but I checked the Bengali against that wording from memory."
+  },
+  {
+   "h": "1bxar80",
+   "what": "The Arabic that refs gives for muslim:1141 is only the chain that adds وَذِكْرٍ لِلَّهِ. The main wording (أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ) is not in the refs text, so I checked the line against the published English and that known wording."
+  }
+ ]
+}

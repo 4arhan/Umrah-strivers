@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "18ajgtm", "what": "'Hanafis and Malikis hold it is valid only from Fajr' was rendered صرف فجر کے بعد سے صحیح ہے ('only from after Fajr'), which a pilgrim can read as 'after the Fajr prayer'. The English, and the two schools, mean from the start of Fajr time. Now صرف فجر کے وقت سے صحیح ہے."}
+ ],
+ "source_issues": [
+  {"h": "by06j6", "ref": "bukhari:1745", "issue": "Minor. The line says 'the Prophet ﷺ excused those with a duty elsewhere' and cites it for excusing the sick and their carers from the nights in Mina. The text is about one man and one duty: أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ. It says nothing of 'those' in general, or of the sick and their carers. Excusing them is the scholars' analogy, not something the text says. The translation keeps the English."},
+  {"h": "46gt3k", "ref": "bukhari:3", "issue": "Minor. 'traces back to that night in that cave': Bukhari 3 says only حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. It names no night, and the angel is الْمَلَكُ, identified only later by Waraqa as النَّامُوسُ. The night comes from the tradition that the revelation began on a night of Ramadan, not from the cited text. The translation keeps the English."}
+ ],
+ "unsure": [
+  {"h": "1b022n4", "what": "The line quotes Surah al-Fil 105:5 ('like eaten straw') but has no refs, and quran.json has only a note for surah 105, so the wording could not be checked against Jalandhry from the sources. The translation's “جیسے کھایا ہوا بھس” matches Jalandhry's 105:5 as I know it (تو ان کو ایسا کر دیا جیسے کھایا ہوا بھس)."}
+ ]
+}

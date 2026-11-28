@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "wwm59r",
+   "what": "\"Keep count at {1}\" was \"গণনা {1} রাখুন\" (\"keep count {1}\"), which is not grammatical Bengali on a rami button. Changed to \"গণনা {1}-এ রাখুন\"."
+  },
+  {
+   "h": "1kqmmax",
+   "what": "\"◀Earlier\" on the Hijri-day check (\"Is today {1} Dhul Hijjah?\") was \"◀আগের দিন\", but its partner chip \"Later▶\" in A-ui-06 is \"পরে▶\". The pair did not match, so this one is now \"◀আগে\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

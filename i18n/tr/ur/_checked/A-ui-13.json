@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "hoxp5s",
+   "what": "\"it counts\" was \"وہ بھی شمار ہوتا ہے\", where وہ seemed to mean the ring or the floor, not the tawaf. Now \"وہاں بھی طواف شمار ہوتا ہے\", which tells the pilgrim that a tawaf on the outer ring or the upper floor is valid. This matches the pack's other line \"Crowded? The upper floors count just the same.\" (A-ui-16)."
+  },
+  {
+   "h": "1ix3avi",
+   "what": "\"One at a time, into the basin\" was \"ایک وقت میں ایک کنکری\", a word-for-word copy of the English. Now \"ایک ایک کنکری، حوض کے اندر\", the wording Urdu Hajj books and this pack (A-packs-03, A-rites-06: ایک ایک کر کے) use for the throws."
+  },
+  {
+   "h": "10d1rgf",
+   "what": "The same copied phrase \"ایک وقت میں ایک کنکری\" is now \"ایک ایک کنکری\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "6x5w9c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says one prayer in the Haram \"is worth {1} prayers elsewhere\". The Arabic says \"وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ\", which means better than (أَفْضَلُ مِنْ) a hundred thousand prayers, not equal to them. The place it names is al-Masjid al-Haram (الْمَسْجِدِ الْحَرَامِ), not the Haram in general. This is a small wording point. The Urdu (\"{1} نمازوں کے برابر\") follows the English, and the pack's own quotation of this hadith (A-ui-01 w54gg0) correctly says \"سے بہتر\"."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "t8lbv0",
+   "what": "«بشكله نصف الدائري» is broken Arabic: نصف cannot take the definite adjective الدائري that way. Rewritten as «وهو على شكل نصف دائرة». The rest of the batch was faithful: the verses match the Uthmani text from refs letter for letter (only the stray space the source has between a tanwin mark and the next letter was dropped), the hadith quotes are exact, and the rulings keep their weight."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1b022n4",
+   "ref": "Quran 105:5 (not cited on the line)",
+   "issue": "The English quotes the verse (\"like eaten straw\" = فَجَعَلَهُمۡ كَعَصۡفࣲ مَّأۡكُولِۭ) and sums up the surah (بِحِجَارَةࣲ مِّن سِجِّيلࣲ) but carries no Quran ref, so refs gives no Arabic for it. Translated as reported speech without ﴿ ﴾ («فجعل الجيش كالعصف المأكول»). Add quran:105:5 (or 105:1-5) so the verse can be quoted exactly."
+  },
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364, bukhari:3365",
+   "issue": "\"searching for water\": both narrations say she was looking for a person, not for water: «تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا» (3364), «فَنَظَرَتْ وَنَظَرَتْ هَلْ تُحِسُّ أَحَدًا» (3365). The rest is supported: Jibril is named in 3365 («فَإِذَا جِبْرِيلُ ... وَغَمَزَ عَقِبَهُ عَلَى الأَرْضِ»), and 3364 has «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ»."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "\"that night\": the cited hadith gives no time of day: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ». It also does not name Jibril: it says «الْمَلَكُ», and Waraqa calls him only «النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى»."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "The English says \"the Prophet ﷺ excused those with a duty elsewhere\" (plural). The cited hadith is a permission one man asked for and got: «أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». Widening it to a whole class, and from there to the sick, is the jurists' analogy (other hadith on the camel herders support the plural) and not what this text says."
+  },
+  {
+   "h": "t8lbv0",
+   "ref": "bukhari:1583",
+   "issue": "\"when funds ran short\" is not in the cited text. Bukhari 1583 has only «اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ»; the lack of money («قَصَرَتْ بِهِمُ النَّفَقَةُ») comes from another narration (Muslim). The quoted sentence itself matches the Arabic exactly."
+  }
+ ],
+ "unsure": []
+}

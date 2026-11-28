@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1wlyn60", "what": "«سأبقى ليوم {1}» read oddly with a date filled in ('I will stay for day 13'). The checkbox means staying until the 13th (nafr ath-thani). Now «سأبقى إلى اليوم {1}»."},
+  {"h": "cv2xn8", "what": "«وإليك ما تحذر منه» reads as 'here is what you are wary of', not 'here is what to watch for'. Now «وإليك ما ينبغي أن تنتبه له». Nothing else in the line changed."},
+  {"h": "1hs386f", "what": "«تمتلئ إحصاءاتك» ('your stats fill up') is a literal rendering of 'fill in'. For an empty state the natural word is «تظهر إحصاءاتك». The link, the arrow and the joining «وكلما» are unchanged."},
+  {"h": "16ol4uh", "what": "The term sheet says a dash inside a sentence becomes ، or :. «جواز السفر، والتأشيرة، والحجوزات — مشفّرة…» now reads «جواز السفر والتأشيرة والحجوزات: مشفّرة…»."},
+  {"h": "16zhsdg", "what": "This is the same punctuation rule. «ما وعد الله به الحاج والمعتمر — الثواب الذي ينتظرك» now has a colon in place of the dash."}
+ ],
+ "source_issues": [
+  {"h": "193t4vo", "ref": "abudawud:3878, bukhari:1542", "issue": "This is a small point. The line puts 'he told us to wear white clothes and said they are among the best' inside the ihram story, so a reader may take it as a command about the colour of ihram. The cited hadith is general: «الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ وَكَفِّنُوا فِيهَا مَوْتَاكُمْ». It covers everyday clothes and shrouds, not ihram. Bukhari 1542 only lists what the muhrim does not wear («لاَ يَلْبَسُ الْقُمُصَ وَلاَ الْعَمَائِمَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْبَرَانِسَ وَلاَ الْخِفَافَ»). It says nothing about white or about two cloths. The translation follows the English."},
+  {"h": "1s0nkfo", "ref": "tirmidhi:877", "issue": "This is a small point. The cited text supports only the opening claim: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ». Its ending, «فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ», is left out, which does not change the meaning. The rest of the story is not in the cited text and has no ref: the rebuilding of the Kaaba, the dispute between the tribes, the name al-Amin, and the cloth that one man from each tribe held. It comes from the sira. The translation follows the English and gives the hadith part as reported speech."},
+  {"h": "ro3blk", "ref": "bukhari:2731, quran:105", "issue": "This is a small point. Surah 105 has no text in refs. Bukhari 2731 supports only that the elephant was held back: «حَبَسَهَا حَابِسُ الْفِيلِ». Neither cited text has the other details: the name Abrahah, the year of the Prophet's ﷺ birth, Abrahah's own building, or the people of Makkah leaving to watch from the hills. They come from the sira. The translation follows the English."},
+  {"h": "10w47az", "ref": "bukhari:3364", "issue": "This is minor. The story is simplified but does not contradict the text. In the Arabic an angel brings the water out: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ حَتَّى ظَهَرَ الْمَاءُ». The English only says 'Allah had sent it'. The baby 'cried' where the text says «يَتَلَوَّى ـ أَوْ قَالَ يَتَلَبَّطُ» ('writhing'). Hajar's two quoted sayings match the Arabic, and the translation copies them exactly («آللَّهُ الَّذِي أَمَرَكَ بِهَذَا»، «إِذًا لاَ يُضَيِّعُنَا»)."}
+ ],
+ "unsure": [
+  {"h": "27nm6r", "what": "The refs text of 22:27 has a space between the open tanwin and the alif («رِجَالࣰ ا»), which looks like a fault in the data. The translation writes the word whole («رِجَالࣰا») and is otherwise letter for letter. The checker does not compare verse text, so this needs confirming. B-quiz-03 copies the space."},
+  {"h": "1qfxp4j", "what": "'d' is drawn right after the streak number (n+'<small>d</small>'), so «يوم» appears straight after the digit with no space. I could not check how it renders right-to-left. It may need a space or a shorter mark."},
+  {"h": "1yw60qt", "what": "«طلب الحماية من الهاتف» adds 'protection' so that 'Ask the phone' makes sense as a button, which fits the row's «غير محمي بعد». It could, rarely, be read as 'protection from the phone'. I left it as it is."}
+ ]
+}

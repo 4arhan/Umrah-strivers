@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1obvqr7",
+   "what": "\"The nearest boundary of the Haram\" was rendered হারাম এলাকার সবচেয়ে কাছের সীমানা, which in Bengali reads as \"the boundary closest to the Haram area\", not the nearest point of the Haram boundary itself. Now হারামের সীমানার সবচেয়ে কাছের অংশ (term sheet: হারামের সীমানা)."
+  },
+  {
+   "h": "y9mym5",
+   "what": "\"Gushed out\" was in the present tense after a conditional (খুঁড়লে ... উথলে ওঠে), so it read as \"whenever an angel digs, the water gushes\". Now in the past: উথলে উঠেছিল."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The cited narration says only أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ (a caller of the jinn came to me, I went with him and recited the Quran to them). The Prophet went to the jinn, rather than \"a group of jinn came to the Prophet\", and nothing in it says they pledged allegiance (no بيعة). The English hedges with \"by tradition\" and \"cf.\", but the pledge, and the name Mosque of Allegiance that it explains, are not in the cited text."
+  },
+  {
+   "h": "1ij0w3c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says every prayer here \"is worth {2}\" (100,000). The Arabic says وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ, which means better than a hundred thousand prayers elsewhere, not equal to them. The translation keeps the English wording (সমান)."
+  }
+ ],
+ "unsure": []
+}

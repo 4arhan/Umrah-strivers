@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "pq5t8u",
+   "what": "The second half, «الحقائب جاهزة، والتسوق منتهٍ», was a word-for-word calque that does not read as natural Arabic. It now lists what to finish before the farewell tawaf: «حزم الحقائب، والتسوق»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

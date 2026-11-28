@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "zt94yz",
+   "what": "\"pray your 2 rakahs anywhere behind the Maqam if the area is packed\" was rendered with সেখানে (\"if it is packed there\"), which ties the crowd to the Hijr just named. That reads as if the two rakahs of tawaf belong in the Hijr, with the Maqam only as a fallback, but their sunnah place is behind the Maqam. Made the condition neutral (ভিড় খুব বেশি থাকলে), as the English is."
+  },
+  {
+   "h": "1yyqh5a",
+   "what": "The tag \"Limited hours\" was সীমিত সময়, which in Bengali reads as \"limited time\" (as in a time-limited offer, or a limit on how long you may stay). Changed to খোলার সময় সীমিত, meaning the opening hours are limited."
+  },
+  {
+   "h": "1r423u9",
+   "what": "\"slots open only a short time ahead\" had lost \"only\", and the verb was not at the end (স্লট খোলে অল্প সময় আগে). Restored it as স্লট খোলে কেবল অল্প সময় আগে, the wording the other Rawdah permit lines in this pack use."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

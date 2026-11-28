@@ -1,0 +1,43 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1h4nxbk",
+   "what": "\"Jihadnya orang tua\" for الكبير / \"the elderly\": in Indonesian orang tua is first read as \"parents\", so the hadith seemed to speak of parents. Changed to \"orang lanjut usia\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18u2wtu",
+   "ref": "muslim:1374",
+   "issue": "The English says he declared sacred what lies \"between its two lava plains\", but the cited narration reads \"مَا بَيْنَ مَأْزِمَيْهَا\" (between its two mountain passes), not \"مَا بَيْنَ لَابَتَيْهَا\". The lava-plains wording is in other narrations, not this one."
+  },
+  {
+   "h": "s7kxhl",
+   "ref": "muslim:1333",
+   "issue": "The English says \"roughly six cubits\" of the Hijr lay inside the original Kaaba, but the cited text says \"لَكُنْتُ أَدْخَلْتُ فِيهِ مِنَ الْحِجْرِ خَمْسَ أَذْرُعٍ\" and \"فَزَادَ فِيهِ خَمْسَ أَذْرُعٍ مِنَ الْحِجْرِ\", which is five cubits."
+  },
+  {
+   "h": "j30mzi",
+   "ref": "tirmidhi:889",
+   "issue": "The quoted words of Ibn Umar (\"Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day\") are not in the cited text. Tirmidhi 889 is Abdur-Rahman bin Ya`mar: \"الْحَجُّ عَرَفَةُ ... أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ\". The Ibn Umar statement (مَنْ غَرَبَتْ لَهُ الشَّمْسُ مِنْ أَوْسَطِ أَيَّامِ التَّشْرِيقِ ...) is from al-Muwatta and has no reference here."
+  },
+  {
+   "h": "xln660",
+   "ref": "quran:2:144",
+   "issue": "The verse only commands \"فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ\". It does not say that a congregation turned from Jerusalem to the Kaaba during a single prayer. That comes from hadith reports (the Quba / Masjid al-Qiblatayn narrations), which are not cited."
+  },
+  {
+   "h": "c8nqj5",
+   "ref": "bukhari:305",
+   "issue": "The cited text holds back only the tawaf: \"فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي\". The \"(and its sa'i)\" in the English does not come from it. Sa'i waits only because it must follow a tawaf, not because the hadith requires purity for it."
+  },
+  {
+   "h": "o98lft",
+   "ref": "ibnmajah:1412",
+   "issue": "Ibn Majah 1412 is \"مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ فَصَلَّى فِيهِ صَلاَةً كَانَ لَهُ كَأَجْرِ عُمْرَةٍ\". It says nothing of the Prophet visiting Quba every Saturday, which the line attaches to this reference. That detail is in Bukhari and Muslim (كَانَ يَأْتِي قُبَاءً كُلَّ سَبْتٍ), which are not cited."
+  }
+ ],
+ "unsure": []
+}

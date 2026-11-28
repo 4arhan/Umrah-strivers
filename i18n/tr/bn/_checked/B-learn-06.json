@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "12rilp", "what": "The menstruating woman in this ruling was written with honorific তিনি … বাঁধবেন / চালিয়ে যাবেন / পিছিয়ে রাখবেন. The term sheet asks for plain forms for a generic person in a ruling, and the same English in B-learn-04 (189lxxb) has already been checked as সে … বাঁধবে / চালিয়ে যাবে / পিছিয়ে রাখবে. Changed to match, so the two lines read the same. Meaning unchanged."}
+ ],
+ "source_issues": [
+  {"h": "12rilp", "ref": "bukhari:305", "issue": "The cited text covers only tawaf of the House: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. It does not mention sa'i. Aisha's period began at Sarif after she had set out (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ), so the hadith does not speak of entering ihram at the miqat while menstruating. Putting 'and the sa'i after it' inside the bold text that the reference covers is a fiqh inference (sa'i follows tawaf). It is not in the hadith."}
+ ],
+ "unsure": [
+  {"h": "1x4gw0w", "what": "The question heading keeps the honorific কী করবেন, while its answer (12rilp, and 189lxxb in B-learn-04) now uses plain সে … করবে. I left the heading alone because the same Bengali is used for the search entry in A-ui-09 (1mwtqg1), which I could not edit. If the pack wants plain forms here too, both should change together to কী করবে."}
+ ]
+}

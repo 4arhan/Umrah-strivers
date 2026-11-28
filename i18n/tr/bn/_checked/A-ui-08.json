@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "p2rrkj", "what": "'{1} habit-days logged of {2}' counted days with the classifier টি ('{2}টির মধ্যে {1}টি অভ্যাস-দিন'), against the term sheet's rule that days take no classifier; the app shows 'of 90' days. Now '{2} অভ্যাস-দিনের মধ্যে {1} দিন রেকর্ড করা হয়েছে', matching the same piece (182qyp) in its other batch."},
+  {"h": "1jyway3", "what": "'Meanwhile ... still counts' became 'এর মধ্যে ... বাকি সবকিছুই গণ্য হয়', which can be read as 'among these' and dropped 'still'. A menstruating pilgrim needs to read that her other worship counts during this time: now 'এই সময়েও দৈনিক অংশের বাকি সবকিছু গণ্য হয়'."},
+  {"h": "2yces6", "what": "The label 'Duas asked' (dua list items done, 'x of y') was 'চাওয়া দোয়া'. In Bengali দোয়া চাওয়া usually means asking other people to pray for you, so the label read as 'duas requested'. Now 'করা দোয়া' (duas made)."},
+  {"h": "11zocmq", "what": "'শিশুকে হাত ধরে আপনার পাশে কাছে রাখুন' was clumsy word order. Now 'শিশুর হাত ধরে তাকে আপনার পাশে কাছাকাছি রাখুন'. The meaning is unchanged."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "15m2ka0", "what": "'of {1} in the Haramain' follows the big day number ('Day 2 of 10 in the Haramain'). The Bengali 'দুই হারাম শরীফে {1} দিনের মধ্যে' is correct, but on screen it reads 'দিন 2 দুই হারাম শরীফে 10 দিনের মধ্যে', with the digit 2 right next to the word দুই. I left it because the pieces cannot be reordered. Worth a look on the real screen."}
+ ]
+}

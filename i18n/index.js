@@ -1,2 +1,2 @@
 /* Miqah language packs: which ones ship, written by tools/i18n-build.js. */
-window.I18N_PACKS = {};
+window.I18N_PACKS = {"id":{"v":"1nqhhk6","n":5316,"of":5316,"note":"Diterjemahkan oleh perangkat lunak dan diperiksa baris demi baris, dibandingkan dengan teks bahasa Inggris serta teks Arab hadis dan Al-Qur'an. Belum ada ulama atau penyunting penutur asli bahasa Indonesia yang meninjaunya. Baris yang tidak memiliki terjemahan tetap dalam bahasa Inggris.","quran":"Kementerian Agama RI","checked":""}};

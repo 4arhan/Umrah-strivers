@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "bt83ee",
+   "what": "«كل سطر مترجم يستشهد بحديث رُوجع على نص الحديث العربي» let «رُوجع» be read as describing the hadith («بحديث رُوجع») instead of being what is said about the line, so the sentence had no clear predicate. Recast as «كل الأسطر المترجمة التي تستشهد بحديث رُوجعت على النص العربي للحديث», where the feminine verb can only go with the lines."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

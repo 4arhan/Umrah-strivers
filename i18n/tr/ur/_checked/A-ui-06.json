@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "17tt5gl", "what": "In Aishah's hadith the clause 'جب تک پاک نہ ہو جاؤ' hung on 'وہ سب کرو' after 'سوائے بیت اللہ کے طواف کے،', so it could read as 'do all that the pilgrims do until you are pure'. Now follows the Arabic غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي: 'سوائے اس کے کہ پاک ہونے تک بیت اللہ کا طواف نہ کرو'."},
+  {"h": "2s93d3", "what": "'کیا درست کرنا چاہیے؟' reads as the yes/no question 'Should it be corrected?' because a leading کیا marks a yes/no question. Changed to 'کس چیز کی تصحیح ہونی چاہیے؟'."},
+  {"h": "1v9gfad", "what": "'(west)' was written '(مغرب)', which a pilgrim reads as the Maghrib prayer next to a gate name. Changed to '(مغربی جانب)'."}
+ ],
+ "source_issues": [
+  {"h": "1wkj4wp", "ref": "tirmidhi:877", "issue": "The heading 'Young Muhammad ﷺ and the Black Stone' names a story about the young Prophet ﷺ. The cited hadith says nothing about him. It says only that the Stone came down from Paradise whiter than milk and was blackened by sins: نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ. The story of him placing the Stone needs another source."},
+  {"h": "1mmlv99", "ref": "quran:37:102-107", "issue": "The heading names Isma'il, but the cited verses never name the son. They say only يَٰبُنَيَّ and وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمࣲ. Isma'il is the majority reading of the exegetes and is not in the cited text."},
+  {"h": "ohiapz", "ref": "muslim:1337", "issue": "The Arabic stored for muslim:1337 is the chain-only variant (ذَرُونِي مَا تَرَكْتُكُمْ ... نَحْوَ حَدِيثِ الزُّهْرِيِّ). It does not contain قَدْ فَرَضَ اللَّهُ عَلَيْكُمُ الْحَجَّ, although the English shown with it does. Quran 3:97 supports 'able' (مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلࣰا), but neither cited text says 'adult'; that is a fiqh condition the line adds."}
+ ],
+ "unsure": [
+  {"h": "1c9aubr", "what": "The English is just the app name 'Life with Allah'. The translation adds 'ایپ', which is not in the English. Removing it makes the checker refuse the line ('not in the language’s script'), so 'Life with Allah ایپ' was kept. Needs a decision on how Latin-only app names should pass."}
+ ]
+}

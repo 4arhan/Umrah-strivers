@@ -1,0 +1,58 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {
+   "h": "47m3a1",
+   "what": "The Hanafi ruling after Arafah read «فالحج قائم عند الحنفية، وعليك بدنة», so 'a camel is owed' could be taken as a ruling for every school. The English gives both parts to the Hanafis. It now reads «فيقول الحنفية: الحج صحيح، وعليك بدنة (وبعد الحلق: شاة)». 'The Hajj stands' was «الحج قائم» in two places, which can be read as 'the Hajj is still under way'. Both now say «الحج صحيح» (valid = صحيح), which contrasts plainly with «أفسد الحج»."
+  },
+  {
+   "h": "dt2oo4",
+   "what": "The quoted verse did not match the refs text letter for letter. أَيَّامࣲ and إِذَا used the precomposed أ and إ, but the Uthmani text in refs writes a bare alif followed by a hamza mark. The span is now copied exactly from refs. «يذكر القرآن البديل نفسه» ('the very same alternative') is now «يذكر القرآن نفسه البديل» ('the Quran itself gives the alternative')."
+  },
+  {
+   "h": "1wyd3xw",
+   "what": "The line named a button «عرض بطاقة السائق» that does not exist in the Arabic app. The place button is «عرض على السائق» (B-places-01), and the English refers to the card it opens. It now reads «لكن بطاقة «عرض على السائق» في كل مكان تعمل دون إنترنت»."
+  },
+  {
+   "h": "rou1h5",
+   "what": "«برمز PIN الخاص بك» left a Latin acronym in the line and copied the English 'your' with الخاص بك. The rest of the Arabic app calls it «الرمز السري» (A-ui-04, A-ui-15, A-ui-17, A-ui-18). It now reads «مشفرة برمزك السري»."
+  },
+  {
+   "h": "1c3cq37",
+   "what": "«للحلق قبل الهدي» used the noun for the act. The term sheet's word for the act is ذبح الهدي, so it now reads «للحلق قبل ذبح الهدي». In 1dc1zen, «معزو إلى كتاب الحديث الذي رواه» said a book narrates the hadith; it now reads «معزو إلى الكتاب الذي أخرجه»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic, the man himself was perfumed (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ). He was told two things: wash off the perfume three times, and take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ). The text does not call the cloak perfumed, and 'simply … remove it' leaves out the washing. The hadith is cited under 'forgetting or not knowing'. The man did not know the ruling (كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), but forgetting is not in the text. 'Nothing is owed' rests only on the fact that no fidyah is mentioned. The Arabic translation follows the English."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679, ibnmajah:3038",
+   "issue": "This is minor. (1) 'Asma stoned before Fajr': the text says وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا and قَدْ غَلَّسْنَا. She stoned in the dark, before she prayed Subh. 'Before Fajr' is the usual inference, not the words. Her departure is tied to moonset (هَلْ غَابَ الْقَمَرُ … فَارْتَحِلُوا), and the permission is given لِلظُّعُنِ (to the women). (2) Ibn Majah is cited for an unable adult appointing someone to stone, but the text is about children only: فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. Applying it to adults is an analogy."
+  },
+  {
+   "h": "amudi9",
+   "ref": "ibnmajah:3038",
+   "issue": "The line cites the narration for delegating the stoning when 'you cannot physically go'. The Arabic only says it was done for the children: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. The women were there, and nothing was done on their behalf. Extending it to an unable adult is an analogy, not the text."
+  },
+  {
+   "h": "dt2oo4",
+   "ref": "quran:2:196",
+   "issue": "This is minor. The bold paraphrase of the verse says 'seven when you return home'. The Arabic is وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ ('when you return') and has no word for home. 'Home' is Saheeh International's bracketed gloss; the Hanafis read the return as finishing the rites. The Arabic line quotes the verse itself, so it is not affected."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1c3cq37",
+   "what": "The English cites Bukhari 1736 and 1722 (data.js) and Muslim 1306, but refs shows only 1736 and 1306. Those two texts name only shaving before slaughter and slaughtering before stoning. Stoning after shaving and tawaf before stoning are covered only by the general clause (فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ), and the texts say فِي حَجَّةِ الْوَدَاعِ … يَوْمَئِذٍ rather than naming the Day of Nahr. Bukhari 1722 probably holds the other cases, but I could not see it. The translation is faithful either way, and the quoted «افْعَلْ وَلاَ حَرَجَ» matches Bukhari 1736 exactly."
+  },
+  {
+   "h": "dt2oo4",
+   "what": "'Many groups can also sponsor a voucher — ask.' is rendered «أن تتكفل بصك هدي». The English does not say what the voucher is for (a hady voucher is the likely reading from the context), or whether 'sponsor' means the group pays for it or only arranges it. «تتكفل» means 'pays for or takes on'. If the app means 'arrange', the Arabic promises more than it should."
+  }
+ ]
+}

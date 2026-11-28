@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "30tjgt", "what": "Badge 'Quran on {1} days' was «القرآن في {1} أيام», which an Arabic reader takes as finishing the whole Quran in {1} days (as in ختم القرآن في سبعة أيام). The badge counts days on which Quran was read; now «{1} أيام من قراءة القرآن» with the plural forms."},
+  {"h": "1kqmmax", "what": "'◀Earlier' was «◀قبله بيوم» while its pair in the same three-button row (A-ui-06 'Later▶') is «بعده▶»; made it «◀قبله» so the Earlier / Yes / Later buttons read as a matching pair."},
+  {"h": "1b8dt7e", "what": "Flashcard legend 'Mastered {1}' was the verb «أتقنتها {1}» ('you mastered them 5') beside the status labels «قيد التعلم {1}» and «جديدة {1}»; now the status adjective «متقنة {1}»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

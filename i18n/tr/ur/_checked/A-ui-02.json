@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "gzuoe5", "what": "The path to past journeys named the More tab's first section سفر کے بعد; the tab itself is واپسی کے بعد (A-ui-10, and A-ui-01 writes the same path as مزید▶واپسی کے بعد▶میرے سفر). A pilgrim following this path would not find the tab."},
+  {"h": "p7u44f", "what": "The same wrong tab name in the More▶After▶My journeys path: سفر کے بعد changed to واپسی کے بعد."},
+  {"h": "o3sblm", "what": "Level title 'Foundations of Umrah' was written عمرہ کی بنیادی باتیں; Urdu puts عمرہ in the oblique before کی (عمرے کی), and the level is named عمرے کی بنیادی باتیں on the quiz screens (A-ui-08, A-ui-13, A-ui-14)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}
