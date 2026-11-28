@@ -5,7 +5,7 @@
  "75b0j8": "Circuit des connaissances — niveaux du quiz",
  "u1jaws": "Vrai/faux et choix multiple · <1>{1} % ou plus</1> permet de réussir un niveau et débloque le suivant. Terminez tout le circuit avant de prendre l'avion.",
  "1yptzcd": "Débloquer tous les niveaux",
- "4rhd6z": "▶Passer le niveau {1}",
+ "4rhd6z": "▶Faire le niveau {1}",
  "k40l25": "◀Tous les niveaux",
  "1sbdmiz": "« Le Hajj, c'est Arafat », et le tawaf al-ifada est ordonné dans le Coran. La plupart des écoles comptent aussi l'ihram et le sa'y parmi les piliers (chez les hanafites, l'ihram est une condition et le sa'y un wajib), et les chaféites y ajoutent le rasage ou le raccourcissement des cheveux.",
  "127gmj8": "« Le Hajj, c'est Arafat. » Y être présent — le {1}, ou pendant la nuit avant le Fajr du {2} — est le pilier sans lequel il n'y a pas de Hajj.",
@@ -16,7 +16,7 @@
  "m42gjr": "Faux — le Hajj d'un enfant est valide : lorsqu'une femme a soulevé un enfant en demandant « Y a-t-il un Hajj pour celui-ci ? », le Prophète ﷺ a dit : « Oui, et tu auras une récompense. » Mais les savants s'accordent : il doit l'accomplir de nouveau après la puberté pour s'acquitter de l'obligation.",
  "u7ksmc": "Du {1} (Tarwiya) au {2} — ou au {3} si vous restez à Mina. Le {4} est le jour d'Arafat et le {5}, l'Aïd al-Adha.",
  "1ckm9uu": "Il a dirigé à Mina les prières du Dhohr, de l'Asr, du Maghrib, de l'Icha et du Fajr, puis a attendu le lever du soleil avant de repartir. Les prières de quatre rak'as ont été raccourcies à deux ; un pèlerin qui a longtemps séjourné à La Mecque les raccourcit-il aussi ? Les écoles divergent.",
- "1tinjfp": "Le {1}, il a lapidé dans la matinée, et ensuite « lorsque le soleil avait décliné ». Ibn Omar : « Nous attendions que le soleil décline. » Les avis divergent sur la possibilité de lapider après le coucher du soleil : les hanafites et les chaféites l'autorisent, et les instances saoudiennes de fatwa suivent cet avis ; l'école hanbalite reporte la lapidation au lendemain, après midi — suivez votre groupe.",
+ "1tinjfp": "Il a lapidé le {1} dans la matinée, et par la suite « lorsque le soleil avait décliné ». Ibn Omar : « Nous attendions que le soleil décline. » Les avis divergent sur la possibilité de lapider après le coucher du soleil : les hanafites et les chaféites l'autorisent, et les instances saoudiennes de fatwa suivent cet avis ; l'école hanbalite reporte la lapidation au lendemain, après midi — suivez votre groupe.",
  "1yoyx9x": "L'ihram au miqat, puis le tawaf, puis le sa'y, puis la coupe des cheveux — dans cet ordre.",
  "atjani": "Une fois dans la vie. Quand un homme a demandé « Chaque année ? », le Prophète ﷺ a dit : « Si je disais oui, cela deviendrait obligatoire — et vous n'en seriez pas capables. »",
  "15pnhnn": "Un adhan, deux iqamas, aucune prière entre les deux — puis la station a commencé. C'est la Sunna et la pratique de la majorité des savants ; Abou Hanifa n'autorisait le regroupement que derrière l'imam, c'est pourquoi de nombreux groupes hanafites prient chaque prière à son heure dans les tentes, et les écoles divergent sur qui raccourcit — suivez le savant de votre groupe.",
@@ -121,8 +121,8 @@
  "xm3gqx": "Les jours de Tachriq et l'adieu",
  "1bjiubm": "Tawaf, sa'y et rasage",
  "1opk4p7": {
-  "one": "La nuit, les cailloux, l'ordre du jour du Sacrifice et la première désacralisation · {1} question · bonnes réponses requises : {2}",
-  "other": "La nuit, les cailloux, l'ordre du jour du Sacrifice et la première désacralisation · {1} questions · bonnes réponses requises : {2}"
+  "one": "La nuit, les cailloux, l'ordre des rites du jour du Sacrifice et la première désacralisation · {1} question · bonnes réponses requises : {2}",
+  "other": "La nuit, les cailloux, l'ordre des rites du jour du Sacrifice et la première désacralisation · {1} questions · bonnes réponses requises : {2}"
  },
  "1jucj5a": {
   "one": "Les récompenses d'un Hajj accepté · {1} question · bonnes réponses requises : {2}",
