@@ -1,0 +1,9 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1t2vb3s", "what": "'Сальмана аль-Фариси' made consistent with B-places-01/02 and the established Russian form 'Салман аль-Фариси' (as flagged by the B-places-02 check): 'Сад Салмана аль-Фариси Медина'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "q86rug", "what": "The hadith's deadline 'before Fajr' (قَبْلَ طُلُوعِ الْفَجْرِ) was rendered 'до рассвета', which a tired reader can take as 'before it gets light' or before sunrise. Every other Russian line with this hadith (A-rites-10 1vstnns, A-ui-05 1ezby8y, B-quiz-01 127gmj8) says the start of Fajr time. Now 'Кто прибудет в ночь Джама, до наступления времени Фаджр, тот успел к хаджу'."},
+  {"h": "1278bl6", "what": "The line ended with no full stop after the closing bracket ('… Рая» (аль-Бухари, {1})'). Russian puts the full stop after the quotation and its reference, as the other Russian batches do. Added. 1vdjgfc, 1o1u578 and 1qow4ao had the same problem and got the same fix."}
+ ],
+ "source_issues": [
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quotation 'We used to wait till the sun declined, then do the rami' is Ibn Umar's answer in Bukhari 1746 (كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا). Tirmidhi 894 is a different report: Jabir describing the Prophet ﷺ (كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ). Putting both references after the quotation suggests both contain these words. Tirmidhi 894 supports only the ruling (stoning after midday), not the quoted wording."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "The Arabic limits the saying to that day: فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ ('on that day he was not asked about anything done before or after except that he said…'). The English quotation drops يَوْمَئِذٍ and reads 'Whenever he was asked', which makes it a general statement. Bukhari 1734 (قِيلَ لَهُ فِي الذَّبْحِ وَالْحَلْقِ وَالرَّمْىِ وَالتَّقْدِيمِ وَالتَّأْخِيرِ فَقَالَ لاَ حَرَجَ) does not have this wording either."},
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The words in quotation marks, 'Begin with what Allah began with', are not in the only reference the line gives (the verse says only إِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ مِن شَعَآئِرِ ٱللَّهِ). They are the Prophet's ﷺ words, and in Muslim 1218 (cited elsewhere in this batch) they are in the first person: أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ, 'I begin with what Allah began with'. The line gives no hadith reference for the quotation, and the imperative form needs a source that has it."}
+ ],
+ "unsure": [
+  {"h": "1y5jw0w", "what": "Kuliev renders وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ ('and seven when you have returned', as the English has it) as 'семь дней после его окончания' ('seven days after it ends'). That reading leans towards one school's view, in a line whose point is that schools differ on which days count. The brief says to use the published translation, so I kept Kuliev's words. The owner may want to know about the gap."},
+  {"h": "1win7ya", "what": "refs has no text for muslim:1256 ('no text from the API'). 'хаджу вместе со мной' was checked only against Bukhari 1863 (تَقْضِي حَجَّةً مَعِي), so I could not confirm that the Muslim reference has the same wording."}
+ ]
+}

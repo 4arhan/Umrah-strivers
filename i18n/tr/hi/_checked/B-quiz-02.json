@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "fhptm6", "what": "The explanation to 'Where may the hady be slaughtered?' ended 'क़ुर्बानी हरम की हद के अंदर होनी ज़रूरी है' — 'the qurbani must be inside the Haram', which a Hindi reader takes to mean the Eid qurbani too. The term sheet keeps हदी for the hady, so it now reads 'हदी का ज़बह हरम की हद के अंदर होना ज़रूरी है।'"},
+  {"h": "ae67b9", "what": "'The majority add a sacrifice; Hanafis owe none' was rendered with क़ुर्बानी. The animal owed by one who missed Arafah is a hady, and the term sheet says to write हदी always, to keep it apart from the Eid sacrifice. Changed to हदी in both places."},
+  {"h": "1tmc2v4", "what": "'अपने इंतिक़ाल कर चुके माँ या बाप' is a participle that does not agree with माँ, and it reads as machine-made. Rewritten as 'क्या आप माँ या बाप के इंतिक़ाल के बाद उनकी तरफ़ से उमरा कर सकते हैं?'"},
+  {"h": "15vhin5", "what": "The last sentence was choppy ('उसके आम, पर्दे वाले कपड़े, किसी भी रंग के, ही उसका एहराम हैं'). It now has natural word order: 'किसी भी रंग के उसके आम, पर्दे वाले कपड़े ही उसका एहराम हैं।'"},
+  {"h": "1y5jw0w", "what": "The English full stop after the verse had been turned into a dash, so the line read as quote — aside — instruction. Restored the sentence break: '…दहाई है”। कौन-से दिन…'."}
+ ],
+ "source_issues": [
+  {"h": "cac7sg", "ref": "quran:2:158 (wording from muslim:1218)", "issue": "The quoted words are not in Quran 2:158, which is the only source cited. They come from Jabir's hadith (Muslim 1218), where the Arabic is «أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ», 'I begin with what Allah began with': first person, not the command 'Begin…'. The app's data.js now reads '\"I begin with what Allah began with\" (Muslim 1218)'. The translation follows the English imperative (शुरू करो)."},
+  {"h": "plwy02", "ref": "bukhari:1746, tirmidhi:894", "issue": "The quoted words are Ibn Umar's in Bukhari 1746: «كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا». Tirmidhi 894 is Jabir's report and has different wording: «يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ». It does not contain this quotation. 'Those who cannot may stone at night' is in neither text. The current data.js has already replaced this line."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "The Arabic limits the statement to that day: «فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ». The English 'Whenever he was asked…' leaves out يَوْمَئِذٍ ('that day') and so makes it sound general. The current data.js reads 'That day, whenever he was asked…'."},
+  {"h": "fhptm6", "ref": "abudawud:1937", "issue": "Inside the quotation, the English drops a word. The Arabic is «وَكُلُّ فِجَاجِ مَكَّةَ طَرِيقٌ وَمَنْحَرٌ», 'a way and a place of sacrifice', but the line quotes 'all the passes of Makkah are a place of sacrifice'. The current data.js reads 'are a way and a place of sacrifice'."},
+  {"h": "ae67b9", "ref": "tirmidhi:889", "issue": "Tirmidhi 889 supports only «الْحَجُّ عَرَفَةُ». Umar's ruling (leave ihram with the acts of an Umrah, perform Hajj another year, the majority's added sacrifice) is not in the cited text, and the line cites no source for it. The current data.js adds 'al-Muwatta' (mawquf, broken chain: Sulayman ibn Yasar from Umar)'."}
+ ],
+ "unsure": [
+  {"h": "1vdjgfc", "what": "The published Hindi of Quran 2:201 (Suhel Farooq Khan & Saifur Rahman Nadwi) reads 'दोज़ख़ की बाग से बचा'. बाग ('garden') looks like a typo for आग ('fire'). It also has the singular 'ऐ मेरे पालने वाले मुझे…' where the Arabic and the English are plural («رَبَّنَا آتِنَا», 'Our Lord, give us'). I kept it verbatim, as the rule requires; someone should check it against the printed edition."},
+  {"h": "1da7o9o", "what": "The published Hindi of Quran 22:27 has '(ज़ूक दर ज़ूक) ज्यादा' where the Arabic «رِجَالًا» means 'on foot'. This looks like a typo for प्यादा. I kept it verbatim; it should be checked against the printed edition."},
+  {"h": "wfme6c", "what": "The published Hindi of Quran 2:196 renders «فَإِنْ أُحْصِرْتُمْ» as 'अगर तुम बीमारी वगैरह की वजह से मजबूर हो जाओ', which writes illness into the verse. The same line goes on to say the schools differ on whether illness counts as being prevented. I kept the published wording, as the rule requires, but the quote now takes the side the line says is disputed."}
+ ]
+}

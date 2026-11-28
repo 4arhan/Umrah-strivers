@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "6vh89b", "what": "'Sandals that leave the ankles uncovered': टख़ने carried a nukta. टखना (ankle) is a native Hindi word and never takes one (term sheet note 1); the rest of the pack writes टखने. Now: ऐसी चप्पल जिसमें टखने खुले रहें"},
+  {"h": "11ad571", "what": "'The middle one only' was सिर्फ़ बीच वाला, without the noun. Its sibling option in the same question, 'The small one only', is सिर्फ़ छोटा जमरा, and the term sheet gives 'middle' as बीच वाला जमरा. Now: सिर्फ़ बीच वाला जमरा"},
+  {"h": "ta6qyh", "what": "'Nothing — walk in anytime' (visiting the Rawdah) was जब चाहें चले जाएँ. Without a direction, चले जाएँ can read as 'go away / leave whenever you like'. Now: कुछ नहीं — जब चाहें अंदर चले जाएँ"}
+ ],
+ "source_issues": [
+  {"h": "c6u07r", "ref": "tirmidhi:889", "issue": "The line says the pilgrim who missed Arafah 'leaves ihram by an Umrah and repeats Hajj later'. The cited hadith has only «الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ». That implies that arriving after Fajr misses the Hajj. It says nothing about leaving ihram by the acts of an Umrah or about doing the Hajj again. Those come from Umar's ruling, which the explanation names but the refs do not cite."},
+  {"h": "1xuily1", "ref": "muslim:1218, bukhari:1653, bukhari:1655", "issue": "A minor point. 'each in its own time' is not stated in the cited texts. Muslim 1218 has «فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ», Bukhari 1653 has «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى», and Bukhari 1655 has «صَلَّى ... بِمِنًى رَكْعَتَيْنِ». The not-combining is inferred from the silence, because combining is described explicitly for Arafah and Muzdalifah but not for Mina."}
+ ],
+ "unsure": [
+  {"h": "rwftvv", "what": "हदी पूरी तरह माफ़ हो जाती है treats हदी as feminine. The term sheet gives no gender for हदी, and the pack uses both: हदी ख़रीद लिया is masculine, while हदी ज़बह की and हदी नहीं थी are feminine. I left the line alone. The term sheet should fix one gender."}
+ ]
+}

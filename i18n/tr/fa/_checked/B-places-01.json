@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "w88bna", "what": "'the congregation turned as one' was rendered «همه با هم رو گرداندند», which in Persian reads first as 'they all turned away (in aversion)'. Now «همه با هم چرخیدند»."},
+  {"h": "1saffq8", "what": "'By tradition' was rendered «بنا بر روایات» ('according to the narrations'), which presents a local attribution (the jinn, the pledge) as hadith-backed. Now «بنا بر باور رایج». The same fix was made in 1gbkblt, tdadkk and 179t7vj, and in 1r48fqa ('long-standing tradition' = «بنا بر باوری دیرینه»)."},
+  {"h": "1fa4ndi", "what": "'by tradition the site of the market' was «بنا بر روایات», so the line said 'according to the narrations ... (the narration ... is graded weak)', running together the tradition and the weak report that the English keeps apart. Now «بنا بر باور رایج»."}
+ ],
+ "source_issues": [
+  {"h": "1ij0w3c", "ref": "ibnmajah:1406", "issue": "The English says a prayer here 'is worth {2}' (100,000). The Arabic says «وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ»: better than (أفضل من), not equal to, 100,000 prayers elsewhere (فيما سواه), and the English drops 'elsewhere'. data.js already reads 'better than 100,000 elsewhere', so this chunk line is stale."},
+  {"h": "1saffq8", "ref": "muslim:450", "issue": "The English says a group of jinn came to the Prophet ﷺ, heard him recite and pledged allegiance. The Arabic says «أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ»: one caller came, the Prophet went with him and recited to them. There is no pledge of allegiance (no بيعة) anywhere in the text. data.js has already been reworded ('went with a caller of the jinn ... later reports add that they pledged allegiance')."},
+  {"h": "w88bna", "ref": "quran:2:144", "issue": "The citation comes right after 'came mid-prayer', but the verse («فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ») only orders the turn towards al-Masjid al-Haram. It does not mention Jerusalem, a prayer being interrupted or a congregation turning. Those details come from hadith and sirah reports. data.js has already been reworded."},
+  {"h": "crp3eh", "ref": "bukhari:4083", "issue": "The quotation reads 'Uhud is a mountain that loves us and we love it', but the cited text is «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» ('This is a mountain ...'). The name Uhud is not among the quoted words. data.js already reads 'This is a mountain'."},
+  {"h": "19a2npj", "ref": "quran:9:108", "issue": "The verse says «لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَى مِنْ أَوَّلِ يَوْمٍ» and does not name Quba. Saying it is Quba is a commentators' reading (another reading takes it as the Prophet's Mosque). data.js now adds 'as many commentators read it'."},
+  {"h": "y9mym5", "ref": "bukhari:3364", "issue": "The English states as fact that the angel dug with his heel. The cited text has the narrator's doubt: «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ» ('with his heel, or he said: with his wing'). Bukhari 3365, which data.js now also cites, has the heel without doubt."}
+ ],
+ "unsure": []
+}

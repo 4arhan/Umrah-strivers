@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "481kjw",
+   "what": "'the days after Eid' was rendered 'bayramdan sonraki günlerde'. A Turkish reader counts Kurban Bayramı as four days (10th to 13th), so this read as 'after the holiday is over', i.e. after the 13th, which is the wrong time for the Mina days. Changed to 'bayramın birinci gününden sonraki günlerde' (term sheet: Eid day = bayramın birinci günü)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "m8qp8l",
+   "ref": "tirmidhi:889",
+   "issue": "The English says the pillar is standing at Arafah on the {2}th (the 9th). The cited hadith goes straight on: 'مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ', so someone who reaches Arafah in the night before Fajr of the 10th has also caught the Hajj. The line makes the time narrower than its source allows (data.js already has 'on the 9th, or in the night after it until Fajr' in the matching explanation)."
+  },
+  {
+   "h": "plwy02",
+   "ref": "tirmidhi:894",
+   "issue": "The quoted words 'We used to wait till the sun declined, then do the rami' are Ibn Umar's in Bukhari 1746 ('كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا'). Tirmidhi 894 is a different report, from Jabir, about the Prophet's own practice ('يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ'). It backs the timing but does not have the quoted wording, yet the citation after the quotation gives both."
+  },
+  {
+   "h": "481kjw",
+   "ref": "muslim:1218",
+   "issue": "Muslim 1218 supports the 8th in Mina ('فَلَمَّا كَانَ يَوْمُ التَّرْوِيَةِ تَوَجَّهُوا إِلَى مِنًى'), but the narration given ends with the tawaf al-ifadah and Zamzam ('فَأَفَاضَ إِلَى الْبَيْتِ ... زَمْزَمَ'). It says nothing about going back to Mina for the days after Eid. That half of the line needs another source."
+  }
+ ],
+ "unsure": []
+}

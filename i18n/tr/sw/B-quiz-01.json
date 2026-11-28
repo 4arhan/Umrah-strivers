@@ -5,7 +5,7 @@
  "1yptzcd": "Fungua ngazi zote",
  "4rhd6z": "▶Fanya Ngazi ya {1}",
  "k40l25": "◀Ngazi zote",
- "1sbdmiz": "\"Hija ni Arafa\", na tawafu ya Ifadha imeamrishwa katika Qur'ani. Madhehebu mengi pia yanahesabu ihramu na sa'yi kuwa nguzo (kwa madhehebu ya Hanafi ihramu ni sharti na sa'yi ni wajibu), na madhehebu ya Shafii yanaongeza kunyoa au kupunguza nywele.",
+ "1sbdmiz": "\"Hija ni Arafa\", na tawafu ya Ifadha imeamrishwa katika Qur'ani. Madhehebu yaliyo mengi pia yanahesabu ihramu na sa'yi kuwa nguzo (kwa madhehebu ya Hanafi ihramu ni sharti na sa'yi ni wajibu), na madhehebu ya Shafii yanaongeza kunyoa au kupunguza nywele.",
  "127gmj8": "\"Hija ni Arafa.\" Kuwepo huko — tarehe {1}, au usiku kabla ya Alfajiri ya tarehe {2} — ndiyo nguzo ambayo bila hiyo hakuna Hija.",
  "1bxar80": "\"Siku za Tashriq ni siku za kula, kunywa na kumdhukuru Allah\" — \"siku zinazo hisabiwa\" za Qur'ani {1}.",
  "14ihgif": "\"Atakayesahau kitu katika ibada zake au akakiacha, basi na amwage damu\" (Ibn Abbas). Wajibu uliokosekana hulipiwa kwa kutoa damu; nguzo iliyokosekana hailipiwi hivyo — ni lazima ifanywe. Madhehebu yametofautiana kidogo kuhusu ibada zipi ni wajibu, kwa hiyo jifunze orodha ya kikundi chako.",
@@ -106,8 +106,8 @@
   "other": "Tofauti ya nguzo na wajibu, damu, fidia na wepesi uliotolewa kwa walio dhaifu · maswali {1} · kufaulu = {2} sahihi"
  },
  "zagjpk": {
-  "one": "Nguzo, wajibu, sunna na aina zake tatu · swali {1} · kufaulu = {2} sahihi",
-  "other": "Nguzo, wajibu, sunna na aina zake tatu · maswali {1} · kufaulu = {2} sahihi"
+  "one": "Nguzo, wajibu, sunna na aina tatu za Hija · swali {1} · kufaulu = {2} sahihi",
+  "other": "Nguzo, wajibu, sunna na aina tatu za Hija · maswali {1} · kufaulu = {2} sahihi"
  },
  "1xntneg": {
   "one": "Hukumu, undani wake na mashaka ya kawaida · swali {1} · kufaulu = {2} sahihi",

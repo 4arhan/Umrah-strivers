@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1h1mrdb", "what": "The bold <1>…</1> held «اجازهٔ ورود به داخل» ('permission to enter inside') with the negation «ندارند» left outside it, so the highlighted words said the opposite of the English 'not admitted inside'. Now: «به داخل جنت‌البقیع … <1>راه داده نمی‌شوند</1>». Also 'when the men's gates are open' made clearer: «، زمانی که درهای ورودی مردان باز است»."},
+  {"h": "lm0s79", "what": "«حدود به اندازهٔ بند سر انگشت» put two words for 'about' side by side and read badly. Now «تقریباً به اندازهٔ بند سر انگشت», the same wording the pack uses in B-quiz-05."},
+  {"h": "60x0yu", "what": "<2> covered 'between the green lights do not run' when the English bolds only 'no jogging'. The tag now sits around «ندوید» alone."},
+  {"h": "k8cyts", "what": "'so both wait': the verb is now plural, «هر دو به تأخیر می‌افتند», to agree with هر دو."}
+ ],
+ "source_issues": [
+  {"h": "12zoj5s", "ref": "bukhari:1778", "issue": "The Arabic says أَرْبَعٌ but lists only three: عُمْرَةُ الْحُدَيْبِيَةِ … وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ … وَعُمْرَةُ الْجِعْرَانَةِ. The fourth in the English quote, 'the Umrah with his Hajj', is not in this text. It is presumably in the second number cited (Bukhari {2}), and refs does not give that number (the line has three placeholders but only two refs). The '(al-Qada)' inside the quotation marks is the app's own gloss. The Arabic says only عُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ فِي ذِي الْقَعْدَةِ، حَيْثُ صَالَحَهُمْ."},
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English sets the saying 'Leaving for the Hijrah'. The cited text gives no occasion. It says only رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ ('standing at al-Hazwarah'), then وَاللَّهِ إِنَّكِ لَخَيْرُ أَرْضِ اللَّهِ … وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ. 'never' is also slightly stronger than مَا خَرَجْتُ ('I would not have left')."}
+ ],
+ "unsure": [
+  {"h": "1p2l9mc", "what": "The Muwatta report (women in ihram with Asma bint Abi Bakr, 'with a sound chain') has no ref and no text in refs. The translation follows the English, but that part could not be checked against the Arabic."},
+  {"h": "12zoj5s", "what": "The second Bukhari number in '(Bukhari {1}, {2})' has no ref, so I could not check the wording 'the Umrah with his Hajj' (presumably وَعُمْرَةً مَعَ حَجَّتِهِ). The Persian «عمره‌ای که همراه حجش بود» follows the English."}
+ ]
+}

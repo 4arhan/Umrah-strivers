@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "bokls9", "what": "'shaving' (as a forgetful ihram slip that most schools still charge a fidyah for) was narrowed to सर मुँडवाना (having the head shaved); a pilgrim who forgetfully shaved other hair could read it as not covered. Now बाल मूँडना."},
+  {"h": "1ub30c9", "what": "Grammar: 'नई होना ज़रूरी नहीं' mixed a feminine adjective with a masculine infinitive for the ihram cloths (चादरें); now 'नई होनी ज़रूरी नहीं', matching 'साफ़ होनी चाहिए'."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The quotation 'performed another tawaf (between Safa and Marwah) after returning from Mina' is not the Arabic: it reads ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى ('one tawaf', not 'another'), and Safa and Marwah are not named. '(between Safa and Marwah)' is the English translator's gloss shown inside the quotation marks. Muslim 1211 has طَوَافًا آخَرَ, and Bukhari 1572 (Ibn Abbas: فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ) supports a second sa'i. data.js now reads 'performed one tawaf [between Safa and Marwah]', so this batch's English is out of date."},
+  {"h": "1fsal6v", "ref": "muslim:1305, muslim:1218", "issue": "The line credits Anas with 'and then rode to the House'. Anas's narration (Muslim 1305) ends with the barber: ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ ثُمَّ قَالَ لِلْحَلاَّقِ «خُذْ». The riding is Jabir's, in Muslim 1218: ثُمَّ رَكِبَ رَسُولُ اللَّهِ ﷺ فَأَفَاضَ إِلَى الْبَيْتِ. data.js already reads 'Jabir (RA): then he rode to the House', so this batch's English is out of date."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited text is only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ ('a mountain that loves us and we love it'). It says nothing about Hamza or the seventy martyrs, yet the line puts the reference straight before that claim, so the reference supports only the question's premise."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "The Arabic says خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ ('except al-Masjid al-Haram'). It excludes the Haram from the comparison but does not say the Haram exceeds it. data.js now adds '(Ibn Majah 1406)' for that point, so this batch's English is out of date."},
+  {"h": "z3qb1w", "ref": "bukhari:1778", "issue": "The text says أَرْبَعٌ but names only three: عُمْرَةُ الْحُدَيْبِيَةِ، وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ، وَعُمْرَةُ الْجِعْرَانَةِ. The fourth ('the one with his Hajj') is not in the text shown. The second reference ({2}, Bukhari 1780 in data.js) is not in refs, so it could not be checked."},
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "The Arabic does not say the cloak was perfumed. The man was مُتَضَمِّخٌ بِطِيبٍ (smeared with perfume himself), and he was told اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ ('wash the perfume on you three times, and take off the jubbah'). He also had not forgotten: he asked, so the case is one of not knowing."},
+  {"h": "okna68", "ref": "bukhari:1685", "issue": "The Arabic is لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ ('till he stoned the Jamrah'). 'of Jamrat al-Aqabah' comes from the English translator's bracket '(Jamrat-Al-Aqaba)' but sits inside the quotation as if it were the hadith's words. The meaning is right, since only al-Aqabah is stoned on the 10th."},
+  {"h": "1u47lob", "ref": "bukhari:1685, muslim:1282", "issue": "Same as okna68: both texts say حَتَّى رَمَى الْجَمْرَةَ ('the Jamrah'), and 'Jamrat al-Aqabah' inside the quotation is the translator's gloss."},
+  {"h": "18890kg", "ref": "bukhari:5779", "issue": "Minor. The text (مَنِ اصْطَبَحَ بِسَبْعِ تَمَرَاتٍ عَجْوَةٍ لَمْ يَضُرَّهُ ذَلِكَ الْيَوْمَ سَمٌّ وَلاَ سِحْرٌ) does not mention Madinah, although the line says 'Ajwa dates of Madinah (Bukhari {1})'."},
+  {"h": "3jitun", "ref": "quran:2:144", "issue": "Minor. The verse gives the command فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ. The details 'mid-prayer' and '~2 AH', placed before 'Quran {2}', are not in it; they come from the hadith and the sira."}
+ ],
+ "unsure": [
+  {"h": "1kt5k2y", "what": "Kept the translator's gloss सिक़ाया (पानी पिलाने की ख़िदमत), although the English writes only 'siqayah'. The term sheet has no entry for siqayah, and a bare सिक़ाया would be opaque to a Hindi reader. Please decide whether to keep the gloss and add the term to the sheet."},
+  {"h": "2lf7u7", "what": "Tamattu' says \"'Umrah\" is written “उमरा” (the Hindi term) and not as a transliteration of the spoken Arabic (उमरह / उमरतन). The term sheet has no rule for a single word quoted from the talbiyah."}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "150ce40", "what": "Option to the stem «Сай между Сафой и Марвой увековечивает…» was in the nominative («Прощальная проповедь»), so it did not complete the sentence; changed to the accusative «Прощальную проповедь» like its sibling options."},
+  {"h": "1yxc16c", "what": "Option to the stem «Пророк ﷺ описал Рауду как…» was in the nominative («Первая мечеть»); after «описал Рауду как» it must agree in the accusative: «Первую мечеть»."}
+ ],
+ "source_issues": [
+  {"h": "c6u07r", "ref": "tirmidhi:889", "issue": "The Arabic says only «الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ»: it implies that arriving after Fajr misses the Hajj, but says nothing about leaving ihram by an Umrah or repeating the Hajj later. That second half of the line ('he leaves ihram by an Umrah and repeats Hajj later') is not in the cited text; it needs another source (e.g. the ruling of Umar reported in the Muwatta)."},
+  {"h": "1xuily1", "ref": "muslim:1218, bukhari:1653, bukhari:1655", "issue": "Muslim 1218 says only «فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ»; Bukhari 1653 says only that Dhuhr and Asr of Tarwiyah were prayed «بِمِنًى»; Bukhari 1655 says «صَلَّى ... بِمِنًى رَكْعَتَيْنِ». None of them says 'each in its own time' (no «فِي وَقْتِهَا»); that is the scholars' inference from the silence about joining (contrast Arafah, where Muslim 1218 states the joining). Minor, but the line presents it as part of what he did."}
+ ],
+ "unsure": [
+  {"h": "yufpox", "what": "Laylat al-Qadr is «Ляйлят аль-Кадр» here (and in 12cv8ht and A-packs-03), but «Ночь предопределения» in A-packs-04, A-ui-08, A-ui-09 and A-ui-15. The term sheet has no entry, so I could not settle which form the pack should use; left as is, consistent within this batch. Needs a term-sheet decision."}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "84qi8s", "what": "'hurudi akiwa ametakaswa na dhambi' reads as 'returns purified BY sins' (na after a passive verb marks the agent). Changed to 'ametakaswa kutokana na dhambi', meaning cleansed of sins."},
+  {"h": "1pxys06", "what": "'kuliko miongo ya swala' copied the English 'decades of prayer' word for word and does not read naturally. Changed to 'kuliko swala za miongo kadhaa mahali pengine'."},
+  {"h": "1tst2s3", "what": "'huhitaji kufanya jipya' had no noun for 'jipya' and read as incomplete. Changed to 'huhitaji kufanya jambo jipya'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1hj6gik", "what": "The quiz question is about Umrah, and the English says 'a child's pilgrimage'. The translation has 'Hija ya mtoto', which matches the Arabic of Muslim 1336 (ألهذا حج). Kept, but a reviewer may want a wording that does not narrow 'pilgrimage' to Hajj."},
+  {"h": "kz7wvd", "what": "'dengu' means chickpea in Tanzanian usage (TUKI), but in Kenya ndengu/dengu is often the smaller green gram. The size reads correctly either way. Kept."}
+ ]
+}

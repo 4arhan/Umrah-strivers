@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "10ldh5w", "what": "The seven Maps search names (PLACES.q: 10ldh5w, 1224g2o, 1t2vb3s, 1fbn4el, 1im2uln, 1nhu4f9, h62zuk) had a Persian comma added between the place and the city («مسجد قبا، مدینه»). The English has none, and the 40 PLACES.q lines in fa B-places-02 use the plain 'place city' form («قبرستان بقیع مدینه»، «مسجد ذوقبلتین مدینه»). Removed the comma so the field reads the same throughout. The names themselves were right and match the place headings (باغ سلمان فارسی، مساجد هفت‌گانه، وادی عقیق، چاه زمزم)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "10ldh5w", "what": "PLACES.q lines are Google Maps search queries (mapsSearch puts p.q in the Open in Maps link). They never appear on screen, and i18n.js does not translate href, so translating them changes nothing today. fa translates them in B-places-02 and here; es, fr and pt keep the English query. If q is ever translated before the link is built, Persian queries may find these places less reliably than English ones. One rule should be set for all languages."},
+  {"h": "2vx83x", "what": "'G{1}' / 'R{1}' (2vx83x, 126umvo) are the PLACES.stop codes for the Green and Red routes and are not shown on any screen (the badge shows 'Stop {1} · Green / Red', translated in B-places-02 as «ایستگاه {1} · سبز / قرمز»). Kept as «سبز {1}» / «قرمز {1}», which agree with that badge. Because the key is only a letter and a number, any other on-screen text such as 'G2' would get the same translation."}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "14oby65", "what": "The correct answer to 'How does a woman come out of ihram' was the only option written as an adverbial participle (बाल काटकर) while its sibling options are polite imperatives (अपना सर मुँडवाएँ, एक ही बाल काटें), so its grammar gave the answer away; now उंगली के एक पोर के बराबर बाल काटें."},
+  {"h": "1offw9j", "what": "Unidiomatic 'रवाना होते वक़्त तक' (until the time while leaving) replaced by 'रवाना होने तक' (by the time you leave Mina on the {1}th)."},
+  {"h": "1370suc", "what": "'count' rendered गिनी जातीं while the other options of the same question (pebbles at Muzdalifah) use मानी जाती हैं; aligned to मानी जातीं so the options read in parallel."},
+  {"h": "i3taja", "what": "Dropped the article of As-Sa'diyyah (सअदिया) while the sibling option keeps it (क़र्नुल मनाज़िल (अस-सैल)); now यलमलम (अस-सअदिया)."}
+ ],
+ "source_issues": [
+  {"h": "ajnv8i", "ref": "muslim:1218, bukhari:1662", "issue": "The line (the correct answer for how the Prophet prayed Dhuhr and Asr at Arafah) says 'two rakahs each', but neither cited text mentions shortening: Muslim 1218 has only ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا, and Bukhari 1662 only يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ / فَهَجِّرْ بِالصَّلاَةِ. The 'one adhan and two iqamahs' and 'at Dhuhr time' parts are supported; the two rakahs need another citation."},
+  {"h": "4yxnn3", "ref": "bukhari:1736, bukhari:1734", "issue": "The line places the questions 'on the {1}th' (the Day of Nahr), but the cited texts do not name the day: Bukhari 1736 says only وَقَفَ فِي حَجَّةِ الْوَدَاعِ ... فَمَا سُئِلَ يَوْمَئِذٍ, and Bukhari 1734 gives no day. Other narrations of the same report (not cited) say يَوْمَ النَّحْرِ."},
+  {"h": "87lznr", "ref": "bukhari:1840", "issue": "The statement includes 'change into a clean set of ihram garments', but Bukhari 1840 only shows washing the head in ihram (يَغْسِلُ الْمُحْرِمُ رَأْسَهُ / كَيْفَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَغْسِلُ رَأْسَهُ وَهُوَ مُحْرِمٌ); nothing about changing garments. The app's explanation attributes that part to Ibrahim al-Nakha'i in a chapter heading, which is not the cited text."},
+  {"h": "14oby65", "ref": "abudawud:1984", "issue": "The line (the correct answer) gives the amount 'a fingertip's length', but Abu Dawud 1984 says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ; the fingertip measure (قدر الأنملة) is not in the cited text."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1thme6g", "what": "Muslim 1378 (كُنْتُ لَهُ شَفِيعًا ... أَوْ شَهِيدًا) was rendered «شفیع یا گواه او», which can read as a witness about or against him. Changed to «برای او شفیع یا گواه», a witness in his favour, as the Arabic له says."},
+  {"h": "1f49yrx", "what": "«تا آخرین کارش خانهٔ کعبه باشد» (his last act is the Kaaba) read oddly. Changed to «آخرین کارش با خانهٔ کعبه باشد», closer to آخِرُ عَهْدِهِ بِالْبَيْتِ and to the English."},
+  {"h": "exccdf", "what": "«هرچه تاریخ سفرتان نزدیک‌تر می‌شود Nusuk را بررسی کنید» is a «هرچه … تر» clause with nothing to complete it, so it does not read as Persian. Changed to «با نزدیک شدن تاریخ سفرتان، Nusuk را بررسی کنید» (as your dates approach)."}
+ ],
+ "source_issues": [
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The Safiyyah hadith says only «أَحَابِسَتُنَا هِيَ» ... «إِنَّهَا قَدْ أَفَاضَتْ» ... «فَلاَ إِذًا». It shows that a period before ifadah means waiting, but it says nothing about doing the tawaf after the {1}th, or that 'the Hajj is complete and nothing is owed', and the line cites it for exactly that sentence."},
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "The text exempts only the menstruating woman: «إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ». Postnatal women (nifas), and the residents of Makkah in the sentence before, are not in it. They come by analogy or from other evidence, yet the line cites Bukhari for 'menstruating or postnatal sisters'."},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "The quoted words 'No one should depart until the last thing he does is the House' are Ibn Majah's wording: «لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ». Bukhari 1755 is Ibn Abbas's report «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ», with the same meaning but not the quoted words."},
+  {"h": "1vf02r7", "ref": "quran:9:108", "issue": "The verse says «لَمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ». It does not name Quba or call it 'the first mosque of Islam'. Reading it as Quba comes from tafsir (a narration in Muslim names the Prophet's Mosque), so the line attaches an interpretation to the citation."},
+  {"h": "1skkf76", "ref": "bukhari:4083", "issue": "Minor. The Arabic is «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» ('This is a mountain...'). The English puts the name 'Uhud' inside the quotation as the Prophet's words. The name comes from the context, not from the quoted wording."}
+ ],
+ "unsure": []
+}

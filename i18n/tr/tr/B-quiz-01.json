@@ -1,4 +1,6 @@
 {
+ "682066": "sonra kendinizi değerlendirin",
+ "1855708": "Önce Seviye {1} · Tavaf, sa'y ve saçı kazıtma testini geçin: {3} sorudan {2} doğru (%{4}). Daha önce gittiniz mi, yoksa daha zor seviyeleri şimdi mi istiyorsunuz? Hepsini açın; sertifika için yine de her seviyeyi geçmeniz gerekir.",
  "1hpnu3d": "Günlük bilgi kartları",
  "75b0j8": "Bilgi yolculuğu — test seviyeleri",
  "u1jaws": "Doğru/yanlış ve çoktan seçmeli · <1>%{1} ve üzeri</1> ile seviye geçilir ve sonraki açılır. Uçağa binmeden önce bilgi yolculuğunun tamamını bitirin.",
@@ -30,7 +32,7 @@
  "10vwoa8": "Hiçbirinden sonra değil — her birinin yanından hemen ayrıldı",
  "hm7zyo": "Her birine yedi taş atıldığı sürece sıra fark etmez",
  "1vwwgzh": "Akabe→orta→küçük (Hayf Mescidi'ne en yakın olan)",
- "841o31": "{P1} namazından önce, kalabalığa yakalanmamak için",
+ "841o31": "{P1} vaktinden önce, kalabalığa yakalanmamak için",
  "k0m849": "Arafat'taki gibi Öğle ile İkindi namazlarını, Akşam ile Yatsı namazlarını cem etti",
  "kfbm37": "Her biri kendi vaktinde, dörder rekât",
  "1ycyzvu": "Beş yılda bir",
@@ -64,11 +66,10 @@
  "7uxs81": "Yevmü'l-karr",
  "udp80g": "{1}–{2} Zilhicce",
  "1k1bxwo": "Soruyu göster",
- "lxkov9": "Oku",
- "1yogrjt": "Oku · Gitmeden önce bilin",
+ "lxkov9": "Okuma",
+ "1yogrjt": "Okuma · Gitmeden önce bilin",
  "1x7oykc": "Görmek için dokunun",
  "18wryoc": "Görmek için dokunun · sonra kendinizi değerlendirin",
- "682066": "sonra kendinizi değerlendirin",
  "hvffeb": "Kilitli",
  "6sfevr": "Başla→",
  "koas4k": "Haccınızdaki her tavaf ve sa'y · {1} soru · geçmek için {2} doğru",
@@ -123,6 +124,5 @@
  "kgwq8": "Önce Seviye {1} · Medine — Peygamberimizin ﷺ şehri testini geçin: {3} sorudan {2} doğru (%{4}). Daha önce gittiniz mi, yoksa daha zor seviyeleri şimdi mi istiyorsunuz? Hepsini açın; sertifika için yine de her seviyeyi geçmeniz gerekir.",
  "1bxfoc0": "Önce Seviye {1} · Müzdelife ve {2} Zilhicce testini geçin: {4} sorudan {3} doğru (%{5}). Daha önce gittiniz mi, yoksa daha zor seviyeleri şimdi mi istiyorsunuz? Hepsini açın; sertifika için yine de her seviyeyi geçmeniz gerekir.",
  "egrr6l": "Önce Seviye {1} · Teşrik günleri ve veda testini geçin: {3} sorudan {2} doğru (%{4}). Daha önce gittiniz mi, yoksa daha zor seviyeleri şimdi mi istiyorsunuz? Hepsini açın; sertifika için yine de her seviyeyi geçmeniz gerekir.",
- "1855708": "Önce Seviye {1} · Tavaf, sa'y ve saçı kazıtma testini geçin: {3} sorudan {2} doğru (%{4}). Daha önce gittiniz mi, yoksa daha zor seviyeleri şimdi mi istiyorsunuz? Hepsini açın; sertifika için yine de her seviyeyi geçmeniz gerekir.",
  "16o8o0j": "Önce Seviye {1} · {2} ve {3} Zilhicce — Mina ve Arafat testini geçin: {5} sorudan {4} doğru (%{6}). Daha önce gittiniz mi, yoksa daha zor seviyeleri şimdi mi istiyorsunuz? Hepsini açın; sertifika için yine de her seviyeyi geçmeniz gerekir."
 }

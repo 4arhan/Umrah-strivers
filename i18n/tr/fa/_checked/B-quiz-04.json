@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "ns2gcj",
+   "what": "The Maliki clause «مالکیه فقط برای زائری چنین می‌کنند» reads as 'Malikis do raml on behalf of a pilgrim'. Rewrote it as «از نظر مالکیه فقط زائری چنین می‌کند که طواف ورود انجام نداده است». Also fixed the ungrammatical «طوافی بعدی» (now «طواف بعدی‌ای») and the colloquial «به‌طور معمولی» (now «به‌طور عادی»)."
+  },
+  {
+   "h": "aa4s0j",
+   "what": "«فقط نه سنگ‌ریزه‌هایی که…» was a word-for-word calque of 'just not ones…' and reads as machine-made. It is now «جز سنگ‌ریزه‌هایی که…». Also dropped the «را» in «هفت سنگ‌ریزه را», which made 'seven' definite ('the seven pebbles'), while the English means any seven."
+  },
+  {
+   "h": "1faslu8",
+   "what": "«سه شب در ثور»: ثور on its own reads as the zodiac sign or the month Sawr, not the cave. Wrote the place's established Persian name, «غار ثور», as the term sheet gives it. Fooladvand's quotation is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "j30mzi",
+   "ref": "tirmidhi:889",
+   "issue": "The Ibn Umar statement in quotation marks is not in either cited source. Tirmidhi 889 is the hadith of Abdur-Rahman ibn Ya'mar: «الحج عرفة … أيام منى ثلاثة فمن تعجل في يومين فلا إثم عليه ومن تأخر فلا إثم عليه». It says nothing about sunset on the middle day of tashriq obliging a pilgrim to stay. Ibn Umar's words («من غربت له الشمس من أوسط أيام التشريق وهو بمنى فلا ينفرن حتى يرمي الجمار من الغد») are in the Muwatta, which is not cited."
+  },
+  {
+   "h": "xln660",
+   "ref": "quran:2:144",
+   "issue": "The verse only commands the change of qiblah: «فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ … فَوَلُّواْ وُجُوهَكُمْ شَطْرَهُ». It does not mention Jerusalem, a congregation, or turning during a single prayer. That narrative comes from hadith (for example Bukhari 403, the people of Quba at Fajr), which is not cited."
+  },
+  {
+   "h": "o98lft",
+   "ref": "ibnmajah:1412",
+   "issue": "Ibn Majah 1412 gives only the reward of praying in Quba: «من تطهر في بيته ثم أتى مسجد قباء فصلى فيه صلاة كان له كأجر عمرة». The added 'the Prophet ﷺ visited Quba every Saturday' is not in it. That detail is in Bukhari 1193 and Muslim 1399 («كان النبي ﷺ يأتي مسجد قباء كل سبت»), which are not cited."
+  },
+  {
+   "h": "1xz2ohw",
+   "ref": "muslim:1218, muslim:1288, bukhari:1673",
+   "issue": "The line says Ibn Mas'ud (RA) describes the calls differently, but no cited source has his narration. Jabir: «بأذان واحد وإقامتين». Ibn Umar: «بإقامة واحدة» (Muslim 1288) and «كل واحدة منهما بإقامة» (Bukhari 1673). Ibn Mas'ud's account (an adhan and an iqamah for each prayer) is in Bukhari 1675, which is not cited."
+  },
+  {
+   "h": "k107rc",
+   "ref": "bukhari:1764",
+   "issue": "Bukhari 1764 says «ورقد رقدة بالمحصب ثم ركب إلى البيت فطاف به». It gives the short sleep at al-Muhassab and the tawaf after the evening prayers, but nothing about 'setting out for Madinah'. That departure detail is not in any cited source. This is minor."
+  }
+ ],
+ "unsure": []
+}

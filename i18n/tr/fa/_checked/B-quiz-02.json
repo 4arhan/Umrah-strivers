@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  { "h": "wfme6c", "what": "\"so ask a scholar\" was written «پس از یک عالم بپرسید», which a Persian reader takes as «پس از» (after); now «بنابراین از یک عالم بپرسید»." },
+  { "h": "ae67b9", "what": "\"the cut\" was rendered «کوتاه کردن مو» (trimming only), which leaves out shaving; now «حلق یا تقصیر», as the pack writes \"the cut\" everywhere else." },
+  { "h": "plwy02", "what": "The quotation was clipped and ungrammatical («منتظر می‌ماندیم تا زوال آفتاب، سپس…»); now «منتظر زوال آفتاب می‌ماندیم، سپس رمی می‌کردیم», which matches كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا." },
+  { "h": "2s20xj", "what": "The word order made it read as 'before going back to their home in Makkah'; now «در مکه، پیش از بازگشت به خانه»." }
+ ],
+ "source_issues": [
+  { "h": "plwy02", "ref": "tirmidhi:894", "issue": "The quotation \"We used to wait till the sun declined, then do the rami\" is Ibn Umar's wording in Bukhari 1746 (كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا). Tirmidhi 894 is a different report, from Jabir, in other words (كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ). Citing it right after the quotation suggests it carries the same words." },
+  { "h": "durgo0", "ref": "bukhari:1736", "issue": "The Arabic limits the answer to that day: فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ. The English quotation leaves out يَوْمَئِذٍ ('on that day', the Day of Nahr) without an ellipsis, so \"Whenever he was asked\" reads as a general habit." }
+ ],
+ "unsure": []
+}

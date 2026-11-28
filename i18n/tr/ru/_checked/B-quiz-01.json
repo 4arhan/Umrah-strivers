@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 10,
+ "serious": [
+  {"h": "127gmj8", "what": "'in the night before Fajr of the {2}th' was rendered 'до намаза Фаджр' (before the Fajr prayer). The deadline in the hadith is the start of Fajr time (قَبْلَ طُلُوعِ الْفَجْرِ), not the prayer, so a pilgrim could think that reaching Arafah after dawn still counts if they have not yet prayed. Now 'до наступления времени Фаджр'."},
+  {"h": "s9slr", "what": "'inside the boundary' was 'в пределах границы': ungrammatical, and it did not say which boundary. Now 'в пределах Арафата'."},
+  {"h": "oiohk5", "what": "'nothing at all is owed' had lost 'at all', which is what sets this quiz option apart from the others. Now 'и вообще ничего не требуется'."},
+  {"h": "1l3t2e7", "what": "'стоял в дуа' is not natural Russian. Now 'стоял на горе Милосердия, делая дуа'."},
+  {"h": "1tzzru2", "what": "The level title did not match its own description line (hzm79k: 'послабления для слабых'; this line had 'облегчение'). Harmonised in the same way in 1xntneg (Постановления), d68nv8 (Тарвия), koas4k and 1xutpom (Каждый таваф и сай) and 1djj9m8 ({1}-е)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "vdq6av", "what": "The English says 'a long dua ... after the small and the middle', citing only bukhari:1753. In that text the lengthening (وَكَانَ يُطِيلُ الْوُقُوفَ) comes only after the first jamrah; after the second it says only فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو. bukhari:1751 has فَيَقُومُ طَوِيلاً for both. The translation follows the English; consider adding bukhari:1751 to this line's refs."}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "klpo93", "what": "In the Maliki parenthesis, 'until then' was attached only to hunting ('avlanmak da o zamana kadar yasak kalır ve güzel koku sürünmek mekruhtur'), so the line read as if Malikis dislike perfume with no end point. Moved 'o zamana kadar' to the front so it covers both clauses."},
+  {"h": "irs71x", "what": "'En yakın iki sahabisi ve halifeleri' put the plural after a number, so it could read as 'his two companions and his caliphs', as if they were different people. Now 'iki sahabisi ve halifesi', with the noun singular after the number as Turkish requires."},
+  {"h": "ee5w4u", "what": "There was a stray colon after 'Hanefilere ve Şafiilere göre:', which is not Turkish punctuation. Removed it."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The English quotes Aishah as saying they 'performed another tawaf (between Safa and Marwah) after returning from Mina'. The Arabic supplied reads 'ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى' ('one tawaf', not 'another'), and Safa and Marwah are not named there. That is the English translator's gloss placed inside the quotation. The second sa'i itself is supported by bukhari:1572: 'جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ'. The current data.js already reads 'performed one tawaf [between Safa and Marwah]', so this chunk is stale."},
+  {"h": "1fsal6v", "ref": "muslim:1305", "issue": "The line puts 'and then rode to the House' under 'Anas (RA):'. Anas's narration ends with the barber and the shaving (ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ). Riding to the House comes from Jabir in muslim:1218: 'ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ'. The current data.js already credits this to 'Jabir (RA)'."},
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak'. In the Arabic, the man himself is perfumed ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ', 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ'), and the cloak is only to be taken off ('وَانْزِعْ عَنْكَ الْجُبَّةَ'). The text does not say the cloak was perfumed. A small point."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "Written as 'Bukhari {1} — at its foot rest Hamza (RA) and the seventy martyrs of Uhud', the line attaches the Hamza detail to the hadith. The cited text says only 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ' and mentions neither Hamza nor seventy martyrs. The current data.js already makes it a separate sentence."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "'Exceeded only by Masjid al-Haram': the Arabic gives only an exception, 'خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ'. It does not say al-Masjid al-Haram exceeds it. That comes from other narrations, and the current data.js adds 'Ibn Majah 1406' for it."}
+ ],
+ "unsure": []
+}

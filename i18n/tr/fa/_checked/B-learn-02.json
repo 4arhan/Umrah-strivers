@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ij6xnx",
+   "what": "Added a gloss the English does not have: 'the Hanafis treat illness as being prevented' had the technical term inserted in brackets («در حکم بازداشته شدن (احصار)»). Removed the bracketed (احصار); «بازداشته شدن» already gives the meaning and matches Fooladvand's «بازداشته شدید» in the verse the line cites."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "xgttbf",
+   "ref": "bukhari:1653",
+   "issue": "The line says the prayers from Dhuhr to Fajr at Mina on Tarwiyah are 'shortened not combined (Bukhari {2}, {3})'. Bukhari 1653 says only where Dhuhr and Asr were prayed that day: «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». It says nothing about shortening, about not combining, or about Maghrib, Isha and Fajr. The second number (1655 in data.js) has no refs entry. Its text in hadith.json, «صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم بِمِنًى رَكْعَتَيْنِ», supports shortening at Mina, but it does not name the 8th or say the prayers were not combined. data.js now reads '(Bukhari 1653, 1655; Muslim 1218)', one more reference than this unit has."
+  },
+  {
+   "h": "rwudrb",
+   "ref": "bukhari:1607",
+   "issue": "The line cites this hadith to say that tawaf and sa'i are fully valid in a wheelchair, in the electric carts and on the upper floors. The text has only tawaf while riding: «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ». It mentions neither sa'i nor upper floors, so those rest on analogy, not on the text."
+  },
+  {
+   "h": "12014pl",
+   "ref": "bukhari:1691",
+   "issue": "Minor. The line cites this narration for Qiran being what the Prophet ﷺ did, but Ibn Umar's own word is tamattu': «تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ ... فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ». Reading it as Qiran is how the scholars interpret it. The text does support staying in ihram because of the hady: «ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ»."
+  },
+  {
+   "h": "uyxg4g",
+   "ref": "ibnmajah:3038",
+   "issue": "Minor. The narration is about stoning on behalf of children: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». It does not mention adults who are unable, or a deputy who has already stoned for himself. The English says only that its 'meaning is accepted', so it does not misquote the text, but those details come from the scholars, not from this narration."
+  }
+ ],
+ "unsure": []
+}

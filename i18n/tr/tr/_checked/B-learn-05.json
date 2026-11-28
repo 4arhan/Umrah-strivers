@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "12zoj5s", "what": "'onun fazladan bir umre yapabilmesi için kendisini Ten'im'e götürmesini' let the reflexive kendisini read as the brother taking himself; now 'Aişe fazladan bir umre yapabilsin diye onu Ten'im'e götürmesini', so it is clear that Aishah is the one taken (يُعْمِرَهَا مِنَ التَّنْعِيمِ)."},
+  {"h": "1p2l9mc", "what": "'onlar geçince yeniden açtıklarını' had no object, so it was unclear what the women uncovered. It now reads 'yüzlerini yeniden açtıklarını', matching the English 'uncover again' and the Arabic كَشَفْنَاهُ (the face)."},
+  {"h": "15gnuqd", "what": "'delegation of Allah' (وَفْدُ اللَّهِ) had become 'Allah'ın misafirleri' (guests). It is now 'Allah'ın heyetidir', true to the English and the Arabic and the same as the quiz lines that quote this hadith (B-quiz-02 1o1u578, B-quiz-06 1kr5ry5)."},
+  {"h": "lm0s79", "what": "The 'about' in 'cut about a fingertip's length' was dropped. It now reads 'yaklaşık bir parmak ucu kadar', the same as B-quiz-05 1xnbo2i."},
+  {"h": "zsy76x", "what": "'the chamber' was a bare 'hücre', which in today's Turkish reads as a cell. It is now Hücre-i Saadet, the name Turkish pilgrims use for the Prophet's chamber."}
+ ],
+ "source_issues": [
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English opens 'Leaving for the Hijrah, the Prophet ﷺ said of Makkah', but the cited text gives no such setting. It says only رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ (I saw him standing at al-Hazwarah), and لَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ puts the expulsion in the past. The Hijrah setting is not in the narration cited."},
+  {"h": "12zoj5s", "ref": "bukhari:1778", "issue": "In the quotation, Anas names four Umrahs: '…the Umrah of the following year (al-Qada), the Umrah from al-Ji'ranah, and the Umrah with his Hajj'. The Arabic of bukhari:1778 says أَرْبَعٌ but names only three: عُمْرَةُ الْحُدَيْبِيَةِ … وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ … وَعُمْرَةُ الْجِعْرَانَةِ. It has no 'Umrah with his Hajj' (that is in another narration of Anas) and no name 'al-Qada'. The line has three references ({1}, {2}, {3}), but refs lists only 1778 and 1784, and 1784 is the Tan'eem report for {3}. So the source for {2}, which would hold the fourth Umrah, cannot be seen. Also, 1784 says only أَنْ يُرْدِفَ عَائِشَةَ وَيُعْمِرَهَا مِنَ التَّنْعِيمِ; the word 'extra' is the app's own."}
+ ],
+ "unsure": [
+  {"h": "b9l6v", "what": "'Both Harams' is kept as 'Her iki Harem'de de'. The term sheet gives Haremeyn for 'the two Harams', but 'Haremeyn'in her ikisinde de' reads awkwardly here. A term-sheet editor should say whether Haremeyn is required."},
+  {"h": "11zcjum", "what": "'en sevimli' is kept for أَحَبُّ (most beloved). Hadith translations in this pack use it the same way ('Allah'a en sevimli gelen ameller'), but in everyday Turkish sevimli means 'cute' or 'likeable'. A native editor should decide whether 'Allah'ın en çok sevdiği' would read better throughout the pack."}
+ ]
+}

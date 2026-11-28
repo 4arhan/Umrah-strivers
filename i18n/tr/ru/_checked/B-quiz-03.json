@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1tj9eye", "what": "Tirmidhi 960 quote: 'подобен намазу, только во время него вы разговариваете' can be read as 'you only talk during tawaf'; the Arabic إِلاَّ أَنَّكُمْ تَتَكَلَّمُونَ فِيهِ is an exception ('except that you speak in it'). Now 'за исключением того, что во время него вы разговариваете'."},
+  {"h": "1u47lob", "what": "'Stopping at tawaf is the rule of Umrah' was 'Прекращать её на тавафе', which reads as stopping the talbiyah during the tawaf. The rule is stopping it when the tawaf starts. Now 'с началом тавафа' (as in 1c9inwi: until you start your tawaf)."},
+  {"h": "1lgy6n8", "what": "'Bring your dua list — and your family's' was '…и список вашей семьи', which reads as a list of your family members. Now 'и список дуа вашей семьи'."},
+  {"h": "w0eli7", "what": "'the niqab is specifically not worn in ihram' was rendered with the unnatural 'именно не надевают'. Now 'как раз не надевают'."}
+ ],
+ "source_issues": [
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak'. In this narration the man himself is perfumed (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he is told اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ: wash off the perfume that is on you three times, and take off the jubbah. Nothing says the cloak was perfumed. The translation keeps the English."},
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The quotation 'performed another tawaf (between Safa and Marwah) after returning from Mina' puts the translator's gloss inside the quotation marks. The Arabic has only ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى ('one tawaf'), with no mention of Safa and Marwah. Bukhari 1572 does say فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ. data.js now reads 'performed one tawaf [between Safa and Marwah]', so this batch line is out of date."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "The English says 'exceeded only by Masjid al-Haram'. The Arabic, خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ, only leaves Masjid al-Haram out of the comparison; it does not say Masjid al-Haram is greater. data.js now adds Ibn Majah 1406 for that, so this batch line is out of date."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited text is only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ. That Hamza and the seventy martyrs are buried at the foot of Uhud is not in it, yet the line 'Bukhari {1} — at its foot rest Hamza…' reads as if it were. data.js now separates the two with a full stop ('Bukhari 4083. At its foot rest…'), so this batch line is out of date."}
+ ],
+ "unsure": [
+  {"h": "1c9inwi", "what": "'Malikis stop it on entering the Haram': in Maliki fiqh this usually means the sanctuary boundary (al-haram), not the mosque. The term sheet's Харам (capitalised) means the Haram mosque. I kept Харам as the English has it; someone should check that the English means the sanctuary."},
+  {"h": "1kt5k2y", "what": "The term sheet has no entry for 'siqayah'. The translation keeps сикая with no explanation, as the English does. Russian readers may not know it (обеспечение паломников водой). The term should be added to _terms.json."}
+ ]
+}

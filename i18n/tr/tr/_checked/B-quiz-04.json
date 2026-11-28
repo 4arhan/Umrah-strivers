@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1p52gcx", "what": "\"and none after Aqabah\" was rendered \"Akabe cemresinden sonra ise dua yok\" (no dua at all after Aqabah), which a pilgrim can read as dua being barred there. The English 'none' means none of the long standing dua facing the qibla, and the Arabic says only that he did not stand at it (وَلاَ يَقِفُ عِنْدَهَا). It now reads \"böyle bir dua yok\"."},
+  {"h": "3ihpd4", "what": "In the quoted hadith wording the plural 'them' (the miqats; Arabic لِمَنْ أَتَى عَلَيْهِنَّ) was rendered with the singular \"oradan\" after \"Mikat yerleri\". Corrected to \"oralardan\"."},
+  {"h": "1bfxqiw", "what": "\"Tevhid\" is not the TDK spelling that the term sheet requires for words the dictionary lists. Changed to \"Tevhit\", in line with \"cihat\" elsewhere in the pack."}
+ ],
+ "source_issues": [
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The verse only commands the change of qiblah: فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ. It mentions neither Jerusalem nor a congregation turning in the middle of a single prayer. That detail comes from the hadith reports (Quba / Masjid al-Qiblatayn). The current data.js already rewords this line ('By tradition, … (Quran 2:144)'), so this batch line is the older wording."},
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "The cited Arabic says only that whoever purifies at home and prays in Masjid Quba has the reward of an Umrah (مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ). The Saturday visit is not in it; it is Ibn Umar's report in Bukhari 1193 / Muslim 1399. The current data.js already adds '(Bukhari 1193)'."},
+  {"h": "j30mzi", "ref": "tirmidhi:889", "issue": "The quoted words of Ibn Umar ('Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave…') are in neither cited text. Tirmidhi 889 has only أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ, and Quran 2:203 has only the choice. The statement is in al-Muwatta'. The current data.js src already names it."},
+  {"h": "1xz2ohw", "ref": "muslim:1218", "issue": "None of the cited texts (muslim:1218, muslim:1288, bukhari:1673) has a report from Ibn Mas'ud. They give Jabir (بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ) and Ibn Umar (بِإِقَامَةٍ وَاحِدَةٍ / كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ) only. The current data.js already adds Bukhari 1675 for Ibn Mas'ud."},
+  {"h": "c8nqj5", "ref": "bukhari:305", "issue": "The Arabic exempts only tawaf: غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. Sa'i is not mentioned, so '(and its sa'i)' is the app's own inference, placed before the citation. The current data.js already rewords it ('its sa'i waits for the tawaf (Bukhari 305, 1650)')."},
+  {"h": "1p52gcx", "ref": "bukhari:1753", "issue": "A long dua is stated only after the first jamrah (وَكَانَ يُطِيلُ الْوُقُوفَ). After the middle one the text says only فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو, without 'long'. For Aqabah it says only that he did not stand at it (وَلاَ يَقِفُ عِنْدَهَا). The current data.js already adds Bukhari 1751."}
+ ],
+ "unsure": [
+  {"h": "o98lft", "what": "The term sheet capitalizes weekdays, so the translation writes \"her Cumartesi\", but TDK writes a weekday that names no specific date in lower case (her cumartesi). I followed the term sheet; the sheet may need to say which rule wins."},
+  {"h": "sknzh8", "what": "\"in the Haram\" is rendered Harem-i Şerif, the mosque, as the verse's فِيهِ refers to al-Masjid al-Haram. If the app means the whole sacred territory (the question speaks of 'the Haram' multiplying reward), the term sheet's Harem bölgesi would fit. I could not settle this from the sources."}
+ ]
+}

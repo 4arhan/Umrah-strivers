@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "19be1z3",
+   "what": "'in ihram' was given as «با احرام» against the term sheet's «در حال احرام», and a comma between subject and predicate («وادی محرم در مسیر، میقات است») made the miqat sentence read badly. Rewritten as «اگر در حال احرام برمی‌گردید، وادی محرم، که در مسیر است، میقات است.»"
+  },
+  {
+   "h": "1q7qc0m",
+   "what": "«کل دور مسیر قرمز را سوار شوید» is not correct Persian (سوار شدن does not take را), and «در آنجا پیاده شوید» after a clause that named two places left it unclear where to get off. Rewritten so the tip says to ride the whole Red loop once, then get off at Quba and Uhud around Fajr/Asr, when they are calmest."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

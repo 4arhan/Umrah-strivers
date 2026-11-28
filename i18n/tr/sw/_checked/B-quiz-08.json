@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1v9dmzc", "what": "'the nights of Mina' was rendered 'usiku wa Mina', which reads as one night; the concession (Bukhari 1745: لَيَالِيَ مِنًى) covers all the nights. Now 'nyusiku za Mina', the plural the pack uses elsewhere."},
+  {"h": "a680dq", "what": "'Udhu wako unatenguka' (progressive, 'your wudu is breaking') changed to 'Udhu wako umetenguka', the form the term sheet gives for a wudu that has broken."},
+  {"h": "51recl", "what": "Same fix as a680dq: 'unatenguka' changed to 'umetenguka'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "mjc5ek",
+   "what": "\"bir arayıcıyı düşünmek\" read as unnatural, machine-made Turkish for \"reflect on a seeker\"; now \"bir hakikat yolcusunu tefekkür etmek\", using the same word for reflect (tefekkür) as elsewhere in the batch."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -4308,7 +4308,7 @@ function leadAnyPhone(){return leadPhone()||((ST.camp||{}).p||'');}
 function kidPhone(){return meOf().ph||(ST.kidLead?leadAnyPhone():'');}
 function kidLeadUse(i){ST.kidLead=true;saveST();showKidCard(i,'child');}
 function mePhone(){var m=meOf();return m.ph||leadPhone()||((ST.camp||{}).p||'');}
-function showSayList(){closeHelp();var h='<p class="say-lead">Tap a phrase, then show the screen. Arabic first, English underneath.</p>';
+function showSayList(){closeHelp();var h='<p class="say-lead">Tap a phrase, then show the screen. Arabic first, the meaning underneath.</p>';
   SAY_LIST.forEach(function(g){h+='<div class="say-g">'+mk(g[1],'mkt')+esc(g[0])+'</div>';
     g[2].forEach(function(id){var x=sayBy(sayPick(id));if(!x)return;h+='<button class="say-row" data-id="'+x.id+'" onclick="showSay(\''+x.id+'\')"><span class="say-rt"><b>'+esc(sayTitle(x))+'</b>'+(x.id==='say-diabetic-low'?'<small>Only for a known low blood sugar</small>':'')+'</span><span class="say-go" aria-hidden="true">'+mk('chevr')+'</span></button>';});});
   h+='<div class="say-g">'+mk('hotel','mkt')+'At the hotel</div><button class="say-row" id="sayHotelRow" onclick="showCheckin()"><span class="say-rt"><b>Hotel check-in card</b><small>Reservation, meals, floor, nearest gate</small></span><span class="say-go" aria-hidden="true">'+mk('chevr')+'</span></button>';

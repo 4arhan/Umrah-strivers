@@ -10,9 +10,11 @@ const ROOT = path.resolve(__dirname, '..'), OUT = path.join(ROOT, 'i18n', 'src')
 fs.mkdirSync(CACHE, { recursive: true });
 
 // one published translation per language: edition id in the API, translator as it should be credited
+// Hindi: al-Umari (as on QuranEnc and Quran.com). The Suhel Farooq Khan text first used here reads "दोज़ख़ की बाग से बचा" (the
+// garden of Hell) in 2:201, the dua said between the Yamani corner and the Black Stone, and "नज़रें" (gazes) for vows in 22:29.
 const QURAN = {
   ar: ['ara-quranuthmanihaf', 'The Arabic text (Uthmani script)'], en: ['eng-ummmuhammad', 'Saheeh International'],
-  zh: ['zho-majian', 'Ma Jian (马坚)'], hi: ['hin-suhelfarooqkhan', 'Suhel Farooq Khan & Saifur Rahman Nadwi'], es: ['spa-muhammadisagarc', 'Muhammad Isa García'],
+  zh: ['zho-majian', 'Ma Jian (马坚)'], hi: ['hin-maulanaazizulha', 'Maulana Azizul Haque al-Umari'], es: ['spa-muhammadisagarc', 'Muhammad Isa García'],
   fr: ['fra-muhammadhamidul', 'Muhammad Hamidullah'], bn: ['ben-muhiuddinkhan', 'Muhiuddin Khan'], pt: ['por-samirelhayek', 'Samir El-Hayek'],
   ru: ['rus-elmirkuliev', 'Elmir Kuliev'], ur: ['urd-fatehmuhammadja', 'Fateh Muhammad Jalandhry'], id: ['ind-indonesianislam', 'Kementerian Agama RI'],
   ms: ['msa-abdullahmuhamma', 'Abdullah Muhammad Basmeih'], tr: ['tur-diyanetisleri', 'Diyanet İşleri'], fa: ['fas-mohammadmahdifo', 'Mohammad Mahdi Fooladvand'], sw: ['swa-alimuhsinalbarw', 'Ali Muhsin Al-Barwani'],
@@ -45,7 +47,8 @@ for (const ref of refs) {
       let d = J(get('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/' + QURAN[l][0] + '/' + s + '/' + v + '.json'));
       // the CDN sometimes refuses a single verse that the whole-chapter file has
       if (!(d && d.text)) { const ch = J(get('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/' + QURAN[l][0] + '/' + s + '.json')); d = ch && (ch.chapter || []).find(x => +x.verse === v); }
-      if (d && d.text) parts.push(String(d.text).replace(/\s+/g, ' ').trim()); else qMiss++;
+      // footnote marks some editions carry inside the verse (al-Umari: "दूर[1] करें") are not part of the text
+      if (d && d.text) parts.push(String(d.text).replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim()); else qMiss++;
     }
     if (parts.length === b - a + 1) quran.verses[ref][l] = parts.join(' ');
   }

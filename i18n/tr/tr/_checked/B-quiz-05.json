@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1tst2s3", "what": "'taşlama ve saç kesmeden sonra' can be read with the negative converb -mAdAn ('after the stoning, without cutting the hair'); rewritten as 'taşlamayı yapıp saçınızı kestikten sonra' so the cut is clearly required before leaving ihram."},
+  {"h": "dkxtqq", "what": "'Varış tavafı' is not a term Turkish pilgrims know; for a Qiran/Ifrad pilgrim the arrival tawaf is the kudûm tavafı, which every other batch uses. Term made consistent."},
+  {"h": "4jwxt3", "what": "English option is an imperative ('Do not repeat it'); the translation had the indicative 'Tekrarlamazsınız' while the sibling option in the same question (me2f34) is the imperative 'Tekrarlayın'. Made imperative: 'Tekrarlamayın'."},
+  {"h": "opg9fg", "what": "Same question: 'Do two more' was rendered 'yaparsınız'; made imperative 'yapın' to match the English and the other options."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

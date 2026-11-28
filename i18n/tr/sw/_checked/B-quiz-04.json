@@ -1,0 +1,66 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "tb4141",
+   "what": "'Ibn Abbas was sent ahead with the weak of the family' was 'pamoja na walio dhaifu wa familia yake', which reads as Ibn Abbas's own family. In the Arabic (قَدَّمَ النَّبِيُّ ... فِي ضَعَفَةِ أَهْلِهِ) it is the Prophet's household. Now 'pamoja na wanafamilia walio dhaifu', which leaves it as open as the English."
+  },
+  {
+   "h": "s7kxhl",
+   "what": "'A rare chance most pilgrims miss!' had 'mahujaji wengi' (many pilgrims). Now 'mahujaji walio wengi' (most), as the term sheet writes 'most'."
+  },
+  {
+   "h": "1a6qxm0",
+   "what": "'most eastern arrivals' had 'wengi wanaowasili' (many who arrive). Now 'wengi wa wanaowasili kutoka upande wa mashariki' (most of those arriving)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "j30mzi",
+   "ref": "tirmidhi:889, quran:2:203",
+   "issue": "Neither cited text has the words the line quotes from Ibn Umar ('Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day'). Tirmidhi 889 is the hadith of Abdur-Rahman bin Ya'mar (الْحَجُّ عَرَفَةُ ... أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ), and the verse does not have them either. The saying is reported from Ibn Umar in the Muwatta, which the line does not cite."
+  },
+  {
+   "h": "o98lft",
+   "ref": "ibnmajah:1412",
+   "issue": "The cited hadith is only about the reward of a prayer at Quba: مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ. It says nothing about the Prophet visiting Quba every Saturday. That report (كُلَّ سَبْتٍ) is in Bukhari and Muslim, which the line does not cite."
+  },
+  {
+   "h": "xln660",
+   "ref": "quran:2:144",
+   "issue": "The verse gives the command to turn (فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ ... فَوَلُّواْ وُجُوهَكُمۡ شَطۡرَهُۥ). It does not mention Jerusalem, and it does not say that a congregation turned during a single prayer. That event comes from hadith reports, and none is cited."
+  },
+  {
+   "h": "1xz2ohw",
+   "ref": "muslim:1218, muslim:1288, bukhari:1673",
+   "issue": "The line says Ibn Mas'ud describes the calls at Muzdalifah differently, but none of the cited texts is from him. Jabir has بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ, and Ibn Umar has بِإِقَامَةٍ وَاحِدَةٍ and كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ. Ibn Mas'ud's report is a separate narration that the line does not cite."
+  },
+  {
+   "h": "c8nqj5",
+   "ref": "bukhari:305",
+   "issue": "The hadith makes an exception only for the tawaf: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. The words '(and its sa'i) wait for purity' are the app's own inference (sa'i must follow a tawaf) and are not in the text. Minor."
+  },
+  {
+   "h": "k107rc",
+   "ref": "bukhari:1764",
+   "issue": "Anas reports only صَلَّى الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ. No cited text says he then set out for Madinah. 'At night' follows from the order of events but is not stated. Minor."
+  },
+  {
+   "h": "1faslu8",
+   "ref": "quran:9:40",
+   "issue": "The verse has the words quoted (لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَا) and says they were in the cave (إِذۡ هُمَا فِي ٱلۡغَارِ), but not that they stayed three nights. That detail comes from the hijrah hadith, which the line does not cite. Minor."
+  },
+  {
+   "h": "1p52gcx",
+   "ref": "bukhari:1753",
+   "issue": "The English says the dua is long after both the small and the middle jamrah. The cited text mentions length only after the first (وَكَانَ يُطِيلُ الْوُقُوفَ). After the second it says only فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو. Minor."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "knse9g",
+   "what": "The cited texts do not cover the Maliki point that the Umrah talbiyah stops 'on entering the Haram'. The translation reads 'the Haram' as the sacred territory (ardhi tukufu ya Haram), because the Maliki rule for someone who entered ihram at a miqat refers to the Haram boundary, not to the mosque. A scholar should confirm both the English and that reading."
+  }
+ ]
+}

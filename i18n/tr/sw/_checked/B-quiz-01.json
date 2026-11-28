@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1sbdmiz",
+   "what": "\"Most schools also count ihram and sa'i as pillars\" was \"Madhehebu mengi\" (many schools), which weakens the qualifier. Changed to \"Madhehebu yaliyo mengi\", matching the term sheet's walio wengi for 'most' and the other Swahili batches."
+  },
+  {
+   "h": "zagjpk",
+   "what": "\"Pillars, wajibs, sunnahs & the three types\" was \"sunna na aina zake tatu\". That reads as 'the sunnah and its three types'. Changed to \"aina tatu za Hija\" because this line describes the Foundations of Hajj level. Both plural forms were changed, and the wording now matches \"Aina tatu za Hija\" elsewhere in the pack."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "vdq6av",
+   "ref": "bukhari:1753",
+   "issue": "Minor. The line says there is a long dua after both the small jamrah and the middle one. Bukhari 1753 mentions the long standing only after the first jamrah (\"وَكَانَ يُطِيلُ الْوُقُوفَ\"). For the middle one it says only \"فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو\", with no word for length. The length at the middle jamrah is in Bukhari 1751 (\"فَيَقُومُ طَوِيلاً\"). The same quiz question in data.js cites that hadith, but this line's refs do not. Adding bukhari:1751 to the refs would cover it."
+  }
+ ],
+ "unsure": []
+}

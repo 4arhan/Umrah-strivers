@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1t1etun", "what": "Added a restriction the English does not have: 'outside Hajj you see it from the road' was rendered as 'её видно только с дороги' (only from the road); removed 'только' in all four plural forms."},
+  {"h": "1q7qc0m", "what": "Non-standard imperative 'проедьте' (from проехать) replaced; 'around Fajr/Asr' had become 'ближе ко времени' (closer to, i.e. before); now 'сделайте один полный круг по красному маршруту ... в часы намазов Фаджр/Аср'."},
+  {"h": "1wdjeoc", "what": "'в Nusuk' put Nusuk directly after a preposition; the term sheet requires a noun before it where a case is needed: 'Бесплатное разрешение в приложении Nusuk'."},
+  {"h": "zbhuad", "what": "'Недалеко на транспорте' (machine-like, unidiomatic) for 'A short ride' replaced with 'Недолгая поездка к северо-западу от Харама'."},
+  {"h": "1l0tkcb", "what": "'Сальмана аль-Фариси' made consistent with B-places-01 and the established Russian form 'Салман аль-Фариси' (B-places-03 1t2vb3s still writes Сальмана)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

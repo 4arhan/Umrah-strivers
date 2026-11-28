@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1556ial", "what": "'mpaka jua kuzama' is not grammatical after mpaka in standard Swahili. Changed to 'mpaka jua lizame' (until the sun sets), so the instruction to stay inside Arafah until sunset reads clearly."},
+  {"h": "1poae2a", "what": "Word order: 'wanazuoni walio wengi wa tafsiri' splits the noun from its -a phrase. Changed to 'wanazuoni wa tafsiri walio wengi' (most scholars of tafsir). Also changed 'aya hizi zinamwelekea Ibrahim' to the clearer 'zimeelekezwa kwa Ibrahim' (addressed to Ibrahim)."},
+  {"h": "2s20xj", "what": "The object relative had no object infix: 'ambalo mahujaji hufanya'. Changed to 'ambalo mahujaji hulifanya' (standard Swahili)."},
+  {"h": "dizux8", "what": "With no comma after the date, 'Tarehe {1} zaidi ya mahujaji milioni moja' reads as one phrase. Added a comma after 'Tarehe {1}'."}
+ ],
+ "source_issues": [
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The line quotes \"Begin with what Allah began with\" as an imperative, and its only citation is Quran 2:158. The verse has no such words; it only names the two hills, Safa first: إِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ. In Jabir's narration (Muslim 1218, not cited on this line) the Prophet's words are first person: أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ ('I begin with what Allah began with'), and then فَبَدَأَ بِالصَّفَا. The translation stays faithful to the English imperative (Anza ...)."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "The English \"Whenever he was asked about anything done before or after\" leaves out the time limit in the Arabic, فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ ('on that day he was not asked about anything...'). The narration covers that one day of the Farewell Hajj, not a general habit. The translation follows the English (Kila alipoulizwa ...)."}
+ ],
+ "unsure": [
+  {"h": "ae67b9", "what": "The report that this was Umar's (RA) ruling for Companions who arrived on the Day of Sacrifice, and the split between the majority and the Hanafis on the sacrifice, are not in the cited tirmidhi:889, which covers only 'Hajj is Arafah'. I could not check them from refs, so the translation follows the English."}
+ ]
+}

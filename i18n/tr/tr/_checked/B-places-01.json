@@ -1,0 +1,71 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "19a2npj",
+   "what": "The reference (Kur'an {1}) stood after the whole sentence \"Bu, \"...\" İslam'ın ilk mescididir\", so it read as if the Quran calls Quba the first mosque of Islam; the English ties the reference to the quoted words \"founded on taqwa\" only. The added \"Bu,\" was also not in the English. Rebuilt as \"İslam'ın ilk mescidi: \"Allah'a karşı gelmekten sakınmak için kurulan\" mescit (Kur'an {1}).\", keeping the Diyanet wording of 9:108."
+  },
+  {
+   "h": "hogoma",
+   "what": "\"built to carry pilgrims to the Haramain\" modifies the Damascus–Madinah line in the English, but the Turkish attached it to the station (\"hacıları Haremeyn'e taşımak için yapılmış ... son istasyonu\"). Moved it onto the line: \"Hacıları Haremeyn'e taşımak için yapılan Şam–Medine hattının {1} tarihli Osmanlı son istasyonu.\""
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The English says a group of jinn came to the Prophet ﷺ, heard him recite and pledged allegiance (cf. Muslim). In Muslim 450 a caller of the jinn came and the Prophet ﷺ went with him to them: «أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ». The text has no pledge (no بيعة or بايعوه), and it gives the place only as «مِنْ قِبَلِ حِرَاءٍ». data.js already has corrected wording, so this chunk line is stale."
+  },
+  {
+   "h": "1r3z5px",
+   "ref": "bukhari:3231",
+   "issue": "The cited narration does not mention Ta'if, the stoning or the year. It speaks of «يَوْمَ الْعَقَبَةِ», when he presented himself to «ابْنِ عَبْدِ يَالِيلَ». The angel's offer «أَنْ أُطْبِقَ عَلَيْهِمِ الأَخْشَبَيْنِ» refers back to «قَوْلَ قَوْمِكَ لَكَ» (your people), and al-Akhshabayn are usually taken to be the two mountains of Makkah. The refusal and the hope for believing descendants are supported: «بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ». data.js still has this wording."
+  },
+  {
+   "h": "1ij0w3c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says every prayer here \"is worth {2}\" (100,000), which means equal to. The Arabic says better than a hundred thousand prayers elsewhere: «وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ». data.js already reads \"better than 100,000 elsewhere\"."
+  },
+  {
+   "h": "crp3eh",
+   "ref": "bukhari:4083",
+   "issue": "The quotation reads \"Uhud is a mountain that loves us and we love it\", but the cited narration says «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» (\"This is a mountain...\"). The name أُحُد is not in the quoted words. data.js already reads \"This is a mountain\"."
+  },
+  {
+   "h": "w88bna",
+   "ref": "quran:2:144",
+   "issue": "The verse gives the command «فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». It does not name Jerusalem, and it does not say the revelation came during a prayer or that the congregation turned. Those details come from hadith reports the line does not cite, yet the reference sits right after \"came mid-prayer\". data.js has since been reworded."
+  },
+  {
+   "h": "xuw87i",
+   "ref": "bukhari:1193",
+   "issue": "\"walk it as the Prophet ﷺ did on his Saturday visits\" says he walked. The narration says he came every Saturday walking and riding: «يَأْتِي مَسْجِدَ قُبَاءٍ كُلَّ سَبْتٍ مَاشِيًا وَرَاكِبًا». data.js already reads \"as the Prophet ﷺ sometimes did\"."
+  },
+  {
+   "h": "19a2npj",
+   "ref": "quran:9:108",
+   "issue": "The line applies \"founded on taqwa\" to Masjid Quba as a plain fact. The verse does not name the mosque: «لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ». Saying it is Quba comes from tafsir, and scholars differ on it, since a narration in Sahih Muslim applies it to the Prophet's Mosque. data.js now adds \"as many commentators read it\". Minor: \"earns the reward of an Umrah\" is a little stronger than «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ» (a reward like that of an Umrah)."
+  },
+  {
+   "h": "87vftl",
+   "ref": "tirmidhi:876",
+   "issue": "Minor. The line says the Hijr \"was part of Ibrahim's original building\" and cites Tirmidhi 876. That narration says only that the Hijr is part of the House and that Aisha's people left it out when they built the Kaaba: «فَإِنَّمَا هُوَ قِطْعَةٌ مِنَ الْبَيْتِ وَلَكِنَّ قَوْمَكِ اسْتَقْصَرُوهُ حِينَ بَنَوُا الْكَعْبَةَ فَأَخْرَجُوهُ مِنَ الْبَيْتِ». It does not mention Ibrahim. The part about praying in it is supported: «صَلِّي فِي الْحِجْرِ إِنْ أَرَدْتِ دُخُولَ الْبَيْتِ»."
+  },
+  {
+   "h": "y9mym5",
+   "ref": "bukhari:3364",
+   "issue": "Minor. The English says the angel dug \"with his heel\". The narration keeps the narrator's doubt: «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ» (with his heel, or he said: with his wing)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "tdadkk",
+   "what": "Some place names are not on the term sheet, so I kept the translator's forms: Sel' Dağı (tdadkk), Ranuna Vadisi (bvslwk), Şi'b-i Ali (1r48fqa), Ahşebeyn (1r3z5px) and Menaha (1qnmdty). These are the forms Turkish siyer books use, but they should be added to the term sheet."
+  },
+  {
+   "h": "xuw87i",
+   "what": "The term sheet glosses Harem-i Şerif as the mosque in Makkah, but in Madinah lines (xuw87i, and possibly cv00kv and 15ey8s) the English 'the Haram' means the Prophet's Mosque. I kept Harem-i Şerif, which Turkish pilgrims also use for Mescid-i Nebevi. The term sheet should say whether Madinah lines use Harem-i Şerif or Mescid-i Nebevi."
+  }
+ ]
+}

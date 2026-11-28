@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "bokls9", "what": "Ruling weight: 'most schools still require a fidyah' and 'most hold intercourse invalidates it' were rendered 'madhehebu mengi' / 'mengi' (many schools); the term sheet keeps 'many' (wengi) and 'most' (walio wengi) apart, so corrected to 'madhehebu yaliyo mengi' / 'yaliyo mengi'."},
+  {"h": "klpo93", "what": "Ruling weight: 'for most schools, the sa'i too' was 'kwa madhehebu mengi' (for many schools); corrected to 'kwa madhehebu yaliyo mengi'."},
+  {"h": "1gq75l8", "what": "'Jeddah lies inside the miqat boundaries for most routes' was 'kwa njia nyingi za safari' (for many routes), which weakens the reason ihram must be assumed on the plane; corrected to 'kwa njia za safari zilizo nyingi'."},
+  {"h": "1q0hm66", "what": "'Shafi'is and Hanbalis excuse clothing and perfume' read as 'yanasamehe nguo na manukato' (they forgive clothes and perfume); made it 'yanasamehe kosa la nguo na manukato' (excuse the slip of clothing and perfume)."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The English quotes Aishah as saying they 'performed another tawaf (between Safa and Marwah) after returning from Mina'. The Arabic of Bukhari 1556 says ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى ('one tawaf', not 'another'), and 'between Safa and Marwah' is not in the Arabic: it is the published translator's gloss, placed inside the quotation marks. طَوَافًا آخَرَ is Muslim 1211's wording, which this line does not cite. The second sa'i of the Tamattu' pilgrim is explicit only in Bukhari 1572, from Ibn Abbas, not Aishah: جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ. The current data.js already reads 'performed one tawaf [between Safa and Marwah]'."},
+  {"h": "1fsal6v", "ref": "muslim:1305, muslim:1218", "issue": "The whole line is under 'Anas (RA):', but Anas's narration (Muslim 1305) ends with the shaving and the sharing of the hair: فَأَتَى الْجَمْرَةَ فَرَمَاهَا ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ ثُمَّ قَالَ لِلْحَلاَّقِ. 'And then rode to the House' is Jabir's, in Muslim 1218: ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ. The current data.js already gives it as 'Jabir (RA): then he rode to the House'."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "'Bukhari {1} — at its foot rest Hamza (RA) and the seventy martyrs of Uhud' reads as if Bukhari 4083 says this. Its Arabic is only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ ('a mountain that loves us and we love it'): Hamza, the martyrs and the number seventy are not in it. The current data.js separates the reference with a full stop, but the cited text still does not support the count."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "'A thousand-fold, exceeded only by Masjid al-Haram': the Arabic خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ only makes an exception of Masjid al-Haram. It does not say that Masjid al-Haram exceeds it. The current data.js adds Ibn Majah 1406 for that part."},
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "'A man in a perfumed cloak': in the Arabic the perfume is on the man, not on the cloak (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ … اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ), and the cloak is a separate order (وَانْزِعْ عَنْكَ الْجُبَّةَ). The hadith does not say the cloak was perfumed. A small point: the ruling drawn from it is unaffected."}
+ ],
+ "unsure": []
+}

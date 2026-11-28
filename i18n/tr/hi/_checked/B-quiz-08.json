@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "10g14hr", "what": "\"अपना इकलौता हज\" read as the Prophet's only Hajj ever, while the English (and Bukhari 4404: حَجَّ بَعْدَ مَا هَاجَرَ حَجَّةً وَاحِدَةً … وَبِمَكَّةَ أُخْرَى) means the one Hajj he made after the Hijrah; now \"नबी ﷺ ने हिजरत के बाद जो एक हज किया, वह कब किया?\""},
+  {"h": "175k3dg", "what": "Stem \"…के लिए ज़रूरी है…\" put the verb before the missing answer, which is unnatural in Hindi word order; made it a question (\"…के लिए क्या ज़रूरी है?\"), as the other quiz stems in this pack do"},
+  {"h": "1o8wsau", "what": "\"कौन-सी अकेली ख़िलाफ़वर्ज़ी\" (a 'lonely' violation) did not read naturally as 'the only one'; now \"वह इकलौती ख़िलाफ़वर्ज़ी कौन-सी है …\""}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

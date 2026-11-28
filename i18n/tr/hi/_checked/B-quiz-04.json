@@ -1,0 +1,43 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "o98lft",
+   "ref": "ibnmajah:1412",
+   "issue": "The line cites Ibn Majah and then adds 'the Prophet ﷺ visited Quba every Saturday'. The cited text gives only the reward of praying there: «مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ». It says nothing about Saturdays (كُلَّ سَبْتٍ is in Bukhari and Muslim, which the line does not cite)."
+  },
+  {
+   "h": "j30mzi",
+   "ref": "tirmidhi:889, quran:2:203",
+   "issue": "The words quoted from Ibn Umar ('Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day') are in neither cited text. Tirmidhi 889 is the hadith of Abdur-Rahman ibn Ya'mar: «الْحَجُّ عَرَفَةُ ... أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ», with nothing from Ibn Umar and nothing about sunset on the middle day. The saying is Ibn Umar's in the Muwatta (مَنْ غَرَبَتْ لَهُ الشَّمْسُ مِنْ أَوْسَطِ أَيَّامِ التَّشْرِيقِ وَهُوَ بِمِنًى فَلاَ يَنْفِرَنَّ حَتَّى يَرْمِيَ الْجِمَارَ مِنَ الْغَدِ), which needs citing."
+  },
+  {
+   "h": "xln660",
+   "ref": "quran:2:144",
+   "issue": "The verse gives the order to turn («فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِۚ»). It does not mention Jerusalem, and it does not say a congregation turned in the middle of a single prayer. That event comes from hadith (the Masjid al-Qiblatayn / Quba reports), which the line does not cite."
+  },
+  {
+   "h": "1xz2ohw",
+   "ref": "muslim:1218, muslim:1288, bukhari:1673",
+   "issue": "The line says Ibn Mas'ud (RA) describes the calls at Muzdalifah differently, but none of the cited texts is from Ibn Mas'ud. The cited ones are Jabir («فَصَلَّى بِهَا الْمَغْرِبَ وَالْعِشَاءَ بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ») and Ibn Umar («كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ», «بِإِقَامَةٍ وَاحِدَةٍ»). Ibn Mas'ud's report is a separate narration and is not cited."
+  },
+  {
+   "h": "1p52gcx",
+   "ref": "bukhari:1753",
+   "issue": "Minor. The English says there is 'a long dua' after both the small and the middle jamrah. In the cited text length is mentioned only after the first («فَوَقَفَ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو، وَكَانَ يُطِيلُ الْوُقُوفَ»). After the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو». Other narrations (Bukhari 1751) give a long standing after both, but they are not cited."
+  },
+  {
+   "h": "c8nqj5",
+   "ref": "bukhari:305",
+   "issue": "Minor. The hadith exempts only the tawaf: «غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». The words '(and its sa'i)' are the app's own inference, since a sa'i must follow a tawaf. They are not in the text."
+  },
+  {
+   "h": "k107rc",
+   "ref": "bukhari:1764",
+   "issue": "Minor. The cited text says he prayed Dhuhr, Asr, Maghrib and Isha, slept a little at al-Muhassab, then rode to the House and did tawaf («وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ»). No cited text says he then set out for Madinah. That it was at night follows from the order of events but is not stated."
+  }
+ ],
+ "unsure": []
+}

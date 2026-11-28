@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "4ecaak", "what": "'the guardian' was written «ولی کودک» straight after a comma («برای کودک خردسال، ولی کودک به جای او نیت می‌کند»). Readers take ولی there as 'but', so it reads 'for a young child, but the child makes the intention on his behalf'. Changed to «سرپرست کودک»."},
+  {"h": "1slt3tj", "what": "In «از طریق Ehsan، مؤسسهٔ خیریهٔ مورد اعتمادتان در وطن، یا به کسانی ...» the second item reads as a description of Ehsan ('Ehsan, your trusted charity at home'), so one of the three ways to give was lost. Rewritten so that it clearly lists three: Ehsan, your trusted charity at home, or people you know."},
+  {"h": "br9y84", "what": "'a later tawaf followed by sa'i' was written «طواف بعدی‌ای که پس از آن سعی انجام می‌شود», which is awkward and machine-like. Changed to «طواف دیگری که بعداً انجام می‌شود و سعی پس از آن است»."}
+ ],
+ "source_issues": [
+  {"h": "189lxxb", "ref": "bukhari:305", "issue": "The English puts 'and the sa'i after it' inside what it cites to Bukhari 305. The text only excepts tawaf: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i is not mentioned. The text also does not show anyone entering ihram at the miqat while menstruating: Aishah's period began at Sarif, after she was already in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). data.js now cites Bukhari 305 together with 1650; the chunk cites 305 only."},
+  {"h": "1q2fa7h", "ref": "abudawud:1984", "issue": "'Trim, never shave' is stronger than the cited text. The text says shaving is not a duty on women, only trimming: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It does not forbid shaving. The 'never' comes from the scholars' ruling, not from this narration."},
+  {"h": "jvpumz", "ref": "bukhari:1536", "issue": "'in a perfumed cloak': the cited narration says the man himself was smeared with perfume, «وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», and was told «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». It does not say the cloak was perfumed. data.js already reads 'in a cloak, wearing perfume'. The units inventory is behind."}
+ ],
+ "unsure": [
+  {"h": "4ecaak", "what": "al-Sa'di is not on the term sheet. The translation writes «السعدی» and keeps the article, against the sheet's usual dropping (al-Nawawi = نووی). Without the article, «سعدی» would read as the poet Saadi to most Persian readers. Kept as is; this name should be added to the term sheet."}
+ ]
+}

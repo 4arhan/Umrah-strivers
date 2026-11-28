@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "q83dk6", "what": "'went between Safa and Marwah only once' was rendered 'прошли между Сафой и Марвой лишь один раз', which a reader can take as one lap; the Arabic (لم يطف ... بين الصفا والمروة إلا طوافا واحدا) means one sa'i. Now 'совершили сай между Сафой и Марвой лишь один раз'."},
+  {"h": "1dkiied", "what": "'the Hajj is completed when it is done' became 'хадж завершается, когда он совершён', where 'он' reads as the Hajj itself; 'it' is the pillar (tawaf al-ifadah). Now 'когда совершён этот столп'."},
+  {"h": "mfss39", "what": "'по мере приближения ваших дат' is not natural Russian for 'as your dates approach'. Now 'по мере приближения дат вашей поездки' (поездка, per the term sheet)."}
+ ],
+ "source_issues": [
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "The line cites only Ibn Majah 1412 and then adds that the Prophet visited Quba every Saturday. Ibn Majah 1412 says only that prayer in Quba is rewarded like an Umrah: مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ فَصَلَّى فِيهِ صَلاَةً كَانَ لَهُ كَأَجْرِ عُمْرَةٍ. It says nothing of Saturday (كل سبت), which comes from Ibn Umar in Bukhari 1193 / Muslim 1399. The current data.js text already adds '(Bukhari 1193)', so this batch line is stale."},
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The verse orders the turn toward al-Masjid al-Haram (فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ). It does not mention Jerusalem or a congregation turning during a single prayer; that detail comes from hadith (the reports of the people of Quba / Banu Salimah, e.g. Bukhari 403, Muslim 526). The current data.js text already hedges it with 'By tradition … in the middle of a single prayer', so this batch line is stale."}
+ ],
+ "unsure": [
+  {"h": "j30mzi", "what": "Neither cited text holds Ibn Umar's quoted words. tirmidhi:889 is the Prophet's announcement through Abdur-Rahman ibn Ya'mar (أيام منى ثلاثة فمن تعجل في يومين فلا إثم عليه), and the data.js src names al-Muwatta for the Ibn Umar report, which refs does not supply. The Russian follows the English (من غربت له الشمس من أوسط أيام التشريق وهو بمنى فلا ينفرن حتى يرمي الجمار من الغد, as I remember the Muwatta text). It could not be checked against the Arabic from refs."},
+  {"h": "hfhlpo", "what": "'staying for the {2}th' is 'остаться до {2}-го', the term sheet's fixed form. In a majority ruling, 'до 13-го' can be read as 'until the 13th begins', which is the Hanafi allowance in j30mzi, rather than staying through the 13th to stone. 'остаться на {2}-е' would be clearer. I left it as the sheet gives it so the app stays consistent."}
+ ]
+}

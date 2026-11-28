@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "d68nv8",
+   "what": "'the standing & the dua of Arafah' was «وقوف و دعای عرفه». The term sheet gives the standing as «وقوف در عرفات». The rest of the pack (Duas screen, Hajj steps, B-quiz-02 cq7fb2) writes «دعای روز عرفه», and to most Iranian readers bare «دعای عرفه» names the Dua of Imam Husayn rather than the dua of the day of Arafah. Changed to «روز ترویه، وقوف در عرفات و دعای روز عرفه»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "vdq6av",
+   "ref": "bukhari:1753",
+   "issue": "Minor citation gap. The line says there is a long dua after both the small and the middle jamrah. Bukhari 1753 gives the length only after the first jamrah («وَكَانَ يُطِيلُ الْوُقُوفَ»). After the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو», with no length. The long standing after both is in Bukhari 1751 («فَيَقُومُ طَوِيلاً» twice), which the quiz question cites but this line's refs do not. Suggest adding bukhari:1751 to this line's refs."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "7uxs81",
+   "what": "«روز قَرّ» (also in 61vsr9) carries a fatha and a shadda, and قر is not on the term sheet's list of vowelled words. I kept the marks because bare «قر» reads as Persian slang (a dance move), which is the same reason the sheet gives for its other vowelled words. Suggest adding «روز قَرّ» to the term sheet."
+  }
+ ]
+}

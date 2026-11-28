@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "13cl6u2", "what": "'I lost count in tawaf / sa'i' was written «شمارش را در طواف / سعی گم کردم», a word-for-word calque ('I lost the counting') that no Persian speaker says. Changed to the idiom «در طواف / سعی حساب از دستم رفت», in line with how the pack already words 'lose count' elsewhere («حساب از دستتان در نرود»)."},
+  {"h": "68az8h", "what": "'Wheelchair, taxi & money rip-offs' was written «کلاهبرداری در ویلچر، تاکسی و پول», which reads as 'fraud inside a wheelchair'. Changed to «کلاهبرداری‌های ویلچر، تاکسی و پول», with the same shape as «کلاهبرداری ویزا» in buqxp8."}
+ ],
+ "source_issues": [
+  {"h": "12rilp", "ref": "bukhari:305", "issue": "The English puts 'and the sa'i after it' inside the words it cites to Bukhari 305, but the text excepts only tawaf: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». It does not mention sa'i, so delaying sa'i is a ruling drawn from elsewhere. The text also does not show anyone entering ihram at the miqat while menstruating: Aishah's period began at Sarif, after she was already in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). The same issue was reported for 189lxxb in B-learn-04."}
+ ],
+ "unsure": []
+}

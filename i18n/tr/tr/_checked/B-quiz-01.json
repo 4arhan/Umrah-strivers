@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "841o31",
+   "what": "\"Before Fajr\" (the stoning option) was rendered as {P1} namazından önce, \"before the Fajr prayer\", which can be read as after dawn. The option means before Fajr time comes in, so it is now {P1} vaktinden önce, as the term sheet does for Fajr as a time."
+  },
+  {
+   "h": "1yogrjt",
+   "what": "\"Read · Know before you go\" used the imperative Oku (\"read!\") for what is a source label. It is now Okuma · Gitmeden önce bilin, the same form as the other Read · … source labels (A-ui-16: Okuma · Fıkhi soru-cevap)."
+  },
+  {
+   "h": "lxkov9",
+   "what": "\"Read\" is the piece of the same source label. It was Oku and is now Okuma, so it matches its full line and the other labels."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

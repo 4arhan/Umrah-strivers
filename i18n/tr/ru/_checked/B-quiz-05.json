@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 9,
+ "serious": [
+  {"h": "84qi8s", "what": "Tense clash in the hadith summary: 'кто совершит его ... тот возвращается'. Now 'тот вернётся', which matches the Arabic رجع and the question in B-quiz-07 ('тот вернётся…')."},
+  {"h": "ippo6y", "what": "An infinitive ('Забыть о тальбии на целый день') sat among noun options for 'Which violation…?' (Ношение часов…, Супружеская близость…, Потеря камешка…). Now a noun phrase: 'Тальбия, забытая на целый день'."},
+  {"h": "1l718q9", "what": "'После намаза {P1} там, {1}-го' read as broken Russian once the date is filled in. Now 'После намаза {P1}, совершённого там {1}-го'."},
+  {"h": "olh83y", "what": "Options for 'Пророк ﷺ сказал об Ухуде…' used a feminine 'Она' with nothing for it to refer to. Ухуд is masculine, so now «Он охраняет город»; the same fix in 1smh94x («…на него»)."},
+  {"h": "18waywj", "what": "'Только после аль-Акаба' left out джамарат, so 'Aqabah' could not be read as a pillar. Now 'Только после джамарата аль-Акаба', as in the term sheet and the sibling question in B-quiz-01."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1340wt2", "what": "This option restates Quran 2:196 without quotation marks. The translation follows the English 'по возвращении' (إذا رجعتم), but Kuliev renders it 'после его окончания'. I kept the English meaning because the option is not set as a quotation; a reviewer may still want Kuliev's wording."},
+  {"h": "1pxurtp", "what": "'Скотина, подобная убитой' takes Kuliev's word from 5:95. In everyday Russian скотина can also sound rough. I left it as Kuliev has it; 'Равноценное животное' is the alternative."}
+ ]
+}

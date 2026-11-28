@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1t0tysn", "what": "\"ulivaa shati lililoshonwa kwa makosa\" put \"by mistake\" right after \"stitched\", so it read as a shirt that was sewn wrongly rather than a shirt put on by mistake. Moved it: \"saa moja iliyopita ulivaa kwa makosa shati lililoshonwa\"."},
+  {"h": "ajnv8i", "what": "\"kila moja rakaa mbili\" had an unnatural word order and did not match the same option elsewhere in the pack (A-ui-10 1kgxlq1, A-rites-08). Now \"rakaa mbili kila moja\"."},
+  {"h": "17n1vkd", "what": "Same word-order fix as ajnv8i: \"rakaa mbili kila moja\", matching the rest of the pack."}
+ ],
+ "source_issues": [
+  {"h": "ajnv8i", "ref": "muslim:1218, bukhari:1662", "issue": "The option says the Prophet prayed Dhuhr and Asr at Arafah as \"two rakahs each\". Muslim 1218 says only ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا, which gives one adhan, two iqamahs and nothing in between. Bukhari 1662 says only يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ. Neither text gives a number of rakahs, so the shortening needs another source."},
+  {"h": "14oby65", "ref": "abudawud:1984", "issue": "The option gives the measure \"a fingertip's length\". The cited hadith says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ and names no length (no قَدْرَ الأَنْمُلَةِ). The measure comes from scholars or athar, not from this text."}
+ ],
+ "unsure": []
+}
