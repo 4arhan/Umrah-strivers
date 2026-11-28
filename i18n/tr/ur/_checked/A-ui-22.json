@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1c4yfm9",
+   "what": "'quoted it loosely' was rendered غیر محتاط انداز میں نقل کیا ('quoted it carelessly'), which blames negligence instead of saying the quotation was not exact; now اسے ٹھیک ٹھیک نقل نہیں کیا."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

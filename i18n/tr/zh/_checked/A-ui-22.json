@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1h598ku",
+   "what": "\"References\" was rendered 引文 (quoted passages); the app calls a hadith or Quran reference 出处 everywhere else (查找出处, 报告错误的出处, 圣训和《古兰经》出处), so the heading now reads 出处已重新核对."
+  },
+  {
+   "h": "1c4yfm9",
+   "what": "Same 引文 to 出处 change for \"references\". The second sentence paired 某句话 (\"a certain line\") with 都 (\"all\"), which does not agree and reads as machine-made. It is now 凡是语句内容超出出处、引用不够严谨或编号有误的，都已改正。"
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
