@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "9rsicr", "what": "\"Swali nyuma ya imamu Namira\" read as \"pray behind the imam (named) Namira\"; the English means the imam at Namirah. Now \"nyuma ya imamu katika Namira\"."},
+  {"h": "jiilds", "what": "\"Most groups\" was \"Vikundi vingi\" (many groups); now \"Vikundi vilivyo vingi\", keeping \"most\" apart from \"many\" as the term sheet does, the same line also has \"wanazuoni wengi\" for \"many Saudi scholars\"."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "5jvouy", "what": "\"Asma stoned before Fajr, Bukhari {3}\" is rendered \"kabla ya alfajiri\" (before dawn), the sense the English argument needs. The cited Arabic (bukhari:1679) says حَتَّى رَمَتِ الْجَمْرَةَ ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا and قَدْ غَلَّسْنَا: she stoned and then prayed Subh, in the darkness. That supports \"before the Fajr prayer\"; that it was before dawn itself is an inference, which other narrations (\"رمينا الجمرة بليل\") make explicit, but this one does not. Left as is; a reviewer may prefer \"kabla ya swala ya Alfajiri\"."}
+ ]
+}
