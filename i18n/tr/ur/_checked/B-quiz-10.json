@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ioi44q",
+   "what": "\"Those who cannot may stone at night\" was \"وہ رات کو رمی کر سکتے ہیں\", which can also mean \"are able to\". The term sheet fixes \"may\" (a permission) as جائز ہے. Now \"ان کے لیے رات کو رمی کرنا جائز ہے\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English says the same thing twice: \"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\" It looks like an editing slip. Both sentences are translated as written; the English may need one of them removed."
+  }
+ ]
+}

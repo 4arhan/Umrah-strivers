@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1n0alqw",
+   "what": "Link to the Learn entry read \"Apprendre · Mosquée de Qouba — …\" while the entry it opens is titled \"La mosquée de Qouba — la récompense d'une Omra\" (B-learn-09 gs9jxt); aligned with the heading, as the other Learn links are."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

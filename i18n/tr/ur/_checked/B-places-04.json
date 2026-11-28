@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "d4qtdp",
+   "what": "Masjid al-Qiblatayn: \"وہ جگہ جہاں قبلہ بدلا گیا تو …\" reads first as \"the place where the qibla was changed\". The English says only that a prayer begun towards Jerusalem was finished towards the Kaaba here when the qibla was changed. Now \"وہ جگہ جہاں قبلہ بدلنے پر … مکمل کی گئی\"."
+  },
+  {
+   "h": "1cvbcgq",
+   "what": "Quba avenue: \"ہفتے کے دن قبا جاتے ہوئے کبھی کبھی پیدل جاتے تھے\" (\"while going to Quba he sometimes went on foot\") was a clumsy doubled clause. Now \"ہفتے کے دن قبا جاتے تو کبھی کبھی پیدل جاتے تھے\", which matches Bukhari 1193 (\"كُلَّ سَبْتٍ مَاشِيًا وَرَاكِبًا\")."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

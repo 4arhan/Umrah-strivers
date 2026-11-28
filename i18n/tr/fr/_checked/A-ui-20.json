@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1gi0kkx",
+   "what": "\"une tawba sincère\" used the Arabic loanword where French has a common word; the term sheet (notes 1c) takes the French form, so now \"un repentir sincère\". tawbah is missing from the term sheet and should be added (repentir)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fsmsen",
+   "what": "Cites Muslim {1} (muslim:2733), for which refs has no text, so the wording \"Amin, and for you the same\" could not be read against the Arabic; the French « Amin, et à toi de même » follows the English and was left as is."
+  }
+ ]
+}

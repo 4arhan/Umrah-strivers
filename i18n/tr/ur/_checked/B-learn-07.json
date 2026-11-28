@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "a6q837",
+   "what": "Sisters section, exiting ihram: the bold pair left out \"from the ends\" (بالوں کے سروں سے), which sat outside <1>…</1>, so the emphasis fell only on the length. The English bolds \"fingertip's length (≈{2} cm) from the ends\": the point that a woman cuts from the tips and not near the roots. The tag now covers بالوں کے سروں سے تقریباً انگلی کے ایک پورے کے برابر (≈{2} سینٹی میٹر)."
+  },
+  {
+   "h": "160ekxd",
+   "what": "Hajj for sisters: \"بال کٹوائیں\" (have your hair cut by someone) for \"Trim\". In the sisters' guidance the pack tells women to cut it themselves (a6q837 \"کاٹ لیں\", and the checked line 15m4u5h \"بال کاٹیں، سر کبھی نہ منڈوائیں\" for the same English). Changed to \"بال کاٹیں\". The hadith quotation in a6q837 keeps the book term بال کٹوانا."
+  },
+  {
+   "h": "1vknlcr",
+   "what": "\"یہاں چار رکعت پڑھنے کا کہتے ہیں\" is spoken usage. Written Urdu says \"پڑھنے کو کہتے ہیں\". Corrected; the rulings of the four schools in the line were already right."
+  },
+  {
+   "h": "1y8sxx3",
+   "what": "\"(تقریباً {1}ء)\" added the AD sign. The term sheet says AD is not added, and the checked line B-places-01 nk1x8 leaves CE out. Now \"(تقریباً {1})\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "The line cites Bukhari 305 and 1650 after the tawaf clause, but a reader can take the citation for the whole sentence, including \"She assumes ihram at the miqat like everyone (ihram does not require purity)\". Neither narration shows a woman entering ihram while bleeding. In 305 Aisha began her period at Sarif, after she was already in ihram (\"فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ\"). In 1650 she reached Makkah already menstruating (\"قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ\"). Both support staying in ihram and holding back tawaf (\"غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي\"). Holding back the sa'i rests only on Aisha's own report in 1650 (\"وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ\"); the Prophet's words name only the tawaf of the House. Entering ihram at the miqat while bleeding is shown by Asma bint Umays giving birth at Dhul Hulayfah (Muslim 1218: \"فَوَلَدَتْ أَسْمَاءُ بِنْتُ عُمَيْسٍ ... كَيْفَ أَصْنَعُ\"), which this line does not cite. The translation follows the English as written."
+  }
+ ],
+ "unsure": []
+}
