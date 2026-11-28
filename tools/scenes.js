@@ -82,10 +82,13 @@ const SCENES = [
   ['sources', UM, '2027-03-24T13:30:00', "goTab('more','settings');sourcesSheet('bukhari')"],
   ['correction', UM, '2027-03-24T13:30:00', "goTab('plan','learn');corrSheet('learn','know3')"],
   ['whats-new', UM, '2027-03-24T13:30:00', "goTab('more','settings');whatsNewSheet()"],
+  // ── Language ── (a first visit with no language chosen opens the language sheet by itself)
+  ['lang-first', {}, '2027-01-22T10:15:00', "I18N.sheet()", { 'us-lang': null }],
+  ['home-ar', UM, '2027-03-24T13:30:00', TICK_DAILY + "goTab('home')", { 'us-lang': 'ar' }],
 ];
 
 // Screens that look the same in both themes (focus mode, the white cards made to be shown to a
 // stranger): one file is enough.
-const ONE = new Set(['focus-tawaf', 'dua-reader', 'lost', 'help', 'phrase', 'child-card', 'camp-card', 'driver', 'checkin']);
+const ONE = new Set(['lang-first', 'focus-tawaf', 'dua-reader', 'lost', 'help', 'phrase', 'child-card', 'camp-card', 'driver', 'checkin']);
   return { SCENES, ONE, ULOG, DUAS, JR, UM, HJ, RAM, PLAN, HOTEL, H9, TICK_PLAN, TICK_DAILY };
 };

@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "uyxg4g", "what": "The clause for 'Malikis add a dam for the one unable' had a broken word order (मालिकी, जो ख़ुद न जा सके, उस पर दम भी लाज़िम कहते हैं). It could be read as 'Malikis who cannot go...'. Now मालिकी यह भी कहते हैं कि जो ख़ुद न जा सके, उस पर दम लाज़िम है, the same wording as in A-rites-01 and other batches."},
+  {"h": "1r3tfa2", "what": "'ignorance' was अनजाने में, which a Hindi reader takes as 'by accident, unintentionally'. That widens a no-sin ruling from not knowing the ruling to any accidental act. Now मसला न जानने की वजह से, as in B-learn-04."},
+  {"h": "xt7wz4", "what": "'combine where the sunnah combines' was जहाँ सुन्नत में जमा है, which is elliptical and can read as 'where it is collected in the sunnah'. Now जहाँ सुन्नत में नमाज़ें जमा करना आया है (अरफ़ात, मुज़दलिफ़ा), वहाँ जमा करें."}
+ ],
+ "source_issues": [
+  {"h": "xgttbf", "ref": "bukhari:1653", "issue": "The line cites Bukhari {2}, {3} for 'Dhuhr to Fajr prayed there, shortened not combined'. The Arabic of 1653 says only «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». That is Dhuhr and Asr at Mina, with no word on shortening, on not combining, or on Maghrib, Isha and Fajr. {3} (Bukhari 1655) is not in refs, so it could not be checked; it may cover the two rakahs. The five prayers at Mina are in Muslim 1218 (فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ). data.js now cites that hadith, but this inventory line does not."},
+  {"h": "1ue1yzs", "ref": "bukhari:1613", "issue": "The text supports pointing with a takbir: «طَافَ النَّبِيُّ صلى الله عليه وسلم بِالْبَيْتِ عَلَى بَعِيرٍ، كُلَّمَا أَتَى الرُّكْنَ أَشَارَ إِلَيْهِ بِشَىْءٍ كَانَ عِنْدَهُ وَكَبَّرَ». But he was mounted and pointed with an object he held. 'From afar' and the condition 'when it cannot be reached' are inferred; they are not in the text."},
+  {"h": "rwudrb", "ref": "bukhari:1607", "issue": "The hadith is only «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ», tawaf while riding a camel. It says nothing of sa'i or the upper floors. 'Tawaf & sa'i ... the upper floors are fully valid' rests on analogy, not on the text."}
+ ],
+ "unsure": []
+}

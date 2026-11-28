@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "8m7jwb",
+   "what": "Link label to the Learn topic 'The Year of the Elephant' wrote «سال فیل», but the topic itself is titled «عام‌الفیل» (B-learn-06 yvedmi), so the link did not name its target; now «آموزش · عام‌الفیل»."
+  },
+  {
+   "h": "mc8dtz",
+   "what": "Same mismatch for the kids story link: the story's title shares the line «عام‌الفیل», but the link said «سال فیل»; now «داستان کودکان · عام‌الفیل»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

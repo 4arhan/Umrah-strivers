@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "fxilwk", "what": "'needs internet' was 'huhitaji intaneti', which a reader addressed as 'you' takes as the negative 'you do not need internet' (huhitaji is both habitual and 2nd-person negative for kuhitaji). Now 'inafunguka kwenye kivinjari, inahitaji intaneti'."},
+  {"h": "14wqzv8", "what": "Same 'huhitaji intaneti' ambiguity (reads as 'you don't need internet'); fixed to 'inahitaji intaneti'."},
+  {"h": "16o43xl", "what": "Same 'huhitaji intaneti' ambiguity fixed; the description part now matches the shipped DAILY.d line (A-plan-03 pk30nd: 'makosa yako yagunduliwe neno kwa neno') instead of the calque 'upate ugunduzi wa makosa'."},
+  {"h": "jzwrgz", "what": "Same 'huhitaji intaneti' ambiguity (reads as 'you don't need internet'); fixed to 'inahitaji intaneti'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

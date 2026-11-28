@@ -264,6 +264,27 @@ module.exports = {
         ['phone', 'Your group leader on the cards', 'The lost card tells a stranger who to call.'],
       ] },
 
+    // ───────────────────────────── LANGUAGE ─────────────────────────────
+    { id: 'language', nav: 'Language', noun: 'Your language', icon: 'globe', cover: 'lang-first', coverOne: true,
+      value: 'Read it in the language you think in.',
+      sub: 'Miqah asks which language you read the first time you open it. The guidance is translated; the Arabic of the duas and verses stays exactly as it is.',
+      beats: [
+        { shot: 'lang-first', one: true, since: '6.11', where: 'First open', icon: 'globe', h3: 'Your language, from the first screen',
+          t: 'Each language is listed in its own script. Change it any time in More › Settings › Language.',
+          chips: ['Asked once', 'Change it any time'], alt: 'The language sheet listing English, Chinese, Spanish, Arabic and more, each in its own script' },
+        { shot: 'home-ar', since: '6.11', where: 'Home', icon: 'lr', h3: 'Right to left where it should be',
+          t: 'In Arabic, Urdu and Persian the whole app turns around and reads right to left.',
+          chips: ['Arabic', 'Urdu', 'Persian'], alt: 'Miqah’s Home screen in Arabic, laid out right to left' },
+      ],
+      more: [
+        ['book', 'Verses from a named translation', 'Miqah never translates the Quran itself. Each language quotes one published translation, named in Sources.', '6.11'],
+        ['check', 'Checked against the Arabic', 'Every translated line that cites a hadith was read against the hadith’s Arabic text.', '6.11'],
+        ['bell', 'Reminders in your language', 'Prayer and medicine reminders arrive in the language you chose.', '6.11'],
+        ['pen', 'Your own words stay as you wrote them', 'Names, notes and the duas you add are never translated.', '6.11'],
+        ['info', 'It says how it was made', 'The language sheet says the translation was made by software and checked line by line, and that no scholar or native-speaking editor has reviewed it yet.', '6.11'],
+        ['image', 'Pictures stay in English for now', 'The keepsake and the certificate are drawn in English. A line without a translation stays in English too.', '6.11'],
+      ] },
+
     // ───────────────────────────── TRUST ─────────────────────────────
     { id: 'trust', nav: 'Trust', noun: 'Trust', icon: 'check', cover: 'sources', kind: 'trust',
       value: 'Every reference numbered. Every changing fact dated.',

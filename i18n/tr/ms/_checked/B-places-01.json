@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "bvslwk",
+   "what": "'his first Friday prayer' had become 'solat Jumaat yang pertama' (the first Friday prayer), which says it was the first Jumu'ah ever held. Restored 'solat Jumaat Baginda yang pertama'."
+  },
+  {
+   "h": "oftnxq",
+   "what": "The Muzdalifah boundary button 'Where it begins and ends' was 'Tempat bermula dan berakhirnya', which reads awkwardly and differed from the same label elsewhere in the pack ('Di mana Muzdalifah bermula dan berakhir'). Now 'Di mana ia bermula dan berakhir'."
+  },
+  {
+   "h": "jw1llm",
+   "what": "'a {1}s palace' was 'istana tahun {1}-an', which attaches a suffix to the placeholder. The term sheet allows nothing on a placeholder except ke- and the Hijri H. Now 'istana dari dekad {1}'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The English says a group of jinn came to the Prophet ﷺ, heard him recite and pledged allegiance (cf. Muslim). In Muslim 450 one caller of the jinn came and the Prophet ﷺ went with him to them: 'أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ'. After that they ask him for provision ('وَسَأَلُوهُ الزَّادَ'). The hadith has no pledge (بيعة) at all, so it does not support 'pledged allegiance' or the name 'Mosque of Allegiance'. 'cf.' and 'By tradition' soften the claim but do not cover it."
+  },
+  {
+   "h": "w88bna",
+   "ref": "quran:2:144",
+   "issue": "The verse gives only the command to turn: 'فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ'. It does not name Jerusalem, and it does not say the revelation came mid-prayer or that the congregation turned. The citation comes straight after 'came mid-prayer'. Those details come from hadith reports, so a hadith reference may be wanted for them."
+  }
+ ],
+ "unsure": []
+}

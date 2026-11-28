@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1xukyzv",
+   "what": "\"Mina: kısaltın, ama cem etmeyin\": the bare \"kısaltın\" is the term sheet's word for taqsir (trimming the hair), which is done at Mina, so a tired reader could take it that way. \"cem etmeyin\" points to the prayers, and the wording is the same as the card title in A-ui-01 (\"Mina: kısaltın, ama cem etmeyin\"). This line is a label that names that card, so I kept it the same. Consider changing both to \"Mina: namazları kısaltın ama cem etmeyin\"."
+  }
+ ]
+}

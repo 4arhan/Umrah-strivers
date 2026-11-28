@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1in2b3t", "what": "'sisters give salam from the gate' was rendered 'сёстры передают салям у ворот' (pass on someone's greetings); greeting the people of al-Baqi' is saying the salam yourself: 'сёстры произносят салям у ворот'."},
+  {"h": "uhwlll", "what": "Same 'передают салям' error in the full Madinah itinerary line; corrected so that it matches its piece 1in2b3t."},
+  {"h": "19rzfg2", "what": "'Верхние этажи засчитываются' (the floors are counted) was a calque; the English means tawaf on the upper floors counts: 'На верхних этажах таваф засчитывается точно так же'."},
+  {"h": "1eoulzx", "what": "The kids' tile 'Zamzam + a dua' means drinking the water. Changed to 'Вода Замзам + дуа', as the term sheet says and as the same button's aria-label (A-ui-15 1efztrl) already reads."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}
