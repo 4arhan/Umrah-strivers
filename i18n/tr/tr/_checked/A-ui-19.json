@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "bt83ee", "what": "Wrong case with 'kaynak göstermek': 'Bir hadise kaynak gösteren' (dative) does not mean 'cites a hadith'; corrected to 'Bir hadisi kaynak gösteren', and 'her çeviri satırı' to 'çevrilmiş her satır' (every translated line)."},
+  {"h": "16rmive", "what": "The pack's review note was garbled: 'hiçbir âlim ya da ana dili çeviri dili olan bir editör ... incelemedi' mixed hiçbir with bir and used a clumsy 'native language is the translation language'. Rewritten as 'henüz ne bir âlim ne de o dili ana dili olarak konuşan bir editör bunları inceledi', so the statement that no scholar or native editor has reviewed it reads clearly."},
+  {"h": "1by1q2o", "what": "Word order put both times ('ilk açtığınızda ya da istediğiniz zaman') under 'Diğer▶Ayarlar▶Dil bölümünden', so it said the first-run choice is also made in Settings. Reordered so the Settings path goes with 'any time', as in the English."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The English cites Bukhari for 'delays tawaf — and the sa'i after it — until she is pure', and the sa'i part sits inside the bold text the reference covers. The Arabic holds back only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i (الصفا والمروة) is not named. Delaying it is a fiqh conclusion (sa'i comes after a tawaf), not words of this narration. Also, Aishah was already in ihram when her period began at Sarif («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), so this text does not itself show a menstruating woman entering ihram at the miqat. data.js now cites 'Bukhari 305, 1650' while the chunk has one placeholder and refs only bukhari:305. The Hindi follows the English as written."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "h53sy5",
+   "what": "'another narration adds \"and a cure for illness\" (al-Tayalisi, al-Bazzar)' has no refs entry, so the quoted words could not be checked against Arabic (usually given as «وَشِفَاءُ سُقْمٍ»). The Hindi “और बीमारी की शिफ़ा” is translated as given. The names तयालिसी and बज़्ज़ार are not on the term sheet and should be confirmed and added."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "plwy02", "what": "\"We used to wait\" (كُنَّا نَتَحَيَّنُ, a habit) was rendered as a single act, \"Kami menunggu\". Changed to \"Kami biasa menunggu\", the wording A-rites-10 uses for the same quotation."},
+  {"h": "1sxhhu", "what": "\"kerana orang-orang sebelum kamu telah binasa kerana sikap melampau\" used kerana twice in one clause and read awkwardly. The second kerana is now akibat. The meaning is unchanged."}
+ ],
+ "source_issues": [
+  {"h": "plwy02", "ref": "bukhari:1746, tirmidhi:894", "issue": "The quotation is cited to both collections, but only Bukhari 1746 has these words: Ibn Umar's «كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا». Tirmidhi 894 is a different report, from Jabir about the Prophet ﷺ: «وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ». It supports the timing but not the quoted wording. A-rites-10 cites the two separately. The night-stoning sentence is in neither text, but the line does not attribute it to them."},
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The only cited source is Quran 2:158, which supports \"mentions Safa first\" (إِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ). The quoted words \"Begin with what Allah began with\" are not in it. They come from Jabir's hadith (Muslim 1218), and there they are in the first person, «أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ» (\"I begin with...\"), not an imperative to the reader."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "The Arabic limits the statement to that day: «فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ» (on the Day of Nahr of the Farewell Hajj). The English \"Whenever he was asked\" drops يَوْمَئِذٍ and makes it a general statement. This is a minor point; the translation follows the English."}
+ ],
+ "unsure": []
+}

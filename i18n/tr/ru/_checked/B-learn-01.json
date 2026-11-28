@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1i5xmbj",
+   "what": "The line had plural forms keyed on {1} for \"{1}–{2} times\". In Russian the noun after a range agrees with the last number ({2}), and the term sheet forbids plural forms when the counted number is not {1}. So the form came from the wrong number (for example \"раз\" in the many form). Replaced it with one plain string, \"{1}–{2} раза\", which is right for the app's value of 2–3."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "Minor. The English says everything \"traces back to that night in that cave\", but neither Bukhari 3 nor Quran 96:1 says when this happened. The hadith says only: حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. The night comes from elsewhere in the tradition (Laylat al-Qadr, 97:1), not from the sources cited. The angel is also only الْمَلَكُ here; naming him Jibril is the standard reading (Waraqa: هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى)."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "Minor. The English says the Prophet ﷺ \"excused those with a duty elsewhere\", in the plural. The cited text names one man, who asked and was given leave: أَنَّ الْعَبَّاسَ اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ. Turning this into a general rule, and from it the excuse for the sick and their carers, is an analogy the jurists draw; the text does not say it."
+  }
+ ],
+ "unsure": []
+}

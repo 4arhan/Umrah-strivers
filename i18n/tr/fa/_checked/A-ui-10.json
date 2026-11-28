@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "8v7xno",
+   "what": "«برای کودک خردسال، ولی او نیت می‌کند» can be read as «… but he makes the intention» (ولی = but), so it fails to say clearly that the guardian makes the intention for a small child; now «سرپرستش به جای او نیت می‌کند»."
+  },
+  {
+   "h": "1rpq50n",
+   "what": "«عالمی معتبر» instead of the term sheet form for a qualified scholar, «یک عالم معتبر»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

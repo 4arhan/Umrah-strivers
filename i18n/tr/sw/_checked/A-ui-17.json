@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "changed": 0,
+  "serious": [],
+  "source_issues": [],
+  "unsure": [
+    {
+      "h": "162b17p",
+      "what": "muslim:2733 has no text in refs, so the quotation could not be read against the Arabic. The Swahili follows the English (\"Amin, na wewe upate vivyo hivyo\"), which matches the wording usually given for this hadith (آمِينَ وَلَكَ بِمِثْلٍ, said by the angel when one prays for a brother in his absence), but that wording was not shown by refs."
+    },
+    {
+      "h": "zynjkz",
+      "what": "'chip' is rendered kibandiko, as elsewhere in the pack (A-ui-01 'journey chip' = kibandiko cha safari), but the term sheet has no entry for it and kibandiko usually means a sticker; here the chip is the header button labelled Sasisha. Left as is for consistency; the sheet should settle kibandiko or kitufe."
+    }
+  ]
+}

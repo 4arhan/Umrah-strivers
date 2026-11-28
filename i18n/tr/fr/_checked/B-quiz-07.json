@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "me8xde",
+   "what": "The French gave the quiz answer away. 'ce qui l'a précédé' agreed the past participle with the blank in the masculine, which ruled out the feminine options (la charité, la prière du vendredi). The English 'it' carries no gender. Now 'efface ce qui a précédé' in all three clauses, which is neutral and still faithful to the Arabic 'يهدم ما كان قبله'."
+  },
+  {
+   "h": "76kbzt",
+   "what": "'A-t-il rattrapé la station ?' followed a sentence whose subject is 'le bus', so 'il' grammatically pointed to the bus, not the pilgrim. Now 'Le pèlerin a-t-il rattrapé la station ?'"
+  },
+  {
+   "h": "z3rvbi",
+   "what": "'{P1} et {P2} se prient…' used bare prayer names as the subject, which French does not do (it says le Dhohr). It also left the answer option's 'deux rak'as chacune' with nothing to agree with. Now 'les prières de {P1} et de {P2} sont accomplies…', which follows the term sheet's 'la prière de {P1}' pattern."
+  },
+  {
+   "h": "un7jo5",
+   "what": "'par véritable erreur' is not French: an adjective needs the article. Now 'par une véritable erreur ou par oubli'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "The English 'Trim a fingertip's length of hair' gives a measure that the cited text does not have. The Arabic says only 'لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ', that women do not shave and only trim. It has no 'أنملة' (fingertip) or any length. The measure comes from other reports or from the scholars; the app's explanation also cites Abu Dawud 1985, which is not in this line's refs."
+  },
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "'one adhan and two iqamahs' is supported by Muslim 1218: 'ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ'. 'Two rakahs each' is in neither cited text: Muslim 1218 gives no number of rak'as for Arafah, and Bukhari 1662 says only 'يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ'. The shortening is well known but needs another source."
+  }
+ ],
+ "unsure": []
+}

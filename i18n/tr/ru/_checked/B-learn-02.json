@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "tgvk5l", "what": "'halq carries greater reward for men' was rendered приносит мужчинам большую награду, which reads as 'a big reward', so the comparison with taqsir was lost. Now: для мужчин награда за бритьё головы больше."},
+  {"h": "1r3tfa2", "what": "'whether a fidyah is still owed differs between the schools' was a broken sentence (полагается ли ... фидья, мазхабы расходятся: an indirect question with nothing to hang on). Now о том, полагается ли при этом всё же фидья, мазхабы расходятся во мнениях, as the term sheet writes it, and the stray comma before the dash is gone."},
+  {"h": "1ipki9o", "what": "The parenthetical по мнению некоторых мазхабов had only one comma, (а по мнению некоторых мазхабов, также ...). Now (а также, по мнению некоторых мазхабов, заключение брака и охота)."},
+  {"h": "1qk51rh", "what": "'data is cheap and essential' paired a full and a short adjective as predicates (недорогой и совершенно необходим) and added 'совершенно'. Now недорог и необходим."}
+ ],
+ "source_issues": [
+  {"h": "rwudrb", "ref": "bukhari:1607", "issue": "The line cites this narration for tawaf and sa'i by wheelchair, electric cart and on the upper floors all being fully valid. The narration covers only tawaf while riding: طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ. It says nothing about sa'i or upper floors. Those parts rest on analogy or other evidence."},
+  {"h": "xgttbf", "ref": "bukhari:1653", "issue": "The line cites (Bukhari {2}, {3}) for 'Dhuhr to Fajr prayed there, shortened not combined'. The narration given says only that the Prophet prayed Zuhr and Asr at Mina on the day of Tarwiyah: أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى. It says nothing about Maghrib to Fajr, shortening, or not combining. The second Bukhari number has no text in refs. data.js now reads '(Bukhari 1653, 1655; Muslim 1218)', so this chunk's English is older than the app's and drops the Muslim reference that covers the rest."},
+  {"h": "12014pl", "ref": "bukhari:1691", "issue": "The line cites Ibn Umar's narration for Qiran being 'what the Prophet ﷺ himself did'. The narrator's own word is tamattu': تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ. The substance does fit Qiran: فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ ... لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ, and it supports 'stayed in ihram because of the hady'. But a reader of the Arabic sees the Prophet's Hajj called tamattu'. A narration that names Qiran outright would fit the line better."}
+ ],
+ "unsure": []
+}

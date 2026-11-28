@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1uj8d8f",
+   "what": "«پایان آن نماز صبح یا عصر روز {1} است» can be read as \"the end of that Fajr or Asr prayer\" rather than \"the takbir ends at Fajr or Asr of the {1}th\". Changed it to «پایانش نماز صبح یا عصر روز {1} است»."
+  },
+  {
+   "h": "1j1bg9b",
+   "what": "«محظور احرام از روی اشتباه» was a bare noun (\"an ihram prohibition by mistake\") in a list of actions. The English means \"did something forbidden in ihram by mistake\", so it now reads «ارتکاب محظور احرام از روی اشتباه», which matches the other items."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

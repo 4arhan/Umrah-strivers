@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "93h5r5", "what": "«{1} پرسش» for '{1} questions' did not match the rest of the pack, where the quiz count is always «{1} سؤال» (A-ui-10, B-quiz-01). Changed to «{1} سؤال»."},
+  {"h": "li4x0k", "what": "Same as 93h5r5: «{1} پرسش» changed to «{1} سؤال» to match the pack."},
+  {"h": "o4vmg5", "what": "'so you never lose count' was rendered «تا شمارش هرگز از دستتان نرود», which is not the Persian idiom. Changed to «تا هرگز حساب از دستتان در نرود»."},
+  {"h": "y9meej", "what": "'the carousel' was «نوار چمدان», which is not what Persian speakers or Iranian airports call it. Changed to «نوار تحویل بار»."}
+ ],
+ "source_issues": [
+  {"h": "6x5w9c", "ref": "ibnmajah:1406", "issue": "The English says one prayer in the Haram 'is worth {1} prayers elsewhere', but the Arabic says it is better than them: «وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ». 'Worth' makes them equal; أَفْضَلُ مِنْ means more than. The Persian stays faithful to the English («به اندازهٔ {1} نماز … ارزش دارد»). app.js already says 'is better than 100,000 prayers elsewhere', so this chunk line is out of date and needs to be extracted again."}
+ ],
+ "unsure": [
+  {"h": "6x5w9c", "what": "The chunk's English ('is worth {1} prayers') is no longer the text in app.js ('is better than 100,000 prayers'). The line will need translating again from the new English after re-extraction («از {1} نماز در جای دیگر برتر است»)."},
+  {"h": "ab0moo", "what": "'Essential duas→' is «دعاهای ضروری→», which matches the section title it opens (A-ui-06 124v596). But A-ui-02 writes 'the essential duas' as «دعاهای اصلی», and ضروری can read as 'required'. The pack should settle on one term, probably «دعاهای اصلی»."}
+ ]
+}

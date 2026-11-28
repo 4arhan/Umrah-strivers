@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "14erutj", "what": "Muslim World League was 'Всемирная исламская лига', while the same prayer-time method in A-ui-02 (rqw6kh) is 'Лига исламского мира', the organisation's usual Russian name. Changed it to 'Лига исламского мира' so the setting and its description use the same name."},
+  {"h": "15oml4e", "what": "'Switch to the Hajj journey first' had lost the word 'journey': 'Сначала переключитесь на хадж' does not tell the pilgrim to change the journey setting ('Моя поездка'). Now 'Сначала переключите поездку на хадж'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "162b17p", "what": "refs gives no text for Muslim {1} (muslim:2733), so the quote «Амин, и тебе того же» could not be checked against the Arabic. It is a faithful rendering of the English and matches the same line in A-plan-02 (91bqug)."}
+ ]
+}

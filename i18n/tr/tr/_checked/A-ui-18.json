@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "changed": 1,
+  "serious": [
+    {
+      "h": "12agba1",
+      "what": "\"Pin\" (the camp location pin) was rendered as bare \"İşaret\", which in a stand-alone toast reads as \"sign/mark\"; changed to \"Konum işareti\", the form the batch A-ui-17 toast \"Pin removed\" (Konum işareti kaldırıldı) already uses."
+    }
+  ],
+  "source_issues": [],
+  "unsure": []
+}

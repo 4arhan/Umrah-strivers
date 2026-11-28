@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1yrjany",
+   "what": "« Que prie-t-on immédiatement après le tawaf ? » uses prier with a direct object, which in standard French reads as 'whom/what does one pray to', not 'which prayer is prayed'. Changed to « Quelle prière accomplit-on immédiatement après le tawaf ? », which fits the answers (two rak'as behind the Maqam, nothing, etc.)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

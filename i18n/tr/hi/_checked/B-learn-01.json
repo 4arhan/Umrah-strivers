@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "t8lbv0", "what": "The first sentence ended on a dangling 'क़ुरैश ने (...)।' with no verb, so 'rebuilt by Quraysh in the Prophet's youth' did not say what Quraysh did; added 'इसे बनाया'."},
+  {"h": "8vr4lp", "what": "The waiver of tawaf al-wada for menstruating women used माहवारी; the term sheet keeps हैज़ for a ruling that says menstruation (as the other batches do: हैज़ वाली ख़वातीन)."},
+  {"h": "ovep4", "what": "'the Hanafis and Malikis add duties of their own' was rendered 'अपनी तरफ़ से ... गिनते हैं', which in Hindi reads as duties they made up on their own initiative; changed to 'अपने मसलक में'."},
+  {"h": "4s942q", "what": "'raised its foundations, praying: ...' was split into a perfective with ने and a separate 'दुआ करते जाते थे' with no subject; made it simultaneous as in the English: 'यह दुआ करते हुए इसकी बुनियादें उठाईं'."},
+  {"h": "13jroww", "what": "'not momentum' was 'बस आदत में नहीं', which is not idiomatic Hindi; changed to 'बेध्यानी में नहीं'."}
+ ],
+ "source_issues": [
+  {"h": "1uzsdu", "ref": "bukhari:3364", "issue": "The English says Hajar ran between Safa and Marwah 'searching for water'. In both narrations she was looking for a person: 'تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا' (3364) and 'لَعَلِّي أُحِسُّ أَحَدًا' (3365). data.js now says 'searching for help', but this batch's English still says water. Naming Jibril and the heel is supported by 3365 ('فَإِذَا جِبْرِيلُ ... وَغَمَزَ عَقِبَهُ عَلَى الأَرْضِ'); 3364 says only 'بِالْمَلَكِ ... فَبَحَثَ بِعَقِبِهِ أَوْ قَالَ بِجَنَاحِهِ'."},
+  {"h": "46gt3k", "ref": "bukhari:3", "issue": "The English says everything 'traces back to that night in that cave'. Bukhari 3 does not say it was night: 'حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ'. It also names only 'الْمَلَكُ' (the angel), not Jibril. data.js now says 'that moment'."},
+  {"h": "by06j6", "ref": "bukhari:1745", "issue": "The English says 'the Prophet ﷺ excused those with a duty elsewhere'. The hadith gives a leave to one man for one duty: 'أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ ﷺ لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ'. It does not mention the sick or their carers, who are excused only by analogy. data.js now says 'by analogy with the leave ... Bukhari 1745, Abu Dawud 1975'."}
+ ],
+ "unsure": [
+  {"h": "1b022n4", "what": "The line quotes Quran 105:5 ('like eaten straw') with no refs entry. The translator used the published Suhel Farooq Khan text from i18n/src/quran.json, 'उन्हें चबाए हुए भूस की (तबाह) कर दिया'. That reads oddly ('भूस की (तबाह)'), but it matches the source file exactly. Someone should check it against the printed edition (the usual wording is 'भूस की (तरह)')."},
+  {"h": "13jroww", "what": "The published 22:27 text has 'ज्यादा', which looks like a corruption of 'प्यादा' (on foot) in the source. It is kept as published, as the rules require."}
+ ]
+}

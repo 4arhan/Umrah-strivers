@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1gukkrs", "what": "The Hanafi reading of “उमरा छोड़ दो” was given as “उसे छोड़ दिया जाए”, the same verb as the quotation, so it did not say what the English says (setting the Umrah aside, to be made up later). Now “उमरे को अलग रख दिया जाए और बाद में उसकी क़ज़ा की जाए”."},
+  {"h": "1pex6bs", "what": "In the list of wajibs that a dam makes up, the last item was a bare noun phrase (“उस शख़्स का तवाफ़-ए-विदा जो दूर जा चुका हो”) and did not say the farewell tawaf was left out. Now “तवाफ़-ए-विदा छूट जाना, उस शख़्स के लिए जो दूर जा चुका हो”, which matches the other items."},
+  {"h": "1ciq3qj", "what": "Term sheet: leaving ihram is एहराम खोलना. “एहराम उतार देना” is now “एहराम खोल देना”. The clothes coming off on the 10th stay “एहराम के कपड़े … उतरते हैं”."}
+ ],
+ "source_issues": [
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The hadith is about Safiyyah, who had already done ifadah: «أَحَابِسَتُنَا هِيَ» … قَالُوا إِنَّهَا قَدْ أَفَاضَتْ … «فَلاَ إِذًا». It supports “wait”, because a woman who has not done ifadah would hold the group back. It says nothing about staying in the first tahallul, ghusl, sa'i, doing the tawaf after the 13th, the Hajj being complete, or nothing being owed, yet the citation comes right after those claims. The current data.js already cites it only after “wait”, so this chunk is older than the app."},
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "The text excuses only the menstruating woman: «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ، إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ». Postnatal women (النفساء) and the residents of Makkah are not in it. Those exemptions come from analogy and fiqh. The current data.js already reads “not menstruating sisters (Bukhari 1755), and postnatal sisters likewise”."},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "The quotation “No one should depart until the last thing he does is the House” is the Prophet's ﷺ wording in Ibn Majah 3070: «لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ». Bukhari 1755 is Ibn Abbas reporting the command in other words: «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ». The meaning is the same but the quoted words are not Bukhari's. The current data.js no longer cites Bukhari here."},
+  {"h": "1vf02r7", "ref": "quran:9:108", "issue": "The verse says only «لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ» and does not name Quba or call it the first mosque of Islam. Applying it to Quba is a tafsir view; a narration in Muslim (1398) applies it to the Prophet's Mosque. Minor."},
+  {"h": "1vf02r7", "ref": "ibnmajah:1412", "issue": "The Arabic is «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ» (like the reward of an Umrah) for «فَصَلَّى فِيهِ صَلاَةً» (one prayer). The English quotation “has the reward of an Umrah” drops the “like” (كَـ). The Hindi “उमरे के बराबर सवाब” already says what the Arabic says. Minor."},
+  {"h": "1skkf76", "ref": "bukhari:4083", "issue": "The cited narration reads «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» (“This is a mountain…”). The English puts “Uhud” inside the quotation. The context and the chapter heading show that Uhud is meant, and other narrations read «أُحُدٌ جَبَلٌ», but the name is not in the words cited. Minor."},
+  {"h": "1thme6g", "ref": "muslim:1378", "issue": "The quotation leaves out «أَحَدٌ مِنْ أُمَّتِي» (none of my Ummah): «لاَ يَصْبِرُ عَلَى لأْوَاءِ الْمَدِينَةِ وَشِدَّتِهَا أَحَدٌ مِنْ أُمَّتِي إِلاَّ كُنْتُ لَهُ شَفِيعًا يَوْمَ الْقِيَامَةِ أَوْ شَهِيدًا». Minor."}
+ ],
+ "unsure": [
+  {"h": "exccdf", "what": "The English glosses “a garden (rawdah)”. The term sheet forbids रौज़ा, so the Hindi puts the gloss on “जन्नत के बाग़ों (रियाज़ुल जन्नत)”. That is literally «رِيَاضِ الْجَنَّةِ» and is the name Hindi-speaking Muslims use for the place, so I kept it, but the gloss now sits on a different word than in the English."},
+  {"h": "1gukkrs", "what": "“आप क़ारिन हैं” follows the term sheet (क़ारिन). The line speaks to women, and Urdu fiqh books often use the feminine क़ारिना there. I left it as the term sheet gives it; a native editor may prefer क़ारिना."}
+ ]
+}

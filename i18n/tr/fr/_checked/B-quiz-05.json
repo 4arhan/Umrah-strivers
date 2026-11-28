@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1xnbo2i",
+   "ref": "abudawud:1984",
+   "issue": "The line says women must \"never shave\" and gives the hadith as its basis, but the Arabic only says shaving is not incumbent on women and that only shortening is: \"لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ\". It does not itself forbid shaving. The ban comes from other evidence or from what scholars hold, which this line does not cite. The French follows the English (\"sans jamais se raser la tête\")."
+  }
+ ],
+ "unsure": []
+}

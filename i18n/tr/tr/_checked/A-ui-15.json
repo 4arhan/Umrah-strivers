@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "14gtblq",
+   "what": "\"(otele girişte sorun)\" for \"(ask at check-in)\": with no object, \"sorun\" reads first as the noun \"problem\" (\"a problem at hotel check-in\") rather than the imperative \"ask\". Now \"(otele girişte resepsiyona sorun)\", where the dative object makes it the verb."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

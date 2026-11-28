@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "uyxg4g",
+   "what": "'Malikis add a dam for the one unable' was 'madhehebu ya Maliki yanaongeza damu kwa asiyeweza', which can be read as 'the Maliki school adds blood'. The term sheet says a ruling always uses 'inalazimu kutoa damu' so that damu is never read as blood. It now reads 'madhehebu ya Maliki yanaongeza kwamba asiyeweza inamlazimu kutoa damu'."
+  },
+  {
+   "h": "1r3tfa2",
+   "what": "'most say it is for cutting hair or nails' was 'madhehebu mengi' ('many schools'), which weakens 'most'. It is now 'madhehebu yaliyo mengi', the form the other sw batches use for 'most schools'."
+  },
+  {
+   "h": "1v1fyu2",
+   "what": "The heading segment for Yawm an-Nahr was lowercase ('{1} · siku ya kuchinja'). Every other sw heading writes '· Siku ya kuchinja', and the English capitalises it as a name. It is now capitalised to match."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "xgttbf",
+   "ref": "bukhari:1653",
+   "issue": "The line says Dhuhr to Fajr at Mina are 'shortened not combined (Bukhari {2}, {3})'. Bukhari 1653 says only where Dhuhr and Asr were prayed on Tarwiyah: «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». It says nothing about shortening (قصر), about not combining, or about Maghrib, Isha and Fajr. The second number {3} has no refs entry, so it could not be checked."
+  },
+  {
+   "h": "rwudrb",
+   "ref": "bukhari:1607",
+   "issue": "The line cites this hadith for 'Tawaf & sa'i: a wheelchair, the electric carts and the upper floors are fully valid'. The text has only tawaf done riding a camel: «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ». It supports riding in tawaf, and wheelchairs and carts by analogy. It does not mention sa'i or the upper floors."
+  },
+  {
+   "h": "12014pl",
+   "ref": "bukhari:1691",
+   "issue": "This is minor. The line cites this narration for Qiran being 'what the Prophet ﷺ himself did'. Ibn Umar's own word is tamattu': «تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ». In substance the narration describes Qiran («فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ ... ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ»), so the claim rests on the scholars' reading of تمتع here as Qiran."
+  },
+  {
+   "h": "uyxg4g",
+   "ref": "ibnmajah:3038",
+   "issue": "This is minor. The line cites this narration for delegating the stoning to someone who has already stoned for himself. The text is about children only: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». It says nothing about adults who are unable to stone, or about the condition that the deputy has stoned first. The line claims only that its 'meaning is accepted', so it does not misquote the text, but those details come from the scholars and not from this hadith."
+  }
+ ],
+ "unsure": []
+}

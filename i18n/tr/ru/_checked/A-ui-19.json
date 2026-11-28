@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "16rmive",
+   "what": "The same verb проверены / проверяли was used for the line-by-line check and for the review no scholar or native editor has done yet, so the note read as checked and not checked at the same time. Now построчно сверены, which matches the pack note (сверен for the check, проверяли for the review)."
+  },
+  {
+   "h": "hctlsl",
+   "what": "«после того как вы сначала совершили» copied the English after having ... first word for word and read as machine-made. Now «Да — после того как совершите собственную умру». The meaning and weight are the same: after, not a condition or a must."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

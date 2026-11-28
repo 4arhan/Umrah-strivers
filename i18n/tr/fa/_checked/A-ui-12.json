@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "ty1dxu", "what": "Ungrammatical relative clause: «مراحل … را که به شما مربوط است» lacks the definite ی and puts را before the clause, so the line read as a broken sentence. Rewritten as «فقط آن بخش از مراحل احرام، وسایل سفر و حلق/تقصیر را نشان می‌دهد که به شما مربوط است»."},
+  {"h": "1unwow1", "what": "«کجا برای دعا توقف کنید» did not match the same heading in A-packs-02 («روزهای {1} تا {2}: جای توقف برای دعا») or the parallel line 11k0r0e («جای ایستادن در جمرهٔ عقبه»); made consistent: «مسیریابی · روزهای {1} تا {2}: جای توقف برای دعا»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

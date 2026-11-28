@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "71ophn",
+   "what": "\"madhehebu ya Maliki yanaongeza damu kwa mtu mzima asiyeweza\" reads as \"the Malikis add blood\": the term sheet requires the penalty to be written as a ruling (inalazimu kutoa damu). Now: \"yanaongeza kwamba mtu mzima asiyeweza inamlazimu kutoa damu\", as in the other batches. Also \"most groups\" was weakened to \"vikundi vingi\" (many groups); now \"vikundi vilivyo vingi\"."
+  },
+  {
+   "h": "jvpumz",
+   "what": "\"the Hanafis and Malikis still require one\" and \"most scholars require one\" were given as \"yanalazimisha fidia\" / \"wanalazimisha fidia\" (they force or compel a fidyah), which is not how a ruling is stated. Now \"yanasema / wanasema inalazimu kutoa fidia\", the term sheet's wording for something that is owed."
+  },
+  {
+   "h": "1r4d7eb",
+   "what": "\"pointed to from afar, as the Prophet ﷺ did (Bukhari {1})\" had become \"huashiriwa kwa mkono\" (pointed to with the hand). The Arabic says only أَشَارَ إِلَيْهِ, and he was riding a camel (Bukhari 1607 says with a mihjan, a stick), so \"kwa mkono\" was removed."
+  },
+  {
+   "h": "189lxxb",
+   "what": "\"keeps up the talbiyah, dhikr and dua\" used one verb for all three, which gives \"kuleta dua\". The term sheet says kuomba dua, so it is now \"kuleta talbiya na dhikri na kuomba dua\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1q2fa7h",
+   "ref": "abudawud:1984",
+   "issue": "The English says \"Trim, never shave\". The Arabic says لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ, \"shaving is not upon women; only trimming is upon women\". That means shaving is not required of women and trimming is what they do. It does not itself forbid shaving, so \"never\" is stronger than the cited text."
+  },
+  {
+   "h": "189lxxb",
+   "ref": "bukhari:305",
+   "issue": "The bold clause citing Bukhari {1} says she \"delays tawaf — and the sa'i after it — until she is pure\". The Arabic makes an exception for tawaf only: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. Sa'i is not mentioned; delaying it follows from sa'i having to come after a tawaf, not from this text. Also, Aisha's period began at Sarif (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ), after she had entered ihram, so this hadith does not show entering ihram at the miqat while menstruating. That claim is not attached to the citation, though."
+  },
+  {
+   "h": "jvpumz",
+   "ref": "bukhari:1536",
+   "issue": "Minor. The English says the man came \"in a perfumed cloak\" and was told to wash off the perfume and take the cloak off, \"nothing more\". This narration says he was وَهْوَ مُتَضَمِّخٌ بِطِيبٍ (smeared with perfume) and was told اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ، وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ. The perfume is on him, not on the cloak, and he washes it three times. \"Nothing more\" is a fair reading only in the sense that no fidyah is ordered."
+  }
+ ],
+ "unsure": []
+}

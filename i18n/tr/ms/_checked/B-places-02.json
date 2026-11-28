@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "4v17ee",
+   "what": "Applies to all 35 PLACES.q lines (4v17ee to oc74rg). These are the Google Maps search queries (mapsSearch puts p.q into the URL; it is never shown on screen), and this batch leaves them in English, which fits 'search stays in English'. B-places-03 translated its PLACES.q lines into Malay (for example 'Kebun Salman al-Farisi Madinah', 'Masjid Tujuh Madinah'). Neither is wrong on screen, but the two batches should be made to agree. English is the safer choice for map search."
+  }
+ ]
+}

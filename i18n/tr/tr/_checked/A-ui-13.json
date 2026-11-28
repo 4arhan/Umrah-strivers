@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ar09rv",
+   "what": "'Book visas & packages' was rendered as 'Vize ve tur rezervasyonunu ... yapın' (make a reservation for a visa), which is not how Turkish speaks of getting a visa; now 'Vizeyi ve turu yalnızca bakanlık lisanslı hizmet sağlayıcılardan alın'. The 'only' and the ministry licence are kept."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

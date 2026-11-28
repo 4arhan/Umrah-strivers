@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1tinjfp", "what": "Ibn Umar's \"We used to wait till the sun declined\" (Arabic كنا نتحين, a habitual) was rendered \"Kami menunggu\", which loses the habitual; now \"Kami biasa menunggu\", as A-rites-10 already writes it."},
+  {"h": "1k1bxwo", "what": "The button \"Show question\" read \"Tunjuk soalan\". The standard imperative used everywhere else in the pack is \"Tunjukkan\" (for example \"Tunjukkan jawapan\"), so it now reads \"Tunjukkan soalan\"."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

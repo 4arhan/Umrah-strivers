@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "77jfuz",
+   "what": "The correct answer (the Prophet's order of the three jamarat) was written in a different style from its three sibling options ('La petite (...)→celle du milieu→celle d'Al-Aqaba' against 'Al-Aqaba→milieu→petite (...)' and 'Milieu→petite→Al-Aqaba, puis l'invocation'). That gave the answer away and broke consistency. It now reads 'Petite (la plus proche de la mosquée Al-Khayf)→milieu→Al-Aqaba'."
+  },
+  {
+   "h": "kz0fpq",
+   "what": "Correct answer to 'Le Coran 2:196 dit…' (a pilgrim who is blocked): 'Offrir ce qui est facile comme hady' read as machine-made ('as hady'). It now reads 'Offrir le hady qui est facile à obtenir', which matches the sense of ma istaysara min al-hady and of Hamidullah's 'un sacrifice qui vous soit facile', and keeps the term hady."
+  },
+  {
+   "h": "1srl1d1",
+   "what": "'Owe a dam for doing it so early' was 'Un dam est dû pour l'avoir fait si tôt'. The infinitive dangled (its grammatical subject became the dam), and the line broke the pattern of the question ('… après le tawaf al-ifada, vous…'), whose sibling options are infinitives (Le refaire / Ne pas le refaire / En faire deux autres). It now reads 'Devoir un dam pour l'avoir fait si tôt'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "c6u07r",
+   "ref": "tirmidhi:889",
+   "issue": "The cited hadith says only «الحج عرفة، من جاء ليلة جمع قبل طلوع الفجر فقد أدرك الحج» (Hajj is Arafah; whoever comes on the night of Jam' before Fajr has caught the Hajj). That supports, by implication, 'the Hajj is missed' for a pilgrim who arrives after Fajr. It says nothing about leaving ihram by an Umrah or repeating the Hajj later. The app's explanation credits those details to a ruling of Umar (RA), which is not among the cited refs (it is usually given from Al-Muwatta). The translation follows the English faithfully."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "17srh7z",
+   "what": "'Sukkari' (and 'Medjool', gti3ap) were kept as the English writes them. The pack respelled other loan names in the letter rules (Bicht et chemagh, Thobe et ghoutra), so 'Soukkari' / 'Medjoul' would be consistent with that. Both spellings are in common French retail use, and the term sheet covers neither. Left unchanged for the term-sheet owner to decide."
+  },
+  {
+   "h": "1xuily1",
+   "what": "'chacune à son heure' follows a list of masculine prayer names (le Dhohr, l'Asr …), where strict agreement would give 'chacun'. Left as it is because the rest of the French pack uses 'chacune à son heure' for the same phrase. It should be settled pack-wide, not in this one line."
+  }
+ ]
+}

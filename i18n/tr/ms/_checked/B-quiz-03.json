@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1hd700l",
+   "what": "'People who live in Makkah do not owe it either' (the farewell tawaf) was rendered 'tidak dikenakan tawaf ini'. Coming straight after a sentence about tawaf ifadah, 'tawaf ini' reads as tawaf ifadah, a pillar, which would tell Makkah residents they need not do it. Now says 'tawaf wida''."
+  },
+  {
+   "h": "1u47lob",
+   "what": "'Stopping at tawaf is the rule of Umrah' was 'Berhenti ketika tawaf', which reads as pausing during tawaf. The object, the talbiyah, was missing. Now 'Berhenti bertalbiah ketika memulakan tawaf', in line with 1c9inwi ('until you start your tawaf')."
+  },
+  {
+   "h": "irs71x",
+   "what": "'His two closest companions and successors' was 'Dua sahabat Baginda yang paling rapat dan pengganti Baginda'. Malay does not mark the plural, so this can be read as two companions plus one more successor. Now 'Dua sahabat Baginda yang paling rapat, yang juga pengganti Baginda', which makes the same two men both."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1fsal6v",
+   "ref": "muslim:1305, muslim:1218",
+   "issue": "The whole sequence is attributed to 'Anas (RA):', but Anas's narration (Muslim 1305) ends with the barber and the hair: أَتَى الْجَمْرَةَ فَرَمَاهَا ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ. 'And then rode to the House' comes from Jabir's hadith (Muslim 1218): ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ."
+  },
+  {
+   "h": "myyqkc",
+   "ref": "bukhari:1556",
+   "issue": "The quotation attributed to Aishah has 'another tawaf (between Safa and Marwah)', but the Arabic says ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى: 'one tawaf', with no mention of Safa and Marwah. The bracket is the English translator's gloss, printed inside the quotation marks as though narrated, and the minority view the line names reads this same 'one tawaf' differently. The ruling itself has support in the other cited source, bukhari:1572: فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ."
+  },
+  {
+   "h": "1rtikte",
+   "ref": "bukhari:1190",
+   "issue": "'Exceeded only by Masjid al-Haram': the cited text only makes an exception for it (خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ). It does not say that a prayer there is worth more. That comes from other narrations."
+  },
+  {
+   "h": "1g76795",
+   "ref": "bukhari:4083",
+   "issue": "The cited hadith says only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ ('a mountain that loves us and we love it'). It does not mention Hamza or 'the seventy martyrs of Uhud', and the line puts that claim right beside the reference."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "z3qb1w",
+   "what": "The line cites two Bukhari numbers ({1}, {2}), but refs gives only bukhari:1778. That text says أَرْبَعٌ and names only three Umrahs (Hudaybiyyah, the following year, al-Ji'ranah). 'The one with his Hajj' is presumably in the second, unseen reference. The translation is faithful to the English."
+  }
+ ]
+}

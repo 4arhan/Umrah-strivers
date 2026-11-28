@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "yrkllh", "what": "The flashcard keyboard hint called the right-hand button «متوجه شدم», but the button itself (A-ui-07 1sp6d09) and the swipe hint both call it «بلدم». A reader looking for the key would not find a button with that name. It now says «بلدم»."},
+  {"h": "2se8vc", "what": "«وقوف در حال نشسته، درازکشیده یا در خواب» is ungrammatical («در حال» needs a verbal noun). Changed to «در حالت نشسته، درازکشیده یا در خواب صحیح است»; the ruling ('valid') is unchanged."},
+  {"h": "11zocmq", "what": "'stay well away from the Kaaba wall' came out as «کاملاً فاصله بگیرید» (keep completely away), which is unnatural and blurs the meaning. Now «فاصلهٔ زیادی بگیرید». 'tap the counter' read colloquially as «روی شمارنده بزند»; now «ضربه بزند»."},
+  {"h": "1n21qoe", "what": "'Booked and done?' came out as «رزرو و انجام شده؟», a word-for-word fragment that reads as machine-made. Now «رزرو کرده‌اید و کارها تمام شده؟»."},
+  {"h": "1p7aw8d", "what": "«روزهای با …» is not grammatical Persian (an ezafe cannot be followed by a preposition). Now «روزهایی با {1}٪ یا بیشتر»; afk7hq had the same fix («روزهایی با عبادت ثبت‌شده»)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "xmg7t8", "what": "On its listed screen (#hsMet) 'Arafah' labels the date of the Day of Arafah, which the term sheet would write «روز عرفه». But the pack has a single entry for every bare 'Arafah' in the app, and most of those (place rows, quiz options, the city for day 9) mean the place. So «عرفات» is kept. Someone should decide whether the metric label needs its own English string, e.g. 'Arafah day'."}
+ ]
+}

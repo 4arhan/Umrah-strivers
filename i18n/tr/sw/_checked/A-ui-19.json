@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1471tsb", "what": "Language: 'kuhakikiwa dhidi ya Kiingereza na dhidi ya maandishi ya Kiarabu' copied the English 'checked against ... and against' word for word, and dhidi ya reads as 'in opposition to'. Changed to 'kuhakikiwa kwa kulinganishwa na Kiingereza, na pia na maandishi ya Kiarabu', which also matches 'ulisomwa na kulinganishwa na' in bt83ee."},
+  {"h": "2ckt8j", "what": "Language: the same 'dhidi ya ... na dhidi ya' calque as 1471tsb; changed to the same wording."},
+  {"h": "uheh80", "what": "Language: the heading 'Imehakikiwa dhidi ya vyanzo' used the same calque; changed to 'Imehakikiwa kwa kulinganishwa na vyanzo' so the heading and its body (bt83ee) use the same verb."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

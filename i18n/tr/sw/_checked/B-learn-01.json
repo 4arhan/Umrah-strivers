@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "ovep4",
+   "what": "\"the Hanafis and Malikis add duties of their own, some with a dam\" was rendered na baadhi yake zinalazimu kutoa damu (\"some of them oblige a dam\"), which reads as if performing these duties involves a dam sacrifice. Changed to na baadhi yake zikiachwa, inalazimu kutoa damu (a dam is owed if they are left), matching how the same line renders \"a dam if missed\" earlier."
+  },
+  {
+   "h": "13mo23a",
+   "what": "\"hiding three nights in the cave of Thawr\" used the singular form usiku tatu. Standard Swahili and the rest of the sw pack write the plural nyusiku (the earlier A-rites-01 check made the same correction). Changed to nyusiku tatu."
+  },
+  {
+   "h": "t8lbv0",
+   "what": "\"embroidered with gold calligraphy\" was kimetariziwa maandishi ya dhahabu, with the passive verb taking the noun directly. Added the instrumental kwa: kimetariziwa kwa maandishi ya dhahabu."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "The English says Hajar ran \"searching for water\", and that \"Allah sent the angel Jibril, who struck the ground with his heel\". In the cited text she climbs Safa and Marwah looking for a person: «تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا». Water is not named as what she was looking for. The angel is not named: «فَإِذَا هِيَ بِالْمَلَكِ، عِنْدَ مَوْضِعِ زَمْزَمَ». The narrator is also unsure whether he used his heel or his wing: «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ». Jibril is named in another narration (Bukhari 3365, «فَإِذَا هُوَ بِجِبْرِيلَ»), which may be the line's second number, but only 3364 is in refs."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "The English says \"the Prophet ﷺ excused those with a duty elsewhere\". The cited text is one permission given to one man for one duty: «أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». The general category, and the sick and their carers in the same line, are an extension by analogy, not the wording of this hadith."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "The English says everything \"traces back to that night in that cave\" and names Jibril. Bukhari 3 gives no time of day («حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ»), and it calls him only «الْمَلَكُ», the angel. This is minor: the identification with Jibril is universal, and \"night\" comes from 97:1, not from the cited hadith."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1b022n4",
+   "what": "The line quotes Quran 105:5 (\"like eaten straw\") with no ref, and quran.json has only a note for surah 105, so refs shows no published text. The translation has kama majani yaliyo liwa. That matches Barwani 105:5 as I recall it (Akawafanya kama majani yaliyo liwa), but I could not check it against the sources."
+  }
+ ]
+}

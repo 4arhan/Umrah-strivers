@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1xdz9ou", "what": "'The upper floors and the mataf ring circle the same House' was उसी बैतुल्लाह के गिर्द घूमते हैं, which says the floors 'revolve/wander around' the House. Now उसी बैतुल्लाह को घेरे हुए हैं ('encircle the same House')."},
+  {"h": "wbcjtj", "what": "'illegal outside official platforms' was सरकारी प्लेटफ़ॉर्म के अलावा ग़ैरक़ानूनी है ('illegal besides the official platform'), which reads awkwardly and can be misread. Now सरकारी प्लेटफ़ॉर्म से बाहर ग़ैरक़ानूनी है."}
+ ],
+ "source_issues": [
+  {"h": "1q2fa7h", "ref": "abudawud:1984", "issue": "The English says 'Trim, never shave (Abu Dawud {1})'. The Arabic only lifts a duty from women. It does not forbid: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» ('shaving is not upon women; only trimming is upon women'). 'Never', a prohibition, is the scholars' ruling, not this text. The Hindi follows the English (सर कभी न मुँडवाएँ)."},
+  {"h": "189lxxb", "ref": "bukhari:305", "issue": "The bold clause cited to Bukhari says she 'delays tawaf — and the sa'i after it — until she is pure'. The Arabic excepts only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i is not mentioned; delaying it is an inference, because sa'i follows a tawaf. Aishah's period also began at Sarif, after she was already in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). So the text does not itself show entering ihram at the miqat while menstruating. The Hindi follows the English."},
+  {"h": "jvpumz", "ref": "bukhari:1536", "issue": "Minor. The English says the man came 'in a perfumed cloak' and was told to wash off the perfume and take off the cloak, 'nothing more'. In this narration the perfume is on the man himself: «أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ». The cloak is mentioned separately («وَانْزِعْ عَنْكَ الْجُبَّةَ»). He is also told «وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ», so 'nothing more' holds only in the sense that no fidyah is ordered. The Hindi follows the English (ख़ुशबू लगा चोगा)."},
+  {"h": "1r4d7eb", "ref": "bukhari:1612", "issue": "Minor. The English says the Black Stone is 'pointed to from afar, as the Prophet ﷺ did'. The Arabic says he did tawaf riding a camel and pointed at the corner each time he came to it: «طَافَ النَّبِيُّ صلى الله عليه وسلم بِالْبَيْتِ عَلَى بَعِيرٍ، كُلَّمَا أَتَى عَلَى الرُّكْنِ أَشَارَ إِلَيْهِ». 'From afar' is inferred, not in the text. B-learn-02 reported the same for bukhari:1613."}
+ ],
+ "unsure": [
+  {"h": "4ecaak", "what": "The line quotes Sahih Muslim (the woman who lifted up a child: 'Is there Hajj for this one?' / 'Yes, and you will have a reward') and cites at-Tirmidhi's consensus note, but it has no refs, so refs shows no Arabic to check against. The Hindi (“क्या इसके लिए हज है?” — “हाँ, और तुम्हें सवाब मिलेगा”) agrees with Muslim 1336 as I know it («أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ»), but that could not be confirmed from the sources. The refs should be added."}
+ ]
+}
