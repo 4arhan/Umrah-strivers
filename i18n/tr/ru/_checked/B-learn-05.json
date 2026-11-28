@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "b9l6v",
+   "what": "'women's prayer sections' was rendered as «женские залы для намаза» (halls, enclosed rooms). The Harams have marked sections and areas, not halls, so a pilgrim could look for the wrong thing. Changed to «женские места для намаза», which also matches «Женские места для омовения» in gzlmi3."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "11zcjum",
+   "ref": "tirmidhi:3925",
+   "issue": "The English opens with 'Leaving for the Hijrah, the Prophet ﷺ said of Makkah'. The cited Arabic gives no occasion. It says only «رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ» ('I saw the Messenger of Allah standing at al-Hazwarah, and he said'), and nothing about the Hijrah. Standing openly at al-Hazwarah, a market place in Makkah, also sits poorly with his secret departure at the Hijrah. The words of the saying itself («وَاللَّهِ إِنَّكِ لَخَيْرُ أَرْضِ اللَّهِ ... وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ») are rendered correctly. The Russian follows the English («Отправляясь в хиджру»)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "12zoj5s",
+   "what": "The quoted list ends with 'and the Umrah with his Hajj', but the Arabic of bukhari:1778 that refs shows says «أَرْبَعٌ» and then names only three (al-Hudaybiyah, the following year, al-Ji'ranah). The fourth comes from Bukhari 1780 (the line's {2} in data.js), and refs does not show that text, so this could not be checked against the sources here. The Russian is faithful to the English."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "qql1y7", "what": "'Next time' was 'Wakati mwingine', which a reader takes as 'Sometimes, tap the counter'; now 'Mara ijayo'. 'a missing one' was 'mzunguko uliopungua', which can read as a shortened round, not a missing one; now 'mzunguko unaokosekana'."},
+  {"h": "qzadqk", "what": "The quoted narration said the menstruating women 'had an excuse' (walikuwa na udhuru). The Arabic says the duty was eased for them (خُفِّفَ عَنِ الْحَائِضِ) and the English says 'who were excused'. It now says they were exempted: 'ambao walisamehewa'."},
+  {"h": "17txp5r", "what": "'Malikis nothing' was 'Maliki: hakuna kitu', a bare 'nothing'. It is now the term sheet's ruling phrase, 'Maliki: hakuna kinachokulazimu' (nothing is owed)."},
+  {"h": "1pex6bs", "what": "'however late' was 'hata kama ni kwa kuchelewa kiasi gani', which reads as machine-made. It is now 'hata zikichelewa kiasi gani'."}
+ ],
+ "source_issues": [
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The line cites Bukhari for 'The Hajj is complete and nothing is owed'. The Arabic only has the Prophet asking أَحَابِسَتُنَا هِيَ ('Is she going to hold us back?'), being told إِنَّهَا قَدْ أَفَاضَتْ, and answering فَلاَ إِذًا. That supports waiting for purity before tawaf al-ifadah. It says nothing about the Hajj being complete, nothing owed, or delay past the 13th. (The current data.js already moves the citation to 'wait'.)"},
+  {"h": "1skkf76", "ref": "bukhari:4083", "issue": "The quote has 'Uhud is a mountain…', but the cited narration says هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ ('This is a mountain…'). The name أُحُدٌ inside the quote comes from other narrations. (The current data.js already says 'This is a mountain'.)"},
+  {"h": "1vf02r7", "ref": "ibnmajah:1412", "issue": "The quote says the visitor 'has the reward of an Umrah'. The Arabic says كَانَ لَهُ كَأَجْرِ عُمْرَةٍ, 'like the reward of an Umrah', and فَصَلَّى فِيهِ صَلاَةً, 'prays one prayer in it'."},
+  {"h": "1vf02r7", "ref": "quran:9:108", "issue": "The verse says only مَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ. It names no mosque and does not say 'the first mosque of Islam'. Reading it as Quba is tafsir. (The current data.js adds 'as many commentators read it'.)"},
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "Bukhari is cited for 'not menstruating or postnatal sisters'. The Arabic exempts only الْحَائِضِ (إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ). Postnatal bleeding is not in the text and comes by analogy. (The current data.js now separates 'and postnatal sisters likewise'.)"},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "The quoted words لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ are Ibn Majah 3070. Bukhari 1755 is Ibn Abbas reporting أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ ('the people were commanded…'), so it does not have these words. (The current data.js cites Muslim 1327 instead.)"}
+ ],
+ "unsure": []
+}

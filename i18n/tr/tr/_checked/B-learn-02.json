@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1a60v54", "what": "'only' had moved onto the tawaf: 'erkekler remeli yalnızca kudûm tavafında, ilk {2} şavtta yapar' says raml is done in the arrival tawaf only, which contradicts the parenthesis about a later tawaf followed by sa'i. The English limits it to the first {2} rounds. Also, kudûm tavafı in Turkish fiqh is the Hajj arrival tawaf, so an Umrah or Tamattu' pilgrim would read that raml is not done in their Umrah tawaf. Now: 'Mekke'ye varınca yapılan tavafta, yalnızca ilk {2} şavtta', the form already used for 'arrival tawaf' in A-rites-10."},
+  {"h": "1fqfuwj", "what": "'For the arrival tawaf' was 'Kudûm tavafında'. A Turkish reader takes that as the Hajj tawaf al-qudum, which a Tamattu' or Umrah pilgrim does not perform, so they would leave out idtiba in their Umrah tawaf. Now 'Mekke'ye varınca yapılan tavafta'."},
+  {"h": "uyxg4g", "what": "Malikis 'add a dam for the one unable' (to stone) was 'gidemeyen kişiye' (the one unable to go). Now 'kendisi taşlayamayan kişiye'."},
+  {"h": "pg4mft", "what": "'nights in Mina' (the rite) was 'geceleri Mina'da geçirin'. The term sheet's verb for the rite is gecelemek, so now 'Mina'da geceleyin'."},
+  {"h": "xgttbf", "what": "'and so do many later scholars (Ibn Taymiyyah, Ibn Baz)' was 'böyle yapar', which reads as a report of what those scholars did themselves. It is their view, so now 'bu görüştedir'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "xgttbf", "what": "The line cites '(Bukhari {2}, {3})', but refs gives only bukhari:1653. That text says only that Dhuhr and Asr on the day of Tarwiyah were prayed at Mina (أين صلى الظهر والعصر يوم التروية قال بمنى); it says nothing of 'Dhuhr to Fajr' or 'shortened not combined', so that part rests on the second number, which I could not see. data.js now reads '(Bukhari 1653, 1655; Muslim 1218)', one more number than this unit has, so the inventory line looks stale and will probably come back as a new unit."},
+  {"h": "12014pl", "what": "The line says Qiran is what the Prophet ﷺ did, citing Bukhari {2} (bukhari:1691). Ibn Umar's narration uses the word تمتع (تمتع رسول الله ... بالعمرة إلى الحج), but it describes Qiran in substance: أهل بالعمرة ثم أهل بالحج, and لم يحلل من شيء حرم منه حتى قضى حجه ونحر هديه because he drove the hady. I took that as support and did not report it, but someone may want to look at the wording."}
+ ]
+}

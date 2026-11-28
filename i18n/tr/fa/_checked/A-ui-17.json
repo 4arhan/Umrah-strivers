@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1dfq7e4",
+   "what": "«گوشی را صاف ... نگه دارید» reads in Persian as hold the phone straight (even upright), but a compass needs it lying flat; changed to «به‌صورت افقی». The «نماد کعبه» the translator wrote for the 🕋 the canonical English drops is kept, since the icon does not survive the swap."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "162b17p",
+   "what": "refs has no text for muslim:2733, so the quoted words «آمین، و برای تو نیز همانند آن» could not be checked against the Arabic (the translation follows the English). On its own, the line leaves out when the angel says this (a dua made for someone in their absence). The current SAI_TIPS in app.js already adds that (\"Pray for them in their absence, and the angel says ...\"), so this chunk line may be out of date."
+  },
+  {
+   "h": "371omz",
+   "what": "The English capital \"He\" marks Allah (Arabic «إِذًا لاَ يُضَيِّعُنَا»), but Persian has no capitals. I kept «او ما را رها نخواهد کرد» because «توکل» points to Allah and writing الله would add to Hajar's words. A reader who does not know the story could still take «او» to mean Ibrahim."
+  }
+ ]
+}

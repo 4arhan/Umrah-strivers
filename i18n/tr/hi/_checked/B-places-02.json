@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "w253ox", "what": "The tag \"Men enter\" (Jannat al-Mu'alla) was \"मर्द अंदर जाएँ\", an instruction telling men to go in. The English only says men may go in, next to \"Sisters: salam from outside\". Changed to \"मर्द अंदर जा सकते हैं\"."},
+  {"h": "tj324e", "what": "\"Entry has traditionally been free\" was made stronger as \"हमेशा से मुफ़्त रहा है\" (has always been free), which loses the hedge that the next clause relies on (check entry rules before going). Changed to \"अब तक मुफ़्त रहा है\"."},
+  {"h": "zt94yz", "what": "\"pray your {1} rakahs anywhere behind the Maqam if the area is packed\" was rendered \"अगर वहाँ बहुत भीड़ हो\", where \"वहाँ\" ties the crowding to the Hijr only. The English leaves it open, and the likelier reading is the area behind the Maqam. Removed \"वहाँ\" so the ambiguity stays."},
+  {"h": "kblsuu", "what": "\"…and to mark it visited\" was \"देखी हुई मार्क करने\", which has no object and is ungrammatical. \"Maps\" was \"मैप\", although the button elsewhere is \"मैप्स में खोलें\". Changed to \"सुझाव और मैप्स के लिए, और उसे देखी हुई मार्क करने के लिए किसी जगह पर टैप करें।\""},
+  {"h": "15y57uo", "what": "Dhul-Hulayfah was spelled \"ज़ुल हुलैफ़ा\". The rest of the Hindi pack spells it \"ज़ुल-हुलैफ़ा\". Changed it to match."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "19be1z3", "what": "\"Wadi Muharram\" was written \"वादी-ए-मुहर्रम\", following the English, so it reads like the month. The miqat's Arabic name is وادي محرم, usually vowelled مَحْرَم (Wadi Mahram, also given as Muhrim). No source in this batch confirms the vowels. Someone should check the name in the English and in Hindi Hajj guides."},
+  {"h": "1xtj8y2", "what": "\"{1} million\" is kept as \"{1} मिलियन\", because the number cannot be changed to lakh. Hindi readers count in लाख, so the English may need to give the number as a full figure for Hindi to read naturally."}
+ ]
+}

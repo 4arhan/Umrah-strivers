@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "h53sy5",
+   "what": "\"umwombe Allah hasa kile unachohitaji\" reads as \"ask Allah especially for what you need\"; the English says \"exactly what you need\". Moved hasa after the noun: \"kile hasa unachohitaji\". The rest of the line matches the Arabic (مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ; إِنَّهَا مُبَارَكَةٌ إِنَّهَا طَعَامُ طُعْمٍ)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The Arabic only tells Aisha, who was already in ihram when her period came at Sarif (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ), to do everything the pilgrim does except tawaf of the House until she is pure: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. The text does not mention sa'i, so \"and the sa'i after it\" is the app's own fiqh inference (sa'i must follow a tawaf). The text also does not cover entering ihram at the miqat while menstruating. That ruling is only implied by \"do what the pilgrim does\"."
+  }
+ ],
+ "unsure": []
+}

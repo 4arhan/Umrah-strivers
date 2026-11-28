@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "changed": 0,
+  "serious": [],
+  "source_issues": [
+    {
+      "h": "12rilp",
+      "ref": "bukhari:305",
+      "issue": "The English cites Bukhari for 'delays tawaf — and the sa'i after it — until she is pure', inside the bold text the reference covers. The Arabic exempts only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i is not mentioned; delaying it is a fiqh inference (sa'i follows a valid tawaf). The narration also does not show a menstruating woman entering ihram at the miqat: Aisha's period began at Sarif after she had set out in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). The Russian follows the English faithfully."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "h53sy5",
+      "what": "The addition 'and a cure for illness' is attributed to al-Tayalisi and al-Bazzar, which have no refs entry; muslim:2473 has only «إِنَّهَا مُبَارَكَةٌ إِنَّهَا طَعَامُ طُعْمٍ». The Russian «и исцеление от болезни» matches the wording usually cited («وَشِفَاءُ سُقْمٍ»), but it could not be checked against a source text here."
+    }
+  ]
+}

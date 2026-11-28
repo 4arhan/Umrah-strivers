@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1tinjfp",
+   "what": "The hadith's \"when the sun had declined\" (فإذا زالت الشمس, Muslim 1299; Bukhari 1746) was written as सूरज ढल गया / सूरज ढलने. To a Hindi reader that often means sunset, and the same line goes on to discuss stoning after sunset (सूरज डूबने). A pilgrim could think the Prophet ﷺ stoned at sunset. Changed both quotes to ज़वाल (जब ज़वाल हो गया; हम ज़वाल का इंतज़ार करते थे), as the term sheet requires for midday at the stoning and as the same line already uses later."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

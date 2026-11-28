@@ -1,0 +1,58 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {
+   "h": "1auw7r9",
+   "what": "The heading \"Yalnızca umreden sonra:\" reads as 'only after an Umrah', as if the farewell tawaf were due only after Umrah. The English means 'after an Umrah on its own, with no Hajj'. It now reads \"Yalnızca umre yaptıysanız:\", which matches the other conditional headings in this Q&A."
+  },
+  {
+   "h": "1vf02r7",
+   "what": "The Quran 9:108 phrase was changed from Diyanet's \"Allah'a karşı gelmekten sakınmak için kurulan\" to \"kurulmuştur\", and it was cut off from \"İslam'ın ilk mescidi;\" in a broken sentence. It now quotes Diyanet word for word: \"Allah'a karşı gelmekten sakınmak için kurulan, İslam'ın ilk mescidi (Kur'an {1}).\""
+  },
+  {
+   "h": "1ytyrru",
+   "what": "\"{4} kat fazilet, her hâlükârda kılınan her bir namaz için geçerlidir\" put 'her hâlükârda' next to 'kılınan', so it could read as 'every prayer prayed in any case'. It now reads \"kılınan her bir namaz için her hâlükârda geçerlidir\"."
+  },
+  {
+   "h": "6v7xnb",
+   "what": "In \"Üst katlarda her şavt daha uzun sürer ama çok daha sakindir\", the round became the thing that is calm. It now reads \"ama ortam çok daha sakindir\", so the calm belongs to the upper floors."
+  },
+  {
+   "h": "dnj3g0",
+   "what": "The heading \"Uçuş temizlenmeden önceyse ve ziyaret tavafı yapılmadıysa:\" had no subject and read as machine-made ('if the flight is before being cleaned'). It now speaks to the pilgrim: \"Uçuşunuz temizlenmenizden önceyse ve ziyaret tavafını yapmadıysanız:\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "wxgxcx",
+   "ref": "bukhari:1757",
+   "issue": "The narration is only about Safiyya: 'أَحَابِسَتُنَا هِيَ ... قَالُوا إِنَّهَا قَدْ أَفَاضَتْ. قَالَ فَلاَ إِذًا'. It shows that a woman who has not done ifadah has to be waited for, so it supports 'wait'. It says nothing about doing the tawaf after the 13th, about the Hajj being complete, or about nothing being owed. In this chunk the citation follows 'The Hajj is complete and nothing is owed'. The current English in data.js has already moved the citation to 'wait'. The Turkish stays faithful to the chunk."
+  },
+  {
+   "h": "pvjfa0",
+   "ref": "bukhari:1755",
+   "issue": "The text exempts only the menstruating woman: 'إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ'. Postnatal women (nifas) and the residents of Makkah are not in it; their exemption comes from analogy and other evidence. The citation covers 'not menstruating or postnatal sisters'. The current English in data.js already reads 'not menstruating sisters (Bukhari 1755), and postnatal sisters likewise'."
+  },
+  {
+   "h": "1f49yrx",
+   "ref": "bukhari:1755",
+   "issue": "The quoted words 'No one should depart until the last thing he does is the House' are the Ibn Majah 3070 wording, the Prophet's own command: 'لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ'. Bukhari 1755 is Ibn Abbas reporting the command in the passive: 'أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ'. The meaning is the same, but these are not the quoted words and not direct speech of the Prophet ﷺ. The current English in data.js cites Muslim 1327 in its place."
+  },
+  {
+   "h": "1skkf76",
+   "ref": "bukhari:4083",
+   "issue": "This narration reads 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ' ('This is a mountain that loves us and we love it'). The quoted 'Uhud is a mountain…' is the wording of other narrations ('أُحُدٌ جَبَلٌ'), not this one, though the mountain meant is Uhud. This is minor."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "lxt8ts",
+   "what": "The English 'no backs turned in dua towards other worshippers' is ambiguous. It may mean not turning your back on the people around you, or it may be about which way to face in dua at the grave. The Turkish keeps the literal reading (\"dua ederken diğer ibadet edenlere sırtınızı dönmeyin\"), and the sources cannot settle the meaning. The transliteration was also changed to \"Esselamü aleyke ya Resulallah\", the form Turkish books print (Esselâmü aleyke yâ Resûlallah, without the circumflexes)."
+  },
+  {
+   "h": "8vpk0f",
+   "what": "The English gloss '(qasr)' is not in the Turkish. The line already says \"kısaltarak\", the term sheet's word for qasr, so I left it out rather than add \"(kasr)\", which the sheet does not list. A reviewer may want the gloss back."
+  }
+ ]
+}

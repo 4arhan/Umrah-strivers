@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1r3z5px", "what": "\"hoping for believing descendants\" was rendered \"उनकी औलाद\", which after \"उन्होंने इनकार कर दिया\" reads as the Prophet's own offspring. The Arabic and the English mean the descendants of those who rejected him (مِنْ أَصْلاَبِهِمْ). Changed to \"उन लोगों की औलाद\"."},
+  {"h": "1e2pyux", "what": "The hadith \"Do not set out on a journey except to three mosques\" was rendered with an added object, \"किसी और जगह के लिए\" (to any other place). That settles a point the Arabic (لاَ تُشَدُّ الرِّحَالُ إِلاَّ إِلَى ثَلاَثَةِ مَسَاجِدَ) and the English leave open, and scholars differ on it. Changed to \"किसी और के लिए\"."},
+  {"h": "4bvwn6", "what": "The translation moved Khadijah to the end as \"चचा अबू तालिब, और उनकी प्यारी पहली बीवी ख़दीजा\", so \"उनकी\" could be read as Abu Talib's wife. Now one possessor, नबी ﷺ, covers the whole list, in the English order."},
+  {"h": "pgblxr", "what": "\"until the sky brightened\" was strengthened to \"ख़ूब उजाला होने तक\" (until it was very bright). Changed to \"आसमान में उजाला होने तक\"."}
+ ],
+ "source_issues": [
+  {"h": "1saffq8", "ref": "muslim:450", "issue": "The English says a group of jinn came to the Prophet ﷺ, heard him recite and pledged allegiance. In Muslim 450 a caller of the jinn came to him and he went with that caller and recited to them: أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ. The hadith has no pledge (بيعة) at all. (data.js has since been reworded; this chunk carries the old English.)"},
+  {"h": "crp3eh", "ref": "bukhari:4083", "issue": "The quotation \"Uhud is a mountain that loves us and we love it\" is not the wording of this narration. Bukhari 4083 has هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ (\"This is a mountain…\"), and the name أُحُد is not in the quote. (data.js now says \"This is a mountain…\".)"},
+  {"h": "xuw87i", "ref": "bukhari:1193", "issue": "\"walk it as the Prophet ﷺ did on his Saturday visits\" says he walked. The Arabic is يَأْتِي مَسْجِدَ قُبَاءٍ كُلَّ سَبْتٍ مَاشِيًا وَرَاكِبًا: he came on foot and riding, that is, sometimes walking. (data.js now says \"sometimes did\".)"},
+  {"h": "1ij0w3c", "ref": "ibnmajah:1406", "issue": "\"every prayer here is worth {2}\" says the two are equal. The Arabic says better than: صَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ. (data.js now says \"better than 100,000 elsewhere\".)"},
+  {"h": "y9mym5", "ref": "bukhari:3364", "issue": "\"an angel dug the ground with his heel\" drops the narrator's doubt. The Arabic reads فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ (with his heel, or he said, with his wing)."},
+  {"h": "87vftl", "ref": "tirmidhi:876", "issue": "\"part of Ibrahim's original building\" is not in the cited text. Tirmidhi 876 says only فَإِنَّمَا هُوَ قِطْعَةٌ مِنَ الْبَيْتِ وَلَكِنَّ قَوْمَكِ اسْتَقْصَرُوهُ (it is part of the House, but your people cut it short). Ibrahim is not mentioned. The prayer clause (صَلِّي فِي الْحِجْرِ إِنْ أَرَدْتِ دُخُولَ الْبَيْتِ) is supported."},
+  {"h": "w88bna", "ref": "quran:2:144", "issue": "\"came mid-prayer\" and \"from Jerusalem\" are cited to the verse, but the verse has neither. It says only فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ. The mid-prayer turning comes from the hadith and the site's tradition, not from Quran 2:144."}
+ ],
+ "unsure": []
+}

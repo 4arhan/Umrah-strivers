@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "qah78l", "what": "«همهٔ جماعت با هم رو گرداندند» reads in Persian as 'the congregation turned away' (رو گرداندن = to turn away from, shun), the opposite of the English 'the congregation turned as one' towards the new qiblah. Now «همهٔ جماعت یکپارچه چرخیدند»."},
+  {"h": "1uzsdu", "what": "'He said yes' was «گفت: آری» with no subject. Persian has no gendered pronoun, so between «هاجر پرسید» and «هاجر گفت» it could be read as Hajar answering herself. Now «ابراهیم گفت: آری»."}
+ ],
+ "source_issues": [
+  {"h": "1uzsdu", "ref": "bukhari:3364", "issue": "The English says Hajar ran 'searching for water'. The Arabic says she looked to see whether anyone was there: «تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا». The English names the angel Jibril and says he 'struck the ground with his heel near where her baby lay'. In 3364 the angel is not named, the narrator is unsure whether it was his heel or his wing, and the place is the site of Zamzam: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ حَتَّى ظَهَرَ الْمَاءُ». The second cited number ({2}, Bukhari 3365 in data.js) has no text in refs and may hold the Jibril and heel wording. data.js already says 'searching for help', so this chunk's English looks out of date."},
+  {"h": "by06j6", "ref": "bukhari:1745", "issue": "The English says the Prophet ﷺ 'excused those with a duty elsewhere'. The cited text is one permission, given to al-Abbas alone for his water duty: «أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ». The plural, general excuse is an inference drawn from it, not what the text says."},
+  {"h": "46gt3k", "ref": "bukhari:3", "issue": "Small point: the English says '...traces back to that night in that cave'. Bukhari 3 gives no time of day («حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ»), and it calls him only «الْمَلَكُ» (the angel). That the angel was Jibril is the standard reading."}
+ ],
+ "unsure": [
+  {"h": "1uzsdu", "what": "The second reference ({2}) has no text in refs, so I could not check the Jibril, heel and 'near her baby' details against it. data.js now has different English for this story ('searching for help'), so this line may be dropped when the inventory is next extracted."}
+ ]
+}

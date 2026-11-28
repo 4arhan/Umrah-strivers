@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "4wmiy4",
+   "what": "Short level label \"Tashreeq & farewell\" was \"Hari Tasyrik dan wida'\": wida' on its own does not name the rite, and the same level is \"Hari Tasyrik dan tawaf wida'\" everywhere else (B-quiz-01 xm3gqx, A-ui-09, A-ui-14). Changed to \"Hari Tasyrik dan tawaf wida'\" so one level has one name."
+  },
+  {
+   "h": "d7a4g7",
+   "what": "\"meninggalkannya tidak dikenakan apa-apa\" made the act of leaving it the thing that is (not) charged, which is ungrammatical with dikenakan (it is the pilgrim who is charged). Changed to \"jika ditinggalkan, tidak dikenakan apa-apa\", the term sheet's impersonal wording for 'nothing is owed'."
+  },
+  {
+   "h": "1o8wsau",
+   "what": "\"Pelanggaran manakah satu-satunya yang boleh merosakkan haji itu sendiri?\" lacked a link between the question word and 'the only one' and read as machine-made. Changed to \"Yang manakah satu-satunya pelanggaran yang boleh merosakkan haji itu sendiri?\" with the same meaning."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1o8wsau",
+   "ref": "quran:2:197",
+   "issue": "The question calls one violation 'the only one that can spoil the Hajj itself' (the answer is marital intimacy) and cites only 2:197. The verse forbids it, «فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي ٱلۡحَجِّ», under the same «لَا» as fusuq and jidal, and says nothing about any of them spoiling the Hajj. That ruling comes from the Companions' rulings (al-Muwatta') and the agreement of the schools, not from the words of the verse. The translation keeps the English. Minor."
+  }
+ ],
+ "unsure": []
+}

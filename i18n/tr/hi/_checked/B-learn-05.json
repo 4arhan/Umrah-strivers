@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "13putpl",
+   "what": "Bukhari 1773 has جَزَاءٌ (recompense) and the rest of the Hindi pack quotes this same hadith in five places as “मक़बूल हज का बदला जन्नत के सिवा कुछ नहीं”. This line said सवाब, so the same hadith read differently here. Changed to बदला to match the Arabic and the rest of the pack. No other line needed a correction: rulings (most scholars / majority / some / many, must / may / sunnah for men only, waived, valid), terms, names, placeholders, tags and quotations all check out against the English, the term sheet and the Arabic."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "11zcjum",
+   "ref": "tirmidhi:3925",
+   "issue": "The English opens with “Leaving for the Hijrah, the Prophet ﷺ said of Makkah”. The cited narration gives no such setting. ‘Abdullah ibn ‘Adi only says رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ (I saw him standing at al-Hazwarah, and he said). Nothing in it mentions the hijrah or a departure. Only the words لَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ look back on being driven out. Suggest ‘Standing at al-Hazwarah in Makkah, the Prophet ﷺ said:’ or simply ‘The Prophet ﷺ said of Makkah:’."
+  },
+  {
+   "h": "13putpl",
+   "ref": "muslim:1350",
+   "issue": "Minor wording. The quotation attributed to Muslim, “returns as the day his mother bore him”, adds ‘the day’. Muslim’s text is رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ (returns as his mother bore him), opening with مَنْ أَتَى هَذَا الْبَيْتَ / مَنْ حَجَّ. The ‘day’ wording (كَيَوْمِ وَلَدَتْهُ أُمُّهُ) is Bukhari’s. The meaning is unchanged."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "12zoj5s",
+   "what": "The translation is faithful, but the English quote could not be fully checked against the sources. bukhari:1778 says أَرْبَعٌ but names only three Umrahs: عُمْرَةُ الْحُدَيْبِيَةِ, عُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ, عُمْرَةُ الْجِعْرَانَةِ. ‘The Umrah with his Hajj’ is not in its text, and it does not use the name ‘al-Qada’, which the English gives in brackets as a gloss. data.js cites Bukhari 1778, 1780 for {1}, {2}. The fourth Umrah (وَعُمْرَةً مَعَ حَجَّتِهِ) is, as far as I know, in Bukhari 1780, but refs does not carry 1780, so I could not see it. Add bukhari:1780 to this line’s refs."
+  }
+ ]
+}

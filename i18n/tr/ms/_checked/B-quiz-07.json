@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1k502ps", "what": "\"Jemaah haji yang tiba dengan pesawat berihram…\" reads as \"a pilgrim who arrives by plane in ihram…\", a relative clause with no main verb, so the question about WHEN to enter ihram was lost. Now \"memulakan ihram…\", the term sheet's verb for entering ihram."},
+  {"h": "1t0tysn", "what": "\"Apakah yang anda lakukan dahulu?\" can be read as \"What did you do before?\" rather than \"What do you do first?\". Now \"terlebih dahulu\"."},
+  {"h": "1wrf3xb", "what": "\"pakaian biasanya yang sopan\" reads as \"clothes, usually modest\" (biasanya = usually), not \"her ordinary modest clothes\". Now \"pakaian sopan yang biasa dipakainya\"."}
+ ],
+ "source_issues": [
+  {"h": "ajnv8i", "ref": "muslim:1218; bukhari:1662", "issue": "The option says the Prophet's Dhuhr and Asr at Arafah were \"two rakahs each\". Neither cited text gives a rakah count. Muslim 1218 says only: ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا. Bukhari 1662 says only يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ and هَجِّرْ بِالصَّلاَةِ. They support one adhan, two iqamahs and combining at Dhuhr time, but not the shortening. The shortening needs another reference."},
+  {"h": "14oby65", "ref": "abudawud:1984", "issue": "The option says \"Trim a fingertip's length of hair\". The cited hadith says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ (women trim, they do not shave). It names no measure. The fingertip's length comes from a report of Ibn Umar or from the scholars, not from this text."}
+ ],
+ "unsure": [
+  {"h": "e4afe4", "what": "\"the Haram\" is rendered Masjidil Haram. The app's explanation cites Quran 22:25, which is about al-Masjid al-Haram, but many scholars apply it to the whole sacred precinct (Tanah Haram). Masjidil Haram was left as it is. Separately, \"kesalahan\" for \"wrongdoing\" can also mean an unintended mistake. \"Perbuatan dosa\" would be unambiguous; the line was left unchanged."}
+ ]
+}

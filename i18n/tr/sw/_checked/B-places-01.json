@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1r3z5px", "what": "After 'Malaika wa Milima alipojitolea kuiangusha milima miwili … juu ya wale waliomkataa', the bare 'alikataa' carried on the Angel as subject, so the line read as if the Angel refused. Made the Prophet the subject: 'Mtume alikataa' (ﷺ count unchanged)."},
+  {"h": "15qxcva", "what": "Singular object marker for three people: 'kumsalimia Mtume ﷺ, Abubakar na Umar'. Corrected to 'kuwasalimia'."},
+  {"h": "nk1x8", "what": "CE was written 'BK' (Baada ya Kristo); changed to 'Miladia', as B-learn-01 writes CE for the same readers."}
+ ],
+ "source_issues": [
+  {"h": "1ij0w3c", "ref": "ibnmajah:1406", "issue": "The English says a prayer here 'is worth {2}'. The Arabic says it is better than that many prayers elsewhere: 'وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ'. The current data.js already reads 'better than 100,000 elsewhere', so this line comes from an older inventory and needs re-extracting and re-translating."},
+  {"h": "crp3eh", "ref": "bukhari:4083", "issue": "In this narration the quoted words are 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ' ('This is a mountain that loves us and we love it'). The name Uhud is not in the quoted wording. The current data.js already reads 'This is a mountain…'."},
+  {"h": "1saffq8", "ref": "muslim:450", "issue": "The Arabic is 'أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ': a caller came from the jinn, and the Prophet went with him and recited the Quran to them. A group of jinn did not come to him, and nothing in the text mentions a pledge of allegiance (no بايع or بيعة). The 'cf.' softens this but does not support the pledge. The current data.js has already been reworded."},
+  {"h": "19a2npj", "ref": "quran:9:108, ibnmajah:1412", "issue": "1) The verse 'لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ' does not name Quba. That reading comes from the commentators, and another hadith applies the verse to the Prophet's Mosque. 2) Ibn Majah says 'كَانَ لَهُ كَأَجْرِ عُمْرَةٍ', which means 'like the reward of an Umrah'. 'Earns the reward of an Umrah' drops the 'like'. The Swahili keeps it ('thawabu kama za Umra'). The current data.js has added 'as many commentators read it'."},
+  {"h": "xuw87i", "ref": "bukhari:1193", "issue": "The Arabic is 'يَأْتِي مَسْجِدَ قُبَاءٍ كُلَّ سَبْتٍ مَاشِيًا وَرَاكِبًا': he went every Saturday, walking or riding. 'Walk it as the Prophet did' suggests that he always walked. The current data.js already says 'sometimes did'."},
+  {"h": "y9mym5", "ref": "bukhari:3364", "issue": "This narration gives the heel with the narrator's doubt: 'فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ' ('with his heel, or he said with his wing'). The English states the heel as fact on the strength of 3364 alone. The current data.js has added 3365."}
+ ],
+ "unsure": [
+  {"h": "179t7vj", "what": "'Conquest' (Fath Makkah) is translated 'ukombozi' (liberation). This agrees with A-ui-09, B-learn-06 and B-quiz-06 and is used by Swahili Muslim writers. Barwani renders fath as 'ushindi', and the term sheet has no entry. It should be added to the term sheet so the choice is fixed in one place."},
+  {"h": "hogoma", "what": "'Damascus' is kept in its English form. Swahili also writes Dameski or Damasko, and the term sheet has no entry. I left it as it is."}
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "29hstd",
+   "what": "The English says only that the Malikis disapprove of a badal Umrah for a living person. The translation said \"mekruh görür\", which gives them a specific technical ruling (makruh) that the English does not state, and the Maliki view for a living person is stronger than makruh. It now reads \"uygun görmez\", which keeps the English weight."
+  },
+  {
+   "h": "1slt3tj",
+   "what": "\"Bunların çoğunu organize çeteler yürütür\" said that most of these stories are run by gangs. The English says \"many\". It now reads \"Bunların birçoğunu\"."
+  },
+  {
+   "h": "189lxxb",
+   "what": "\"uçuş temizlenmeden önceyse\" was unclear (it can be read as the flight being cleaned) and did not plainly say \"if the flight comes before she is pure\". It now reads \"temizlenmeden önce uçuş zamanı gelirse\"."
+  },
+  {
+   "h": "wk08tq",
+   "what": "\"Harem bölgesinin sınırından çıkın\" (go out from the boundary) is an awkward way to say leave the sacred territory. It now reads \"Harem bölgesinin dışına çıkın\", which tells the pilgrim to go outside the Haram."
+  },
+  {
+   "h": "1xdz9ou",
+   "what": "The register on the term sheet rules out a needless \"olarak\". \"deveye binmiş olarak tavaf etti\" now reads \"deveye binerek tavaf etti\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jvpumz",
+   "ref": "bukhari:1536",
+   "issue": "The English says the man came \"in a perfumed cloak\" and was told to wash off the perfume and take off the cloak, \"nothing more\". In this narration the perfume is on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ»), and the cloak is mentioned separately («وَانْزِعْ عَنْكَ الْجُبَّةَ»). He was also told «وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ», so \"nothing more\" is true only in the sense that no fidyah was ordered. He asked because he did not know the ruling («كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ»). Forgetting is not in the text. The Turkish follows the English (\"güzel koku sürülmüş bir cübbeyle\", \"ondan başka bir şey istenmedi\"). data.js already reads \"in a cloak, wearing perfume\", so this chunk is out of date and the line will need translating again after the next extract."
+  },
+  {
+   "h": "189lxxb",
+   "ref": "bukhari:305",
+   "issue": "The bold clause cited to Bukhari says she \"delays tawaf — and the sa'i after it — until she is pure\". The Arabic excepts only the tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i is not mentioned. Delaying it is an inference, because sa'i follows a tawaf. Aisha's period also began at Sarif, after she had already set out in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), so the text does not itself show entering ihram at the miqat while menstruating. The Turkish follows the English. data.js now cites \"Bukhari 305, 1650\", but the chunk still has a single {1}."
+  },
+  {
+   "h": "1q2fa7h",
+   "ref": "abudawud:1984",
+   "issue": "\"Trim, never shave (Abu Dawud {1})\" is stronger than the text. The Arabic lifts a duty from women and does not forbid anything: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» (\"shaving is not upon women; only trimming is upon women\"). \"Never\" as a prohibition is the scholars' ruling, not the wording of this hadith. The Turkish follows the English (\"asla kazıtmayın\")."
+  },
+  {
+   "h": "1r4d7eb",
+   "ref": "bukhari:1612",
+   "issue": "Minor. The English says the Black Stone is \"pointed to from afar, as the Prophet ﷺ did\". The Arabic says he made tawaf riding a camel and pointed at the corner each time he came to it: «طَافَ النَّبِيُّ صلى الله عليه وسلم بِالْبَيْتِ عَلَى بَعِيرٍ، كُلَّمَا أَتَى عَلَى الرُّكْنِ أَشَارَ إِلَيْهِ». \"From afar\" is inferred and is not in the text. The Turkish follows the English (\"uzaktan ona işaret edilir\")."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "4ecaak",
+   "what": "The line quotes a hadith from Sahih Muslim (\"Is there Hajj for this one?\" — \"Yes, and you will have a reward\") but has no refs, so the Turkish (\"Bunun için hac var mı?\" — \"Evet, sana da sevap var\") could not be checked against the sources. It matches Muslim 1336 as I know it («أَلِهَذَا حَجٌّ؟ قَالَ: نَعَمْ، وَلَكِ أَجْرٌ»). The ref should be added. data.js now reads \"(Muslim 1336)\" where the chunk has \"(Sahih Muslim)\", so the chunk may be out of date. at-Tirmidhi's note after hadith {1} has no ref either."
+  },
+  {
+   "h": "1xdz9ou",
+   "what": "\"the mataf ring\" (the raised circular tawaf structure) is not on the term sheet. It is written \"metaf halkası\". Turkish pilgrims may know it by another name (for example \"metaf köprüsü\"), so the sheet should fix one."
+  }
+ ]
+}

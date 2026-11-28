@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1xtj8y2",
+   "what": "\"jiwazie zaidi ya watu milioni {1}\" was an awkward reflexive (\"imagine yourself more than ... people\"); now \"fikiria watu zaidi ya milioni {1} wakilala hapa usiku mmoja\" (picture more than {1} million people sleeping here)."
+  },
+  {
+   "h": "1sha2kt",
+   "what": "\"Hop-on hop-off stop\" was \"Kituo cha basi la kupanda na kushuka\" (just a bus you board and leave, which every bus is); added \"upendavyo\" so it says hop-on hop-off, as the tour card title (1oop7yy) and other batches write it."
+  },
+  {
+   "h": "wwh3ap",
+   "what": "Same hop-on hop-off fix as 1sha2kt: \"Kituo cha basi la kupanda na kushuka upendavyo\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

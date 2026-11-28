@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "ieywx9", "what": "\"orang yang bercukur sebanyak tiga kali\" read as 'those who shave three times'; the hadith says the Prophet ﷺ made the dua three times (قَالَهَا ثَلاَثًا). Moved the count onto berdoa."},
+  {"h": "1tst2s3", "what": "\"Anda hanya keluar daripadanya selepas lontaran dan memotong rambut\" put 'only' on the leaving and mixed a noun with a verb. Now \"keluar daripadanya hanya selepas melontar dan memotong rambut\" (only after)."},
+  {"h": "113kwlu", "what": "Uhud hadith (يُحِبُّنَا وَنُحِبُّهُ) used exclusive kami, which leaves out the listener; the Prophet ﷺ was speaking with his Companions, so inclusive kita is the sense."},
+  {"h": "u8ux24", "what": "Wording differed from the sibling options of the same question (\"kemudian berada di luar ihram hingga\"), so this wrong option stood out by its wording alone. Aligned it."},
+  {"h": "1mqebqz", "what": "\"Pada batu pertama di Jamratul Aqabah\" was unclear as the moment the talbiyah stops. Now \"Ketika melontar batu pertama di Jamratul Aqabah\"."}
+ ],
+ "source_issues": [
+  {"h": "kz7wvd", "ref": "nasai:3057, ibnmajah:3029, muslim:1299", "issue": "All three Arabic texts give the size only as حَصَى الْخَذْفِ / بِمِثْلِ حَصَى الْخَذْفِ ('pebbles for flicking'). Comparing them to a chickpea or a date stone and calling them 'fingertip size' is a later explanation; the date stone and fingertip appear only in the English translator's gloss of Nasai 3057, and the chickpea in none of them."}
+ ],
+ "unsure": []
+}

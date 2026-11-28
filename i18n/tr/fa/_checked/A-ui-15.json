@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "18h70em", "what": "The dua title 'Takbir with each pebble' was not marked as a title, so the aria-label read as an instruction ('opening the takbir with every pebble'); now quoted as «تکبیر با هر سنگ‌ریزه», as the other 'Open … full screen' dua titles are."},
+  {"h": "1fukuds", "what": "Status 'to do' on the sunnah-order chip was انجام‌نشده; the same status on the Hajj step chips elsewhere in the pack is باقی‌مانده. Made consistent (also 175sms, 1fqszzp, c68lud)."},
+  {"h": "1q81psn", "what": "'Patient in the crowd' was در ازدحام صبور بود here but در شلوغی صبور بود in the same kids' log line elsewhere in the pack; made consistent."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

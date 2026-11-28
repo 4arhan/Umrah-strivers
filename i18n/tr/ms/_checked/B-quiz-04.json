@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "s7kxhl", "what": "'A rare chance most pilgrims miss!' was rendered 'Peluang yang jarang diperoleh, tetapi kebanyakan jemaah terlepas!' (rarely obtained, BUT most miss it): an illogical 'but' and a dangling 'terlepas'. Now 'Peluang yang jarang-jarang ada ini terlepas oleh kebanyakan jemaah!'"},
+  {"h": "ns2gcj", "what": "'a later tawaf that is followed by sa'i' was 'tawaf kemudian yang diikuti saie', which reads as broken Malay ('tawaf then'); now 'tawaf yang dilakukan kemudian dan diikuti saie'."},
+  {"h": "1dryh6n", "what": "'mengira tawaf wida' sunat' lacked 'sebagai' and did not read as a ruling; now 'mengira tawaf wida' sebagai sunat', matching the twin line 1vpwhf."}
+ ],
+ "source_issues": [
+  {"h": "j30mzi", "ref": "tirmidhi:889", "issue": "The quoted words of Ibn Umar (whoever is at Mina at sunset on the middle day of tashreeq must not leave until he stones the next day) are not in Tirmidhi 889. That hadith is Abdur-Rahman bin Ya'mar's: الحج عرفة ... أيام منى ثلاثة فمن تعجل في يومين فلا إثم عليه. Ibn Umar's statement (من غربت له الشمس من أوسط أيام التشريق وهو بمنى فلا ينفرن حتى يرمي الجمار من الغد) is in al-Muwatta', which the line does not cite."},
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "Ibn Majah 1412 says only من تطهر في بيته ثم أتى مسجد قباء فصلى فيه صلاة كان له كأجر عمرة. It says nothing of a visit every Saturday. That is in Bukhari 1193 / Muslim 1399 (كان يأتي مسجد قباء كل سبت), which are not cited."},
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The verse orders the change of qiblah (فول وجهك شطر المسجد الحرام). It does not mention Jerusalem, or a congregation turning in the middle of one prayer. That detail comes from hadith (the Qiblatain / Quba reports), but the whole sentence is cited to the verse."},
+  {"h": "1xz2ohw", "ref": "muslim:1218, muslim:1288, bukhari:1673", "issue": "The line names Ibn Mas'ud as reporting the calls differently, but none of the cited texts is his. Muslim 1288 (Ibn Umar: بإقامة واحدة) and Bukhari 1673 (Ibn Umar: كل واحدة منهما بإقامة) cover only Ibn Umar. Ibn Mas'ud's two adhans and two iqamahs (Bukhari 1675) are not cited."},
+  {"h": "c8nqj5", "ref": "bukhari:305", "issue": "The hadith exempts only the tawaf of the House: غير أن لا تطوفي بالبيت حتى تطهري. It does not mention sa'i. The '(and its sa'i)' waiting 'for purity' is the app's fiqh inference, because sa'i must follow a tawaf, but it is cited to Bukhari 305."},
+  {"h": "k107rc", "ref": "bukhari:1764", "issue": "Bukhari 1764 gives Zuhr, Asr, Maghrib, Isha, رقد رقدة بالمحصب ثم ركب إلى البيت فطاف به. 'At night' is an inference, and 'before setting out for Madinah' is not in any cited text (Bukhari 1691 and Quran 2:125 do not have it either)."},
+  {"h": "1faslu8", "ref": "quran:9:40", "issue": "The verse says only إذ هما في الغار. It does not name Thawr or give three nights (those are from Bukhari 3905: فكمنا فيه ثلاث ليال). The reference follows the quotation, so this is minor."}
+ ],
+ "unsure": []
+}

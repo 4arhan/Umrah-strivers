@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "9ea2ik",
+   "what": "\"Landmarks and what they mean\" was \"Önemli noktalar ve anlamları\". In Turkish \"önemli noktalar\" is read as \"key points\" (of a text or a talk), so the heading said \"Key points and their meanings\". The section is about places in the Haram (Makam-ı İbrahim, Hicr-i İsmail, Mültezem, Rükn-i Yemani). Now \"Önemli yerler ve anlamları\". The search breadcrumb for the same section in A-ui-09 (9wjyk1, \"Öğren · Önemli noktalar ve anlamları\") still has the old wording and should be changed to match; I could not edit that file."
+  },
+  {
+   "h": "12rilp",
+   "what": "\"what to do if the flight comes first\" was \"uçuş temizlenmeden önceyse\", which is clumsy and reads oddly, with the flight as the subject of being pure. Now \"temizlenmeden önce uçuş zamanı gelirse\" (if the flight time comes before she is pure). This is also the wording already checked for the same English in B-learn-04 (189lxxb). The rest of the line is right and was left as it was."
+  },
+  {
+   "h": "1q5foyw",
+   "what": "\"A protected sanctuary\" (Madinah's sacred territory) had \"harem bölgesi\" in lower case. The term sheet writes the sacred territory as \"Harem bölgesi\", and the breadcrumb for this section in A-ui-09 (13oigvf) already has \"Korunan bir Harem bölgesi\". Now capitalised to match."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The line cites Bukhari for \"delays tawaf — and the sa'i after it — until she is pure\", and the sa'i part is inside the bold text that the reference follows. The Prophet's words in this narration hold back only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i (الصفا والمروة) is not named. Putting off the sa'i is a fiqh conclusion (sa'i must come after a tawaf), not words of this narration. Also, 'Aishah was already in ihram when her period began at Sarif («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), so this text does not itself show a menstruating woman entering ihram at the miqat. data.js now cites \"Bukhari 305, 1650\", but the chunk has one placeholder and refs only bukhari:305. The Turkish follows the English as written."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "h53sy5",
+   "what": "The added narration \"and a cure for illness\" (al-Tayalisi, al-Bazzar) has no refs entry, so I could not check the quoted words against Arabic. muslim:2473 has only «إِنَّهَا مُبَارَكَةٌ إِنَّهَا طَعَامُ طُعْمٍ». It is usually given as «وَشِفَاءُ سُقْمٍ», which matches the Turkish \"ve hastalığa şifa\". The names Tayalisi and Bezzar are not on the term sheet and should be added. The rest of the line matches the Arabic («مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ»; «إِنَّهَا مُبَارَكَةٌ إِنَّهَا طَعَامُ طُعْمٍ»)."
+  }
+ ]
+}

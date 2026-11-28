@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1dy3ing",
+   "what": "\"The Trench Battlefield\" was \"Uwanja wa vita vya Handaki\", while the same bus stop is \"Uwanja wa vita vya Khandaq\" on the tour card chip (B-places-02 238iqx), in the place title (1swr5ub) and in A-ui-09. Now \"Uwanja wa vita vya Khandaq\", so one stop has one name."
+  },
+  {
+   "h": "1r74mut",
+   "what": "\"Al Salam Gate\" was \"Lango la Al Salam\", while the same stop is \"Mlango wa Salam\" on the tour card chip (B-places-02 jkm9ni) and in the place title \"Bab as-Salam (Mlango wa Salam)\" (apsi44). Now \"Mlango wa Salam\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "10ldh5w",
+   "what": "The seven PLACES.q lines (10ldh5w, 1224g2o, 1t2vb3s, 1fbn4el, 1im2uln, 1nhu4f9, h62zuk) are Google Maps search queries (mapsSearch puts p.q in the URL, and i18n.js does not touch href), so they should never show on screen. This batch translates them as Swahili place names, which is correct, but the checked B-places-02 kept its PLACES.q lines in English. Either choice is harmless. I left them translated. Someone should pick one policy for the pack."
+  }
+ ]
+}

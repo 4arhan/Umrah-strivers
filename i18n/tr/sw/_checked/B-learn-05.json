@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1mf6jq3", "what": "Ibn Majah 2901: 'Na Aisha (r.a.) alipouliza ..., alisema:' made Aisha the speaker of the answer, so the Prophet's words 'Jihadi isiyo na mapigano — Hija na Umra' read as hers. Changed to 'alimjibu:' (he answered her), as the English 'he said' and the Arabic (قَالَ نَعَمْ عَلَيْهِنَّ جِهَادٌ لاَ قِتَالَ فِيهِ) have it."},
+  {"h": "4pqslw", "what": "Tirmidhi 959: 'mara saba na akaihesabu' put the object marker on the nearest i-class noun, Nyumba hii, so it read 'and counts the House'. The Arabic فَأَحْصَاهُ means keeping count of the seven rounds; changed to 'na akahifadhi hesabu yake', as A-ui-10 renders the same hadith."},
+  {"h": "1h1mrdb", "what": "Names: 'Jannat al-Baqi'' and 'Jannat al-Mu'alla' differed from the rest of the pack (B-places-02, A-plan-01, A-ui-16 write Jannatul Baqi and Jannatul Mu'alla); aligned so the same place has one name."},
+  {"h": "1bpeyp", "what": "Term sheet: 'kuleta talbiya, dhikri na dua' put dua under kuleta; the sheet has kuleta for talbiya and dhikri but kuomba dua for 'make dua'. Changed to 'kuleta talbiya na dhikri, na kuomba dua'."}
+ ],
+ "source_issues": [
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English sets the words 'Leaving for the Hijrah'. The cited text gives no occasion beyond the place: رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ ... (I saw the Messenger of Allah standing at al-Hazwarah and he said ...). Nothing in it mentions the Hijrah; only وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ implies a departure. 'Standing at al-Hazwarah, the Prophet ﷺ said of Makkah' would match the text. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "12zoj5s", "what": "The quotation lists four Umrahs, ending with 'the Umrah with his Hajj', and cites Bukhari 1778 and 1780. The refs give only 1778 and 1784. 1778 says أَرْبَعٌ but names only three: عُمْرَةُ الْحُدَيْبِيَةِ، وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ، وَعُمْرَةُ الْجِعْرَانَةِ. The fourth, and the name 'al-Qada' given inside the quotation marks, could not be checked against 1780 because its text is not in refs. The translation follows the English."}
+ ]
+}

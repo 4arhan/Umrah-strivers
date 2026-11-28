@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "3woq0n", "what": "'the sacrifice on Eid' was rendered korban, which in Malay means the udhiyah. For a Shafi'i reader 'korban pada hari raya tidak wajib' is a true statement (udhiyah is sunat), so this wrong option of 'Siapakah yang dikenakan hadyu (sembelihan)?' would look correct. Changed to the general word sembelihan, as the term sheet gives it, so the option refers to the same thing as the question."}
+ ],
+ "source_issues": [
+  {"h": "c6u07r", "ref": "tirmidhi:889", "issue": "The cited text says only «الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ». This implies that a pilgrim arriving after Fajr has missed the Hajj. It says nothing about leaving ihram by the acts of an Umrah or performing the Hajj again later. The app's explanation gives that as Umar's (RA) ruling, which none of the line's refs cites. Translated faithfully."},
+  {"h": "1xuily1", "ref": "muslim:1218, bukhari:1653, bukhari:1655", "issue": "Minor. Muslim 1218 only lists the prayers: «فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ». Bukhari 1653 gives only the place («بِمِنًى»), and Bukhari 1655 only «رَكْعَتَيْنِ». None says 'each in its own time'. It is inferred because no combining is reported in Mina, whereas joining is stated at Arafah and Muzdalifah. Translated faithfully."},
+  {"h": "1em4hzv", "ref": "quran:2:196", "issue": "Minor. The verse ties the hady and the residence condition only to «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ ... ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». Including Qiran is the scholars' reading, which the explanation states openly ('Qiran counts as joining the two'). The verse does not name Qiran."}
+ ],
+ "unsure": []
+}

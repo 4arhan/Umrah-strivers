@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1pex6bs", "what": "Ibn Abbas's words after a colon began with a small letter («кто пропустит обряд…»). Russian starts a full quoted sentence after a colon with a capital, so it now reads «Кто пропустит обряд или забудет его, пусть прольёт кровь»."},
+  {"h": "1shwvfb", "what": "The Prophet's ﷺ words to Aishah after a colon began with a small letter («делай то, что…»). Now «Делай то, что делают паломники, кроме тавафа»."},
+  {"h": "1i0c5a", "what": "'{2}–{3} дн.' had an ordinary space between the placeholder and the abbreviation, so the number and дн. could fall on different lines. It now has the no-break space the term sheet requires ({3} дн.)."}
+ ],
+ "source_issues": [
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The citation follows 'The Hajj is complete and nothing is owed', but the narration is about Safiyyah, who had already done ifadah: «أَحَابِسَتُنَا هِيَ» قَالُوا إِنَّهَا قَدْ أَفَاضَتْ. قَالَ «فَلاَ إِذًا». It implies that a woman who has not done ifadah would hold the group back, which supports 'wait'. It says nothing about doing it after the {1}th, about the Hajj being complete, or about nothing being owed for the delay. data.js now puts the citation after 'wait', so this chunk's English is older than the app's."},
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "The text excuses only the menstruating woman: «إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ». Postnatal bleeding (النفساء) and the residents of Makkah are not in it; those exemptions come from analogy and fiqh. data.js now reads 'not menstruating sisters (Bukhari 1755), and postnatal sisters likewise', so this chunk is older than the app."},
+  {"h": "1vf02r7", "ref": "quran:9:108", "issue": "The verse says «لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ». It does not name Quba and does not call it the first mosque of Islam. Applying it to Quba is one tafsir view; a narration in Muslim applies it to the Prophet's Mosque. data.js now adds 'as many commentators read it'."},
+  {"h": "1vf02r7", "ref": "ibnmajah:1412", "issue": "Minor. The Arabic is «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ», 'he has LIKE the reward of an Umrah'. The English 'has the reward of an Umrah' drops the كَ. The Russian (награду как за умру) already follows the Arabic."},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "Minor. The quoted words are the Prophet's ﷺ in Ibn Majah 3070: «لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ». Bukhari 1755 is Ibn Abbas's report in other words: «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ». The meaning is the same, but the quoted wording is not Bukhari's. data.js now cites Muslim 1327 in its place."},
+  {"h": "1skkf76", "ref": "bukhari:4083", "issue": "Minor. The quotation opens 'Uhud is a mountain…', but this narration reads «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» ('This is a mountain…'). The name comes from the context and from other narrations. data.js now reads 'This is a mountain'."},
+  {"h": "1gukkrs", "ref": "muslim:1211", "issue": "Minor; it bears on a ruling. 'The hady stays owed' follows the Muslim citation. The cited text supports it through «أَهْدَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ نِسَائِهِ الْبَقَرَ» ([j], also [i], [p]), which the majority read as the hady for Aishah's Qiran. But the same reference also has Hisham's remark «وَلَمْ يَكُنْ فِي ذَلِكَ هَدْىٌ وَلاَ صَدَقَةٌ وَلاَ صَوْمٌ» ([e], [g]). The quote 'Your tawaf suffices…' is in the text («يَسَعُكِ طَوَافُكِ لِحَجِّكِ وَعُمْرَتِكِ», [x])."}
+ ],
+ "unsure": [
+  {"h": "1ytyrru", "what": "{4} arrives as '1,000', so the line shows '1,000-кратное превосходство'. In Russian a comma is the decimal mark, so this can read as 'one-fold'. The quote earlier in the line says тысячи намазов, which helps. The numerals rule forbids touching the number, so it is left as it is. The app-wide number format needs a decision."},
+  {"h": "1pex6bs", "what": "Ibn Abbas's words are quoted, but the line has no ref, so refs shows no Arabic to check them against. The rendering matches the wording commonly given for the Muwatta («مَنْ نَسِيَ مِنْ نُسُكِهِ شَيْئًا أَوْ تَرَكَهُ فَلْيُهْرِقْ دَمًا»), but that could not be confirmed from refs."},
+  {"h": "lxt8ts", "what": "The English 'no backs turned in dua towards other worshippers' is ambiguous. The Russian keeps the literal reading (не поворачивайтесь во время дуа спиной к другим молящимся). If the author meant facing the qiblah rather than the grave during dua, the line should follow that."}
+ ]
+}

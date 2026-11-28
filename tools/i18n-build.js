@@ -19,7 +19,11 @@ const COLL = { 'Bukhari': 'bukhari', 'Muslim': 'muslim', 'Tirmidhi': 'tirmidhi',
 function refsOf(u) {
   const out = (u.sr || []).slice();   // the source field beside the line (a dua's meaning and its verse)
   if (!u.n) return [...new Set(out)];
-  u.k.replace(/(Bukhari|Muslim|Tirmidhi|Abu Dawud|Nasai|Ibn Majah|Muwatta|Ahmad|Quran) \{(\d+)\}/g, (a, c, i) => { const n = u.n[+i - 1]; if (n) out.push(COLL[c] + ':' + n); return a; });
+  // "Bukhari {1}, {2}" and "Bukhari {1}–{2}" name two hadith of one collection; a Quran range stays one reference (its verses are fetched as a range)
+  u.k.replace(/(Bukhari|Muslim|Tirmidhi|Abu Dawud|Nasai|Ibn Majah|Muwatta|Ahmad|Quran) \{(\d+)\}((?:\s*(?:,|–|-|and|&)\s*\{\d+\})*)/g, (a, c, i, more) => {
+    [i].concat(c === 'Quran' ? [] : (more.match(/\{(\d+)\}/g) || []).map(x => x.slice(1, -1))).forEach(j => { const n = u.n[+j - 1]; if (n) out.push(COLL[c] + ':' + n); });
+    return a;
+  });
   return [...new Set(out)];
 }
 

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "15ibttk",
+   "what": "«نشانه‌ها، و آنچه باید بکنید» had a comma before و, which Persian does not use and which the same visible pill text in A-ui-08 (1yf2ke8) does not have. Since this aria-label is built from that pill, it now matches it: «گرمازدگی — نشانه‌ها و آنچه باید بکنید — با {1} تماس بگیرید»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

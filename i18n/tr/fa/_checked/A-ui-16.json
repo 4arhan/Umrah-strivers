@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "vlwnh7",
+   "what": "\"there is no set formula\" was rendered «عبارت معینی تعیین نشده است», which repeats the same root (معین / تعیین) and reads as machine-made; changed to «عبارت ثابتی تعیین نشده است». The meaning was already right."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "102qlsb",
+   "what": "The pieces \"the small one\" (جمرهٔ کوچک), \"the big one\" (جمرهٔ کبری, as the term sheet asks) and the whole line \"the middle one\" (bd2fnl, جمرهٔ میانی) are glosses that sit under the titles جمرهٔ صغری / جمرهٔ عقبه / جمرهٔ وسطی. The sheet sets small = جمرهٔ صغری and middle = جمرهٔ وسطی, but that would repeat the title word for word, so I kept the plain glosses. The full lines in A-ui-10 (ndg2mm, i5s1xj) use بزرگ‌ترین / کوچک‌ترین instead. The three glosses should be made the same across both batches; I could not edit A-ui-10."
+  }
+ ]
+}

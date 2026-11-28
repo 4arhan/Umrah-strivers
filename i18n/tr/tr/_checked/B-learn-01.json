@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "r262qf",
+   "what": "\"taşı bir örtünün üzerine koydu; böylece her kabile bir köşesinden tutarak onu birlikte kaldırdı ve taşı kendi elleriyle yerine yerleştirdi\" made the tribes the subject of the last verb, so it said the tribes set the Stone with their own hands. In the English, he set it with his own hands, and the tribes lifting a corner is the reason he used the cloth. It now reads \"her kabile bir köşesinden tutup birlikte kaldırabilsin diye taşı bir örtünün üzerine koydu ve taşı kendi elleriyle yerine yerleştirdi\"."
+  },
+  {
+   "h": "1xl8h4w",
+   "what": "\"çadırda oturmak ya da uzanmak, veya sınırın içinde otobüste bulunmak\" stacked two words for 'or' with a stray comma between them. It now reads \"çadırda oturmak veya uzanmak ya da sınırın içindeki bir otobüste bulunmak da tam vakfe sayılır\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18ajgtm",
+   "ref": "bukhari:1679",
+   "issue": "The English cites Asma for 'stoned before Fajr' to support stoning from after midnight. The Arabic says she left after the moon set (هَلْ غَابَ الْقَمَرُ ... فَارْتَحِلُوا) and then 'حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا': she stoned and then prayed Subh at her lodging. Her servant only says 'غَلَّسْنَا' (we came while it was still dark). The text shows that she stoned before she prayed Fajr. It does not say the stoning came before Fajr time began, and it speaks of moonset, not midnight. The translation stays faithful to the English (imsak vaktinden önce)."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "The hadith is about one man: 'أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ'. Al-Abbas asked permission because of his water service, and the Prophet gave it to him. The English 'excused those with a duty elsewhere' turns this into a ruling for a whole group, which the cited text does not state. The excuse for the sick and their carers is an analogy drawn from it."
+  },
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "This narration does not name the angel: 'فَإِذَا هِيَ بِالْمَلَكِ، عِنْدَ مَوْضِعِ زَمْزَمَ، فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ' ('the angel ... dug with his heel, or he said, with his wing'). Between Safa and Marwah she was looking to see whether anyone was there ('تَنْظُرُ هَلْ تَرَى أَحَدًا'), not searching for water. 'Jibril' and the heel alone may come from the second number in the line, which refs does not include, so I could not confirm it."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "This is minor. The text says 'حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ'. It gives no time of day, so 'that night in that cave' is not in the cited text. It also calls the visitor only 'the angel' (الْمَلَكُ), not Jibril."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "13mo23a",
+   "what": "The Diyanet text that refs gives for 17:81 is 'De ki: \"Hak geldi, batıl ortadan kalkmaya mahkumdur'. It has nothing for 'وَزَهَقَ ٱلۡبَٰطِلُ' (falsehood has vanished), the words the English quotes. The line quotes it as the rules require, so the Turkish says 'falsehood is doomed to vanish' where the English says 'has vanished'. Someone should check whether i18n/src/quran.json holds the full Diyanet wording for this verse."
+  },
+  {
+   "h": "wbjp59",
+   "what": "Rabigh is not on the term sheet. It is written Rabiğ, the form TDV uses (Râbiğ) without the circumflex, as the sheet requires. It should be added to the sheet."
+  }
+ ]
+}
