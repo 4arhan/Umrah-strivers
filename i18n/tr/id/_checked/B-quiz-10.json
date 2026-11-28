@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1mkcn8o",
+   "what": "\"Ibn Umar (RA) describes the calls a little differently\" was \"menggambarkan azan dan ikamahnya sedikit berbeda\", which credits Ibn Umar with an adhan. His reports name only the iqamah (Bukhari 1673 «كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ», Muslim 1288 «بِإِقَامَةٍ وَاحِدَةٍ»), and the English says only \"the calls\". Now \"menggambarkan seruan salatnya sedikit berbeda\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ynw32a",
+   "ref": "bukhari:1556",
+   "issue": "The quotation carries the gloss \"[between Safa and Marwah]\", but the Arabic says only «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» (Muslim 1211 has «طَوَافًا آخَرَ ... لِحَجِّهِمْ»). That this tawaf was the sa'i is the commentators' reading; the same word can mean tawaf al-ifadah, which is how those who hold that the first sa'i suffices (named in the same line) read it. The square brackets mark it as a gloss, so this is mild. Translated as the English has it."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English says the same thing twice: \"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\" The translation repeats it faithfully. The English probably needs one of the two sentences removed."
+  },
+  {
+   "h": "fm0r49",
+   "what": "\"Ibn al-Mundhir\" is written \"Ibnul Mundzir\" (also in n3u9eo), the usual Indonesian form; the name is not on the term sheet and should be confirmed and added. The same applies to \"Ibrahim an-Nakha'i\" in ll1urt."
+  }
+ ]
+}

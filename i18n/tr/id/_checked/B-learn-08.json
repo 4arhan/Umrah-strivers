@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "tlyzsv",
+   "what": "\"jika jadwal penerbangan tiba lebih dulu\" reads as the arrivals timetable, not \"if the flight (home) comes first\". Now \"jika waktu penerbangan datang lebih dulu\", as in B-learn-06 and B-learn-07 (1d2v3bt)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "tlyzsv",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "\"She assumes ihram at the miqat like everyone (ihram does not require purity)\" is not shown by either narration. In Bukhari 305 Aisha was already in ihram when her period began at Sarif («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»); in Bukhari 1650 she reached Makkah menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). What both give is the command «افْعَلِي مَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي», from which entering ihram while menstruating is an inference. The sa'i part is supported by Aisha's own account in 1650 («وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»), although the Prophet's command names only tawaf of the House. Translated as the English has it."
+  }
+ ],
+ "unsure": []
+}

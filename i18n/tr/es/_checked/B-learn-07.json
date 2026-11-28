@@ -1,0 +1,45 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "160ekxd",
+   "what": "The line is in the sisters' Q&A list, which speaks to the reader as \"you\". \"Trim, never shave\" was in the infinitive («Recortarse el cabello, nunca afeitarse la cabeza»), against the term sheet's tú rule for instructions. Now «Recórtate el cabello, nunca te afeites la cabeza», which shows no gender."
+  },
+  {
+   "h": "183pdow",
+   "what": "In the quoted hadith «cuando tu pueblo reconstruyó la Kaaba, la redujeron», the subject was singular and its second verb plural. Now «la redujo», which agrees with «tu pueblo» and keeps the Arabic meaning (قَوْمَكِ … اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ)."
+  },
+  {
+   "h": "1qdjssu",
+   "what": "«A sus pies reposan Hamza (RA) … con setenta compañeros» had a plural verb with a singular subject joined by «con». Now «reposa Hamza (RA) … junto con setenta compañeros»."
+  },
+  {
+   "h": "1y8sxx3",
+   "what": "\"as His invited guest\" was «como Su huésped», which drops \"invited\". Now «como Su invitado»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "smxvrx",
+   "ref": "ibnmajah:1412",
+   "issue": "Inside quotation marks the English has \"… has the reward of an Umrah\". The Arabic says «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ», \"he will have the LIKE of the reward of an Umrah\". The quote drops the كَ (\"like\"), and it also leaves out that the text speaks of one prayer («فَصَلَّى فِيهِ صَلاَةً»). Translated faithfully to the English."
+  },
+  {
+   "h": "1vknlcr",
+   "ref": "bukhari:1653, bukhari:1655, muslim:1218",
+   "issue": "Minor. The line cites these for Dhuhr to Fajr at Mina on the 8th being \"shortened not combined\". Bukhari 1653 gives only the place of Dhuhr and Asr on Tarwiyah («أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى»); Bukhari 1655 says «صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم بِمِنًى رَكْعَتَيْنِ» without naming the day; Muslim 1218 lists «الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ». None of them says \"not combined\"; that is inferred from the prayers being listed one by one."
+  },
+  {
+   "h": "160ekxd",
+   "ref": "abudawud:1984, abudawud:1985",
+   "issue": "Minor. \"Trim, never shave\" reads as a prohibition. The Arabic removes a duty: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» (shaving is not upon women; only trimming is). \"Never\" is the jurists' ruling drawn from the text, not its wording. Translated faithfully."
+  },
+  {
+   "h": "a6q837",
+   "ref": "abudawud:1984, abudawud:1985",
+   "issue": "Minor, same point as 160ekxd. \"Women never shave:\" introduces a quote that correctly says only that shaving is not a duty on women («لَيْسَ عَلَى النِّسَاءِ حَلْقٌ»). The quote is right; the word \"never\" in front of it is the app's ruling, not the text."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "19yeg6z",
+   "what": "\"inilah tempat Nabi ﷺ pergi bersama seorang penyeru dari kalangan jin dan membacakan ...\" is not natural Indonesian (\"the place the Prophet went with ...\"). Now \"inilah tempat yang dituju Nabi ﷺ bersama seorang penyeru dari kalangan jin, lalu beliau membacakan Al-Qur'an kepada mereka\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

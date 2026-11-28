@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1eplxfr",
+   "what": "'only Aqabah if you missed the {1}th' was rendered اگر {1} تاریخ کی رمی چھوٹی ہو. Without vowel marks چھوٹی reads as chhoti, 'small', as easily as chhuti, 'missed', so the condition could be read as 'if the stoning of the {1}th is small'. Changed to چھوٹ گئی ہو, the form used for the same fix in A-rites-13."
+  },
+  {
+   "h": "z401ab",
+   "what": "'your personal dua list' was rendered دعاؤں کی آپ کی اپنی فہرست, an unnatural word order with two stacked possessives. Changed to آپ کی اپنی دعاؤں کی فہرست."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fsmsen",
+   "what": "Muslim {1} (2733) comes with no text from the source tool, so the quoted words of the angel (“آمین، اور آپ کے لیے بھی ویسا ہی”) could not be checked against the Arabic. The translation follows the English. As I recall the narration (آمين، ولك بمثل) it agrees, but this was not settled from the sources."
+  }
+ ]
+}

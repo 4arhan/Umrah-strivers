@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1gffbfa",
+   "what": "\"Stop the talbiyah at the first pebble\" was rendered \"Interrompa a talbiyah\", which reads as a pause to be resumed; the talbiyah ends at the first pebble of Jamrat al-Aqabah. Now \"Pare a talbiyah na primeira pedrinha\", as in A-rites-06 and A-ui-13."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

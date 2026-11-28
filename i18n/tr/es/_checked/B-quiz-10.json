@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "10a4pao",
+   "what": "\"{3} laps ending at Marwah\" was «{3} trayectos que terminan en Marwa». With the plural relative clause this says every lap ends at Marwa, but the laps alternate and only the series ends there. Now «{3} trayectos, y se termina en Marwa»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ynw32a",
+   "ref": "bukhari:1556",
+   "issue": "Minor. Inside Aishah's quotation the English has \"performed one tawaf [between Safa and Marwah] after returning from Mina\". The Arabic says only «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى». It does not name Safa and Marwah. Which circuit is meant is the very point the minority (Ibn Taymiyyah) disputes. The bracket is a translator's gloss used as evidence. Bukhari 1572 supports the second sa'i on its own («جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ»). Translated faithfully, bracket kept."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English repeats itself: \"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\" The Spanish keeps both sentences to stay faithful. The English probably needs one of them removed."
+  }
+ ]
+}

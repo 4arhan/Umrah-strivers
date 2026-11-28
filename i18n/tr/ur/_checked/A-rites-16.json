@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1ltps7h",
+   "what": "'Salim told al-Hajjaj' was rendered سالم نے حجاج سے کہا. Without vowel marks حجاج is also the everyday Urdu word for pilgrims (حُجّاج، حجاجِ کرام), and the line is about how pilgrims pray at Arafah, so it read just as easily as 'Salim told the pilgrims that the sunnah is to pray early'. It now names him the way Urdu books do and the Arabic of Bukhari 1662 does (الحجاج بن يوسف): سالم نے حجاج بن یوسف سے کہا."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

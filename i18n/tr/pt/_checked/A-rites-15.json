@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1p0kq4o",
+   "what": "Same as 1gffbfa: \"Interrompa a talbiyah\" (a pause) for \"Stop the talbiyah at the first pebble\"; now \"Pare a talbiyah na primeira pedrinha\", consistent with the rest of the pack."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1d2v3bt",
+   "what": "\"jika jadwal penerbangan tiba lebih dulu\" reads as the arrivals timetable (jadwal penerbangan tiba = arrival flight schedule), not \"if the flight (home) comes first\". Now \"jika waktu penerbangan datang lebih dulu\", the wording already used for this line in B-learn-06."
+  },
+  {
+   "h": "dxc9tw",
+   "what": "\"adalah tempat salat yang dimulai dengan menghadap Baitulmaqdis diselesaikan dengan menghadap Ka'bah\" parses as \"a prayer place that was begun facing Jerusalem\" with \"diselesaikan\" left hanging. Now \"tempat sebuah salat yang dimulai ... diselesaikan ...\" (the place where a prayer begun facing Jerusalem was finished facing the Kaaba)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "160ekxd",
+   "ref": "abudawud:1984, abudawud:1985",
+   "issue": "\"Trim, never shave (Abu Dawud {1}, {2})\". The Arabic «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» says shaving is not incumbent on women, only shortening; it does not itself forbid shaving. The prohibition the English states rests on other evidence and on the scholars' agreement, not on the words of this narration. Translated as the English has it."
+  },
+  {
+   "h": "a6q837",
+   "ref": "abudawud:1984, abudawud:1985",
+   "issue": "\"Women never shave\" is the app's framing before the quotation; the quoted rendering itself (\"Shaving is not a duty laid on women\") is faithful. The Arabic «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» says shaving is not incumbent on women, only shortening; it does not itself forbid shaving. The prohibition the English states rests on other evidence and on the scholars' agreement, not on the words of this narration. Translated as the English has it."
+  },
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "\"She assumes ihram at the miqat like everyone (ihram does not require purity)\" is not shown by either narration. In Bukhari 305 Aisha was already in ihram when her period began at Sarif («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»); in Bukhari 1650 she reached Makkah menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). What both give is the command «افْعَلِي مَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي», from which entering ihram while menstruating is an inference. The sa'i part is supported by Aisha's own account in 1650 («وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»), although the Prophet's command names only tawaf of the House. Translated as the English has it."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "2hlbhe",
+   "what": "\"the electric carts\" is \"skuter listrik\" here, while A-ui-20 (1hpu7i4) calls the same carts on the upper floors and roof \"mobil listrik\". The term sheet has no entry. I kept skuter listrik, the name Indonesian reports use for the Haram's mobility carts, but one form should be chosen, added to the term sheet and used in both lines."
+  }
+ ]
+}

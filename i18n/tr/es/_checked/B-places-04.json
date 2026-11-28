@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "18pscid",
+   "ref": "ibnmajah:1412",
+   "issue": "Minor. The English says praying here \"earns the reward of an Umrah\". The Arabic says «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ», a reward LIKE that of an Umrah, for one prayer («فَصَلَّى فِيهِ صَلاَةً»). The meaning is close. Translated faithfully."
+  }
+ ],
+ "unsure": []
+}
