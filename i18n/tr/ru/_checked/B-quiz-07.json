@@ -1,0 +1,53 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "h71hb2",
+   "what": "'The sunnah order of the Day of Nahr (the {1}th) is…' was «Порядок действий в день жертвоприношения ({1}-е), который является сунной, — это…». «который» can attach to «день жертвоприношения» ('the day, which is sunnah'), and «является» is the канцелярит the sheet bans. Now «Порядок действий в день жертвоприношения ({1}-е) по Сунне — это…», which matches A-ui-08 af1rw5 «порядок по Сунне»."
+  },
+  {
+   "h": "vpa9xc",
+   "what": "'With double the reward of Umrah' was «С двойной наградой за умру», which says the reward for an Umrah is doubled, not that the Hajj brings twice the reward of an Umrah. Now «С наградой вдвое большей, чем за умру»."
+  },
+  {
+   "h": "76kbzt",
+   "what": "'Has he caught the standing?' was «Застал ли он стояние?», right after «Автобус паломника застрял…». Both nouns are masculine, so «он» can be read as the bus. Now «Застал ли паломник стояние?»."
+  },
+  {
+   "h": "blvg6r",
+   "what": "'a sacred sanctuary (haram)' was glossed «(харам)» in lowercase. A Russian Muslim reader takes that as 'forbidden' (حرام), not 'sanctuary' (حرم). Now «(Харам)»: the sheet keeps the capital for exactly this distinction."
+  },
+  {
+   "h": "wwab3f",
+   "what": "'the one who has entered Hajj' was «кто вступил в хадж», a calque that is not Russian usage. Now «кто приступил к хаджу». 'Rules out' stays «исключены», so the weight is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "The option says the Prophet prayed Dhuhr and Asr at Arafah 'two rakahs each'. Muslim 1218 (Jabir) has only ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا (one adhan, two iqamahs, nothing prayed between them). Bukhari 1662 has only فَهَجِّرْ بِالصَّلاَةِ يَوْمَ عَرَفَةَ … يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ (pray early at midday, combining Dhuhr and Asr). Neither cited text gives the number of rakahs, so the shortening needs another source."
+  },
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "'Trim a fingertip's length of hair': Abu Dawud 1984 says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ (no shaving for women, only shortening). It gives no measure. The fingertip length (قدر الأنملة) comes from other reports or from the scholars, not from this hadith."
+  },
+  {
+   "h": "87lznr",
+   "ref": "bukhari:1840",
+   "issue": "'you may wash with plain water and change into a clean set of ihram garments': Bukhari 1840 covers only washing. Abu Ayyub shows how the Prophet washed his head in ihram (يَغْسِلُ رَأْسَهُ وَهُوَ مُحْرِمٌ … فَصَبَّ عَلَى رَأْسِهِ). Nothing in it is about changing garments. The app's own explanation credits that to Ibrahim al-Nakha'i in a chapter heading, which is not this text."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "blvg6r",
+   "what": "Two entries of the sheet pull apart here. 'haram / forbidden' gives lowercase харам where the English uses the word; 'the Haram' gives Харам, capitalised to keep it apart from 'forbidden'. The English '(haram)' means sanctuary (حرم), so I capitalised it. The sheet should say which form a generic 'haram' meaning sanctuary takes."
+  },
+  {
+   "h": "laitm9",
+   "what": "'the jihad of the elderly, the young, the weak and women' has no refs, so I could not check the Arabic. In Nasai 2626 the word is probably الصغير (the minor, the child). If so, «молодых» (young adults) may be the wrong shade, and «юных» or «малолетних» would be closer. I left it as a faithful rendering of the English 'the young'."
+  }
+ ]
+}
