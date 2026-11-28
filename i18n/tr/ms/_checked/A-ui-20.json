@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1t0vz4y",
+   "what": "This is the language note on how the translations were made. It used one verb for both \"checked\" and \"reviewed\" (disemak ... yang menyemaknya), so it read as \"checked line by line; no scholar has checked them\". It also differed from the pack note in _meta.json. It now reads \"belum ada ulama atau penyunting penutur jati yang menelitinya\", the same wording as the pack note."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

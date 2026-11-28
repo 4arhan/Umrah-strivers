@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1qxfd8v",
+   "ref": "bukhari:1556",
+   "issue": "The bracket [between Safa and Marwah] inside the quotation is the translator's reading. The Arabic says only «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» and «فَإِنَّمَا طَافُوا طَوَافًا وَاحِدًا», with no mention of Safa and Marwah. The narration also speaks only of «الَّذِينَ جَمَعُوا الْحَجَّ وَالْعُمْرَةَ» (Qiran), so the summary after it, \"Qiran and Ifrad = one\", is not from this text for Ifrad. The translation keeps the English bracket and summary."
+  }
+ ],
+ "unsure": []
+}
