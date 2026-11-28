@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "yzvkzw", "what": "'with a small charity' was 'dengan membayar sedekah kecil' (sedekah is not 'paid', and 'sedekah kecil' is unidiomatic); now 'dengan bersedekah sedikit', the wording already used for the same sentence in A-packs-02 (7o2mn9)."},
+  {"h": "99th36", "what": "'Then cool the person hard' was 'dinginkan tubuhnya', where -nya had no antecedent in the line; now 'dinginkan tubuh orang itu', matching the same English sentence in A-packs-02 (s6nhdm)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1rkoq08", "what": "The kids' question has 'stands on a huge plain' as 'wukuf di padang yang sangat luas'. Wukuf is the right rite term and does not name the answer (Arafah), but it is more technical than the English. Left as it is."}
+ ]
+}

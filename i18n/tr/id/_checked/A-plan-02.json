@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "9atx1v",
+   "what": "\"pastikan aturan ... kepada Nusuk Hajj\" is not grammatical Indonesian (pastikan does not take kepada); now \"pastikan ... melalui Nusuk Hajj\". \"the {2} limit changed shortly before Hajj\" was \"sesaat sebelum\" (moments before); now \"tidak lama sebelum musim haji\"."
+  },
+  {
+   "h": "s7r4wz",
+   "what": "\"({1}- to {2}-hour passes)\" was \"(terusan {1} sampai {2} jam)\"; terusan alone reads as a canal or a continuation, the word for a pass is tiket terusan. \"covers\" for a bus route is now menjangkau, and \"on one ticket\" dengan satu tiket."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation \"completes the whole night\", i.e. adds the second half to Isha. Muslim's wording gives Fajr in congregation the whole night by itself: وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ (as if he prayed the whole night). The cumulative reading comes from the wording in Abu Dawud and Tirmidhi (مَنْ صَلَّى الْعِشَاءَ وَالْفَجْرَ فِي جَمَاعَةٍ), which is not the cited text. The translation follows the English (menggenapkannya menjadi semalam penuh)."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The line cites the verse for \"Tamattu' and Qiran pilgrims owe a sacrifice\". The verse names only the one who does Umrah and then Hajj: فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. Qiran is included only by the majority's reading of tamattu' here, as another line of the app says (mgknkh: \"according to the majority, Quran {1} covers both\"). Minor; the ruling itself is the majority position."
+  }
+ ],
+ "unsure": []
+}

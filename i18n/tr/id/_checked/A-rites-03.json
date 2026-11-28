@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "5jvouy", "what": "The Asma evidence read \"sebelum fajar\" (before dawn). The cited Arabic says she stoned and then went back and prayed Subuh, «رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ». It never says outright that this was before dawn. Changed it to \"sebelum Subuh\", which is the term sheet word for Fajr, matches the Arabic الصبح and keeps the English ambiguity."},
+  {"h": "xgx8wu", "what": "\"Idtiba'\" had an apostrophe. The term sheet and the other batches (A-rites-08 h6nj4n, B-learn-05 1irxl9n) write Idtiba, so the apostrophe was removed to keep one name for the act."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

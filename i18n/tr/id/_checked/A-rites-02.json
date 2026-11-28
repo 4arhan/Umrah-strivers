@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "by7yn6", "what": "Wadi Uranah was left as Wadi; the term sheet writes a wadi as Lembah (Wadi Muhassir = Lembah Muhassir) and the other Indonesian batch already writes Lembah Uranah, so it is now Lembah Uranah. All other lines kept their weight, tags, schools and placeholders correctly and were left as they were."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says nothing is owed for anything done forgetfully or unknowingly, citing a man 'in a perfumed cloak' who 'was simply told to remove it'. In this narration the perfume is on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «الطِّيبَ الَّذِي بِكَ») and he is told to do two things: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». 'Simply told to remove it' leaves out the washing. The text says nothing about forgetting. That no fidyah is owed is inferred only from the fact that none was ordered."},
+  {"h": "qwjg4u", "ref": "ibnmajah:3038", "issue": "The hadith is cited for delegating the stoning when one is unable. The Arabic only says it was done for children: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». The women were present, but nothing was done on their behalf. Extending it to an unable adult is an analogy, not the text. The weak-chain remark fits the isnad (أَشْعَثَ عَنْ أَبِي الزُّبَيْرِ)."}
+ ],
+ "unsure": [
+  {"h": "by7yn6", "what": "The line cites (Bukhari {1}, {2}); data.js gives 1988 and 1989, but refs shows only bukhari:1988. That narration has no 'in front of the people'; it has only «وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ». The detail presumably comes from 1989 (Maymunah, «وَالنَّاسُ يَنْظُرُونَ»), which refs does not show, so I could not check it here. The translation follows the English."}
+ ]
+}

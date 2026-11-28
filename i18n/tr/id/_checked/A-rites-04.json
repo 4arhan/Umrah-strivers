@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "85dd44", "what": "'begadang' is the colloquial form (KBBI marks it cak); the register calls for standard Indonesian, so it is now 'bergadang'."},
+  {"h": "dp7mi1", "what": "'bundaran matahari' for 'the disc' reads first as a traffic roundabout; it is now 'bulatan matahari'."},
+  {"h": "18quxyb", "what": "'Jemaah yang lemah yang meninggalkan Muzdalifah' had a clumsy double 'yang'; it is now 'Jemaah lemah yang meninggalkan Muzdalifah'."}
+ ],
+ "source_issues": [
+  {"h": "18quxyb", "ref": "bukhari:1679", "issue": "The line cites this hadith for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak'. The Arabic says nothing about midnight. Asma' waits for moonset ('هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا'), then stones and prays Subh at her lodging ('ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ'). The permission is given 'لِلظُّعُنِ' (to the women in litters), not to the weak in general. The hadith supports stoning before Fajr after moonset for women. The midnight boundary and the wider group 'the weak' come from the schools' reasoning, not from this text."}
+ ],
+ "unsure": []
+}

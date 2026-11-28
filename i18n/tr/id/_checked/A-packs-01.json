@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "hkq24z",
+   "what": "\"Jika berjalan kaki, Kementerian ... menganjurkan\" left the subject out of the 'if' clause, which in Indonesian makes the Ministry the one walking. Now \"Jika Anda berjalan kaki, ...\"."
+  },
+  {
+   "h": "lkof6v",
+   "what": "\"Rest after each rite\" was \"setelah setiap ritual\"; every other Indonesian batch renders 'rite' as manasik (setiap manasik, bagian dari manasik). Changed to \"setelah setiap manasik\" for one word throughout."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1ukykph",
+   "ref": "muslim:1218",
+   "issue": "The line quotes the Prophet: \"I stood here, and all of Arafah is a place of standing\" (Muslim {2}), i.e. وَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ. These words are not in the muslim:1218 text that refs supplies, which is the long narration of Jabir (1218a); at Arafah it says only فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ. The quoted words are in the short narration of Jabir under the same number (1218b: نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ ... وَوَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ). The ref, or the text hadith.json holds for it, should point to that narration."
+  },
+  {
+   "h": "1s1d3co",
+   "ref": "muslim:1218",
+   "issue": "The line quotes: \"I stood here, and all of Jam' (Muzdalifah) is a place of standing\" (Muslim {1}), i.e. وَوَقَفْتُ هَا هُنَا وَجَمْعٌ كُلُّهَا مَوْقِفٌ. The muslim:1218 text in refs (the long narration of Jabir, 1218a) does not have these words; at Muzdalifah it says only حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ ... فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا. The wording comes from the short narration of Jabir, 1218b. The Muwatta and Ibn Majah reports about the hollow of Muhassir carry no refs, so they could not be checked."
+  }
+ ],
+ "unsure": []
+}

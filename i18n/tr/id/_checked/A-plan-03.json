@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "sns7qg", "what": "'many sisters choose not to' was rendered 'memilih untuk tidak melakukannya', which can be read as choosing not to see the doctor; the row is about period-delay medication, so it now says 'memilih untuk tidak menundanya' (choose not to delay it)."},
+  {"h": "4wfz2l", "what": "'A second ihram set' was 'Satu set ihram kedua'; the term sheet names a man's two cloths 'kain ihram' and the matching checklist row in A-plan-02 says 'kain ihram cadangan', so it is now 'Satu set kain ihram kedua'. '{1} km lebih' also became the standard 'lebih dari {1} km'."},
+  {"h": "rh5hqr", "what": "Word order: 'slot dibuka hanya tidak lama sebelumnya' put 'hanya' after the verb; now 'slot hanya dibuka tidak lama sebelumnya'."},
+  {"h": "1hrz6qi", "what": "'di bawah terik panas' is not idiomatic Indonesian; now 'di tengah panas terik'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "ooe9zv", "what": "\"Mashaer train\" was rendered \"Metro Masyair\"; every other line renders the train as \"kereta Masyair\" (\"Metro Masyair\" is kept for the English \"Mashaer metro\"), so the same train had two names. Now \"kereta Masyair\"."},
+  {"h": "1ynr8n", "what": "The second hadith opened a sentence with a bare \"Dan:\", a calque of the English \"And:\" that reads as machine-made in standard Indonesian. Now \"Beliau juga bersabda:\", as in 1327nxq."}
+ ],
+ "source_issues": [
+  {"h": "1qz15fe", "ref": "muslim:335", "issue": "The line says a woman makes up the missed fast days and cites Muslim 335. The Arabic that refs gives for muslim:335 is the first narration, which is only about prayer: \"أَتَقْضِي إِحْدَانَا الصَّلاَةَ أَيَّامَ مَحِيضِهَا ... ثُمَّ لاَ تُؤْمَرُ بِقَضَاءٍ\". It says nothing about making up fasts. The English refs gives is from Mu'adha's narration under the same number (\"we were ordered to complete the fasts, but were not ordered to complete the prayers\" = فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ), and that narration does support the line. The stored Arabic should be replaced with that narration. bukhari:1951 supports only the not fasting (\"لَمْ تُصَلِّ، وَلَمْ تَصُمْ\"), not the making up."}
+ ],
+ "unsure": []
+}

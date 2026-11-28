@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "vj42hm", "what": "'Some trains take longer' was 'Sebagian kereta lebih lama', which also reads as 'some trains are older' (kereta lama = old train); now 'Sebagian perjalanan kereta memakan waktu lebih lama'."},
+  {"h": "168r2f8", "what": "'a sun umbrella' had lost 'sun' (just 'payung'); now 'payung untuk berteduh dari matahari'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

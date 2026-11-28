@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "1pds28t",
+   "what": "\"the Ministry's contact centre\" was rendered as a bare \"Kementerian\". This is the first mention of the ministry in the line, and the term sheet requires \"Kementerian Haji dan Umrah Arab Saudi\" there. Without it, an Indonesian reader takes it for their own ministry and calls the wrong office. Expanded."
+  },
+  {
+   "h": "1l4yqxw",
+   "what": "The heading \"Perlengkapan antipanas\" reads as a fever-reducing kit, because \"obat antipanas\" is the everyday Indonesian word for an antipyretic. Changed to \"Perlengkapan Anda menghadapi panas di Arafah dan Mina\"."
+  },
+  {
+   "h": "s6nhdm",
+   "what": "\"dinginkan tubuhnya\" had no antecedent, since no person is named before it in the line. In heatstroke first-aid steps it must be clear whose body to cool, so it now reads \"tubuh orang itu\"."
+  },
+  {
+   "h": "7o2mn9",
+   "what": "\"membayar sedekah kecil\" was literal and unnatural for \"a small charity\". Changed to \"bersedekah sedikit\". The ruling and its conditions are unchanged."
+  },
+  {
+   "h": "86ybjf",
+   "what": "\"Sachet oralit\" was out of line with the standard spelling \"saset oralit\" that another Indonesian batch already uses. Made consistent."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1fj8r93",
+   "ref": "muslim:1299",
+   "issue": "The Arabic stored for muslim:1299 in i18n/src/hadith.json is the pebble-size narration \"رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ\". It says nothing about the forenoon or about after midday. The line claims the Prophet stoned in the forenoon on the day of Nahr and after midday on the later days. That claim matches the stored English and the sister narration of Jabir in Muslim 1299: \"رَمَى رَسُولُ اللَّهِ صلى الله عليه وسلم الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ\". As things stand, the cited Arabic does not support the line. The ref data needs the correct sub-narration. The translation follows the English."
+  },
+  {
+   "h": "4i39q3",
+   "ref": "bukhari:1840",
+   "issue": "The line says Abu Ayyub \"passed his hands over it from front to back\". The Arabic \"حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ\" says he moved his hands forward and back, and the stored English says \"from back to front and from front to back\". The line gives only one of the two directions. Minor. The translation follows the English (\"dari depan ke belakang\")."
+  }
+ ],
+ "unsure": []
+}

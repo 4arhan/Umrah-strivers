@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "The English says many contemporary scholars 'excuse all forgetting (Bukhari 1536)'. The cited hadith is about a man who did not know the ruling and asked: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ» … «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». It says nothing about forgetting and does not mention fidyah. Excusing the one who did not know is inferred from the fact that no fidyah was ordered; excusing the one who forgot is an analogy, not the text."},
+  {"h": "fj65oi", "ref": "bukhari:1536", "issue": "The English says 'nothing is owed for forgetting or not knowing (Bukhari 1536)'. The hadith supports at most the 'not knowing' part, and only by silence: after «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ» no fidyah is ordered. Forgetting does not appear in the text."}
+ ],
+ "unsure": []
+}

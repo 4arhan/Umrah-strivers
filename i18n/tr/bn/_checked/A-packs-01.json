@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1s1d3co",
+   "what": "The quoted name Jam' (Muzdalifah) was written “জাম”, which a Bengali reader takes as the fruit or a traffic jam. Every other Bengali batch writes it জাম’ (জাম’-এর রাতে). Changed to “জাম’ (মুযদালিফা)” so the name is the same everywhere."
+  },
+  {
+   "h": "3f511y",
+   "what": "“এর নয়টি স্টেশন, প্রতিটি স্থানে তিনটি করে” had no verb and read as a broken sentence. Now “এর নয়টি স্টেশন আছে, প্রতিটি স্থানে তিনটি করে”."
+  },
+  {
+   "h": "e4e9hf",
+   "what": "The heading used the sentence plural (পবিত্র স্থানগুলোর). The term sheet asks for -সমূহ in headings, as the Mashaer heading in this batch already does (পবিত্র স্থানসমূহের ট্রেন). Now “পবিত্র স্থানসমূহের মধ্যে হেঁটে যাওয়া”."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1ukykph",
+   "ref": "muslim:1218",
+   "issue": "The line quotes the Prophet ﷺ: \"I stood here, and all of Arafah is a place of standing\" (Muslim {2}), which is وَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ. Those words are not in the muslim:1218 text that refs gives, which is Jabir's long narration (1218a). At Arafah that text says only فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ. The quoted words come from Jabir's short narration under the same number (نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ ... وَوَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ). The ref, or the text hadith.json holds for it, should point to that narration. The Bengali follows the English, and it also matches that short narration."
+  },
+  {
+   "h": "1s1d3co",
+   "ref": "muslim:1218",
+   "issue": "The line quotes: \"I stood here, and all of Jam' (Muzdalifah) is a place of standing\" (Muslim {1}), which is وَوَقَفْتُ هَا هُنَا وَجَمْعٌ كُلُّهَا مَوْقِفٌ. The muslim:1218 text in refs (Jabir's long narration, 1218a) does not have these words. At Muzdalifah it says only حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ ... فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا. The wording comes from the short narration under the same number. The Muwatta and Ibn Majah reports about the hollow of Muhassir have no refs, so they could not be checked here."
+  }
+ ],
+ "unsure": []
+}

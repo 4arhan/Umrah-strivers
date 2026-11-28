@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "8twwio",
+   "what": "\"they lead the driver card ...\" was rendered \"tampil pertama di\", which also reads as \"appear for the first time on\"; changed to \"tampil paling atas di\" (shown at the top of) so the pilgrim knows the camp details head those cards from the 8th to the 13th."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1en19xn",
+   "what": "\"the Haram recitation\" is rendered \"di Masjidilharam\", following the term sheet. The daily checklist (data.js DAILY, id listen) is not city-aware and also shows on Madinah days, where the recitation would be that of Masjid Nabawi. Left as is; a neutral wording may be wanted if the row is meant for both cities."
+  }
+ ]
+}
