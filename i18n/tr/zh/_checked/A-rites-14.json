@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1h209m0",
+   "what": "The hady deadline \"until sunset on the {5}th ..., or the {6}th according to many contemporary scholars\" gave the first as {5}日日落 but the second as just 到{6}日为止, so it was unclear whether the day itself counts; the English means until sunset on that day too. Now 到{6}日日落为止."
+  },
+  {
+   "h": "zgiy4k",
+   "what": "\"The Hanafis and the Malikis count it but dislike it\" was 认为算数，但是可憎的, which is ungrammatical and reads as if the schools were the thing disliked; now 认为算数，但认为这样做是可憎的."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1h209m0",
+   "what": "The English says the hady \"is owed by a pilgrim doing Tamattu' or Qiran (Quran {1})\". Quran 2:196 names only فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ (\"whoever enjoys Umrah [continuing] to Hajj\"); Qiran is included by the majority's reading, and Bukhari 1691 calls the Prophet's combined Hajj تَمَتَّعَ, but the verse does not name Qiran. The translation follows the English. Not reported as a source issue; the owner may want to check whether the citation needs a word."
+  }
+ ]
+}

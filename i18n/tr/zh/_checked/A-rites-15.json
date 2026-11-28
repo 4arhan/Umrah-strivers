@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1qxfd8v",
+   "what": "Aishah's words \"after returning from Mina they performed one tawaf [between Safa and Marwah]\" were 他们又巡游了一次［在赛法与麦尔维之间］: 又 (\"again, another\") is not in the English, and Bukhari 1556 has طَافُوا طَوَافًا وَاحِدًا (\"one tawaf\"); the bracket also hung after the verb. Now 他们［在赛法与麦尔维之间］巡游了一次."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

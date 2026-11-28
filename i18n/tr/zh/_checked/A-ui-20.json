@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "6gr32",
+   "what": "\"the {6}th is allowed for the one who owes this fast\" was 须守此斋者允许在{6}日斋戒, which makes the pilgrim the one who allows it; now 对须守此斋的人，允许在{6}日斋戒, as A-rites-10 and B-learn-01 have it."
+  },
+  {
+   "h": "1eplxfr",
+   "what": "\"You have not lost the Hajj\" was 您的朝觐并没有失去, which is not idiomatic Chinese and leaves the reassurance unclear; now 您并没有失去这次朝觐."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fsmsen",
+   "what": "Muslim 2733 has no text in refs, so the angel's words \"Amin, and for you the same\" (阿敏，你也会得到同样的) could not be read against the Arabic; translated as the English has it. Amin is not on the term sheet; 阿敏 is used in both lines that have it (4i5sji in A-plan-04, fsmsen in A-ui-20)."
+  }
+ ]
+}

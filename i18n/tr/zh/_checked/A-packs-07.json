@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1kcfqcz",
+   "what": "\"must not block walkways or emergency routes\" was 不得堵塞通道或应急通道, with 通道 twice, so the two kinds of route blur into one; now 走道或应急通道."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
