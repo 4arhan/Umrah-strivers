@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "lm0s79",
+   "what": "'cut ... from the ends' was rendered سروں سے alone. سروں is also the plural of سر (head), so it could be read as 'cut from the heads', the opposite of cutting the tips. 'about' was also dropped. Changed it to بالوں کے سروں سے تقریباً انگلی کے ایک پورے کے برابر, the same wording B-quiz-05 (1xnbo2i) uses."
+  },
+  {
+   "h": "12zoj5s",
+   "what": "The line speaks to the reader as آپ at the end (آج آپ ... کر سکتے ہیں), but the quote had 'وہ عمرہ جو آپ نے اپنے حج کے ساتھ کیا', with آپ meaning the Prophet. The term sheet says not to use آپ for him in such a line. Changed it to 'اور حج کے ساتھ والا عمرہ'. No ﷺ was added."
+  },
+  {
+   "h": "11zcjum",
+   "what": "'carry its adab everywhere' was ہر جگہ اس کا ادب ملحوظ رکھیں, which reads as 'respect it in every place (within it)'. Changed it to جہاں بھی جائیں، اس کا ادب ساتھ رکھیں, which says to take the Haram's manners with you wherever you go."
+  },
+  {
+   "h": "k8cyts",
+   "what": "'both wait' was the unidiomatic مؤخر رہتے ہیں. Changed it to مؤخر ہو جاتے ہیں, matching 1wqkmi4 (طوافِ زیارت مؤخر ہو جاتا ہے)."
+  },
+  {
+   "h": "nwpqr5",
+   "what": "'ground-floor mataf' was زمینی منزل, while the rest of the pack (A-plan-03 l0tpo4, 1p8jwed) calls the same floor گراؤنڈ فلور. Made it consistent."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "lm0s79",
+   "ref": "abudawud:1984",
+   "issue": "The English says 'Women never shave' and cites the hadith for it. The Arabic says only that shaving is not required of women and trimming is: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It does not forbid shaving. The prohibition or dislike comes from the jurists. The translation keeps 'never' to stay faithful to the English."
+  },
+  {
+   "h": "12zoj5s",
+   "ref": "bukhari:1778",
+   "issue": "In the quote Anas lists four Umrahs, the last being 'the Umrah with his Hajj'. The cited Arabic says «أَرْبَعٌ» but lists only three: «عُمْرَةُ الْحُدَيْبِيَةِ ... وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ ... وَعُمْرَةُ الْجِعْرَانَةِ», and then moves on to «قُلْتُ كَمْ حَجَّ». The fourth (عمرة مع حجته) is in other narrations of Anas, probably the second number in 'Bukhari {1}, {2}', but only 1778 is in refs for it. '(al-Qada)' is the app's explanation, not part of the narration. The text gives no name. It says «حَيْثُ صَالَحَهُمْ»."
+  },
+  {
+   "h": "11zcjum",
+   "ref": "tirmidhi:3925",
+   "issue": "The English sets the saying at 'Leaving for the Hijrah'. The cited text says nothing about the Hijrah. It says the narrator saw the Prophet ﷺ «وَاقِفًا عَلَى الْحَزْوَرَةِ». The setting comes from the commentators, who differ on it, not from this narration. The quoted words themselves match: «وَاللَّهِ إِنَّكِ لَخَيْرُ أَرْضِ اللَّهِ وَأَحَبُّ أَرْضِ اللَّهِ إِلَى اللَّهِ وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ»."
+  },
+  {
+   "h": "13putpl",
+   "ref": "muslim:1350",
+   "issue": "Minor. The Arabic that refs gives for muslim:1350 is only the variant chain «مَنْ حَجَّ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ». It does not contain the words the line quotes, 'returns as the day his mother bore him'. Muslim's main wording under 1350 is «رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ» ('as his mother bore him'). «كَيَوْمِ وَلَدَتْهُ أُمُّهُ» ('as the day') is Bukhari's wording. The point of the line is sound. The quoted words should be checked against the full narration."
+  }
+ ],
+ "unsure": []
+}

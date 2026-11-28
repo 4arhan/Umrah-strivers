@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1u47lob", "what": "The point at which Umrah talbiyah stops was vague: 'তাওয়াফে গিয়ে' (on going to tawaf) is now 'তাওয়াফ শুরু করার সময়' (when tawaf starts). 'শেষ কংকরে গিয়ে' is now 'শেষ কংকর নিক্ষেপ করে' (once the last pebble is thrown)."},
+  {"h": "bokls9", "what": "The English 'shaving' became 'মাথা মুণ্ডানো' (shaving the head), which narrows the fidyah note to the head. It is now 'চুল কামানো' (shaving hair)."},
+  {"h": "2qxcnn", "what": "The Hanbali sentence ('মুস্তাহাব বলেন যে … পরিবর্তন করবে') mixed a ruling with a future-tense command. It now reads 'হাম্বলীদের মতে … পরিবর্তন করে নেওয়া মুস্তাহাব', and 'recommended' keeps its weight."},
+  {"h": "1n88b0r", "what": "'সফর যদি সত্যিই অপেক্ষা করতে না পারে' was a literal calque of 'travel cannot wait'. It is now 'তার সফর যদি সত্যিই পিছানো না যায়'."},
+  {"h": "m6lkfe", "what": "The verb for a generic resident was honorific ('গণ্য হবেন'). The term sheet keeps plain forms for a generic person in a ruling, so it is now 'গণ্য হবে'."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The Arabic reads 'ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى' ('then they performed one tawaf after returning from Mina'). 'another' and '(between Safa and Marwah)' come from the English translator's gloss, yet the line quotes them as Aishah's words. Bukhari 1572 does name Safa and Marwah ('جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ'), so the ruling still has support. The quoted wording does not."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited text says only 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ' ('this is a mountain that loves us and we love it'). It does not mention Hamza or the seventy martyrs, yet the line sets that claim after 'Bukhari {1} —' as if it came from the hadith."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "The Arabic 'خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ' only leaves al-Masjid al-Haram out of the comparison. It does not say that prayer there is greater ('exceeded only by'). That comes from other narrations not cited here, and the Malikis read the exception differently."},
+  {"h": "1fsal6v", "ref": "muslim:1305", "issue": "The line puts everything under 'Anas (RA):', but 'and then rode to the House' comes from Jabir's narration (muslim:1218: 'ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ'), not from Anas. The muslim:1305 text in refs is only the variant chain about the barber ('لِلْحَلاَّقِ «هَا»'), so it does not show the stoning or the sacrifice either."}
+ ],
+ "unsure": [
+  {"h": "1h0b6q4", "what": "The stored Muhiuddin Khan text of 2:197 reads 'তার পক্ষে স্ত্রীও সাথে নিরাভরণ হওয়া', which looks like a typo. The line (like B-quiz-04) quotes it as 'স্ত্রীর সাথে'. Check the print edition."},
+  {"h": "z3qb1w", "what": "bukhari:1778 says 'أَرْبَعٌ' but names only three Umrahs (الحديبية، من العام المقبل، الجعرانة). The fourth, 'with his Hajj', must come from the second reference {2}, and refs has no text for it, so it could not be checked."}
+ ]
+}

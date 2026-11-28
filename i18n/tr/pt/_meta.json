@@ -49,16 +49,16 @@
   "H": [
    "Muharram",
    "Safar",
-   "Rabiʻ I",
-   "Rabiʻ II",
-   "Jumada I",
-   "Jumada II",
+   "Rabi al-Awwal",
+   "Rabi al-Thani",
+   "Jumada al-Ula",
+   "Jumada al-Akhirah",
    "Rajab",
-   "Shaʻban",
+   "Sha'ban",
    "Ramadan",
    "Shawwal",
-   "Dhuʻl-Qiʻdah",
-   "Dhuʻl-Hijjah"
+   "Dhul Qa'dah",
+   "Dhul Hijjah"
   ],
   "P": [
    "Fajr",
@@ -68,7 +68,7 @@
    "Isha"
   ]
  },
- "note": "",
+ "note": "Traduzido por software e conferido linha por linha com o texto em inglês e com os textos árabes dos hadith e do Alcorão. Nenhum estudioso nem editor falante nativo de português o revisou ainda. Uma linha sem tradução fica em inglês.",
  "quran": "Samir El-Hayek",
  "checked": ""
 }

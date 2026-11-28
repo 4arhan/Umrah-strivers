@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1sbdmiz",
+   "what": "The parenthetical «(فالإحرام عند الحنفية شرط، والسعي واجب)» began with a causal ف (\"so\"), which made the Hanafi view read as a consequence of the majority view. It also left «والسعي واجب» outside the scope of «عند الحنفية», so a reader could take sa'i to be wajib for everyone. Rewritten as «(وعند الحنفية: الإحرام شرط، والسعي واجب)». The rest of the batch is faithful. Every quoted narration and the verse fragment match the refs Arabic letter for letter (ﷺ stands in for صلى الله عليه وسلم where the English has ﷺ). Quotes with no Arabic in refs are given as unquoted reported speech. Rulings keep their weight (يكره، اتفق العلماء، أكثر العلماء، شرط، سُنّة), and the term sheet is followed throughout."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1bxar80",
+   "ref": "muslim:1141",
+   "issue": "The English quotes \"The days of tashreeq are days of eating, drinking and the remembrance of Allah\", but the Arabic shown for muslim:1141 is a second chain that gives only the addition «وَزَادَ فِيهِ وَذِكْرٍ لِلَّهِ». It refers back to «بِمِثْلِ حَدِيثِ هُشَيْمٍ» for the rest. The main wording (أيام التشريق أيام أكل وشرب) is not in the refs text, so the hadith was translated as unquoted reported speech. Point the ref at the Hushaym narration (the first narration under the same number) so the full sentence can be quoted."
+  },
+  {
+   "h": "14ihgif",
+   "ref": "(none)",
+   "issue": "The English quotes Ibn Abbas (\"Whoever forgets something of his rites or leaves it out, let him shed blood\") but the line has no refs, so there is no Arabic to quote from. It was translated as reported speech without quotation marks. The athar is usually cited from al-Muwatta (من نسي من نسكه شيئًا أو تركه فليهرق دمًا); add that ref so the exact wording can be checked and quoted."
+  },
+  {
+   "h": "1tinjfp",
+   "ref": "muslim:1299",
+   "issue": "The English quotes \"when the sun had declined\" and says he stoned on the Day of Nahr in the forenoon. The Arabic shown for muslim:1299 is a different narration, about the size of the pebbles: «رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ». It has neither ضحى nor إذا زالت الشمس, even though the English attached to that ref describes them. The quoted part was translated without quotation marks. Point the ref at the narration «رَمَى ... الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ». The Ibn Umar quote (bukhari:1746) matches exactly."
+  },
+  {
+   "h": "atjani",
+   "ref": "muslim:1337",
+   "issue": "The English quotes the Prophet ﷺ (\"If I said yes, it would become obligatory, and you would not be able to do it\"). The Arabic shown for muslim:1337 is a collection of chains that gives only «ذَرُونِي مَا تَرَكْتُكُمْ» and then «ثُمَّ ذَكَرُوا نَحْوَ حَدِيثِ الزُّهْرِيِّ». The quoted words (لو قلت نعم لوجبت ولما استطعتم) are not in the refs text, so the line was translated as reported speech without quotation marks. Point the ref at the full narration so the words can be quoted."
+  },
+  {
+   "h": "vdq6av",
+   "ref": "bukhari:1753",
+   "issue": "The English says a long dua follows both the small and the middle jamrah. In bukhari:1753 only the first stop is long: «فَوَقَفَ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو، وَكَانَ يُطِيلُ الْوُقُوفَ». At the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو». The length after the middle is supported by bukhari:1751 («فَيَقُومُ طَوِيلاً» at both), which this line does not cite. Add bukhari:1751."
+  }
+ ],
+ "unsure": []
+}
