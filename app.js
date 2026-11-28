@@ -1696,7 +1696,9 @@ function nearMe(){var b=document.getElementById('nearBtn');
   navigator.geolocation.getCurrentPosition(function(pos){nearPos=[pos.coords.latitude,pos.coords.longitude];if(b){b.classList.add('on');b.innerHTML=markify('📡 Near me ✓ · tap to clear');}
     var c=cityOf(nearPos);if(c&&cityFilter!==c)filterCity(c);else{renderPlaces();updPlaces();}
     toast(c?'📡 Sorted by distance — showing '+CITY_N[c]:'📡 You’re far from both cities — distances hidden');if(routeWant)planRoute(routeWant);},function(){toast('Location denied');});}
-function plSearchable(p){return (p.n+' '+p.d+' '+p.tip+' '+(p.ar||'')+' '+(p.tags||[]).join(' ')+' '+(p.stop?'hop-on hop-off bus stop':'')).toLowerCase();}
+function plSearchable(p){var s=p.n+' '+p.d+' '+p.tip+' '+(p.ar||'')+' '+(p.tags||[]).join(' ')+' '+(p.stop?'hop-on hop-off bus stop':''),I=window.I18N;
+  if(I&&I.lang!=='en'&&I.t)s+=' '+[p.n,p.d,p.tip].map(function(x){return I.t(x||'');}).join(' ');  // in another language, match what the pilgrim reads as well as the English
+  return s.toLowerCase();}
 function mapsSearch(p){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.q);}
 function countable(p){return p.g!=='hajj'&&!p.noroute;}
 function routable(p){return !!p.ll&&!p.noroute&&['tour','trip','haram','mharam'].indexOf(p.g)<0;}
@@ -4767,7 +4769,7 @@ function sourcesSheet(openKey){citeIdx=null;var nH=CITES.filter(function(e){retu
 var WHATS_NEW={v:'6.11.0',items:[
   ['globe','Your language','Choose the app’s language when you first open it, or any time in More › Settings › Language. Arabic, Urdu and Persian read right to left.'],
   ['book','Checked against the sources','Every translated line that cites a hadith was read against the hadith’s Arabic text. Verses are quoted from a named, published translation; Miqah never translates the Quran itself.'],
-  ['info','What stays in English','The translations were made by software and checked line by line; no scholar or native-speaking editor has reviewed them yet. A line without a translation, search, the keepsake and the certificate stay in English.']]};
+  ['info','What stays in English','The translations were made by software and checked line by line; no scholar or native-speaking editor has reviewed them yet. A line without a translation, the keepsake and the certificate stay in English.']]};
 function whatsNewSheet(){var W=WHATS_NEW;
   openSheet('<div class="sheet-h">'+mk('info')+'</div><h3>What’s new</h3><p>Version '+esc(APP_VERSION)+'</p><div class="pk-list wn-list" id="wnList">'+W.items.map(function(x){return '<div class="wn-r"><span class="wn-i">'+mk(x[0])+'</span><div><b>'+esc(x[1])+'</b><p>'+esc(x[2])+'</p></div></div>';}).join('')+'</div>'
     +'<p class="corr-p">Find this again in More › Settings › What’s new.</p><button class="btn tall" id="wnOk" onclick="closeSheet()">Got it</button>');}

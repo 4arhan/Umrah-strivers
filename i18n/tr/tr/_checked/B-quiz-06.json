@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  { "h": "jphyb7", "what": "The question asks where the hady may be slaughtered (Hedy kurbanı nerede kesilebilir?), but the option said 'memlekete dönünce' (on returning home), a time rather than a place. Now 'Yalnızca memlekette, hac bittikten sonra', which matches the locative sibling options." },
+  { "h": "me2f34", "what": "The question asks 'ziyaret tavafından sonra ne yaparsınız?' and the sibling options are aorist (Tekrarlamazsınız, ... yaparsınız). This option was the imperative 'Tekrarlayın', which turned a statement of what you do into a command and stood out from the others. Now 'Tekrarlarsınız, çünkü ilki Arafat'tan önceydi'." },
+  { "h": "v9eojy", "what": "'Mekke'den hemen ayrılması gerekir' does not fit the stem 'Bu kadın…', which needs a finite verb with the woman as subject, like the siblings (umre yapamaz, devam eder, tavaf eder). Now 'Mekke'den hemen ayrılmak zorundadır', which keeps the full force of 'must'." },
+  { "h": "x36em6", "what": "'Sirwal' had been turned into the Turkish word 'şalvar', while the other answer options give the Arabic garment names (Sevb ve gutra, Bişt ve şemağ, İzar ve rida). Now 'Kamis ve sirval'." },
+  { "h": "1i927xx", "what": "'sonra bir daha değil' is a word-for-word calque of 'and then not again' and is not grammatical Turkish. Now 'Yalnızca bir kez, mikatta; sonra bir daha getirilmez' (telbiye getirmek), which answers 'nasıl getirmeleri istenir?'." }
+ ],
+ "source_issues": [],
+ "unsure": [
+  { "h": "kz0fpq", "what": "This line paraphrases Quran 2:196, so the translation follows the Diyanet text: 'kolayınıza gelen bir kurban gönderin' ('send', where the English says 'offer'), with 'kurban' rather than the term sheet's 'hedy kurbanı'. I kept it because the BRIEF requires the published wording for a verse. A reviewer should confirm that this rendering is wanted for a paraphrase too." }
+ ]
+}

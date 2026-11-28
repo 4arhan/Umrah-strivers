@@ -36,7 +36,8 @@ Rules for translations:
   marks, and `tools/i18n-build.js` refuses a line that breaks them.
 - Each pack carries a note, shown in the language sheet, that says how it was made and checked. Keep it true: a pack
   that no scholar or native editor has reviewed says so.
-- Text drawn into pictures (the keepsake, the certificate) and search stay in English for now.
+- Text drawn into pictures (the keepsake, the certificate) stays in English for now. Learn and Places search match the
+  translated text as well as the English; the Sources search matches the English.
 
 ## Standing instruction: the product page keeps up with the app
 
