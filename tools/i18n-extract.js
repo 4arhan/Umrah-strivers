@@ -183,7 +183,7 @@ function walkData(toasts) {
   if (!CHECK && !only) {
     const { p, ctx } = await page(S.UM, '2027-03-24T13:30:00');
     // lines the app puts together for a notification, which never pass through the page
-    const NOTES = ['Asr in 15 min (Makkah)', 'Asr in 15 min (Madinah)', 'Jumu’ah in 45 min (Makkah)', 'Jumu’ah in 45 min (Madinah)', 'Jumu’ah — the Haram fills 1–2 hours before. Head out with wudu.', 'Head out with wudu — the Haram fills early. May it be accepted.', 'Asr in 15 minutes', 'Jumu’ah in 45 minutes', 'Medicine time',
+    const NOTES = ['You fly tomorrow — save a backup of your checklists and duas', 'Last backup today — save your journal and counts', 'Last backup yesterday — save your journal and counts', 'Last backup 20 days ago — save your journal and counts', 'Umrah recorded — save a backup so the keepsake is safe', 'Hajj recorded — save a backup so the keepsake is safe', 'Asr in 15 min (Makkah)', 'Asr in 15 min (Madinah)', 'Jumu’ah in 45 min (Makkah)', 'Jumu’ah in 45 min (Madinah)', 'Jumu’ah — the Haram fills 1–2 hours before. Head out with wudu.', 'Head out with wudu — the Haram fills early. May it be accepted.', 'Asr in 15 minutes', 'Jumu’ah in 45 minutes', 'Medicine time',
       // where the prayer times came from: which one shows depends on whether the timetable could be fetched during the crawl
       '✓ Umm al-Qura (live)', 'Umm al-Qura (cached)', 'Computed · ±2 min · follow the adhan', 'Makkah time', 'Madinah time', ' · computed ±2 min', ' · cached'];
     // the Sources note that only a translated app shows
