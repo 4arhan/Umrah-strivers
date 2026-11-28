@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "2se8vc", "what": "« la station est valide assis, allongé ou endormi » left the adjectives hanging, so they read as agreeing with « la station »; now « la station est valide que l'on soit assis, allongé ou endormi »."},
+  {"h": "pql44d", "what": "The bare « la cohue des Jamarat » broke the term sheet, which uses stèles for the pillars and « le complexe des Jamarat » for the site; now « la cohue du complexe des Jamarat », as the other batches have it."},
+  {"h": "1joowt7", "what": "The stat label « Marche en adoration » read as a calque and did not say that the value is a distance in km; now « Distance parcourue en adoration (estimation) »."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}
