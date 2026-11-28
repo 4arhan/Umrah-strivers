@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "4i5sji",
+   "what": "Muslim 2733 has no text from the API, so the angel's words \"Amin, and for you the same\" (আমীন, আর তোমার জন্যও অনুরূপ) could not be read against the Arabic. The translation follows the English and matches the wording usually quoted for this hadith (آمِينَ وَلَكَ بِمِثْلٍ), but that was not checked from the sources."
+  }
+ ]
+}

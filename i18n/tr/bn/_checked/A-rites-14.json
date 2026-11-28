@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1izjr7f",
+   "what": "'the Hanafis and Malikis still require a dam or fidyah for some changes' was তবে হানাফীগণ ও মালিকীগণ ... এখনও দম বা ফিদিয়া দিতে বলেন. এখনও reads as 'even now / to this day', not the contrastive 'still', and দিতে বলেন ('they tell you to give') is weaker than 'require'. It now reads হানাফী ও মালিকীদের মতে ... তবুও দম বা ফিদিয়া দিতে হবে, which is the sheet's wording for 'is owed' and matches how the pack translates the same idea elsewhere."
+  },
+  {
+   "h": "1rut39b",
+   "what": "The same sentence as 1izjr7f, with the same error. Corrected the same way."
+  },
+  {
+   "h": "1gffbfa",
+   "what": "In 'those who could not make it' the verb was honorific (যারা ... পারেননি) but the pronoun that refers back to it was plain (তাদের). It now reads যারা ... পারেনি, the plain form the sheet uses for a generic person in a ruling."
+  },
+  {
+   "h": "1h209m0",
+   "what": "Same agreement fix: যে হাজী ... করেন, তাকে is now যে হাজী ... করে, তাকে."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1h209m0",
+   "ref": "quran:2:196",
+   "issue": "The English says the hady 'is owed by a pilgrim doing Tamattu' or Qiran (Quran {1})'. The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». The hady for Qiran comes from the majority's reading of the verse, not from its wording. Earlier batches reported the same point for similar lines. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

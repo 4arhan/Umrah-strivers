@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1p0kq4o",
+   "what": "The same agreement fix as A-rites-14 1gffbfa: যারা সময়মতো যেতে পারেননি, ... তাদের is now যারা সময়মতো যেতে পারেনি, ... তাদের."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1qxfd8v",
+   "ref": "bukhari:1556",
+   "issue": "After quoting Aishah, the English concludes 'Tamattu' = two sa'is; Qiran and Ifrad = one'. The narration speaks only of those who entered ihram for Umrah and of «وَأَمَّا الَّذِينَ جَمَعُوا الْحَجَّ وَالْعُمْرَةَ فَإِنَّمَا طَافُوا طَوَافًا وَاحِدًا». It says nothing about Ifrad. It also does not say that the tawaf after Mina was between Safa and Marwah («ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى»), so '[between Safa and Marwah]' inside the quotation is a reading of the text. The translation keeps the English bracket as a gloss, as earlier batches did."
+  }
+ ],
+ "unsure": []
+}

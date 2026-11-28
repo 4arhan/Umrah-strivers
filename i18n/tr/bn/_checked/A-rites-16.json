@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "l7s54v",
+   "what": "'till he did the rami of the Jamrah [al-Aqabah]' was জামরাতে [আকাবায়] রমি করা পর্যন্ত. The bracket followed the noun as a second locative ('at the jamrah [at Aqabah]'), and জামরাতে is easily misread as জামারাত (the plural). It now reads [আকাবার] জামরায় রমি করা পর্যন্ত. Checked against Bukhari 1685: «لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
