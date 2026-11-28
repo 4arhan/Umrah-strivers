@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {"h": "1vnmu0h", "what": "The bus stop name added «شارع» to 'Sultanah', which the English does not have, and did not match the same stop on the tour card (B-places-02 14dwkhk: «سلطانة / طريق أبي بكر الصديق»). It now matches: «سلطانة / طريق أبي بكر الصديق»."},
+  {"h": "10ldh5w", "what": "The Maps search names (PLACES.q) put an Arabic comma between the place and the city, while the 40 PLACES.q lines already checked in B-places-02 use the plain 'place city' form («مسجد القبلتين المدينة المنورة»). Changed here and in 1224g2o, 1t2vb3s, 1fbn4el, 1im2uln, 1nhu4f9 and h62zuk, so the field reads the same throughout. The wording itself was right."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "2vx83x", "what": "'G{1}' / 'R{1}' (2vx83x, 126umvo) are the green and red route stop codes in PLACES.stop. They are rendered «أخضر {1}» / «أحمر {1}». I could not find them shown on any screen (the badge shows 'Stop {1} · Green', translated in B-places-02), so I kept them. They are short and clear, but because the key is just a letter and a number, any other on-screen text such as 'G2' would get the same translation."}
+ ]
+}
