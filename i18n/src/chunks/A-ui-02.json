@@ -662,7 +662,7 @@
  {
   "h": "1gdy5o2",
   "k": "The Kaaba",
-  "c": "KIDSQ.o"
+  "c": "#kqo-0"
  },
  {
   "h": "1bkkvvm",
@@ -672,7 +672,7 @@
  {
   "h": "1wkts5s",
   "k": "A castle",
-  "c": "KIDSQ.o"
+  "c": "#kqo-1"
  },
  {
   "h": "exbbsc",
@@ -702,7 +702,7 @@
  {
   "h": "1hpuumx",
   "k": "Uhud",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "tirmidhi:889"
   ]
@@ -710,7 +710,7 @@
  {
   "h": "16ih0hf",
   "k": "A big tent",
-  "c": "KIDSQ.o"
+  "c": "#kqo-2"
  },
  {
   "h": "ws43l1",
@@ -741,7 +741,7 @@
  {
   "h": "1790b41",
   "k": "Taif",
-  "c": "KIDSQ.o",
+  "c": "#kqo-2",
   "refs": [
    "tirmidhi:889"
   ]

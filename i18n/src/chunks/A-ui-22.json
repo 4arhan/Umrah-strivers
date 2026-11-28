@@ -1,0 +1,42 @@
+[
+ {
+  "h": "1h598ku",
+  "k": "References checked again",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "1c4yfm9",
+  "k": "The hadith and Quran references were read again against their Arabic texts. Where a line said more than its source, quoted it loosely or gave the wrong number, it has been corrected.",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "1j7g615",
+  "k": "Hajj recorded — save a backup so the keepsake is safe",
+  "c": "toast"
+ },
+ {
+  "h": "iurssy",
+  "k": "Last backup today — save your journal and counts",
+  "c": "toast"
+ },
+ {
+  "h": "ssbdgl",
+  "k": "Last backup yesterday — save your journal and counts",
+  "c": "toast"
+ },
+ {
+  "h": "gp4v3i",
+  "k": "Last backup {1} days ago — save your journal and counts",
+  "c": "toast"
+ },
+ {
+  "h": "1hink8p",
+  "k": "Umrah recorded — save a backup so the keepsake is safe",
+  "c": "toast"
+ },
+ {
+  "h": "2k9513",
+  "k": "You fly tomorrow — save a backup of your checklists and duas",
+  "c": "toast"
+ }
+]
