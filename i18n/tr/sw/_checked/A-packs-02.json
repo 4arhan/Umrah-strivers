@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "139elm0",
+   "what": "\"The Prophet forbade the man in ihram the turban and the hooded cloak\" was rendered with the gender-neutral \"mwenye ihramu\", which reads as any person in ihram, women included, although women keep their heads covered. Restored \"mwanamume mwenye ihramu\"."
+  },
+  {
+   "h": "i8jfom",
+   "what": "\"drink water at once\" was \"kunywa maji mara moja\", which can also be read as \"drink water once\", and the same line already uses \"mara moja\" for \"all at once\". This is the line that tells a dizzy fasting pilgrim to drink, so it is now \"papo hapo\". The broken conditional \"Ukihisi ... au huwezi kusimama\" is now \"au ukishindwa kusimama\"."
+  },
+  {
+   "h": "s6nhdm",
+   "what": "Heatstroke first aid: \"mhamishie kivulini\" is the applicative form (move something to or for him), not \"move him\". Now \"mhamishe kivulini\". \"cool the person hard\" was \"kwa nguvu\" (by force), now \"kwa bidii\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1fj8r93",
+   "ref": "muslim:1299",
+   "issue": "The line says that on the 10th the Prophet ﷺ stoned Jamrat al-Aqabah in the forenoon, and on the later days after midday. The Arabic stored for muslim:1299 is Jabir: \"رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ\". It is only about the size of the pebbles and has no ضُحًى and no إِذَا زَالَتِ الشَّمْسُ. The stored English belongs to another narration under the same number (رَمَى رَسُولُ اللَّهِ ﷺ الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ). That narration supports the line, but it is not the Arabic in i18n/src/hadith.json. The Arabic entry needs replacing."
+  }
+ ],
+ "unsure": []
+}
