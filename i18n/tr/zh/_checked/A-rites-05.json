@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1jkvsmg",
+   "what": "\"Besides after the prayers, you may say it at any time\" was rendered 除了在礼拜之后，这几天里任何时候都可以念大赞, which a Chinese reader takes as \"except after the prayers\" (除了…都 excludes). That inverts the meaning. Changed to 不仅在礼拜之后，这几天里任何时候都可以念大赞."
+  },
+  {
+   "h": "1a9dxde",
+   "what": "\"Its time:\" (the deadline for slaughtering the hady) was a bare 时间： straight after the sentence on the three-plus-seven-day fast, so it read as the deadline for the fast. Changed to 献牲的时间：."
+  },
+  {
+   "h": "1x54ep2",
+   "what": "他向真主希望 is ungrammatical (希望 takes no 向 object) for أَحْتَسِبُ عَلَى اللَّهِ. Changed to 他寄望真主让这天的斋戒为前一年和后一年赎罪."
+  },
+  {
+   "h": "1qnvfq2",
+   "what": "\"some did fast it\" (وَقَدْ صَامَ بَعْضُ أَهْلِ الْعِلْمِ يَوْمَ عَرَفَةَ بِعَرَفَةَ) used 一些学者 and a bare 封了斋. Changed to the term-sheet form 部分学者, with the day named: 部分学者封了这天的斋."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "The line cites the Quran for a hady being owed for both Tamattu and Qiran. The verse names only tamattu: فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. Qiran is included only by the majority reading, and other lines of the app say so (\"covers both by the majority view\"). The verse also limits this with ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ, which the line leaves out while saying the hady is owed by any such pilgrim."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1edt9v",
+   "what": "The line says he shortened the four-rakah prayers to two in Mina, citing Bukhari {1}, {2}, {3} and Muslim {4}. Refs give text for only two of these, and neither mentions shortening. Bukhari 1653 only says where he prayed (أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى). Muslim 1218 only lists the prayers (فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ). The shortening presumably comes from the other two Bukhari numbers, which have no text in refs, so I could not check it. The translation is faithful to the English."
+  }
+ ]
+}
