@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1ak8vwh",
+   "ref": "ibnmajah:1412",
+   "issue": "The title 'Masjid Quba — an Umrah every visit' says a visit is an Umrah. The Arabic gives the reward like that of an Umrah, and only to one who purified himself at home, then came and prayed there: «مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ». 'كَأَجْرِ عُمْرَةٍ' (like the reward of an Umrah) and the conditions are missing from the title. The French follows the English (« une Omra à chaque visite ») and matches B-learn-06 150fe9c."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1cd8m3p",
+   "what": "'Family at home' is « Famille au pays » here and in A-ui-10 (14u3ntd, o79lq5), which is the same lost card. A-ui-06 1nz5av2 has « Famille restée à la maison ». Both are correct French, but the term sheet should settle on one. 'Au pays' can also be read as the family's country of origin. I left it as it is to match A-ui-10. The same goes for xhuy06."
+  }
+ ]
+}

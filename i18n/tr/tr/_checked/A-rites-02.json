@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "rnuele",
+   "what": "The Maliki ruling 'it must include a moment after sunset' was given as the advisory -mAlIdIr (içermelidir). The term sheet uses gerekir for 'must' when it states a ruling. It now reads: Malikilere göre vakfenin güneş battıktan sonraki bir anı da içermesi gerekir."
+  },
+  {
+   "h": "by7yn6",
+   "what": "'stay within the signs' was rendered word for word as 'levhaların içinde kalın' (stay inside the signs), which does not read as Turkish. It now reads 'levhaların gösterdiği sınırın içinde kalın' (stay inside the boundary the signs mark)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "23u22j",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself: وَهْوَ مُتَضَمِّخٌ بِطِيبٍ. He is given two orders: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ (wash the perfume off you three times, and take off the cloak). 'Simply told to remove it' leaves out the washing. The narration does support the point being made, that no fidyah was ordered. The same entry in the app's quiz (data.js) already says 'take it off and wash off the scent'."
+  }
+ ],
+ "unsure": []
+}
