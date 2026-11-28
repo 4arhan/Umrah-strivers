@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "1qen80b", "what": "The Hanbali size rule 'theirs should be \"bigger than a chickpea and smaller than a hazelnut\"' was rendered with باید (must), which makes the ruling stronger. Now شایسته است, the term sheet's word for 'should'."},
+  {"h": "1asxdil", "what": "'then that day's' (the day on which you make up the stoning) was «سپس جمرات همان روز». Right after «روزی که از دست رفته» this can be read as the missed day, which would get the make-up order wrong. Now «سپس جمرات روز جاری»."},
+  {"h": "1a8l39d", "what": "'First day of tashriq' was «روز اول تشریق». Every other batch in the pack says «روز اول ایام تشریق». Made the same for consistency."},
+  {"h": "yq5yeb", "what": "'Second day of tashriq' was «روز دوم تشریق». Now «روز دوم ایام تشریق», as in the rest of the pack."},
+  {"h": "2ts3bx", "what": "The printed card had the same mismatch (with umynoh). Both now say «روز اول/دوم ایام تشریق»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

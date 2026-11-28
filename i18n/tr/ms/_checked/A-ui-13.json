@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "ar09rv",
+   "what": "\"daripada penyedia yang dilesenkan oleh kementerian sahaja\" put 'only' at the end, where it can be read as 'licensed by the ministry alone'. The English warns to book only from licensed providers; moved to \"hanya daripada penyedia yang dilesenkan oleh kementerian\"."
+  },
+  {
+   "h": "18kslzu",
+   "what": "\"nombor hotel dan rombongan\" can be read as the group's ID number. The item sits under the phone-charging step and means phone numbers: now \"nombor telefon hotel dan rombongan\"."
+  },
+  {
+   "h": "o4vmg5",
+   "what": "The app's \"Why?\" button is \"Mengapa?\" elsewhere in the pack (A-rites-09), but this line had \"jawapan \\\"Kenapa?\\\"\"; now \"penjelasan \\\"Mengapa?\\\"\". Also \"tidak pernah hilang kiraan\" (have never lost count) changed to \"tidak akan hilang kiraan\" (so you never lose count)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "6x5w9c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says one prayer in the Haram \"is worth {1} prayers elsewhere\". The Arabic says \"وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ\": better than (أَفْضَلُ مِنْ) a hundred thousand prayers, not equal to them. It also names al-Masjid al-Haram (الْمَسْجِدِ الْحَرَامِ). This is a small wording point. The Malay (\"bernilai {1} solat\") follows the English."
+  }
+ ],
+ "unsure": []
+}

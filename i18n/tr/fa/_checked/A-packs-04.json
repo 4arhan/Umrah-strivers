@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1yhof7l",
+   "what": "«فقط وقتی ... که مطمئنید قند خونتان افتاده است» used the spoken «قند افتادن» and turned 'known' into 'sure'. It is now «که می‌دانید قند خونتان پایین است», which keeps 'known' and matches the phrase it explains (1ijhp4o «قند خونم پایین است»)."
+  },
+  {
+   "h": "180mivk",
+   "what": "Had the same problem as 1yhof7l. It is now «فقط وقتی می‌دانید قند خونتان پایین است»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1rkoq08",
+   "ref": "tirmidhi:889",
+   "issue": "The English calls Arafah 'the biggest day of Hajj'. The cited text says «الْحَجُّ عَرَفَةُ», which makes the standing at Arafah the core of Hajj. It does not call it the biggest day and says nothing about making dua. In the Sunnah, «يَوْمُ الحَجِّ الأَكْبَرِ» is the Day of Nahr (Bukhari 1742, said on يوم النحر), so 'biggest day of Hajj' can be read against the sources. 'the most important day' or 'the heart of Hajj' would match «الحج عرفة». The Persian follows the English faithfully («بزرگ‌ترین روز حج»)."
+  }
+ ],
+ "unsure": []
+}

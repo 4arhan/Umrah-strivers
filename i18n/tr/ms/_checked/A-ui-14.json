@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "12aeyn7", "what": "The \"— show full screen\" ending used paparkan; the matching phrase-card labels use tunjukkan dalam skrin penuh, so it now does too."},
+  {"h": "r3wvas", "what": "The Jumu'ah prayer switch was worded differently from its sibling label for the other prayers ({P1} {1}, ketik apabila sudah ditunaikan secara berjemaah). It now uses the same wording."},
+  {"h": "13plwfq", "what": "\"rest\" was berehat; the visible text of the same Muzdalifah card uses rehat ({P1} + {P2} · rehat · batu), so it now matches."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

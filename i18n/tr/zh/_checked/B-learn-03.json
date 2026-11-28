@@ -1,0 +1,63 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {
+   "h": "1i0c5a",
+   "what": "\"one of only three mosques worth travelling to\" was rendered 那里有仅有的三座值得专程前往的清真寺之一, which is not grammatical Chinese (\"there is one of the only three mosques\"); now 那里的清真寺是仅有的三座值得专程前往的清真寺之一."
+  },
+  {
+   "h": "1thme6g",
+   "what": "Muslim 1378 (لا يصبر على لأواء المدينة) was 凡坚忍麦地那艰难的人, which uses 坚忍 as a verb with an object and reads as broken; now 凡耐心忍受麦地那艰难的人. Checked against the Arabic: intercessor or witness on the Day of Resurrection is kept."
+  },
+  {
+   "h": "106vaus",
+   "what": "\"Bring Ajwa home as your gift\" was 作为您的礼物, which reads as a gift for the reader; the English means a gift to take home for others. Now 请把阿吉瓦椰枣作为礼物带回家。"
+  },
+  {
+   "h": "exccdf",
+   "what": "\"a free timed permit\" was 限时段许可证, which is not a Chinese phrase; now 分时段许可证, as A-plan-03 writes the same Rawdah permit."
+  },
+  {
+   "h": "1skkf76",
+   "what": "\"reflect on what they gave for the deen that reached you\" was 为这一传到您这里的宗教付出了什么, which reads clumsily; now 为了让这一宗教传到您这里，他们付出了什么. The other three fixes are wording only: 1ciq3qj (带来第一次开戒 changed to 才算第一次开戒), 6v7xnb (平静 changed to 清静 for a floor that is less crowded) and 8vpk0f (集体礼 changed to 参加集体礼拜, the term-sheet phrase)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "pvjfa0",
+   "ref": "bukhari:1755",
+   "issue": "The English cites Bukhari for \"not menstruating or postnatal sisters\". The Arabic names only the menstruating woman: إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ. Postnatal bleeding (النفساء) is not in the text and comes from analogy. The current data.js already reads \"not menstruating sisters (Bukhari 1755), and postnatal sisters likewise\", so this chunk may be older than the app."
+  },
+  {
+   "h": "wxgxcx",
+   "ref": "bukhari:1757",
+   "issue": "The cited text supports waiting for ifadah: أَحَابِسَتُنَا هِيَ ... فَلاَ إِذًا (the Prophet would have waited for Safiyyah). It says nothing about the Hajj being complete or about nothing being owed if the tawaf comes after the 13th. That part is a fiqh conclusion, not the hadith."
+  },
+  {
+   "h": "1f49yrx",
+   "ref": "bukhari:1755",
+   "issue": "The quoted words \"No one should depart until the last thing he does is the House\" are Ibn Majah 3070 (لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ). Bukhari 1755 has only Ibn Abbas's report أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ, not these words of the Prophet. data.js now cites Muslim 1327 in its place."
+  },
+  {
+   "h": "1skkf76",
+   "ref": "bukhari:4083",
+   "issue": "The English puts \"Uhud is a mountain that loves us\" inside quotation marks. The cited narration says هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ (\"This is a mountain...\"). It means Uhud from its context and chapter, but the name is not in the quoted words. This is minor."
+  },
+  {
+   "h": "1vf02r7",
+   "ref": "quran:9:108",
+   "issue": "The verse says لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ and does not name Quba. Calling Quba the mosque \"founded on taqwa\" is a tafsir view: a narration in Muslim identifies it with the Prophet's Mosque. This is minor."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "106vaus",
+   "what": "sihr (سِحْرٌ) is 魔术. That is Ma Jian's word and B-quiz-07 uses it too, so I kept it. In everyday modern Chinese, though, 魔术 means stage conjuring, and 巫术 would be clearer. The term sheet has no entry for it. A pack-wide decision is needed (B-learn-03 106vaus, B-quiz-07 tzs30m)."
+  },
+  {
+   "h": "18l0v0t",
+   "what": "The heading \"For sisters\" is 写给姐妹们. I kept it because B-learn-06 12rilp sends readers to “写给姐妹们”. But A-ui-16 1ba9vpi has 阅读 · 写给姐妹, and the term sheet gives 姐妹 for a heading. The pack should settle on one form."
+  }
+ ]
+}

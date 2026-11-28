@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1asxdil", "what": "Used 'o gün' both for the missed day (in the parenthesis) and for the day you are stoning on ('o günün kendi cemreleri'), so a pilgrim could not tell which day 'only Aqabah if it was the {1}th' and 'then that day's' refer to; also 'Akabe' alone for Jamrat al-Aqabah. Now: 'kaçırılan gün {1} Zilhicce ise yalnızca Akabe cemresi', 'sonra ertesi günün kendi cemreleri'."},
+  {"h": "b9beoo", "what": "'a dam is owed by all' was 'hepsine göre' (according to all of them) with no clear antecedent, readable as the days of stoning; now 'bütün mezheplere göre'. The cross-reference to the section 'Not sure how many you have thrown' did not match that heading's Turkish ('Kaç taş attığınızdan emin değilsiniz', A-ui-12), so the pilgrim could not find it; now it quotes the heading exactly."},
+  {"h": "11cbshl", "what": "Sentence-initial 'el-Muğni'ye' must be capitalised per TDK: 'El-Muğni'ye göre'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

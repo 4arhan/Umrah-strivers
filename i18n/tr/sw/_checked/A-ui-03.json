@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "17iqgsa", "what": "Muslim 1350 (فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ): the comma before the subjunctive 'asiseme ... wala asitende' made the condition read as a command ('whoever comes, let him not speak obscenely'), so the promise of returning sinless seemed to be for everyone who comes. Now 'Anayekuja kwenye Nyumba hii na asiseme maneno machafu wala asitende uovu, hurudi ...', where na + subjunctive keeps it a condition, as in the Arabic."},
+  {"h": "q4lsub", "what": "'Be out of Mina before sunset' had become 'Toka Mina' (leave Mina), which can be read as setting off before sunset. The ruling is about having crossed the boundary. Now 'Toka nje ya Mina kabla jua halijazama', the wording the other Swahili batches use."}
+ ],
+ "source_issues": [
+  {"h": "drloe2", "ref": "bukhari:1773", "issue": "Right after the citation the line adds '— minor sins; major sins need sincere tawbah'. The cited text says only الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا, with no limit to minor sins. The limit is the scholars' reading, taken from other narrations. Because it sits next to the citation, it reads as part of what Bukhari says; it could be marked as the scholars' explanation. The translation follows the English faithfully."}
+ ],
+ "unsure": []
+}

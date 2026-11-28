@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 10,
+ "serious": [
+  {
+   "h": "1o9byhr",
+   "what": "'They will not count against you' was the calque «Это не будет засчитано против вас», which is not natural Russian for the excused-day sheet. It is now «Это не будет считаться вашим упущением.», which covers both the ruling and the app's tracking."
+  },
+  {
+   "h": "av80cf",
+   "what": "'no target' under the big counter (also 1qb0wow) was «без цели». Beside the dua of Arafah that reads as 'aimless, without purpose'. It is now «без заданного числа», as A-ui-07 already writes 'no target' (заданного числа нет)."
+  },
+  {
+   "h": "15votgn",
+   "what": "'adhkar, dhikr' was «азкары, зикр». The term sheet and the Daily list rows that this sentence says still count ('Morning adhkar' = Утренние зикры) write adhkar as зикры. It is now «зикры, поминание Аллаха», which keeps the two English words apart without writing 'зикры, зикр'."
+  },
+  {
+   "h": "6dx7i6",
+   "what": "In the 'one' form (used for 1, 21, 31 …) the second sentence read «Хранится … чтобы её сохранить», which is wrong for 21 or 31 journal lines. It now reads «Записи хранятся … чтобы их сохранить», which fits every count."
+  },
+  {
+   "h": "1u0j9hg",
+   "what": "'paced to your departure' was «в темпе, рассчитанном к вашему вылету», which is not idiomatic and stacked «в тесте в темпе». It is now «…; темп рассчитан на время до вашего вылета». d9vk2v got the same fix ('…и до дней хаджа')."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "y4ticq",
+   "what": "'Hady and udhiyah: not the same' is «Жертвенное животное и курбан: не одно и то же», which follows the term sheet (hady = жертвенное животное) and matches A-ui-11 and A-ui-12. But the udhiyah is also a sacrificial animal, so the heading's contrast is weaker in Russian than in English. The sheet might allow «хадй» or «жертвенное животное хаджа» in a line that sets the two side by side. I did not change it."
+  },
+  {
+   "h": "1o4w7vq",
+   "what": "'at {1} am' (the app fills in 2) is «в {1} ч ночи». The sheet's rule says am = утра, but 'в 2 утра' reads wrongly in Russian. I kept ночи, the same call made in A-plan-01."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1n88b0r", "what": "The sentence after Safiyyah's question was left as a fragment (直到有人告诉他，她已经做过了。): a sentence that starts with 直到 and has no main clause. Rewritten as 后来有人告诉他，她已经做过了。, which matches قالوا إنها قد أفاضت."},
+  {"h": "1q0hm66", "what": "带香料长袍 was ungrammatical (the 的 was missing) and awkward as the subject. Now 一名男子穿着涂了香料的长袍，他只是被吩咐……, which also matches how the same hadith is worded in the other zh batches."},
+  {"h": "ux53ym", "what": "熏染过 (\"fumigated, influenced\") was the wrong word for clothes touched by saffron or wars (مسه الزعفران أو ورس). Now 染香的衣服 (scented clothes)."},
+  {"h": "wbr8c3", "what": "The Companions' question used 吉哈德 as a bare verb after 在真主的道路上. Now 连在真主道路上的吉哈德也不如吗？, a noun phrase as in ولا الجهاد في سبيل الله."},
+  {"h": "bokls9", "what": "剃头发 used instead of the term sheet's 剃发 for shaving."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The quotation \"performed another tawaf (between Safa and Marwah) after returning from Mina\" is not what this Arabic says. The Arabic is ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى (\"one tawaf\"). It has no \"another\" and does not name Safa and Marwah: the bracket is the English translator's gloss, placed inside the quotation marks. A second sa'i for the Tamattu' pilgrim is stated outright in bukhari:1572, but that narration is Ibn Abbas, not Aishah: فَإِذَا فَرَغْنَا مِنَ الْمَنَاسِكِ جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ."},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "\"Exceeded only by Masjid al-Haram\" goes beyond the text. The Arabic is خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ: it only exempts al-Masjid al-Haram from the comparison and does not say that a prayer there is worth more. That comes from other narrations, such as Ibn Majah and Ahmad."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited Arabic is only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ. It mentions neither Hamza nor \"the seventy martyrs\", yet the line puts them straight after \"Bukhari {1} —\"."},
+  {"h": "1fsal6v", "ref": "muslim:1305", "issue": "The whole sequence is given to Anas, but his narration ends with the barber: أَتَى الْجَمْرَةَ فَرَمَاهَا ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ. It never says he rode to the House. \"Then rode to the House\" comes from Jabir in muslim:1218: ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ."},
+  {"h": "okna68", "ref": "bukhari:1685", "issue": "Minor. The Arabic is لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ (\"the Jamrah\"). \"Of Jamrat al-Aqabah\" is the English translator's bracketed gloss, placed inside the quotation marks. The identification is right, since only al-Aqabah is stoned on the Day of Nahr."},
+  {"h": "1u47lob", "ref": "bukhari:1685", "issue": "Minor, as in okna68. bukhari:1685 and muslim:1282 both read حَتَّى رَمَى الْجَمْرَةَ. \"Jamrat al-Aqabah\" inside the quotation is a gloss, not the Arabic wording."},
+  {"h": "18890kg", "ref": "bukhari:5779", "issue": "Minor. The Arabic is مَنِ اصْطَبَحَ بِسَبْعِ تَمَرَاتٍ عَجْوَةٍ لَمْ يَضُرَّهُ ذَلِكَ الْيَوْمَ سَمٌّ وَلاَ سِحْرٌ and says nothing of Madinah. \"Of Madinah\" is true of Ajwa, but this narration does not say it."}
+ ],
+ "unsure": [
+  {"h": "z3qb1w", "what": "The line cites \"Bukhari {1}, {2}\" but refs give only bukhari:1778. Its Arabic says أَرْبَعٌ yet names only three: عُمْرَةُ الْحُدَيْبِيَةِ, the following year's (عُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ, not named al-Qada), and عُمْرَةُ الْجِعْرَانَةِ. The fourth, \"the one with his Hajj\", must rest on the second number, which I could not see, so I could not confirm it."}
+ ]
+}

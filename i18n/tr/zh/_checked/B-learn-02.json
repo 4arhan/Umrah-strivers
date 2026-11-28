@@ -1,0 +1,62 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {
+   "h": "1ue1yzs",
+   "what": "\"pointing to it from afar with a takbir\" was 从远处向它举手示意并念大赞. 举手 (raising the hand) is in neither the English nor the cited Arabic, which says he pointed with an object he had: أَشَارَ إِلَيْهِ بِشَىْءٍ كَانَ عِنْدَهُ وَكَبَّرَ. Changed to 从远处指向它并念大赞."
+  },
+  {
+   "h": "19is68w",
+   "what": "\"Marriage contracts or proposals ... the Hanafis hold a contract made in ihram valid\" used 缔结婚约 and 婚约有效. In mainland usage 婚约 is an engagement, so the line read as \"getting engaged or proposing\", and the Hanafi ruling read as \"an engagement made in ihram is valid\". The nikah itself was lost. Changed to 缔结婚姻 and 受戒期间缔结的婚姻有效. Made the same change in 1ipki9o (\"the marriage contract and hunting\")."
+  },
+  {
+   "h": "a7ll9d",
+   "what": "\"hunting or cutting its plants is forbidden to everyone\" was 任何人都禁止狩猎或砍伐那里的植物. That reads as \"everyone forbids\", and 砍伐 does not go with 植物. The Arabic names grass and trees (لاَ يُخْتَلَى خَلاَهَا، وَلاَ يُعْضَدُ شَجَرُهَا). Changed to 狩猎或砍伐那里的草木对任何人都是禁止的，无论是否处于受戒状态."
+  },
+  {
+   "h": "hem2b5",
+   "what": "Two miqat lines (hem2b5, 1qq7wga) used 从…前来者, but the other lines of the same on-screen list (B-learn-01) use 来自…的人. The compressed 东来航班 was also unclear. Made them match: 来自内志、塔伊夫和阿联酋的人，以及大多数从东方飞来的航班 and 来自也门和南方的人."
+  },
+  {
+   "h": "1cefkdh",
+   "what": "\"as your dates approach\" was 临近您的日期时, which is unnatural (it is not clear whose date or which date). Changed to 临近行程日期时, as the same advice reads in A-plan-03."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "xgttbf",
+   "ref": "bukhari:1653",
+   "issue": "The English says Dhuhr to Fajr at Mina on the 8th are \"shortened not combined (Bukhari {2}, {3})\". Bukhari 1653 says only where Dhuhr and Asr were prayed on Tarwiyah: أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى. It says nothing about shortening, about not combining, or about Maghrib, Isha and Fajr. The second number (1655 in data.js) has no refs entry. In i18n/src/hadith.json its text is صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم بِمِنًى رَكْعَتَيْنِ. That supports shortening at Mina, but it does not name the 8th or say the prayers were not combined."
+  },
+  {
+   "h": "rwudrb",
+   "ref": "bukhari:1607",
+   "issue": "The English cites this hadith for tawaf and sa'i being fully valid in a wheelchair, in the electric carts and on the upper floors. The text covers only tawaf while riding: طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ. It does not mention sa'i or upper floors; those rest on analogy. data.js now reads \"(riding: Bukhari 1607; Muslim 1273)\", so this chunk's English is out of date."
+  },
+  {
+   "h": "12014pl",
+   "ref": "bukhari:1691",
+   "issue": "Minor. The English cites this narration for Qiran as \"what the Prophet ﷺ himself did\". Ibn Umar's own word is tamattu': تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ ... فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ. Calling it Qiran is the scholars' reading of that word. Staying in ihram because of the hady is in the text: ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ."
+  },
+  {
+   "h": "uyxg4g",
+   "ref": "ibnmajah:3038",
+   "issue": "Minor. The line cites this narration for delegating the stoning of elderly or unwell adults to someone who has already stoned for himself. The text is only about children: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. It does not mention unable adults or a deputy who has stoned for himself. data.js now adds \"the Companions stoned on behalf of the children\", so this chunk's English is out of date."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "19is68w",
+   "what": "\"Marriage contract\" is not on the term sheet. I changed it to 缔结婚姻 here and in 1ipki9o, because 婚约 reads as an engagement. Checked batches still use 缔结婚约 for the same thing: A-rites-03 ksr7es, A-rites-04 6lpi2v, A-rites-07 1n956j and s4f36s. A term-sheet entry should settle one form across the pack."
+  },
+  {
+   "h": "1ue1yzs",
+   "what": "The term sheet fixes 举手示意 for \"gesture to it from afar\". This line says \"pointing\" and cites Bukhari 1613, where he pointed with an object (بِشَىْءٍ كَانَ عِنْدَهُ). So I used 指向它 rather than the sheet phrase. The sheet owner should confirm this exception for lines that cite this narration."
+  },
+  {
+   "h": "5rt4sw",
+   "what": "\"Haramain Rail\" here is the name of an app. Following the term sheet it is 麦麦高铁, which names the train. The app may be listed under a Latin name in the stores, so a reader searching for 麦麦高铁 may not find it. I left it as it is."
+  }
+ ]
+}

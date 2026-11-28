@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "azmzx",
+   "what": "'if you walk, stay within the signs' was put word for word as 'levhaların içinde kalın' (stay inside the signs), which does not read as Turkish and does not say clearly that the pilgrim must stay inside the boundary. It now reads 'levhaların gösterdiği sınırın içinde kalın' (stay inside the boundary the signs mark). This matches the wording the A-rites-02 check settled on for the same sentence."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1nmv08",
+   "ref": "bukhari:1679",
+   "issue": "Minor. The English cites the narration for 'Asma stoned before Fajr', as proof that stoning before Fajr time is valid. The narration says she left once the moon had set («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stoned the Jamrah, and then went back and prayed Subh at her lodging («حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»). Her servant says only that they had come in the dark («غَلَّسْنَا»). So the text shows she stoned before she prayed Fajr, while it was still dark. It does not say outright that dawn had not yet broken; the schools draw that conclusion from it. Also, the permission she cites is for the women in litters («أَذِنَ لِلظُّعُنِ»), not for 'the weak' in general. The Turkish follows the English ('imsak vaktinden önce')."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "cmsqa7",
+   "what": "«رمی را از پس از نیمه‌شب جایز می‌دانند» was a clumsy double preposition in the ruling on the weak who leave Muzdalifah early. Changed to «از نیمه‌شب به بعد», which matches «فقط از طلوع فجر» in the next clause. The meaning was right before; this is a wording fix only."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "Aishah's words are only «إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ ... يَعْنِي بِالأَبْطَحِ», a stopping place so that his departure (لِخُرُوجِهِ) would be easier. That supports 'convenience, not a rite'. The text does not say 'on the way into Makkah': the reason it gives is his leaving. It also does not call the stop a sunnah. «إنما كان منزل» says it was merely a camp."
+  }
+ ],
+ "unsure": []
+}

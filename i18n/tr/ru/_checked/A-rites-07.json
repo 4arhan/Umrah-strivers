@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "13mckqq", "what": "'your body is carrying you through five days of worship' was rendered «ваше тело проводит вас через пять дней поклонения». That is a word-for-word calque, and «проводит» can also be read as 'spends'. Now «вашему телу предстоит выдержать пять дней поклонения». The reason for eating and sleeping is unchanged."},
+  {"h": "op5wkq", "what": "The heading 'The sunnah order: rami→hady→halq→tawaf al-ifadah' read «Сунна — такой порядок: …» ('The sunnah is this kind of order'), which is awkward for a heading. Now «Порядок по Сунне: …», the same wording the checked A-rites-04 line 9nszfe uses. The arrows and the terms are unchanged."},
+  {"h": "1lovbda", "what": "'stuck in a departing bus inside the boundary' was «в пределах границы» ('within the limits of the boundary'), which does not read naturally and does not say whose boundary. Now «в пределах Мины», which matches the sentence before it."},
+  {"h": "kraumm", "what": "The verse range 'Quran {1}-{2}' kept the English hyphen. The term sheet asks for an en dash between two placeholders in a range, so it is now «Коран, {1}–{2}». The whole line 1krl0ir got the same fix so that the piece and the line match."}
+ ],
+ "source_issues": [
+  {"h": "cmsqa7", "ref": "bukhari:1679", "issue": "The line cites this narration for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak who left Muzdalifah early'. The narration does not mention midnight. Asma' waits for moonset («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stones («حَتَّى رَمَتِ الْجَمْرَةَ»), and then prays Subh at her lodging («ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»). The permission she reports is for the women in litters («إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ»), not for 'the weak' in general. The text supports stoning before Fajr, after moonset. The midnight limit and the wider group come from the schools, not from the text. The Russian follows the English. The ru check of A-rites-04 (18quxyb) reported the same thing."},
+  {"h": "1h8c67x", "ref": "bukhari:1765", "issue": "The line says the Prophet ﷺ rested at al-Muhassab (al-Abtah) 'on the way into Makkah' and calls the stop 'a sunnah of convenience'. Aishah's words are «إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ ... يَعْنِي بِالأَبْطَحِ»: it was only a stopping place, used so that his departure (خُرُوجِهِ) would be easier. That supports 'not a rite'. But the text ties the stop to his leaving, not to his way into Makkah, and it does not call the stop a sunnah. Her «إِنَّمَا» plays the stop down. The Russian follows the English."}
+ ],
+ "unsure": []
+}

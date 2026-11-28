@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1wyd3xw",
+   "what": "The English names the button \"Show driver\" on each place. The translation said \"butang Tunjukkan kad pemandu\", but that label does not exist in the Malay app, where the button reads \"Tunjukkan kepada pemandu\" (B-places-01). A pilgrim looking for it would not find it. Now: kad \"Tunjukkan kepada pemandu\" pada setiap tempat, with the name in quotation marks as the punctuation rule asks."
+  },
+  {
+   "h": "u3rf7y",
+   "what": "\"the guides for lost pilgrims\" was \"petugas panduan jemaah sesat jalan\". This reads awkwardly (\"guidance staff of lost pilgrims\") and does not match A-ui-02 5gzhfb, which has the same English sentence. Now \"petugas penunjuk arah bagi jemaah yang sesat jalan\", as in A-ui-02."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "Minor. The English says \"a man in a perfumed cloak was simply told to remove it\". The Arabic gives two orders, not one: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ» (wash the perfume that is on you three times, and take off the cloak). It also places the perfume on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «الطِّيبَ الَّذِي بِكَ») and does not say it was on the cloak. The point the line uses the hadith for still holds, because no fidyah is mentioned. The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

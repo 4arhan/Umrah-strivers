@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "4gvbju", "what": "'today is the sunnah' was «انجام آن در امروز سنت است», where «در امروز» is not natural Persian. Now «سنت آن است که امروز انجام شود», the same wording as the sibling line fa52g5 that carries this English."},
+  {"h": "8iupr6", "what": "The sentence said «بگویید» twice («آن را ... بگویید و دعاهای خودتان را در میان آن بگویید»). The second is now «بخوانید», matching the sibling line 1wx2zra that has the same English."}
+ ],
+ "source_issues": [
+  {"h": "18quxyb", "ref": "bukhari:1679", "issue": "The line cites this hadith for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak who left Muzdalifah early'. The Arabic does not mention midnight. It times Asma's departure by moonset: «هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا», then «حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ». The permission it reports is «أَذِنَ لِلظُّعُنِ», for the women in their litters, not for the weak in general. So the hadith supports stoning before Fajr after moonset by women who left early. The midnight limit is the schools' ruling, not the text. This is minor and the ruling itself is correctly attributed to the schools. The translation follows the English."}
+ ],
+ "unsure": []
+}

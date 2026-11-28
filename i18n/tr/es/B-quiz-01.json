@@ -1,4 +1,6 @@
 {
+ "682066": "luego evalúate",
+ "1855708": "Primero supera el nivel {1} · Tawaf, sa'i y halq — {2} de {3} aciertos ({4} %). ¿Ya has ido antes o quieres ahora los niveles más difíciles? Ábrelos todos; el certificado sigue exigiendo aprobar todos los niveles.",
  "1hpnu3d": "Tarjetas de conocimiento diarias",
  "75b0j8": "Circuito de conocimientos — niveles del test",
  "u1jaws": "Verdadero/falso y opción múltiple · Con <1>{1} % o más</1> se aprueba un nivel y se desbloquea el siguiente. Completa todo el circuito antes de volar.",
@@ -14,12 +16,12 @@
  "m42gjr": "Falso — el Hajj de un niño es válido: cuando una mujer levantó a un niño y preguntó: «¿Hay Hajj para este?», el Profeta ﷺ dijo: «Sí, y tú tendrás una recompensa». Pero los sabios coinciden en que debe hacer el Hajj de nuevo después de la pubertad para cumplir con la obligación.",
  "u7ksmc": "Del día {1} (Tarwiya) al {2} — o al {3} si te quedas en Mina. El {4} es el día de Arafat y el {5}, el Eid al-Adha.",
  "1ckm9uu": "Dirigió el Dhuhr, el Asr, el Maghrib, el Isha y el Fayr en Mina, y luego esperó a la salida del sol antes de seguir. Las oraciones de cuatro rak'as se acortaron a dos; las escuelas difieren sobre si también acorta el peregrino que lleva mucho tiempo en La Meca.",
- "1tinjfp": "Lapidó el día {1} a media mañana, y después, «cuando el sol había declinado». Ibn Umar: «Esperábamos hasta que el sol declinaba». Hay diferencia sobre si puedes lapidar después de la puesta del sol: los hanafíes y los shafi'íes lo permiten, y los organismos saudíes de fatwas siguen esa opinión; la escuela hanbalí pasa la lapidación al día siguiente después del mediodía — sigue a tu grupo.",
+ "1tinjfp": "Lapidó el día {1} a media mañana, y después, «cuando el sol había declinado». Ibn Umar: «Esperábamos hasta que el sol declinaba». Hay diferencia de opinión sobre si puedes lapidar después de la puesta del sol: los hanafíes y los shafi'íes lo permiten, y los organismos saudíes de fatwas siguen esa opinión; la escuela hanbalí pasa la lapidación al día siguiente después del mediodía — sigue a tu grupo.",
  "1yoyx9x": "El ihram en el miqat, luego el tawaf, luego el sa'i y luego el corte del cabello — en ese orden.",
  "atjani": "Una vez en la vida. Cuando un hombre preguntó: «¿Cada año?», el Profeta ﷺ dijo: «Si dijera que sí, se volvería obligatorio — y no podrían hacerlo».",
  "15pnhnn": "Un adhan, dos iqamas y nada rezado entre una oración y otra — luego empezó el wuquf. Esa es la Sunna y la práctica de la mayoría; Abu Hanifa solo permitió juntar las oraciones detrás del imam, por eso muchos grupos hanafíes rezan cada una a su hora en las tiendas, y las escuelas difieren sobre quién acorta — sigue al sabio de tu grupo.",
  "1o6j8ar": "Siete vueltas, en sentido contrario a las agujas del reloj, empezando y terminando en la esquina de la Piedra Negra.",
- "1n509l1": "Siete, una cada vez, con un takbir por cada una.",
+ "1n509l1": "Siete, una a una, con un takbir por cada una.",
  "vdq6av": "Takbir con cada piedrecita, luego una dua larga de cara a la qibla después de la pequeña y de la mediana — y ninguna después de al-Aqaba.",
  "p6vhtr": "La pequeña, junto a la mezquita de al-Jayf, luego la mediana y luego al-Aqaba — «Así vi al Profeta ﷺ hacerlo». La mayor parte de los sabios hacen de este orden una condición; los hanafíes sostienen que es sunna.",
  "1bcc945": "Verdadero — a diferencia del Hajj, la Umra no tiene fecha fija. (En Ramadán tiene una recompensa especial). Los hanafíes la consideran makruh del {1} al {2} de Dhul Hiyya, y las autoridades saudíes suspenden los permisos de Umra en torno a la temporada del Hajj — consulta Nusuk para tus fechas.",
@@ -68,7 +70,6 @@
  "1yogrjt": "Lectura · Lo que debes saber antes de ir",
  "1x7oykc": "Toca para ver la respuesta",
  "18wryoc": "Toca para ver la respuesta · luego evalúate",
- "682066": "luego evalúate",
  "hvffeb": "Bloqueado",
  "6sfevr": "Empezar→",
  "koas4k": {
@@ -149,8 +150,8 @@
  },
  "5fsm0b": "Los días {1} y {2} — Mina y Arafat",
  "194av5y": {
-  "one": "Virtudes y etiqueta de la visita · {1} pregunta · aciertos para aprobar: {2}",
-  "other": "Virtudes y etiqueta de la visita · {1} preguntas · aciertos para aprobar: {2}"
+  "one": "Virtudes y modales de la visita · {1} pregunta · aciertos para aprobar: {2}",
+  "other": "Virtudes y modales de la visita · {1} preguntas · aciertos para aprobar: {2}"
  },
  "reommj": {
   "one": "Qué es la Umra y cómo se desarrolla · {1} pregunta · aciertos para aprobar: {2}",
@@ -168,6 +169,5 @@
  "kgwq8": "Primero supera el nivel {1} · Medina — la Ciudad del Profeta ﷺ — {2} de {3} aciertos ({4} %). ¿Ya has ido antes o quieres ahora los niveles más difíciles? Ábrelos todos; el certificado sigue exigiendo aprobar todos los niveles.",
  "1bxfoc0": "Primero supera el nivel {1} · Muzdalifa y el día {2} — {3} de {4} aciertos ({5} %). ¿Ya has ido antes o quieres ahora los niveles más difíciles? Ábrelos todos; el certificado sigue exigiendo aprobar todos los niveles.",
  "egrr6l": "Primero supera el nivel {1} · Tashriq y la despedida — {2} de {3} aciertos ({4} %). ¿Ya has ido antes o quieres ahora los niveles más difíciles? Ábrelos todos; el certificado sigue exigiendo aprobar todos los niveles.",
- "1855708": "Primero supera el nivel {1} · Tawaf, sa'i y halq — {2} de {3} aciertos ({4} %). ¿Ya has ido antes o quieres ahora los niveles más difíciles? Ábrelos todos; el certificado sigue exigiendo aprobar todos los niveles.",
  "16o8o0j": "Primero supera el nivel {1} · Los días {2} y {3} — Mina y Arafat — {4} de {5} aciertos ({6} %). ¿Ya has ido antes o quieres ahora los niveles más difíciles? Ábrelos todos; el certificado sigue exigiendo aprobar todos los niveles."
 }

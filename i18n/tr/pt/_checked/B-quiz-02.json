@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1o1u578", "what": "\"A delegação de Allah é de três\" is not grammatical Portuguese for \"The delegation of Allah are three\" (وَفْدُ اللَّهِ ثَلاَثَةٌ). Changed to \"A delegação de Allah é formada por três: ...\"."},
+  {"h": "12rclln", "what": "\"o Hajj obrigatório do Islam dela\" reads as \"her Islam\". Changed to \"conta para ela como o Hajj obrigatório do Islam\", which says the English \"his obligatory Hajj of Islam\" (حجة الإسلام) plainly."}
+ ],
+ "source_issues": [
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quoted words \"We used to wait till the sun declined, then do the rami\" are Ibn Umar's in Bukhari 1746 (كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا). Tirmidhi 894 is Jabir describing the Prophet's own practice (كَانَ النَّبِيُّ ... يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ). It supports the timing but does not contain the quoted words, so citing it after the quote suggests it does."},
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The quoted \"Begin with what Allah began with\" is a hadith, not part of the only cited source, Quran 2:158. In Jabir's narration (Muslim 1218, which this batch cites elsewhere) it is first person, أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ (\"I begin with what Allah began with\"). The imperative form (ابدؤوا) is in another collection, and the line does not cite one."}
+ ],
+ "unsure": [
+  {"h": "1afth82", "what": "The El-Hayek text from refs for 2:198 reads \"perante os Monumento Sagrado\", which is ungrammatical and looks like a misprint. The translation has \"perante o Monumento Sagrado\". That is almost certainly the printed wording, but the term sheet's list of allowed typesetting fixes does not cover this one. Check it against a printed copy."}
+ ]
+}

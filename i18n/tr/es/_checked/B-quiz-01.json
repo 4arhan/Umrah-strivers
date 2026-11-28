@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1tinjfp", "what": "«Hay diferencia sobre si puedes lapidar…» is not idiomatic Spanish for 'whether you may stone after sunset differs'; changed to «Hay diferencia de opinión sobre si puedes lapidar…» so the reader sees it is a difference among scholars."},
+  {"h": "1n509l1", "what": "'one at a time' was rendered «una cada vez», which reads as a calque; changed to «una a una», the wording the other Spanish batches use for throwing the pebbles (A-packs-03, A-rites-06, B-quiz-04)."},
+  {"h": "194av5y", "what": "The level name 'Virtues & etiquette of the visit' was «Virtudes y etiqueta de la visita» here but «Virtudes y modales de la visita» in B-quiz-02, so the same level had two names; aligned both plural forms to «modales»."}
+ ],
+ "source_issues": [
+  {"h": "vdq6av", "ref": "bukhari:1753", "issue": "The English says the long dua facing the qibla comes after both the small and the middle jamrah. In Bukhari 1753 'long' is said only of the first: «فَوَقَفَ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو، وَكَانَ يُطِيلُ الْوُقُوفَ». For the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو». The long standing at the middle one is in Bukhari 1751 («فَيَقُومُ طَوِيلاً»), which this line does not cite. Adding bukhari:1751 to the refs would cover it."}
+ ],
+ "unsure": []
+}

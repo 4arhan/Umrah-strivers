@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "mdk3xe",
+   "ref": "ibnmajah:3062",
+   "issue": "The English gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' as reported from Ibn Abbas and cites Ibn Majah 3062. The Arabic of Ibn Majah 3062 is Jabir's hadith and nothing else: «سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ ... مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ». Ibn Abbas does not appear in it, and neither does the dua (اللهم إني أسألك علما نافعا ورزقا واسعا وشفاء من كل داء). The citation does not support the line. The dua is usually traced to Ibn Abbas through other collections, al-Daraqutni and al-Hakim, so the line needs a different source or no reference. The Hindi follows the English."
+  },
+  {
+   "h": "1atps9g",
+   "ref": "bukhari:1736",
+   "issue": "The English says 'He ﷺ stoned, then slaughtered, then shaved, then went to the House' and cites Bukhari 1736 and a second Bukhari number (data.js: 1723). Neither text describes the Prophet's own order. Bukhari 1736 has only the questions and his answers: «اذْبَحْ وَلاَ حَرَجَ» ... «ارْمِ وَلاَ حَرَجَ» ... «افْعَلْ وَلاَ حَرَجَ». Bukhari 1723 in hadith.json has only «رَمَيْتُ بَعْدَ مَا أَمْسَيْتُ ... لاَ حَرَجَ ... حَلَقْتُ قَبْلَ أَنْ أَنْحَرَ ... لاَ حَرَجَ». The 'do it, no harm' half is supported. The sequence half needs its own source: Muslim 1218 gives the stoning, the sacrifice and then the visit to the House («فَرَمَاهَا ... ثُمَّ انْصَرَفَ إِلَى الْمَنْحَرِ فَنَحَرَ ... ثُمَّ رَكِبَ ... فَأَفَاضَ إِلَى الْبَيْتِ»), but it does not mention the shaving. The Hindi follows the English."
+  },
+  {
+   "h": "pbye1h",
+   "ref": "muslim:1218",
+   "issue": "The card gives a fixed wording, then says when to say it: 'After Fajr at Muzdalifah until the sky brightens ... and after every prayer in the days of Mina'. It cites Muslim 1218 and Quran 2:198. At al-Mash'ar al-Haram, Muslim 1218 has only «فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا». That supports takbir, tahlil and dua until it was very light, but not this wording, which 1koonia attributes to Ibn Mas'ud through Ibn Abi Shaybah. Neither Muslim 1218 nor 2:198 («فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ») says anything about saying it after every prayer in the days of Mina. The Hindi follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ts2a8n",
+   "what": "Kept as published, as the rule requires (the same applies to 12as400). The stored Suhel Farooq Khan text of 2:201 (i18n/src/quran.json) ends «दोज़ख़ की बाग से बचा». बाग means 'garden', so a Hindi reader sees 'save us from the garden of Hell'. It is evidently a typo for आग ('fire'). The same text also renders رَبَّنَا آتِنَا as 'ऐ मेरे पालने वाले मुझे' (my, me), not 'our, us'. Pilgrims recite this dua between the Yamani corner and the Black Stone, so someone should compare the stored text with the printed edition and decide whether to fix the source."
+  },
+  {
+   "h": "1u1xlbo",
+   "what": "Kept as published. The stored text of 22:29 reads «अपनी नज़रें पूरी करें». As spelled, नज़रें means 'gazes' or 'glances'; vows are नज़्रें (मन्नतें). It looks like a typo in the digital edition and is worth checking against the printed one, like 2:201."
+  }
+ ]
+}

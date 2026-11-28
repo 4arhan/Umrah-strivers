@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "wk08tq",
+   "what": "« pour qu'elle y accomplisse une Omra » said Aishah performed the Umrah at At-Tan'im itself. The English, and the Arabic «وَيُعْمِرَهَا مِنَ التَّنْعِيمِ», say she performed it from there: she entered ihram at At-Tan'im and did the rites at the Kaaba. Now « pour qu'elle accomplisse une Omra à partir de là »."
+  },
+  {
+   "h": "71ophn",
+   "what": "'most groups organise proxies for the elderly' had become « organisent la délégation pour les personnes âgées ». That is vague and can read as 'organise the delegation (a party of people)'. Now « organisent la lapidation par procuration pour les personnes âgées »."
+  },
+  {
+   "h": "1xdz9ou",
+   "what": "'paid pushers' was « des pousseurs payants ». For people, payant reads as 'who pay' rather than 'who must be paid'. Now « des pousseurs rémunérés »."
+  },
+  {
+   "h": "15uclx",
+   "what": "Grammar: after a negation the article becomes de, so « Ne communiquez jamais un code OTP à personne » is now « Ne communiquez jamais de code OTP à personne »."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1q2fa7h",
+   "ref": "abudawud:1984",
+   "issue": "'Trim, never shave (Abu Dawud {1})': the cited text says only that shaving is not required of women and that trimming is theirs: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It does not forbid shaving. 'Never' is the scholars' ruling (makruh or forbidden for women), not the wording of this hadith. The French follows the English (« ne les rasez jamais »)."
+  },
+  {
+   "h": "189lxxb",
+   "ref": "bukhari:305",
+   "issue": "'delays tawaf — and the sa'i after it — until she is pure (Bukhari {1})': the cited text names only the tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i is not mentioned. Delaying it is an inference from the rule that sa'i follows a tawaf; another narration of Aishah in Bukhari does mention it («وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»). The text also has her period begin at Sarif, after she was already in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). So it does not show entering ihram at the miqat while menstruating, if the citation is meant to cover that clause too. The French follows the English."
+  },
+  {
+   "h": "jvpumz",
+   "ref": "bukhari:1536",
+   "issue": "'in a perfumed cloak': in the cited narration the perfume is on the man himself, and the cloak is only to be taken off: «رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ» and «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». A cloak with perfume on it appears in other narrations (Muslim), not in this one. This is minor, since the ruling drawn from it is unchanged. 'Nothing more' holds for any fidyah; the text's further instruction «وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ» adds no penalty. The French follows the English (« vêtu d'un manteau parfumé »)."
+  }
+ ],
+ "unsure": []
+}

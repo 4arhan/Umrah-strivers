@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1aw99xh",
+   "what": "Register: 'Раз вы остались' opens with the colloquial conjunction раз, which the term sheet's register rules out. Changed to 'Поскольку вы остались' ('Having stayed', meaning since you stayed for the 13th). The meaning is unchanged; the rest of the line matches the Arabic (فمكث بها ليالي أيام التشريق)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

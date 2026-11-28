@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {"h": "1pae4ni", "what": "The dua title was run into the sentence without quotation marks (Buka Ketika minum air zamzam dalam skrin penuh), so a screen reader user hears 'Open when drinking Zamzam, full screen', as if an instruction about when to open it. The title is now quoted, as in the matching lines of A-ui-14."},
+  {"h": "18h70em", "what": "Dua title 'Takbir pada setiap biji batu' not marked as a title inside the sentence; quoted for clarity and for consistency with the A-ui-14 'Open X full screen' lines. Same fix in 5tkfzf, 1oiqgtt, 24bn91 and 74fbvj."},
+  {"h": "1q81psn", "what": "'Patient in the crowd' was 'Sabar dalam kesesakan', which alone reads as a traffic jam and differs from the same star elsewhere (A-ui-16 1ebtoib: Sabar dalam kesesakan orang ramai); made consistent."},
+  {"h": "lthrf5", "what": "'The number I carry on this trip' was rendered literally as 'Nombor yang saya bawa', which is not how Malay speaks of a phone number; now 'Nombor yang saya gunakan dalam perjalanan ini'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

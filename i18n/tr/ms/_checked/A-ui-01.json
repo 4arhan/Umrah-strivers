@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "bkv4dw", "what": "\"ketika masih sedang haid\" stacked two aspect words (masih + sedang), which reads clumsy in written Malay; now \"ketika masih haid\". Ruling, weight (tidak dikenakan, ramai ulama) and the reference were already right."},
+  {"h": "kkug18", "what": "The heading used \"bila\", which is informal as a question word in written Malay; now \"waktu bermula dan berakhir\"."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1ebso73", "what": "\"Add the nearest Haram gate\" is rendered \"pintu masjid yang terdekat\", which drops \"Haram\". This is deliberate: the hotel card is kept per city (Makkah or Madinah), and the same field is \"Pintu masjid terdekat\" in A-ui-09 and A-ui-14. But A-packs-04, A-ui-04 and A-ui-15 write \"Pintu Masjidil Haram\" for the same gate. The pack should settle on one form."},
+  {"h": "15votgn", "what": "\"adhkar, dhikr\" becomes \"bacaan zikir, zikir\", as the term sheet allows, but the two words side by side read like a repeat. The term sheet may want a distinct Malay word for adhkar (for example wirid)."}
+ ]
+}

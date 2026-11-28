@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "16ird73", "what": "The deadline of the contemporary view was elided to \"— {9}-го\", which reads as \"on the 13th\" rather than \"until sunset on the 13th\"; now \"— до заката {9}-го\", parallel to the first view."},
+  {"h": "acj78m", "what": "\"расположился в Намире, пока солнце не отклонилось\" joined a one-off perfective verb to a duration clause (ungrammatical); now \"остановился в Намире и пробыл там, пока солнце не отклонилось от зенита\" (Arabic فَنَزَلَ بِهَا حَتَّى إِذَا زَاغَتِ الشَّمْسُ)."},
+  {"h": "m2qkmt", "what": "A comma came before the dash that closes the inserted clause (\"косточку), — и сказал\"); Russian puts no comma between the two verbs joined by и. Now \"косточку) — и сказал\"."},
+  {"h": "ad2wjh", "what": "A whole-sentence quotation after a colon began with a small letter; now «Мы вошли в ихрам…»."}
+ ],
+ "source_issues": [
+  {"h": "90ynz1", "ref": "bukhari:1745", "issue": "The English says he \"permitted only those with a duty elsewhere\" to miss the Mina nights. The hadith reports one permission: al-Abbas asked to spend the nights of Mina in Makkah for his water-giving (اسْتَأْذَنَ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ). It has no word for \"only\": the limit is the jurists' inference."},
+  {"h": "87jvif", "ref": "tirmidhi:959", "issue": "The hadith cited is a saying about whoever does tawaf: مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ (seven rounds, kept count of, are like freeing a slave). It does not report that the Prophet ﷺ himself performed seven. \"keeping count is itself part of the reward\" is one reading of فَأَحْصَاهُ, which can also mean doing it completely."},
+  {"h": "hjsjow", "ref": "bukhari:1764", "issue": "Anas reports that he prayed Dhuhr, Asr, Maghrib and Isha, slept a little at al-Muhassab, then rode to the House and did tawaf (وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ). It does not say \"before setting out for Madinah\", and \"at night\" is only implied."},
+  {"h": "ad2wjh", "ref": "muslim:1214", "issue": "The words in quotation marks, \"we assumed ihram for Hajj from al-Abtah\", add \"for Hajj\". The narration says only فَأَهْلَلْنَا مِنَ الأَبْطَحِ, after an order to enter ihram إِذَا تَوَجَّهْنَا إِلَى مِنًى. It does not name the Day of Tarwiyah either; that is the context."}
+ ],
+ "unsure": []
+}

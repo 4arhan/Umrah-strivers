@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1lqvc18",
+   "what": "'Private' is rendered 'Gizli' (also in vttb1m). Turkish tech wording does use it ('gizli sekme'), but in a feature list it can also read as 'secret' or 'hidden'. 'Gizliliğe saygılı' would be clearer. I kept 'Gizli' to match A-ui-13 6s19yb ('✓Gizli — hesap yok'). If it changes, change all three lines together."
+  },
+  {
+   "h": "14wv0lh",
+   "what": "'Check-in card' is rendered 'Otel giriş kartı', matching another batch (haniz). It can be misread as a hotel key card. The screen itself holds phrases to show at reception, so the meaning becomes clear once it is open. I kept it for consistency."
+  }
+ ]
+}

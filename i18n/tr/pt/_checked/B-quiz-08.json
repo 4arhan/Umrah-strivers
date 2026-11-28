@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "o0jtjb",
+   "what": "The chain note read 'Sulayman ibn Yasar relatando de Umar', which is not idiomatic Portuguese and can be read as 'reporting about Umar'. Changed to the usual isnad notation 'Sulayman ibn Yasar, de Umar' (narrating from Umar), matching the English 'Sulayman ibn Yasar from Umar'."
+  },
+  {
+   "h": "1dojg8v",
+   "what": "'na sua câmara' let 'sua' point to the subject (the one who rests there) rather than to the Prophet ﷺ. Changed to 'na câmara dele', as the term sheet asks where 'seu/sua' could point to someone else."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1o8wsau",
+   "ref": "quran:2:197",
+   "issue": "The question calls one violation 'the only one that can spoil the Hajj itself' (the answer is marital intimacy before the first release) and cites only 2:197. The verse forbids it, «فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي ٱلۡحَجِّ», together with fusuq and jidal, but says nothing about any of them spoiling the Hajj. That ruling comes from the Companions' rulings (Umar, Ali, Abu Hurayrah in al-Muwatta') and the consensus the app's own explanation cites, not from the words of the verse. Minor: the translation keeps the English."
+  }
+ ],
+ "unsure": []
+}

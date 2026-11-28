@@ -1,0 +1,54 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "17ec6pd",
+   "what": "In the tawaf al-ifadah note, «рамль, если за ним следует сай» made «ним» point to рамль, the nearest noun, so the line read \"raml, if a sa'i follows the raml\". Changed to «если за тавафом следует сай» in all four plural forms, which is what \"if a sa'i follows\" means."
+  },
+  {
+   "h": "ro3blk",
+   "what": "\"The elephant sat down and would not move\" had become «слон лёг на землю и не двигался с места» (it lay down and did not move). That changes what the elephant did and loses the refusal. Now «слон сел на землю и ни за что не хотел двигаться с места». In the same line «смотрели с холмов» became «наблюдали с холмов» (\"watched\")."
+  },
+  {
+   "h": "16ol4uh",
+   "what": "«брони» for \"bookings\" is colloquial, and it is also the plural of броня (armour). Changed to «бронирования»."
+  },
+  {
+   "h": "cv2xn8",
+   "what": "«на umrah.nusuk.sa» put a preposition straight before a web address. The term sheet says to put a noun before it, so it now reads «на сайте umrah.nusuk.sa»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ro3blk",
+   "ref": "bukhari:2731, quran:105",
+   "issue": "Minor. Surah 105 has only a note in refs and no text. Bukhari 2731 supports only that the elephant was held back: «وَلَكِنْ حَبَسَهَا حَابِسُ الْفِيلِ». In that hadith the one that kneels is the Prophet's ﷺ she-camel («بَرَكَتْ بِهِ رَاحِلَتُهُ»), not the elephant. Neither cited text has the other details: the year of the Prophet's ﷺ birth, the name Abrahah, the building he wanted in place of the Kaaba, the elephant sitting down, or the people of Makkah leaving to watch from the hills. These come from the sira. The Russian follows the English."
+  },
+  {
+   "h": "1s0nkfo",
+   "ref": "tirmidhi:877",
+   "issue": "Minor. The cited text supports only the opening: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ». The line leaves out «فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ», which does not change the meaning. The rest of the story is not in the cited text and has no ref: the rebuilding of the Kaaba, the tribes quarrelling, the name al-Amin, and the cloth that one man from each tribe held. It comes from the sira. The Russian follows the English."
+  },
+  {
+   "h": "193t4vo",
+   "ref": "bukhari:1542, abudawud:3878",
+   "issue": "Minor. The line puts \"he told us to wear white clothes and said they are among the best\" inside the ihram story, so a reader may take it as a ruling on the colour of ihram. Abu Dawud 3878 is general and covers everyday clothes and shrouds: «الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ وَكَفِّنُوا فِيهَا مَوْتَاكُمْ». Bukhari 1542 only lists what the muhrim does not wear: «لاَ يَلْبَسُ الْقُمُصَ وَلاَ الْعَمَائِمَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْبَرَانِسَ وَلاَ الْخِفَافَ». Neither text mentions white ihram or two cloths. The Russian follows the English."
+  },
+  {
+   "h": "10w47az",
+   "ref": "bukhari:3364",
+   "issue": "Minor. The story is simplified but does not contradict the text. In the Arabic an angel brings the water out: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ حَتَّى ظَهَرَ الْمَاءُ». The English says only \"Allah had sent it\". The English says the baby \"cried\", where the text has «يَتَلَوَّى ـ أَوْ قَالَ يَتَلَبَّطُ» (writhing). Hajar's two sayings match the Arabic («آللَّهُ الَّذِي أَمَرَكَ بِهَذَا», «إِذًا لاَ يُضَيِّعُنَا»). The Russian «Это Аллах велел тебе так сделать?» and «Тогда Аллах нас не оставит» follow the Arabic sense, and «никого» at Safa and Marwah matches «فَلَمْ تَرَ أَحَدًا»."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ypuln6",
+   "what": "«Разрешение на хадж / пакет в Nusuk» puts в straight before Nusuk, where the term sheet asks for a noun (в приложении Nusuk). I kept it because A-ui-13 (jwl0pj) and A-ui-15 (305f7f) use the same wording, and \"Nusuk Hajj\" is a web platform, not only the app. If it changes, change all three together, for example to «… (Nusuk)»."
+  },
+  {
+   "h": "1wlyn60",
+   "what": "«Я остаюсь до {1}-го» is the term sheet's own fixed form, and A-ui-08 (1fmyjk9) uses it too. On the sheet, до {1}-го also stands for \"before the {1}th\", so a reader could take it as leaving before the 13th. «Я остаюсь на {1}-е» cannot be read that way. I left the line as it is, but the sheet's wording should be looked at."
+  }
+ ]
+}

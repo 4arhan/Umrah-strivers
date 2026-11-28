@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1qnvfq2", "what": "'Maymunah (RA) reported the same, with the people watching' was «میمونه رضی الله عنها نیز همین را روایت کرد، در حالی که مردم نگاه می‌کردند». In Persian the clause attaches to «روایت کرد», so it read as if people watched Maymunah while she told it. The Arabic says the Prophet drank while people watched: «فَشَرِبَ مِنْهُ وَالنَّاسُ يَنْظُرُونَ». Now «میمونه رضی الله عنها نیز همین ماجرا را روایت کرد، که در برابر چشم مردم روی داد». In the same line, «نه پیامبر ﷺ و نه ابوبکر، عمر یا عثمان ... روزه نگرفتند» (نه…نه with a negative verb) became «پیامبر ﷺ، ابوبکر، عمر و عثمان هیچ‌یک ... روزه نگرفتند», and «آن را بر شترش نوشید» became «سوار بر شترش آن را نوشید»."}
+ ],
+ "source_issues": [
+  {"h": "1a9dxde", "ref": "quran:2:196", "issue": "The line cites the verse for the hady being owed by a pilgrim doing 'Tamattu' or Qiran'. The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». The hady for Qiran comes from the scholars reading tamattu' broadly and from the Sunnah, not from the verse's words. This is minor. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "1edt9v", "what": "The line says that at Mina the Prophet ﷺ shortened the four-rakah prayers to two, and cites Bukhari three times and Muslim once. Of these, refs gives text only for bukhari:1653 and muslim:1218. Both say he prayed Dhuhr and Asr (and in Muslim also Maghrib, Isha and Fajr) at Mina («أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى»; «فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ»). Neither mentions shortening. Shortening is probably in the other two Bukhari numbers, which have no text in refs, so I could not check it. The translation itself is faithful to the English."}
+ ]
+}

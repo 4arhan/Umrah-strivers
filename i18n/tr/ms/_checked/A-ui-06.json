@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "h89e6u",
+   "what": "'Post-Umrah habits' was 'tabiat selepas umrah'; every other line in the pack names this feature with amalan (Amalan, Penjaga amalan, Buka amalan selepas umrah), so the button now reads 'Hidupkan amalan selepas umrah'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

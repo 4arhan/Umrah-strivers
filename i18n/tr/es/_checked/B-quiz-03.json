@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "bokls9", "what": "\"most hold intercourse invalidates it\" was rendered \"lo invalidan\": the question is about \"tu Umra\" (feminine), so the masculine \"lo\" pointed to nothing in the line. Now \"la invalidan\"."},
+  {"h": "vcdw0j", "what": "\"permiten a quien no puede hacerla delegar la lapidación\" used \"hacerla\" before its noun, so a tired reader has to read it twice to see who may delegate what. Now \"permiten que quien no puede lapidar delegue la lapidación … quien no puede lapidar debe un dam\". The ruling and its weight are unchanged."},
+  {"h": "to6crr", "what": "\"Falso — es amada y de gran mérito\" answers \"visitar Medina …\" with a feminine adjective that reads as describing the city, not the visit. Now \"es una visita amada y de gran mérito\"."},
+  {"h": "1q0hm66", "what": "\"hay diferencia sobre si\" is a calque. Now the idiomatic \"hay diferencia de opinión sobre si aun así se debe una fidya\"."}
+ ],
+ "source_issues": [
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "\"exceeded only by Masjid al-Haram\": the Arabic only excludes it from the comparison, «خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ», and does not itself say that al-Masjid al-Haram exceeds it. data.js now adds \"(Ibn Majah 1406)\" to this line, so this inventory line looks stale."},
+  {"h": "okna68", "ref": "bukhari:1685", "issue": "The quoted words \"till he did the rami of Jamrat al-Aqabah\" are, in the Arabic, «لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ» (till he stoned the Jamrah). \"al-Aqabah\" is the English translator's bracketed gloss, now inside the quotation marks. The gloss is correct in context (muslim:1305 has «رَمَى جَمْرَةَ الْعَقَبَةِ»)."},
+  {"h": "1u47lob", "ref": "bukhari:1685, muslim:1282", "issue": "Same as okna68. Both Arabic texts say «حَتَّى رَمَى الْجَمْرَةَ», not Jamrat al-Aqabah, inside a quotation."},
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "\"a man in a perfumed cloak\": in the Arabic the man himself is perfumed, «أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», and the perfume and the jubba are two separate orders, «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». This narration does not say the cloak was perfumed. It also has \"three times\", which the line leaves out."},
+  {"h": "1fsal6v", "ref": "muslim:1305, muslim:1218", "issue": "The line opens \"Anas (RA):\", but \"and then rode to the House\" is not in Anas's narration (muslim:1305). It is from Jabir in muslim:1218: «ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ». Minor attribution point."}
+ ],
+ "unsure": [
+  {"h": "z3qb1w", "what": "refs has only bukhari:1778. Its Arabic says «أَرْبَعٌ» but names only three: «عُمْرَةُ الْحُدَيْبِيَةِ … وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ … وَعُمْرَةُ الْجِعْرَانَةِ». \"The one with his Hajj\" depends on the second cited number ({2}, Bukhari 1780 in data.js), which has no text in refs. The translation is faithful, but I could not check that part against the source."}
+ ]
+}

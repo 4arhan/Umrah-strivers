@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "vphhnf", "what": "'Dates are expected' was calqued as «Даты ожидаемые», which reads as machine-made Russian; now «Это ожидаемые даты (Умм аль-Кура)». Meaning unchanged. No line in the batch had an error of meaning, ruling, source or placeholder."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "17u2p57", "what": "{1} is the Hijri year (hajjYearFor returns e.g. 1448). The term sheet sets 'Hajj {1}' = хадж {1} года, and other batches follow it, so the line was kept. «Хадж 1448 года» could be read as a Gregorian year, though; the next line (1fe4qp) writes the same year as {3} г. х. The term sheet owner may want «Хадж {1} г. х.» here."}
+ ]
+}

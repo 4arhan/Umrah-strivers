@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  { "h": "1r423u9", "what": "Rawdah permit tip: 'slots open only a short time ahead' had lost 'only' (se abren con poca antelación), and 'permit from the Nusuk app' was split off by a stray comma (', desde la aplicación Nusuk'). Now: 'con hora asignada en la aplicación Nusuk — las franjas horarias se abren solo con poca antelación'." },
+  { "h": "kblsuu", "what": "'Maps' was left as the English 'Maps', while the button it refers to is 'Abrir en Mapas' (B-places-01); now 'abrirlo en Mapas' so the hint names the button the pilgrim sees." },
+  { "h": "aapqds", "what": "Bus stop chip kept the English 'Al-Noor Mall' though the place card title is 'Centro comercial Al-Noor' (B-places-01); made consistent." },
+  { "h": "1sh5j5y", "what": "'a moving drive-through' was 'es emocionante', which many readers take as 'exciting/thrilling'; now 'es conmovedor' (moving, touching), the sense of reflecting on Quran 22:27 at Mina." },
+  { "h": "apsi44", "what": "Gate name in brackets was lowercase 'puerta de al-Salam' while the same gate is 'Puerta de al-Salam' in the stop chip and tour list; capitalised as a proper name." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

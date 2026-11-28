@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "fcltsr",
+   "what": "Hajar's seven runs were rendered 七次奔跑往返 (seven round trips), which can be read as fourteen one-way runs, the known Sa'i mistake. Now 奔跑七趟, using the term sheet's lap word."
+  },
+  {
+   "h": "15ey8s",
+   "what": "The phrase 以调动感官的方式走过先知生平 read as machine-made. Now 以多感官体验带您走过先知生平."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The English says the jinn heard the Quran and pledged allegiance (cf. Muslim). The Arabic has no pledge (no بيعة/بايع). It says أتاني داعي الجن فذهبت معه فقرأت عليهم القرآن: the caller of the jinn came to him, and he went with him and recited the Quran to them. They then asked him for provision (وسألوه الزاد). So the narration supports the jinn hearing the Quran, but not a group of jinn coming to him or the pledge that gives the mosque its other name."
+  },
+  {
+   "h": "1ij0w3c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says every prayer here is worth {2} (100,000). The Arabic says وصلاة في المسجد الحرام أفضل من مائة ألف صلاة فيما سواه: better than 100,000 prayers elsewhere, not equal to them. data.js already reads \"better than 100,000 elsewhere\", so this batch line (and its translation, which follows the batch English: 相当于{2}次礼拜) is out of date and needs re-extracting and re-translating."
+  },
+  {
+   "h": "y9mym5",
+   "ref": "bukhari:3364",
+   "issue": "The English says the angel dug the ground with his heel. The Arabic keeps the narrator's doubt, فبحث بعقبه ـ أو قال بجناحه (with his heel, or he said, with his wing), and the English drops it."
+  },
+  {
+   "h": "87vftl",
+   "ref": "tirmidhi:876",
+   "issue": "The English says the semicircle \"was part of Ibrahim's original building\". Tirmidhi 876 says only فإنما هو قطعة من البيت ولكن قومك استقصروه حين بنوا الكعبة فأخرجوه من البيت: it is part of the House, and her people left it out when they rebuilt the Kaaba. Ibrahim is not named. The praying part (صلي في الحجر إن أردت دخول البيت) is supported."
+  }
+ ],
+ "unsure": []
+}

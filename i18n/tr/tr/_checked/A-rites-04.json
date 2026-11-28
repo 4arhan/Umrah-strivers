@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "Minor. The line cites Bukhari for 'Shafi'is and Hanbalis allow the stoning from after midnight'. The narration does not mention midnight. Asma' left once the moon had set («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stoned the Jamrah, and then prayed Subh at her lodging («حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»). The permission she cites is for the women in litters («إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ»), not for 'the weak' in general. The text supports stoning before Fajr, which these schools use as evidence. 'After midnight' is their ruling, not the hadith's wording. The Turkish follows the English (gece yarısından sonra ... (Buhari {2}))."
+  }
+ ],
+ "unsure": []
+}

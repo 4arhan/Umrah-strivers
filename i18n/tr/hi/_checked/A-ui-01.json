@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "emhp3w",
+   "what": "The path More▶After▶My journeys named the After tab “वापसी के बाद”, but the tab itself is labelled “सफ़र के बाद” (A-ui-10 1akqxyh), so a pilgrim looking for the screen would not find it. Changed to ज़्यादा▶सफ़र के बाद▶मेरे सफ़र."
+  },
+  {
+   "h": "i2xj06",
+   "what": "The Prophet’s words in Tirmidhi 960 (إِلاَّ أَنَّكُمْ تَتَكَلَّمُونَ فِيهِ) were put to the reader as आप (“आप इसमें बात करते हैं”). Other batches quote the same hadith with तुम (B-learn-04, B-quiz-03), so it is now “तुम इसमें बात करते हो”, which matches them and matches the Arabic plural address."
+  },
+  {
+   "h": "7z5l2x",
+   "what": "The Prophet’s command in Muslim 804 (اقْرَءُوا الْقُرْآنَ) was written in the reader’s polite form “पढ़ें”. The rest of the pack writes his commands in the -ओ form (“उमरा छोड़ दो”, “दस रोज़े रखो”), so it is now “क़ुरआन पढ़ो”."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "emhp3w",
+   "what": "The path now uses the After tab’s label as A-ui-10 gives it (“सफ़र के बाद”, not yet checked). A-ui-02 gzuoe5 and p7u44f still say “ज़्यादा▶वापसी के बाद▶मेरे सफ़र”, and this check could not edit them. The tab label and all three paths need to end up with the same word."
+  },
+  {
+   "h": "gxcy4l",
+   "what": "“Extra acts of worship” = “अतिरिक्त इबादतें”. अतिरिक्त is a little Sanskritised for this register (something like “दूसरी नफ़्ल इबादतें” or “और इबादतें” would be plainer). It was left as it is because A-ui-09 1awx5v9 quotes this title word for word. If it changes, both lines should change together."
+  }
+ ]
+}

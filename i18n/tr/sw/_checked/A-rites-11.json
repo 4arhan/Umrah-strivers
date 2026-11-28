@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "4fkifi", "what": "'Delayed past the {1}th?' was 'Uliichelewesha baada ya tarehe {1}?', which can read as 'after the {1}th, did you delay it?'; the date limit a ruling depends on is now explicit: 'Uliichelewesha hadi baada ya tarehe {1}?'."},
+  {"h": "jj2klp", "what": "Punctuation: commas before the final 'na' ('acha kitendo hicho, na uendelee') and 'au' ('kulisha maskini {3}, au kuchinja kondoo') against the term sheet's list rule (A, B na C); removed, matching uo7y7k."}
+ ],
+ "source_issues": [
+  {"h": "jj2klp", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ', 'الطِّيبَ الَّذِي بِكَ'), not on the cloak, and he was told two things: 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ' (wash the perfume off three times, and take off the cloak). No fidyah is mentioned, which supports the point the line makes, but 'simply... remove it' leaves out the washing. The man asked what the ruling was, so the case is one of not knowing; nothing in the text is about forgetting, although the line cites it for 'forgetfully or unknowingly'."},
+  {"h": "uo7y7k", "ref": "bukhari:1536", "issue": "Cited for 'many contemporary scholars excuse all forgetting'. The Arabic is about a man who did not know the ruling ('كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ') and was told to wash off the perfume and take off the cloak, with no fidyah. Nothing in it is about forgetting (no نسيان); applying it to forgetting is the scholars' analogy, not what the text says."}
+ ],
+ "unsure": []
+}

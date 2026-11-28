@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "13putpl",
+   "what": "\"without obscenity or wickedness\" (Arabic فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ) was 不说秽语、不作恶, which narrows rafath to speech only; rafath also covers intimacy and indecent acts. Now 没有淫秽言行、也不作恶."
+  },
+  {
+   "h": "1h1mrdb",
+   "what": "The graveyard greeting read 这些住所的居民，信士们和穆斯林们, as if addressing three separate groups; the English \"people of these dwellings, of the believers and the Muslims\" (Arabic أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ) means the dwellers who are from among the believers and Muslims. Now 这些住所里的信士和穆斯林居民."
+  },
+  {
+   "h": "sj7no",
+   "what": "Officialese 予以免除 and literary 的事例即是如此, both against the term sheet's register; now 辞别巡游也免除，索菲娅（愿主喜悦她）就是如此."
+  },
+  {
+   "h": "1wqkmi4",
+   "what": "Officialese 即予免除 for \"is waived\"; now 就免除, the sheet's plain 免除."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "11zcjum",
+   "ref": "tirmidhi:3925",
+   "issue": "The English sets the saying on the occasion \"Leaving for the Hijrah\", but the cited text gives only the place: رَأَيْتُ رَسُولَ اللَّهِ ﷺ وَاقِفًا عَلَى الْحَزْوَرَةِ (standing at al-Hazwarah). It does not name the occasion. The words وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ fit a departure, but the occasion comes from commentary, not from this narration."
+  },
+  {
+   "h": "lm0s79",
+   "ref": "abudawud:1984",
+   "issue": "The English opens \"Women never shave:\" and offers the hadith as support, but the Arabic لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ says shaving is not required of women and clipping is what is due from them. It does not say they never shave; that rests on what scholars hold, not on this wording. The quotation itself is accurate."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "12zoj5s",
+   "what": "After Anas's answer, 他还吩咐阿伊莎的兄弟 keeps the English's unnamed \"He\", which the context makes the Prophet ﷺ (Bukhari 1784: أَنَّ النَّبِيَّ ﷺ أَمَرَهُ). In Chinese the nearest subject is Anas (他说), so a reader could take it as Anas. It was left as is because naming 先知 would mean adding a ﷺ the English does not have. The \"Umrah with his Hajj\" is not in the 1778 text that refs shows, but it is in Bukhari 1780 ({2}): وَعُمْرَةً مَعَ حَجَّتِهِ."
+  }
+ ]
+}

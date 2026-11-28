@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1wx2zra", "what": "The quoted hadith read \"Allah huwaacha huru watu wengi zaidi na Moto\", which comes out as \"frees more people and the Fire\" (or \"freed by the Fire\"), not \"from the Fire\" (Muslim 1348: يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ). It now reads \"huwaacha huru watu wengi zaidi kutoka Motoni\"."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "k1oq72", "what": "Kept \"Vya ukubwa wa dengu\" for \"Chickpea-sized\". In standard and Tanzanian Swahili dengu is the chickpea, but many Kenyan readers say ndengu for green gram (mung bean), which is smaller. A native editor may want \"punje ya dengu\" or another size word that reads the same in both countries."}
+ ]
+}

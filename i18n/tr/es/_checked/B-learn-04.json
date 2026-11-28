@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "5ysusd",
+   "what": "In the hadith quote, \"salvo que en él hablan\" left out who is speaking. A reader in Spain takes \"hablan\" as \"they speak\". The Arabic says \"you\" (plural): «إِلاَّ أَنَّكُمْ تَتَكَلَّمُونَ فِيهِ». Now \"salvo que en él ustedes hablan\", using ustedes as the term sheet says for a plural you."
+  },
+  {
+   "h": "1eyvreu",
+   "what": "\"you build on what you completed\" was given as \"te basas en lo que ya completaste\" (\"you rely on what you completed\"). That is unnatural and does not clearly give the Hanafi/Shafi'i ruling that the rounds already done still count. Now \"sostienen que lo que ya completaste cuenta\"."
+  },
+  {
+   "h": "wk08tq",
+   "what": "\"Sal del límite del Haram\" is literally \"leave the boundary\". Changed to the natural \"Sal de los límites del Haram\" (go outside the Haram limits)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "189lxxb",
+   "ref": "bukhari:305",
+   "issue": "The English cites Bukhari for \"delays tawaf — and the sa'i after it — until she is pure\". The cited Arabic makes an exception for tawaf only: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Delaying the sa'i is a fiqh inference (sa'i follows a tawaf), and it is stated in other narrations such as Bukhari 1650 («وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»). It is not in this one. Also, here Aisha's period began at Sarif after she was already in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), so this text does not itself show entering ihram at the miqat during menstruation. The Spanish follows the English."
+  },
+  {
+   "h": "1q2fa7h",
+   "ref": "abudawud:1984",
+   "issue": "The English says \"Trim, never shave (Abu Dawud)\". The Arabic removes a duty; it does not forbid: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» (shaving is not upon women; only trimming is upon women). \"Never\" as a prohibition is the scholars' ruling drawn from the text, not its wording. The Spanish follows the English («nunca te afeites la cabeza»)."
+  },
+  {
+   "h": "jvpumz",
+   "ref": "bukhari:1536",
+   "issue": "Minor. The English says the man came \"in a perfumed cloak\" and was told to wash off the perfume and take the cloak off, \"nothing more\". In the Arabic the perfume is on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ») and the jubbah is mentioned separately («وَانْزِعْ عَنْكَ الْجُبَّةَ»). He is also told «وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ», so \"nothing more\" can only mean that no fidyah is ordered. The text shows ignorance of the ruling, not forgetfulness. The Spanish follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "4ecaak",
+   "what": "The quote of the woman's question and the answer («¿Hay Hajj para este?» — «Sí, y tú tendrás una recompensa», Sahih Muslim) has no refs, so I could not read it against the Arabic. From memory it is Muslim 1336, «أَلِهَذَا حَجٌّ؟ قَالَ: نَعَمْ، وَلَكِ أَجْرٌ», and the Spanish matches that. The ref should be added. The note \"at-Tirmidhi, after hadith {1}\" also has no ref."
+  }
+ ]
+}

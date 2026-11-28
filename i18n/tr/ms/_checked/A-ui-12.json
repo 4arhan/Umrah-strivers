@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "hp3d53",
+   "what": "\"Memberitahu\" was left without an object (\"Notifies ~{1} min…\" read as \"Tells ~{1} minutes before…\"); changed to \"Memberi peringatan\", which also matches the row label Peringatan solat."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "7k0jwu", "what": "'at any time in these days' was rendered 'bu günlerde her zaman söyleyin', which reads as 'always say it in these days' and makes the advice stronger. Now 'bu günlerde dilediğiniz zaman söyleyin'."},
+  {"h": "1v5v7n7", "what": "'you are in the second tahallul' was rendered 'ikinci tahallüldesiniz', which is unnatural Turkish. Now 'Tavaf ve sa'y tamamlanınca ikinci tahallül gerçekleşir', as Turkish Hajj guides put it."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

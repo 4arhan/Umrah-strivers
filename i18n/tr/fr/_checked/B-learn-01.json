@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "'She ran seven times between Safa and Marwah searching for water': in the cited text she climbed each hill looking for a person, not for water: «فَقَامَتْ عَلَيْهِ ثُمَّ اسْتَقْبَلَتِ الْوَادِيَ تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا ... فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ». 3364 also leaves the angel unnamed and keeps the narrator's doubt: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ، فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ». The name Jibril and the heel alone rest on the second number {2} (Bukhari 3365 in data.js), whose text refs does not show. data.js already reads 'searching for help'. The French follows the English (« à la recherche d'eau »)."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "'traces back to that night in that cave': the cited hadith gives no time of day for the first revelation: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ»; nights appear only for his earlier retreats («يَتَحَنَّثُ فِيهِ ... اللَّيَالِيَ ذَوَاتِ الْعَدَدِ»). It also calls the visitor «الْمَلَكُ» (the angel), not Jibril by name; Waraqa calls him only «النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى»."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "'the Prophet ﷺ excused those with a duty elsewhere' (a whole class): the cited text is one permission asked for and given to one man for one duty: «أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». It says nothing of the sick or their carers; excusing them is the scholars' analogy, which the line does not say."
+  },
+  {
+   "h": "t8lbv0",
+   "ref": "bukhari:1583",
+   "issue": "'when funds ran short, they left out part of the original foundation': the only text cited says «أَنَّ قَوْمَكِ لَمَّا بَنَوُا الْكَعْبَةَ اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ» and gives no reason; the lack of money is in another narration (Bukhari 1584, which data.js now cites). The quoted sentence matches 1583, though 'original' is the app's addition to «قَوَاعِدِ إِبْرَاهِيمَ»."
+  },
+  {
+   "h": "qah78l",
+   "ref": "quran:2:144",
+   "issue": "'Then mid-prayer the revelation came ... and the congregation turned as one' is tied to Quran {2}, but the verse has only «قَدۡ نَرَىٰ تَقَلُّبَ وَجۡهِكَ فِي ٱلسَّمَآءِ ... فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». The prayer in progress and the congregation turning come from narrations the line does not cite. The quoted words themselves are the verse (Hamidullah: « Tourne donc ton visage vers la Mosquée sacrée »)."
+  },
+  {
+   "h": "18ajgtm",
+   "ref": "bukhari:1679",
+   "issue": "Cited for 'Shafi'is and Hanbalis allow it from after midnight (Asma stoned before Fajr)': the narration gives moonset, not midnight («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), and says she stoned and then prayed Subh in her lodging («حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»), which is before praying Fajr, not plainly before Fajr time. The permission she reports is for the women («أَذِنَ لِلظُّعُنِ»). data.js already reads 'Asma left at moonset and stoned before praying Fajr'."
+  }
+ ],
+ "unsure": []
+}

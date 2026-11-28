@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "16ird73", "what": "\"bu yüzden üç gün daha sonra kaza edilir\" reads in Turkish as \"it is made up three days later\", not \"the three days are made up later\"; now \"bu üç günlük oruç sonradan kaza edilir\". The English puts \"the {5}th is allowed\" inside the Hanafi / Hanbali bracket, but the Turkish had made it a general ruling; it now says \"onlara göre\"."},
+  {"h": "17i9s9o", "what": "\"{3} Zilhicce'de umre yapmış olan sahabe\" read as \"the companions who had done Umrah on the 8th\". The date now goes with the ihram for Hajj: \"Umre yapmış olan sahabe, {3} Zilhicce'de ... ihrama girdi\"."},
+  {"h": "d49n9d", "what": "\"stayed for the {2}th\" had become \"{2} Zilhicce'ye kadar kaldı\" (stayed until the 13th), which can mean he left as the 13th began. Abu Dawud says he stayed the nights of the days of tashriq (لَيَالِيَ أَيَّامِ التَّشْرِيقِ). Now \"{2} Zilhicce'de de Mina'da kaldı\"."},
+  {"h": "1bz4kuy", "what": "\"Salim bunu Haccac'a söyledi\" pointed back to the sentence before, so Salim seemed to be reporting the joint prayer. In the Arabic he says the quoted words (فَقَالَ سَالِمٌ إِنْ كُنْتَ تُرِيدُ السُّنَّةَ فَهَجِّرْ). Now \"şunu\", which points to the quotation."},
+  {"h": "1jz1xk6", "what": "\"İbn Ömer (r.a.) onları ... gönderirdi\" had Ibn Umar sending ahead the weak of the Prophet's family. The Arabic says his own family (يُقَدِّمُ ضَعَفَةَ أَهْلِهِ), so it is now \"ailesinin zayıflarını\". Also \"before Fajr\" is now \"imsak vaktinden önce\", following the term sheet (see unsure)."}
+ ],
+ "source_issues": [
+  {"h": "90ynz1", "ref": "bukhari:1745", "issue": "The text records one permission: al-Abbas asked to spend the nights of Mina in Makkah for his water-giving, and he was allowed (اسْتَأْذَنَ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ). It has no word for \"only\". \"Permitted only those with a duty elsewhere\" is a general rule drawn from this one case."},
+  {"h": "87jvif", "ref": "tirmidhi:959", "issue": "The hadith is مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ: whoever does seven rounds and keeps count of them (أحصاه, which can also mean \"does them fully\") is like one who freed a slave. It does not say the Prophet ﷺ performed seven; that is in Muslim 1218 (رَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا). It also promises a reward for a counted seven; it does not call the counting itself part of the reward."},
+  {"h": "hjsjow", "ref": "bukhari:1764", "issue": "The text ends with ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ (then he rode to the House and did tawaf). \"Before setting out for Madinah\" is not in this narration."},
+  {"h": "1htnnzo", "ref": "bukhari:1685", "issue": "The quotation marks include \"of Jamrat al-Aqabah\", but the Arabic says only حَتَّى رَمَى الْجَمْرَةَ (\"till he stoned the Jamrah\"), as reported by al-Fadl. Naming Aqabah is a gloss shown as if it were the narration's own words."},
+  {"h": "ad2wjh", "ref": "muslim:1214", "issue": "The quoted words \"we assumed ihram for Hajj from al-Abtah\" are فَأَهْلَلْنَا مِنَ الأَبْطَحِ in the Arabic, with no \"for Hajj\". That is only implied by أَنْ نُحْرِمَ إِذَا تَوَجَّهْنَا إِلَى مِنًى, and the text does not name the Day of Tarwiyah."}
+ ],
+ "unsure": [
+  {"h": "1jz1xk6", "what": "\"stoned the Jamrah before Fajr\" now follows the term sheet's rule for 'before Fajr' (imsak vaktinden önce); the translator had \"Sabah namazından önce\". Bukhari 1679 says she stoned, then went back and prayed Subh where she was staying (ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا), and her servant said مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا (we came in the dark). That clearly supports \"before she prayed Fajr\". Whether it was before dawn itself is a reading. If the English means \"before the Fajr prayer\", go back to \"Sabah namazından önce\"."},
+  {"h": "f6t17k", "what": "Musnad Ahmad 15243 has no text in refs, so I could not check against the Arabic that Jabir reports Zamzam being drunk and poured on the head after the two rakahs and before sa'i. The line is translated as the English has it."}
+ ]
+}

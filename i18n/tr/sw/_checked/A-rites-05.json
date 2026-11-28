@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1nykx56",
+   "what": "\"many scholars say pray both on the way\" was \"wanasema swali zote mbili\": a bare imperative in reported speech, and swali also reads as the noun \"question\" (\"they say the question both...\"). It is now the subjunctive \"wanasema uziswali zote mbili njiani\"."
+  },
+  {
+   "h": "u9fi2q",
+   "what": "\"Pilgrims at Mina do not hold the Eid prayer\" was \"hawaswali swala ya Idd\" (do not pray it at all). That contradicted the same line, which says the Shafi‘is let the pilgrim pray it alone. It is now \"hawasimamishi swala ya Idd\" (do not hold or establish it), matching \"hold\"."
+  },
+  {
+   "h": "1a9dxde",
+   "what": "\"until sunset on the {4}th\" was the ungrammatical \"hadi jua kuzama tarehe {4}\". It is now \"hadi jua linapozama tarehe {4}\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "The English says the hady is owed by a pilgrim doing Tamattu‘ or Qiran \"(Quran {1})\", but the verse names only tamattu‘: \"فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ\". Qiran is included by the jurists’ reading, not by the wording of the verse. Also, \"seven when you are home (Quran {3})\" glosses \"وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ\" (when you have returned). \"Home\" is one reading. The Hanafis and Malikis take it as returning from the rites, so the seven may be fasted in Makkah. Translated faithfully to the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1edt9v",
+   "what": "The line cites four sources for the Prophet ﷺ shortening the four-rakah prayers to two at Mina, each at its own time (Bukhari {1}, {2}, {3}; Muslim {4}). Refs give text for only two of them. Bukhari 1653 says only that he prayed Dhuhr and Asr at Mina (بِمِنًى), and Muslim 1218 says only فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ. Neither mentions shortening. The other two Bukhari numbers have no text in refs, so I could not confirm the shortening claim against the Arabic. The translation is faithful to the English."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "150n2t9", "what": "\"check the app will work\" was rendered with the subjunctive «کار کند» (reads as 'make it work'); now «بررسی کنید که اپ در حالت هواپیما کار می‌کند», as the same instruction reads in A-ui-01."},
+  {"h": "1al5cj4", "what": "\"Bring more than you expect\" was «همراه بیاورید» (bring here, as if the speaker were already in Makkah); a packing tip read at home needs «با خود ببرید»."},
+  {"h": "1mzkrbi", "what": "Ezafe after a silent ه was missing: «شماره تلفنی» corrected to «شمارهٔ تلفنی», as the term sheet and every other batch write it."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

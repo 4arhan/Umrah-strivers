@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1k9k7vy",
+   "what": "\"Sehemu kubwa ya usiku, ukiwa kambini.\" left the instruction as a dangling fragment (\"most of the night, while being in the camp\"). It now says plainly where to spend most of the night: \"Kaa kambini sehemu kubwa ya usiku.\""
+  },
+  {
+   "h": "1647s4h",
+   "what": "Same dangling fragment (\"sehemu kubwa ya usiku ukiwa kambini\") made consistent with 1k9k7vy: \"kaa kambini sehemu kubwa ya usiku\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "cmsqa7",
+   "ref": "bukhari:1679",
+   "issue": "The line cites Bukhari for \"Shafi'is and Hanbalis allow the stoning from after midnight\". The narration does not mention midnight. Asma' waits for moonset («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stones, then prays Subh at her lodging («حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»). The permission she cites is for the women in litters («أَذِنَ لِلظُّعُنِ»), not for \"the weak\" in general. The text supports stoning before Fajr. \"After midnight\" is the schools' ruling, not the hadith's wording. The Swahili follows the English."
+  },
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "The English says the Prophet ﷺ rested at al-Muhassab \"on the way into Makkah\" and calls it \"a sunnah of convenience\". Aishah says «إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ ... يَعْنِي بِالأَبْطَحِ»: it was only (إِنَّمَا) a stopping place, used to make his departure (خُرُوجِهِ) easier. That supports \"not a rite\". She does not call it a sunnah, and her إِنَّمَا argues against it. The ease she names is for his leaving, not for going into Makkah. The Swahili follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "12qscg8",
+   "what": "\"Ihramu hii haina miqati\" faithfully renders \"There is no miqat for this ihram\". A reader who knows fiqh may take it literally, but for someone already in Makkah the books make Makkah itself the miqat for Hajj (\"حتى أهل مكة من مكة\"). The English most likely means \"you do not go out to a miqat\". There are no refs, so I did not change the meaning. The English may want rewording."
+  },
+  {
+   "h": "nbq6l2",
+   "what": "The line quotes the Prophet ﷺ answering \"no harm\" but has no refs, so the wording could not be checked against the Arabic. From memory it is «افْعَلْ وَلَا حَرَجَ» (Bukhari/Muslim). \"hakuna ubaya\" matches «لَا حَرَجَ». A ref should be added."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "4z8ne",
+   "what": "The FC_DECK.src labels in this batch ('Read · Fiqh Q&A', 'Read · For sisters', 'Read · History', 'Read · Madinah', 'Read · Scams', 'Read · Virtues') are translated 'Lecture · …', which suits a source label. The same list's 'Read · Know before you go' in B-quiz-01 (1yogrjt) is 'Lire · À savoir avant de partir'. That line is outside this batch, so I did not change it. One of the two should be brought into line, and 'Lecture ·' is the better choice."
+  }
+ ]
+}

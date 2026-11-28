@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1rlom4i", "what": "'bu gecelerde gecelemekten' (in these nights from spending the night) was a clumsy, machine-sounding doubling that blurred what the exemption was from; now 'Mina'da gecelemekten yalnızca ... muaf tuttu', which says plainly that the exemption is from spending the nights at Mina."},
+  {"h": "xy9p48", "what": "Spelling: 'mevkiyi' is not the TDK form; the accusative of mevki is 'mevkii' (as the pack already writes 'mevkiine' elsewhere)."}
+ ],
+ "source_issues": [
+  {"h": "mdk3xe", "ref": "ibnmajah:3062", "issue": "The line gives a dua 'Reported from Ibn Abbas' (O Allah, I ask You for beneficial knowledge, abundant provision and cure from every illness), but the cited Ibn Majah 3062 is narrated by Jabir and contains only the Prophet's words مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ. Neither Ibn Abbas nor the dua (عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ) is in it. The dua needs its own source (it is usually given from Ibn Abbas via al-Daraqutni or al-Hakim)."},
+  {"h": "1atps9g", "ref": "bukhari:1736", "issue": "The line says He stoned, then slaughtered, then shaved, then went to the House, citing (Bukhari {1}, {2}). Only bukhari:1736 is in refs, and its Arabic has only the people's questions (حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ، نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ) and the answer افْعَلْ وَلاَ حَرَجَ. It does not narrate the Prophet's own order. The second number has no ref that can be checked."},
+  {"h": "1rlom4i", "ref": "bukhari:1745, abudawud:1975", "issue": "The line says he exempted ONLY the water-carriers of Zamzam and the herdsmen. Bukhari 1745 is al-Abbas asking permission for his siqayah (اسْتَأْذَنَ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ), and Abu Dawud 1975 is a concession for the camel herders (رَخَّصَ لِرِعَاءِ الإِبِلِ فِي الْبَيْتُوتَةِ). Neither text says 'only'. The exclusivity is a fiqh inference, not a word of the sources."},
+  {"h": "rb44ic", "ref": "bukhari:1556", "issue": "The bracketed gloss '[between Safa and Marwah]' sits inside Aishah's quoted words, but the Arabic only says ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى without saying which tawaf. The gloss comes from the English translator, and scholars read the passage differently. The hadith also does not mention Ifrad, so 'Qiran and Ifrad = one' is not drawn from it for Ifrad."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "18i9a74", "what": "\"за вход в ихрам за пределами Мекки\" read as an entrance into ihram and was clumsy; now \"если войти в ихрам за пределами Мекки\". Also \"в этом году хаджа у вас нет\" made a present-tense statement of a future consequence; now \"в этом году хаджа у вас не будет\"."},
+  {"h": "1rvocjq", "what": "Added an Arabic gloss \"(хасан гариб)\" that the English does not have, and that A-ui-12 does not use for the same grade; removed so the grade reads \"хорошим редким\" as elsewhere."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

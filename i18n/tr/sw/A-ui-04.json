@@ -13,7 +13,10 @@
  "1qqar2u": "Hedhi imeanza? Ihramu yako bado ni sahihi — ufanye nini",
  "1qfxp4j": "siku",
  "8x525t": "Onyesha msemo kwa Kiarabu",
- "72wf6v": {"one": "{1}/{2} imeombwa", "other": "{1}/{2} zimeombwa"},
+ "72wf6v": {
+  "one": "{1}/{2} imeombwa",
+  "other": "{1}/{2} zimeombwa"
+ },
  "kgw9o9": "hiari",
  "24r2qk": "hatua za {1}–{2}",
  "1dp9w96": "✓imekamilika",
@@ -22,7 +25,7 @@
  "1uiyg3d": "Hakuna kinacholingana. Jaribu namba peke yake.",
  "138wk99": "<1>Imehakikiwa</1> dhidi ya maandiko ya vyanzo tarehe {1} {m1} {2}. Mapitio ya mwanazuoni bado yanasubiriwa.",
  "1xejfa0": "<1>Mfumo wa namba.</1> Namba za hadithi zinafuata sunnah.com; Sahih Muslim imepewa namba kama katika chapa ya Abdul Baqi. Qur'ani inanukuliwa kwa mtindo wa sura:aya. Daraja la hadithi linaonyeshwa pale tu programu inapolitaja. Riwaya ambazo programu inazitaja bila namba (kama za Muwatta) hazijaorodheshwa hapa.",
- "1ssbgrg": "Kila rejea ya hadithi na ya Qur'ani: namba yake, daraja lake pale linapotajwa, na mahali inapotumika",
+ "1ssbgrg": "Kila rejea ya hadithi na ya Qur'ani: namba yake, daraja lake pale linapotajwa na mahali inapotumika",
  "195ydw1": "Vyanzo",
  "vncbjl": "Hadyi (vocha ya Adahi)",
  "ypuln6": "Kibali cha Hija cha Nusuk / kifurushi",
@@ -55,11 +58,23 @@
  "1eiyu06": "Inahifadhiwa kwenye simu hii",
  "vyewnp": "Inakagua…",
  "12qlwai": "Bado haijalindwa — simu inaweza kuifuta nafasi ikipungua. Sakinisha programu na uhifadhi nakala rudufu.",
- "1uyuzlq": {"one": "Kisa {1} cha kusomwa kwa sauti kuhusu ibada na maeneo — umri wa miaka {2}–{3}", "other": "Visa {1} vya kusomwa kwa sauti kuhusu ibada na maeneo — umri wa miaka {2}–{3}"},
+ "1uyuzlq": {
+  "one": "Kisa {1} cha kusomwa kwa sauti kuhusu ibada na maeneo — umri wa miaka {2}–{3}",
+  "other": "Visa {1} vya kusomwa kwa sauti kuhusu ibada na maeneo — umri wa miaka {2}–{3}"
+ },
  "1kuglsw": "Gusa duara baada ya kila mzunguko.",
- "17ec6pd": {"one": "Nguzo inayokamilisha Hija yako — mzunguko {1} ukiwa umevaa nguo za kawaida, bila raml wala idhtibaa (Hanafi na Shafii: raml ikiwa sa'yi inaifuata), ukiwa na udhu. Inaweka alama katika Sehemu ya {2}; rekodi yako ya Umra haiguswi.", "other": "Nguzo inayokamilisha Hija yako — mizunguko {1} ukiwa umevaa nguo za kawaida, bila raml wala idhtibaa (Hanafi na Shafii: raml ikiwa sa'yi inaifuata), ukiwa na udhu. Inaweka alama katika Sehemu ya {2}; rekodi yako ya Umra haiguswi."},
- "7rqgah": {"one": "Mzunguko {1} kwa mwendo wa kawaida — bila raml wala idhtibaa. Udhu bado unahitajika.", "other": "Mizunguko {1} kwa mwendo wa kawaida — bila raml wala idhtibaa. Udhu bado unahitajika."},
- "1m4un2s": {"one": "Mzunguko {1}, kinyume na mwelekeo wa saa, kuanzia pembe ya Jiwe Jeusi.", "other": "Mizunguko {1}, kinyume na mwelekeo wa saa, kuanzia pembe ya Jiwe Jeusi."},
+ "17ec6pd": {
+  "one": "Nguzo inayokamilisha Hija yako — mzunguko {1} ukiwa umevaa nguo za kawaida, bila raml wala idhtibaa (Hanafi na Shafii: raml ikiwa sa'yi inaifuata), ukiwa na udhu. Inaweka alama katika Sehemu ya {2}; rekodi yako ya Umra haiguswi.",
+  "other": "Nguzo inayokamilisha Hija yako — mizunguko {1} ukiwa umevaa nguo za kawaida, bila raml wala idhtibaa (Hanafi na Shafii: raml ikiwa sa'yi inaifuata), ukiwa na udhu. Inaweka alama katika Sehemu ya {2}; rekodi yako ya Umra haiguswi."
+ },
+ "7rqgah": {
+  "one": "Mzunguko {1} kwa mwendo wa kawaida — bila raml wala idhtibaa. Udhu bado unahitajika.",
+  "other": "Mizunguko {1} kwa mwendo wa kawaida — bila raml wala idhtibaa. Udhu bado unahitajika."
+ },
+ "1m4un2s": {
+  "one": "Mzunguko {1}, kinyume na mwelekeo wa saa, kuanzia pembe ya Jiwe Jeusi.",
+  "other": "Mizunguko {1}, kinyume na mwelekeo wa saa, kuanzia pembe ya Jiwe Jeusi."
+ },
  "947vvs": "Tawafu ya sunna · {1}/{2}",
  "1flmsm6": "Tawafu ya Ifadha · {1}/{2}",
  "1c2wc7d": "Tawafu · {1}/{2}",
@@ -79,11 +94,26 @@
  "1n3k2j2": "Weka tarehe yako ya kuondoka ili upate mfuatano wa mambo ya kufanya kwa tarehe.",
  "ybjevy": "Uko safarini — mfuatano huu umekamilika. Nenda kwenye vichupo vya Hija na Kila siku.",
  "1ckfbtq": "Uko safarini — mfuatano huu umekamilika. Nenda kwenye vichupo vya Umra na Kila siku.",
- "1kfltyj": {"one": "Siku {1} imebaki", "other": "Siku {1} zimebaki"},
- "4rctu7": {"one": "Siku {1} imebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}", "other": "Siku {1} zimebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}"},
- "15u1ahu": {"one": "Siku {1} imebaki", "other": "Siku {1} zimebaki"},
- "va07i8": {"one": "Siku {1} imebaki · bado hayajawekewa alama: {2}", "other": "Siku {1} zimebaki · bado hayajawekewa alama: {2}"},
- "m6j3o4": {"one": "Siku {1} imebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}", "other": "Siku {1} zimebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}"},
+ "1kfltyj": {
+  "one": "Siku {1} imebaki",
+  "other": "Siku {1} zimebaki"
+ },
+ "4rctu7": {
+  "one": "Siku {1} imebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}",
+  "other": "Siku {1} zimebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}"
+ },
+ "15u1ahu": {
+  "one": "Siku {1} imebaki",
+  "other": "Siku {1} zimebaki"
+ },
+ "va07i8": {
+  "one": "Siku {1} imebaki · bado hayajawekewa alama: {2}",
+  "other": "Siku {1} zimebaki · bado hayajawekewa alama: {2}"
+ },
+ "m6j3o4": {
+  "one": "Siku {1} imebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}",
+  "other": "Siku {1} zimebaki · bado hayajawekewa alama: {2} · yanayozuia safari: {3}"
+ },
  "kxw5lh": "bado hayajawekewa alama: {1}",
  "au62y8": "yanayozuia safari: {1}",
  "4dfexh": "Umra ya safari hii bado haijarekodiwa — weka alama kwenye hatua zake hapa chini kama ulivyozifanya, kisha uirekodi. Sehemu ya {1} (siku za Hija) tayari imefunguliwa hapo chini zaidi.",
@@ -100,19 +130,25 @@
  "17ypyxi": "Kunywa hadi utosheke, na uombe dua — \"Maji ya Zamzam ni kwa ajili ya lolote ambalo yananywewa kwa ajili yake\" (Ibn Majah {1}). Jumla ya safari yako iko katika Takwimu.",
  "mntwi0": "Zamzam na maji",
  "iwcta": "lengo ni {1}, {2}–{3} katika joto la kiangazi",
- "qhlgd8": {"one": "Kikombe {1} leo", "other": "Vikombe {1} leo"},
- "1oa86dt": {"one": "Kikombe {1} leo · lengo ni {2}, {3}–{4} katika joto la kiangazi", "other": "Vikombe {1} leo · lengo ni {2}, {3}–{4} katika joto la kiangazi"},
+ "qhlgd8": {
+  "one": "Kikombe {1} leo",
+  "other": "Vikombe {1} leo"
+ },
+ "1oa86dt": {
+  "one": "Kikombe {1} leo · lengo ni {2}, {3}–{4} katika joto la kiangazi",
+  "other": "Vikombe {1} leo · lengo ni {2}, {3}–{4} katika joto la kiangazi"
+ },
  "14sbxtg": "Je, niko ndani ya Arafa?→",
  "1p5am4y": "Mahali Muzdalifa inapoanzia na inapoishia→",
  "39sy5e": "Mambo muhimu ya toleo",
  "2j3iur": "Yaliyo mapya",
  "zvootq": "Bado — gusa ili kuthibitisha",
  "1s8vg9q": "✓Umetawadha",
- "27nm6r": "Zamani sana, Allah alimwonyesha Nabii Ibrahim mahali pa Nyumba yake na akamwambia: iweke safi kwa ajili ya wanaokuja kuabudu. Kisha Allah akamwambia: \"Watangazie watu Hija; watakujia kwa miguu na juu ya kila ngamia aliye konda, wakija kutoka katika kila njia ya mbali.\" Tazama kandokando yako sasa — watu kutoka kila nchi na wa kila rangi, wanaume wote wakiwa wamevaa shuka mbili nyeupe zilezile. Kila mmoja wao ni sehemu ya ahadi hiyo. Nawe pia!",
- "ro3blk": "Katika mwaka aliozaliwa Mtume Muhammad ﷺ, mfalme mmoja aitwaye Abraha alikuwa na wazo kubwa — tena baya. Alitaka watu waje kwenye jengo lake mwenyewe badala ya Al-Kaaba, kwa hiyo alielekea Makka na jeshi kubwa sana na tembo mkubwa kabisa ili kuibomoa Al-Kaaba. Watu wa Makka waliogopa. Hawakuweza kupigana na jeshi kama hilo, kwa hiyo waliuacha mji na kutazama wakiwa vilimani. Lakini Al-Kaaba ni ya Allah — na Allah huilinda Nyumba yake. Jeshi lilipokaribia, tembo aliketi chini na akakataa kusogea! Kisha anga likajaa makundi ya ndege wadogo, kila mmoja akiwa amebeba vijiwe vidogo. Ndege hao waliviangusha vijiwe hivyo, na jeshi lile lenye nguvu likashindwa. Allah anakisimulia kisa hiki katika Qur'ani, katika sura fupi iitwayo al-Fil — \"Tembo\". Je, unaweza kuisoma?",
+ "27nm6r": "Zamani sana, Allah alimwonyesha Nabii Ibrahim mahali pa Nyumba Yake na akamwambia: iweke safi kwa ajili ya wanaokuja kuabudu. Kisha Allah akamwambia: \"Watangazie watu Hija; watakujia kwa miguu na juu ya kila ngamia aliye konda, wakija kutoka katika kila njia ya mbali.\" Tazama kandokando yako sasa — watu kutoka kila nchi na wa kila rangi, wanaume wote wakiwa wamevaa shuka mbili nyeupe zilezile. Kila mmoja wao ni sehemu ya ahadi hiyo. Nawe pia!",
+ "ro3blk": "Katika mwaka aliozaliwa Mtume Muhammad ﷺ, mfalme mmoja aitwaye Abraha alikuwa na wazo kubwa — tena baya. Alitaka watu waje kwenye jengo lake mwenyewe badala ya Al-Kaaba, kwa hiyo alielekea Makka na jeshi kubwa sana na tembo mkubwa kabisa ili kuibomoa Al-Kaaba. Watu wa Makka waliogopa. Hawakuweza kupigana na jeshi kama hilo, kwa hiyo waliuacha mji na kutazama wakiwa vilimani. Lakini Al-Kaaba ni ya Allah — na Allah huilinda Nyumba Yake. Jeshi lilipokaribia, tembo aliketi chini na akakataa kusogea! Kisha anga likajaa makundi ya ndege wadogo, kila mmoja akiwa amebeba vijiwe vidogo. Ndege hao waliviangusha vijiwe hivyo, na jeshi lile lenye nguvu likashindwa. Allah anakisimulia kisa hiki katika Qur'ani, katika sura fupi iitwayo al-Fil — \"Tembo\". Je, unaweza kuisoma?",
  "10w47az": "Siku moja, Nabii Ibrahim alimleta mkewe Hajar na mtoto wao mchanga Ismail katika bonde hili. Hapakuwa na maji, wala mimea, wala watu — mchanga tu na vilima viwili vidogo. Allah alikuwa amemwambia awaache hapa. Hajar akauliza, \"Je, ni Allah aliyekuamuru ufanye hivi?\" Ibrahim akasema ndiyo. Hajar akasema, \"Basi Allah hatatutupa.\" Punde maji yakaisha na mtoto akalia. Hajar alipanda kilima cha Safa kutafuta msaada — hakuna kitu. Alikimbia hadi kilima cha Marwa — hakuna kitu. Mara saba alikimbia kati ya vilima hivyo viwili! Kisha akasikia sauti. Pembeni mwa mtoto wake, maji yalikuwa yakibubujika kutoka ardhini — Zamzam! Allah ndiye aliyeyaleta. Tunapotembea mara saba kati ya Safa na Marwa, tunamkumbuka Hajar shujaa na jinsi alivyomtegemea Allah. Na maji ya Zamzam unayokunywa leo ni maji yaleyale.",
  "xtpx5j": "Zamani sana, zamani za kale, wakati familia chache tu ndizo zilizoishi Makka kandokando ya kisima cha Zamzam, Allah alimwambia Nabii Ibrahim ajenge Nyumba maalumu — Nyumba kwa ajili ya kumwabudu Allah tu. Ibrahim alikuwa mzee, lakini mwanawe Ismail alikuwa kijana mwenye nguvu. Ismail alibeba mawe na Ibrahim akayapanga, ukuta baada ya ukuta. Kuta zilipokuwa ndefu mno asiweze kuzifikia, Ibrahim alisimama juu ya jiwe — hata leo bado unaweza kuliona jiwe hilo; linaitwa Maqam Ibrahim. Walipokuwa wakifanya kazi, waliendelea kuomba: \"Ewe Mola Mlezi wetu! Tutakabalie!\" Hawakuijenga kwa ajili ya mfalme. Waliijenga kwa ajili ya Allah. Hiyo ndiyo Al-Kaaba — Nyumba ya kwanza kabisa iliyojengwa kwa ajili ya watu kumwabudu Allah. Kila Mwislamu katika dunia nzima huielekea anaposwali — na sasa wewe umesimama mbele yake kabisa!",
  "2j63le": "Nabii Ibrahim aliona katika ndoto kwamba Allah alitaka amchinje mwanawe — wanazuoni walio wengi wanasema alikuwa Ismail. Lilikuwa jambo gumu kuliko yote duniani. Alimuuliza mwanawe, na mwanawe akasema: \"Ewe baba yangu! Tenda unavyo amrishwa, utanikuta mimi, Inshallah, katika wanao subiri.\" Wote wawili walitii — na Allah akamwita Ibrahim kwamba ameitimiza ndoto, na akamkomboa mwanawe kwa dhabihu kubwa. Siku ya Idd el-Hajj nasi tunachinja pia, na Allah anatuambia kilicho muhimu: \"Nyama zao hazimfikii Mwenyezi Mungu wala damu zao, lakini unamfikia uchamngu wenu.\"",
  "1s0nkfo": "Je, unaliona jiwe jeusi lililo kwenye pembe ya Al-Kaaba? Mtume ﷺ alituambia kwamba lilishuka kutoka Peponi, na kwamba zamani lilikuwa jeupe kuliko maziwa. Kabla ya Muhammad ﷺ kuwa nabii, watu wa Makka walizijenga upya kuta za Al-Kaaba. Ulipofika wakati wa kulirudisha Jiwe Jeusi mahali pake, kila kabila lilitaka heshima hiyo. Walibishana na kubishana, na karibu waanze kupigana! Kisha wakakubaliana: mtu wa kwanza atakayeingia ndiye atakayeamua. Akaingia Muhammad ﷺ — na kila mtu akafurahi, kwa sababu wote walimwita al-Amin, Mwaminifu. Alitandika kitambaa chini, akaliweka Jiwe juu yake, na akamwomba mtu mmoja kutoka kila kabila ashike ukingo wake. Wakaliinua pamoja — na yeye akaliweka Jiwe mahali pake kwa mikono yake mwenyewe. Hakuna aliyepigana. Kuwa mwadilifu na mwaminifu kulitatua kila kitu.",
- "193t4vo": "Tazama kandokando yako — maelfu ya watu, na wanaume wote wamevaa shuka mbili nyeupe zilezile zisizo na mapambo! Hakuna mashati, hakuna makoti ya fahari, hakuna viatu vya michezo. Hiyo inaitwa ihramu. Mtume ﷺ alifundisha kwamba hujaji huacha nguo zake za kila siku, na alituambia tuvae nguo nyeupe na akasema ni miongoni mwa nguo bora kabisa. Kwa nini kila mtu anavaa sawa? Kwa sababu mbele ya Allah, mfalme na mfagiaji wa barabarani, mchezaji wa mpira na mkulima, tajiri na maskini wako sawa kabisa. Hakuna anayeweza kujua nani ni muhimu — Allah peke yake ndiye anayejua kilicho mioyoni mwetu. Wanawake huvaa nguo zao za kawaida za stara, nao pia ni mahujaji. Kila mtu anasema maneno yaleyale — Labbayk Allahumma labbayk, \"Nimekuitikia, ewe Allah!\" — na kila mtu anazunguka Al-Kaaba ileile. Familia moja, Mola mmoja."
+ "193t4vo": "Tazama kandokando yako — maelfu ya watu, na wanaume wote wamevaa shuka mbili nyeupe zilezile zisizo na mapambo! Hakuna mashati, hakuna makoti ya fahari, hakuna viatu vya michezo. Hiyo inaitwa ihramu. Mtume ﷺ alifundisha kwamba hujaji huacha nguo zake za kila siku, na alituambia tuvae nguo nyeupe na akasema ni miongoni mwa nguo bora kabisa. Kwa nini kila mtu anavaa sawa? Kwa sababu mbele ya Allah, mfalme na mfagiaji wa barabarani, mchezaji wa mpira na mkulima, tajiri na maskini wako sawa kabisa. Hakuna anayeweza kujua nani ni muhimu — Allah peke Yake ndiye anayejua kilicho mioyoni mwetu. Wanawake huvaa nguo zao za kawaida za stara, nao pia ni mahujaji. Kila mtu anasema maneno yaleyale — Labbayk Allahumma labbayk, \"Nimekuitikia, ewe Allah!\" — na kila mtu anazunguka Al-Kaaba ileile. Familia moja, Mola mmoja."
 }

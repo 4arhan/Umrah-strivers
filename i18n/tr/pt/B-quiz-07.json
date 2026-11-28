@@ -26,7 +26,7 @@
  "17n1vkd": "Juntos no horário do {P1}, duas rak'at cada",
  "n4oqx0": "Juntos, ao chegar — o Maghrib com três rak'at, o Isha com duas",
  "1p5vxwn": "Volta ao miqat para renovar o ihram",
- "14oby65": "Encurtar o cabelo no comprimento de uma ponta de dedo",
+ "14oby65": "Encurtar o cabelo em uma ponta de dedo",
  "17cme6h": "Cortar as unhas",
  "92gzwp": "Duas",
  "1q5buey": "Duas rak'at, e então você parte",
@@ -64,9 +64,18 @@
  "1vqzznq": "{1} Umrah",
  "9dn1nc": "{1} em outros lugares",
  "1xdxohj": "{1} em outros lugares (exceto a Mesquita Sagrada)",
- "a1kqdj": {"one": "{1} rak'ah atrás do Maqam Ibrahim", "other": "{1} rak'at atrás do Maqam Ibrahim"},
- "1q4mhdb": {"one": "{1} rak'ah do Duha", "other": "{1} rak'at do Duha"},
- "1asxw2": {"one": "{1} ano de oração", "other": "{1} anos de oração"},
+ "a1kqdj": {
+  "one": "{1} rak'ah atrás do Maqam Ibrahim",
+  "other": "{1} rak'at atrás do Maqam Ibrahim"
+ },
+ "1q4mhdb": {
+  "one": "{1} rak'ah do Duha",
+  "other": "{1} rak'at do Duha"
+ },
+ "1asxw2": {
+  "one": "{1} ano de oração",
+  "other": "{1} anos de oração"
+ },
  "me8xde": "\"Você não sabe que o Islam apaga o que veio antes, que a Hégira apaga o que veio antes e que ___ apaga o que veio antes?\"",
  "vf2oih": "\"Nenhum de vocês deve partir até que o seu último ato seja junto à Casa\" — isto se refere a…",
  "ho0an6": "\"A melhor súplica é a súplica do Dia de Arafat, e o melhor que eu e os profetas antes de mim dissemos é…\"",
@@ -83,7 +92,10 @@
  "1y5774c": "Um peregrino em ihram é impedido de chegar à Casa. O Alcorão {1} diz…",
  "d7k0mk": "Um peregrino está doente demais para chegar às jamarat. Ele pode…",
  "514wqm": "Um peregrino perde totalmente a permanência em Arafat — chega depois do Fajr do dia {1}. O que acontece então?",
- "76kbzt": {"one": "O ônibus de um peregrino fica retido e chega a Arafat à {1} da manhã, na noite anterior ao dia {2}. Ele alcançou a permanência?", "other": "O ônibus de um peregrino fica retido e chega a Arafat às {1} da manhã, na noite anterior ao dia {2}. Ele alcançou a permanência?"},
+ "76kbzt": {
+  "one": "O ônibus de um peregrino fica retido e chega a Arafat à {1} da manhã, na noite anterior ao dia {2}. Ele alcançou a permanência?",
+  "other": "O ônibus de um peregrino fica retido e chega a Arafat às {1} da manhã, na noite anterior ao dia {2}. Ele alcançou a permanência?"
+ },
  "s7pc2": "A mulher em ihram não deve…",
  "169adk6": "Uma mulher fica menstruada depois de entrar em ihram. Ela…",
  "d1p2le": "Depois do seu Hajj, Aisha (RA) — cuja menstruação a tinha impedido de fazer a sua Umrah — fez uma Umrah a partir de…",
@@ -143,7 +155,7 @@
  "nyy5pu": "Verdadeiro ou falso: o peregrino que vai de avião para Jidá pode adiar o ihram até depois do pouso.",
  "i8eei0": "Verdadeiro ou falso: a mulher deve usar niqab (véu que cobre o rosto) em ihram.",
  "1eqlf5i": "Verdadeiro ou falso: a mulher cuja menstruação começa antes do tawaf al-ifadah pode partir sem fazê-lo, assim como acontece com o tawaf de despedida.",
- "4t7ims": "Verdadeiro ou falso: uma peregrinação aceita faz você voltar \"como no dia em que a sua mãe deu você à luz\".",
+ "4t7ims": "Verdadeiro ou falso: uma peregrinação aceita faz você voltar \"como no dia em que a sua mãe o deu à luz\".",
  "e4afe4": "Verdadeiro ou falso: como o Haram multiplica a recompensa, fazer o mal ali também é mais grave.",
  "1rze0j4": "Verdadeiro ou falso: as crianças podem fazer a Umrah; no caso das muito pequenas, os responsáveis cuidam dos rituais por elas.",
  "1sgpprf": "Verdadeiro ou falso: cada volta do tawaf tem a sua própria súplica fixa e prescrita.",

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "r5elnm",
+   "what": "\"Wuduk disahkan\" reads in Malay fiqh as \"wudu declared valid (sah)\", as if the app had checked the wudu; the toast only acknowledges the pilgrim's own \"Yes, I have wudu\". Changed to \"Sudah berwuduk — bismillah, mulakan di penjuru Hajarul Aswad\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

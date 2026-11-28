@@ -1,0 +1,45 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "10w47az",
+   "what": "Hajar's question «آللَّهُ الَّذِي أَمَرَكَ بِهَذَا» ('Did Allah tell you to do this?') was given as 'Adakah Allah yang memerintahkan perkara ini?', which drops 'you'. Now 'Adakah Allah yang memerintahkan engkau berbuat begini?', the same wording as B-learn-01."
+  },
+  {
+   "h": "xtpx5j",
+   "what": "'the very first House' was 'Rumah yang paling pertama dibina'. 'Paling pertama' is not standard Malay, because pertama is already a superlative. Now 'Rumah yang pertama sekali dibina'."
+  },
+  {
+   "h": "138wk99",
+   "what": "'Checked against the source texts' was 'Disemak berbanding teks sumber' ('checked in comparison with'), which is unnatural. Now 'Disemak berdasarkan teks sumber', as A-ui-19 has it."
+  },
+  {
+   "h": "27nm6r",
+   "what": "'told him: keep it pure' was 'memerintahkan: jagalah kesuciannya', with the verb missing its object. Now 'memerintahkan beliau: jagalah kesuciannya'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ro3blk",
+   "ref": "bukhari:2731, quran:105",
+   "issue": "Minor. Surah 105 is cited by name only and has no text in refs. Bukhari 2731 supports only that the elephant was held back: «وَلَكِنْ حَبَسَهَا حَابِسُ الْفِيلِ». Neither cited text has the other details: the year of the Prophet's ﷺ birth, the name Abrahah, his own building meant to replace the Kaaba, the elephant sitting down (in the hadith it is the she-camel that knelt: «بَرَكَتْ بِهِ رَاحِلَتُهُ»), or the people of Makkah leaving to watch from the hills. These come from the sira. The translation follows the English."
+  },
+  {
+   "h": "1s0nkfo",
+   "ref": "tirmidhi:877",
+   "issue": "Minor. The cited text supports only the opening: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ». The line leaves out «فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ», which does not change the meaning. The rest of the story is not in the cited text: the rebuilding of the Kaaba, the quarrel between the tribes, the name al-Amin, and the cloth held by one man from each tribe. It comes from the sira. The translation follows the English."
+  },
+  {
+   "h": "193t4vo",
+   "ref": "bukhari:1542, abudawud:3878",
+   "issue": "Minor. The line puts 'he told us to wear white clothes and said they are among the best' inside the ihram story, so a reader may take it as a ruling on the colour of ihram. Abu Dawud 3878 is general and covers everyday clothes and shrouds: «الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ وَكَفِّنُوا فِيهَا مَوْتَاكُمْ». Bukhari 1542 only lists what the muhrim does not wear: «لاَ يَلْبَسُ الْقُمُصَ وَلاَ الْعَمَائِمَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْبَرَانِسَ وَلاَ الْخِفَافَ». Neither text mentions white ihram or two cloths. The translation follows the English."
+  },
+  {
+   "h": "10w47az",
+   "ref": "bukhari:3364",
+   "issue": "Minor. The story is simplified but does not contradict the text. In the Arabic an angel brings out the water: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ حَتَّى ظَهَرَ الْمَاءُ». The English says only 'Allah had sent it'. The baby 'cried' where the text has «يَتَلَوَّى ـ أَوْ قَالَ يَتَلَبَّطُ» (writhing). Hajar's 'Then Allah will not leave us alone' renders «إِذًا لاَ يُضَيِّعُنَا» ('then He will not let us be lost'). The Malay 'tidak akan mensia-siakan kami' follows the Arabic sense, as the other Malay batches do."
+  }
+ ],
+ "unsure": []
+}

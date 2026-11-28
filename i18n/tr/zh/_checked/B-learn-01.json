@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "ov8cik",
+   "what": "'the {7}th is allowed for the one who owes this fast' was 须守此斋者允许在{7}日斋戒. That makes the person who owes the fast the one doing the allowing. It now reads 对须守此斋的人，允许在{7}日斋戒, the wording already used in A-rites-10 and A-ui-05. The next clause, 而没有斋戒要补的朝觐者……, was a word-for-word rendering and now reads 不过无须守此斋的朝觐者阿拉法特日不封斋, as in A-ui-05."
+  },
+  {
+   "h": "1uzsdu",
+   "what": "'She ran seven times between Safa and Marwah' was 来回跑了七次. 来回 invites the reading 'seven round trips' (fourteen legs), and the line goes on to tie her running to the pilgrim's own sa'i. It now reads 跑了七趟, using the term sheet's word for one leg from Safa to Marwah."
+  },
+  {
+   "h": "2v562l",
+   "what": "'on behalf of one permanently unable' was 代永久无能力的人朝觐. 无能力的人 reads as 'a permanently incompetent person', not someone physically unable to make the journey. It now reads 代永久无力朝觐的人朝觐."
+  },
+  {
+   "h": "t8lbv0",
+   "what": "The Prophet's single rhetorical question to Aishah (أَلَمْ تَرَىْ أَنَّ قَوْمَكِ … اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ, 'Do you not know that …?') had been split into a question and a separate statement, and it ended in a doubled full stop (。”</2>（布哈里{1}）。). It is now one question: “难道你不知道，你的族人重建天房时，把它建得比易卜拉欣原来的地基小了吗？”."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "'searching for water': the narration says she was looking for a person, not for water: «فَقَامَتْ عَلَيْهِ ثُمَّ اسْتَقْبَلَتِ الْوَادِيَ تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا … فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ». 3364 also leaves the angel unnamed and keeps the narrator's doubt: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ، فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ». Jibril and the heel appear only in Bukhari 3365 (فَإِذَا جِبْرِيلُ … وَغَمَزَ عَقِبَهُ عَلَى الأَرْضِ فَانْبَثَقَ الْمَاءُ). The line's {2} is presumably 3365, but refs does not list it. The translation follows the English."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "'traces back to that night in that cave': the cited hadith gives no time of day: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ». Nights are mentioned only for his earlier retreats (اللَّيَالِيَ ذَوَاتِ الْعَدَدِ). The text also calls the visitor «الْمَلَكُ», and Waraqa calls him only «النَّامُوسُ»; it never names Jibril. The 'night' comes from the seerah tradition, not from this text."
+  },
+  {
+   "h": "qah78l",
+   "ref": "quran:2:144",
+   "issue": "'Then mid-prayer the revelation came … and the congregation turned as one': the verse has only «قَدۡ نَرَىٰ تَقَلُّبَ وَجۡهِكَ فِي ٱلسَّمَآءِ … فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». It says nothing about a prayer in progress or a congregation turning. Those details come from narrations the line does not cite (for example Bukhari 399/403 on congregations turning when the news reached them)."
+  },
+  {
+   "h": "t8lbv0",
+   "ref": "bukhari:1583",
+   "issue": "'when funds ran short': the cited text has only «أَنَّ قَوْمَكِ لَمَّا بَنَوُا الْكَعْبَةَ اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ» and gives no reason. The lack of money is in Bukhari 1584 («إِنَّ قَوْمَكِ قَصَّرَتْ بِهِمُ النَّفَقَةُ»), which the line does not cite. The quoted sentence itself matches 1583."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "'the Prophet ﷺ excused those with a duty elsewhere' (plural): the cited text is one permission, asked for and given to one man for one duty: «أَنَّ الْعَبَّاسَ … اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». Widening it to a class of people, and from there to the sick and their carers, is the scholars' analogy (the herders' concession in Abu Dawud 1975 supports a plural). The cited text does not say it."
+  },
+  {
+   "h": "18ajgtm",
+   "ref": "bukhari:1679",
+   "issue": "'Shafi'is and Hanbalis allow it from after midnight (Asma stoned before Fajr …)': the narration gives moonset, not midnight («هَلْ غَابَ الْقَمَرُ … قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»). It says she stoned and then prayed Subh at her lodging («حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»), which is before praying Fajr, not clearly before Fajr time. The permission she reports is for the women in their litters («أَذِنَ لِلظُّعُنِ»). Midnight is the schools' own cut-off."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "9aj3bf",
+   "what": "'the wall … where dua is beloved' is 在这里做杜阿是受喜爱的. I left it because it carries the English's weight. But 'beloved' does not say by whom, and 受喜爱的 is just as vague and can read as 'popular'. If the app means the practice is recommended, the sheet's word is 可嘉, but I did not add that weight without a source."
+  }
+ ]
+}

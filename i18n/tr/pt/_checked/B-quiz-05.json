@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "changed": 7,
+  "serious": [
+    {"h": "13zoj3u", "what": "Quiz option for 'blocked from reaching the House. Quran 2:196 says…' was in the infinitive (Voltar…) while the other options of the same question, including the right answer (Ofereça o hady…), are imperatives, so the form gave the answer away; now 'Volte para casa imediatamente — nada é devido'."},
+    {"h": "12k2wy9", "what": "Same question (Quran 2:196, blocked pilgrim): 'Jejuar sessenta dias seguidos' stood out against the imperative options; now 'Jejue sessenta dias seguidos'."},
+    {"h": "1340wt2", "what": "Right answer of 'cannot afford the hady. Quran 2:196 says…' was an infinitive (Jejuar…) beside the imperative sibling 'Pague dois sacrifícios…'; now 'Jejue três dias durante o Hajj e sete depois do regresso — dez ao todo' (13cr94v made 'Faça, em vez disso…' to match)."},
+    {"h": "nn95ex", "what": "Option to 'Your wudu breaks in round 5… What do you do?' was 'Continuar…' while every other action option is imperative (Refaça a ablução e volte ao tawaf, Deixe o tawaf…); now 'Continue, pois a ablução é apenas recomendada'. Same fix in 10c3r73 (Desistir → Desista)."},
+    {"h": "u8ux24", "what": "Wrong option in the Tamattu order question said 'corte do cabelo' while its sibling options say 'corte', so it stood out from the others; now 'Ihram→sa'i→tawaf→corte, depois fora do ihram até o dia {1}'."}
+  ],
+  "source_issues": [],
+  "unsure": [
+    {"h": "16a7nt4", "what": "'At sunset on Arafah' (option to 'When does the Hajj pilgrim stop the talbiyah?') can mean on the Day of Arafah or at the place. The translation reads it as the place ('Ao pôr do sol, em Arafat'). In practice both mean the same moment, but the sister question's option 1pl9wfw says 'Dia de Arafat'. Left as it is."}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1n956j", "what": "\"Aişe (r.a.) bu aşamada, tavafından önce Peygamberimize ﷺ güzel koku sürdü\" reads as before Aisha's own tawaf. The English and the Arabic (وَلِحِلِّهِ قَبْلَ أَنْ يَطُوفَ بِالْبَيْتِ) mean before the Prophet's ﷺ tawaf. Now: \"Peygamberimiz ﷺ tavaf etmeden önce ona güzel koku sürdü\"."},
+  {"h": "s4f36s", "what": "After \"her şey helal olur\", the bare \"Hanefilere göre yalnızca cinsel ilişki\" could be read as only intimacy becoming permitted. Added \"yasak kalır\" so it says intimacy alone stays forbidden, as line 1n956j already does."},
+  {"h": "65o40s", "what": "The last sentence mixed \"kendiniz\" with a bare infinitive and used a definite \"koyunu\" for 'a sheep'. Made it \"koyununuzu kendiniz satın alıp kesiminde bulunmanız güzel bir sünnettir\"."},
+  {"h": "nbq6l2", "what": "\"Peygamberimize ﷺ her farklı sıralama soruldu\" read as machine-made. Now \"sıradaki her türlü değişiklik soruldu\"; the meaning is unchanged."}
+ ],
+ "source_issues": [
+  {"h": "1h8c67x", "ref": "bukhari:1765", "issue": "The English says the Prophet ﷺ rested at al-Muhassab 'on the way into Makkah' and calls it 'a sunnah of convenience'. The cited narration says only إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ يَعْنِي بِالأَبْطَحِ: it was only a stopping place he used so that his departure (خروجه) would be easier. It does not mention entering Makkah or call the stop a sunnah. The word إِنَّمَا, 'only', supports 'not a rite'. The translation follows the English."}
+ ],
+ "unsure": []
+}

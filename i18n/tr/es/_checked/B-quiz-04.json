@@ -1,0 +1,53 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "sknzh8",
+   "what": "\"sobre el Haram, Allah advierte contra quienes quieran «profanarla con injusticias»\": García's feminine pronoun (it refers to la Mezquita Sagrada in his verse) had no antecedent, because el Haram is masculine. Now \"Allah advierte contra quienes quieran profanar el Haram «con injusticias» (Corán {1})\". This keeps García's own words (profanar … con injusticias) and the English \"in the Haram\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "j30mzi",
+   "ref": "tirmidhi:889, quran:2:203",
+   "issue": "Neither cited text has the words the line quotes from Ibn Umar (RA), \"Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day\". Tirmidhi 889 is the hadith of Abdur-Rahman ibn Ya'mar (الْحَجُّ عَرَفَةُ … أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ), and the verse does not have them either. The saying is reported from Ibn Umar in the Muwatta (مَنْ غَرَبَتْ لَهُ الشَّمْسُ مِنْ أَوْسَطِ أَيَّامِ التَّشْرِيقِ وَهُوَ بِمِنًى فَلاَ يَنْفِرَنَّ حَتَّى يَرْمِيَ الْجِمَارَ مِنَ الْغَدِ), which the line does not cite."
+  },
+  {
+   "h": "o98lft",
+   "ref": "ibnmajah:1412",
+   "issue": "The cited hadith is only about the reward for praying at Quba: مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ فَصَلَّى فِيهِ صَلاَةً كَانَ لَهُ كَأَجْرِ عُمْرَةٍ. It does not say that the Prophet ﷺ visited Quba every Saturday. That report (كُلَّ سَبْتٍ) is in Bukhari and Muslim, which the line does not cite."
+  },
+  {
+   "h": "xln660",
+   "ref": "quran:2:144",
+   "issue": "The verse gives the command to turn (فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ … فَوَلُّواْ وُجُوهَكُمۡ شَطۡرَهُۥ). It does not mention Jerusalem, and it does not say that a congregation turned during a single prayer. That event comes from hadith reports (Quba, Masjid al-Qiblatayn), and none is cited."
+  },
+  {
+   "h": "1xz2ohw",
+   "ref": "muslim:1218, muslim:1288, bukhari:1673",
+   "issue": "The line says Ibn Mas'ud (RA) describes the calls at Muzdalifah differently, but no cited text is from him. Jabir has بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ, and Ibn Umar has بِإِقَامَةٍ وَاحِدَةٍ and كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ. Ibn Mas'ud's report is a separate narration that the line does not cite."
+  },
+  {
+   "h": "c8nqj5",
+   "ref": "bukhari:305",
+   "issue": "The hadith excepts only the tawaf: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. The words \"(and its sa'i)\" are the app's own inference: sa'i waits only because it must follow a tawaf. They are not in the text. Minor."
+  },
+  {
+   "h": "k107rc",
+   "ref": "bukhari:1764",
+   "issue": "Anas reports only صَلَّى الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ. No cited text says that he then set out for Madinah, and \"at night\" is implied by the order of events but not stated. Minor."
+  },
+  {
+   "h": "1p52gcx",
+   "ref": "bukhari:1753",
+   "issue": "The English says the dua is long after both the small and the middle jamrah. The cited text mentions length only after the first (وَكَانَ يُطِيلُ الْوُقُوفَ). After the second it says only فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو. Minor."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1h4nxbk",
+   "what": "The term sheet does not list yihad. This line uses it as masculine (El yihad, un yihad), which matches most other Spanish batches, but at least one batch writes la yihad, and the RAE dictionary gives the word as feminine. I kept the masculine. The term sheet should fix one gender."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the perfume is on the man himself («أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ»), and nothing says the cloak was perfumed. He was told two things: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ» (wash off the perfume three times, and take off the cloak), so 'simply … remove it' leaves out the washing. The point the line makes still holds, because no fidyah is mentioned. The hadith is cited under 'forgetting or not knowing': the man did not know the ruling, but forgetting is not in the text. The Hindi follows the English."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "ibnmajah:3038, bukhari:1679",
+   "issue": "Minor. (1) Ibn Majah is cited for an unable adult appointing someone to stone, but the text speaks only of children: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». The women were there, and nothing was done on their behalf, so applying it to adults is analogy. The line's 'its meaning is accepted' partly signals this. (2) 'Asma stoned before Fajr': the text says «حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا» and «قَدْ غَلَّسْنَا». That means she stoned in the dark, before she prayed Subh. 'Before Fajr' is the usual inference, not the words. The Hindi follows the English."
+  },
+  {
+   "h": "amudi9",
+   "ref": "ibnmajah:3038",
+   "issue": "Minor. The line cites the narration for delegating the stoning when 'you cannot physically go'. The Arabic says only that it was done for the children (فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ), although women were present too (وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ). Applying it to an unable adult is analogy, not the text. The Hindi follows the English."
+  },
+  {
+   "h": "dt2oo4",
+   "ref": "quran:2:196",
+   "issue": "Minor. The bold paraphrase of the verse says 'seven when you return home'. The Arabic «وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ» has no word for 'home'; that is Saheeh International's bracketed gloss, and data.js now writes it as '[home]'. The Hindi quotes the published translation («और सात रोजे ज़ब तुम वापस आओ»), so it is not affected."
+  }
+ ],
+ "unsure": []
+}

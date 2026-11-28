@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  { "h": "1c2o4rh", "what": "The \"I'm lost\" summary called the medical field «медицинские заметки», but the field itself is labelled «Медицинские сведения» (A-ui-06, A-ui-10, A-ui-13). Changed to «медицинские сведения» so it matches." },
+  { "h": "opkace", "what": "Same field name in the summary line («медицинские заметки») in all four plural forms. Changed to «медицинские сведения» to match the field label." },
+  { "h": "185cr6h", "what": "«Наблюдение новолуния»: the astronomical new moon cannot be seen; what is sighted is the crescent. A-ui-03 already says «наблюдение молодой луны». Changed to «Наблюдение молодой луны» for accuracy and consistency." },
+  { "h": "1smjlrt", "what": "Same moon-sighting wording in the full line. Changed to «Наблюдение молодой луны»." },
+  { "h": "167uuln", "what": "«работает без интернета, ничего не передаётся в интернет» repeated «интернет» within one clause. Changed to «ничего никуда не загружается», as A-ui-04 renders 'Nothing is uploaded anywhere', in all four plural forms." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

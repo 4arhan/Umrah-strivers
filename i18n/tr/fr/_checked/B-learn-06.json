@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "68az8h",
+   "what": "\"Arnaques aux fauteuils roulants, aux taxis et à l'argent\": \"arnaques à l'argent\" is not idiomatic French (it reads as \"scams to money\"); the section covers money changers and a fake gold ring. Now \"Arnaques : fauteuils roulants, taxis et argent\", a list like the English."
+  },
+  {
+   "h": "ipazjt",
+   "what": "\"Mendicité de rue et histoires déchirantes\" split the heading into two separate things, but the English means begging that uses heartbreaking stories (\"with\"). Now \"Mendicité de rue aux histoires déchirantes\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The English puts (Bukhari 305) right after \"delays tawaf — and the sa'i after it — until she is pure\". The hadith excludes only tawaf: \"فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي\". It never mentions sa'i (السعي), so delaying the sa'i is a fiqh inference (the sa'i follows a tawaf), not the text. Also, Aisha got her period at Sarif (\"فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ\") after she had already entered ihram, so this narration is not evidence for entering ihram at the miqat while menstruating (that is the Asma bint Umays narration in Muslim). The translation keeps the English as written."
+  }
+ ],
+ "unsure": []
+}

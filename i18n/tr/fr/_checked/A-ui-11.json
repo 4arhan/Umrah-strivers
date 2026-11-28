@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1sg9xet", "what": "'hadith checked against the sources' was rendered 'vérifiés au regard des sources' (officialese, and 'au regard de' means 'in light of', not 'checked against'); now 'hadiths vérifiés sur les sources', as A-ui-05 words the same claim."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1ud6w9k", "what": "English says the child card is 'in Arabic and English'; the translation says 'en arabe et en français'. This is true of the card on screen, because i18n.js does not skip .say-en and the card's English half has a French entry (A-ui-10), and it matches A-packs-04 1nnt3tc. But the pocket card image is drawn in English. Left as it is; someone should decide this the same way in both batches."}
+ ]
+}

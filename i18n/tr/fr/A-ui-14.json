@@ -128,7 +128,7 @@
  "1g95nb8": "Aller à une section de Préparer",
  "1umse61": "Aller à un outil",
  "1qlc5on": "Aller à aujourd'hui",
- "r3wvas": "Prière du vendredi {1}, touchez une fois accomplie en assemblée",
+ "r3wvas": "Prière du vendredi {1}, touchez après avoir prié en assemblée",
  "epk4nw": "Enfants",
  "10mdgn6": "Enfants {1} % — ouvrir la check-list",
  "qx232d": "Connaissances {1} % — ouvrir la check-list",
@@ -161,7 +161,7 @@
   "other": "Ma liste d'invocations — {1} sur {2} faites"
  },
  "fqzmwl": "Nom de la personne pour qui vous lapidez",
- "b8cbfn": "Porte du Haram la plus proche, facultatif",
+ "b8cbfn": "Porte du Haram la plus proche (facultatif)",
  "v9b8iq": "Jour suivant",
  "v7djpy": "Invocation suivante",
  "10yxhrp": "Suivant dans l'ordre — Al-Aqaba",

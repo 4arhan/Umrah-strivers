@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "yrkllh", "what": "The keyboard hint named the flashcard button \"Got it\" as \"ठीक है\", but the button itself is \"✓याद है\" (A-ui-07 1sp6d09) and the swipe hint says “याद है” (A-ui-07 yreolh), so the hint pointed to a button that does not exist on screen. Now \"याद है\", which closes the unsure item A-ui-07 left about this line."},
+  {"h": "ys3wjp", "what": "The Home card's kicker called the heat plan \"गर्मी से बचाव का प्लान\", but the sheet it opens and every other line (A-ui-01 1va6zqu, A-ui-07 qc55pl, A-ui-12, A-ui-15, B-learn-06) call it \"गर्मी का प्लान\". Aligned so the same thing has one name."},
+  {"h": "1g1d53k", "what": "The app builds this line from the titles of two heat-plan items. Those titles are \"{1} am से {2} pm तक धूप से बचें\" and \"प्यास लगने से पहले पानी पिएँ\" (A-packs-01 17wocwz, 1mu8zam), and the card paraphrased them. It now repeats them exactly, so the card and the sheet say the same thing. The meaning was already correct."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

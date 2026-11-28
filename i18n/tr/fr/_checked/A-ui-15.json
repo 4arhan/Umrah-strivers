@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  { "h": "xzslh6", "what": "Halq / taqsir was given as \"Rasage / raccourcissement\". Without \"des cheveux\", raccourcissement is the sheet's word for shortening the prayers (qasr), on a day when pilgrims also shorten prayers. Changed to the sheet's label, \"Rasage / raccourcissement des cheveux\", which also matches the chip on screen (A-ui-08 uwwys8)." },
+  { "h": "1fqszzp", "what": "Same fix for the step chip's screen-reader label: \"Rasage / raccourcissement\" became \"Rasage / raccourcissement des cheveux\"." },
+  { "h": "137d76o", "what": "\"{U1} : prière avec nous\" turned the child's achievement \"Prayed with us\" into a noun, and did not match the tile's own text (A-ui-16 8xs1tw \"A prié avec nous\"). Changed to \"{U1} : a prié avec nous\"." },
+  { "h": "1q81psn", "what": "\"{U1} : patience dans la foule\" did not match the tile's text (A-ui-16 1ebtoib \"A gardé patience dans la foule\"). Changed to \"{U1} : a gardé patience dans la foule\"." },
+  { "h": "bqnz7s", "what": "\"{U1} : une chose apprise\" did not match the tile's text (A-ui-16 ls4bmc \"A appris une chose\"). Changed to \"{U1} : a appris une chose\"." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

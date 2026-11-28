@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "q86rug", "what": "The hadith's قَبْلَ طُلُوعِ الْفَجْرِ (before dawn breaks) was rendered 晨礼之前, which reads as 'before the Fajr prayer is prayed'. That suggests a pilgrim who reaches Arafah after dawn, but before praying Fajr, has still caught the Hajj. Changed to 晨礼时间到来之前, the form A-rites-10 and A-ui-05 use for the same hadith."},
+  {"h": "12ooei4", "what": "'A goodbye tawaf around the Kaaba' was rendered 告别巡游. The term sheet fixes 辞别巡游 for the farewell tawaf, and the explanation for the same question (1js6hlb) uses 辞别巡游. Changed so the rite has one name."},
+  {"h": "13rb1za", "what": "'you say \"Allahu Akbar\" with every throw' was rendered 每投一颗都要念, which adds a 'must' to a sunnah. Changed to 每投一颗都念."},
+  {"h": "plwy02", "what": "Ibn Umar's كُنَّا نَتَحَيَّنُ ('we used to wait') was rendered with the translationese 我们过去常常等到. Changed to 我们总是等到, matching the same quote as corrected in B-quiz-01 (1tinjfp). The meaning is unchanged."},
+  {"h": "os4uqq", "what": "我们纪念先知易卜拉欣怎样甘愿顺从真主 put a 'how' clause after 纪念, which reads as machine-made. Changed to 我们会想起先知易卜拉欣是怎样甘愿顺从真主的. The meaning is unchanged."}
+ ],
+ "source_issues": [
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quoted words are Ibn Umar's, and only Bukhari 1746 has them: «كُنَّا نَتَحَيَّنُ فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا». Tirmidhi 894 is a different narration, Jabir describing the Prophet ﷺ: «كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ». It supports the timing but not the wording, so citing it after the quote implies that Tirmidhi has those words."},
+  {"h": "cac7sg", "ref": "quran:2:158", "issue": "The line quotes 'Begin with what Allah began with', but its only citation is Quran 2:158, which does not contain those words (the verse has «إِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ مِن شَعَآئِرِ ٱللَّهِ»). The words come from Jabir's hadith (Muslim 1218), where they are first person, «أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ» ('I begin with...'), not the command 'Begin'. Cite muslim:1218 and quote 'I begin', or cite the narration that has the imperative."},
+  {"h": "m8qp8l", "ref": "tirmidhi:889", "issue": "The English says the standing 'on the {2}th' is the pillar without which there is no Hajj. The same cited hadith goes on: «مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ». So reaching Arafah in the night before dawn of the 10th also catches the Hajj, and the pillar is not limited to the day of the 9th."},
+  {"h": "durgo0", "ref": "bukhari:1736", "issue": "'Whenever he was asked' drops «يَوْمَئِذٍ». The Arabic is «فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ», which is about that day and its rites, not a habit at every time. The translation follows the English."},
+  {"h": "13rb1za", "ref": "bukhari:1753", "issue": "'Each about as big as a chickpea' is not in the cited text, which has only «بِسَبْعِ حَصَيَاتٍ، يُكَبِّرُ كُلَّمَا رَمَى بِحَصَاةٍ». The sources give the size as «مِثْلِ حَصَى الْخَذْفِ» (Muslim 1218, Nasai 3057). 'Chickpea' is the scholars' approximation, not the cited wording."}
+ ],
+ "unsure": [
+  {"h": "1win7ya", "what": "muslim:1256 has no text in refs (only a note), so 'a Hajj with me' (Muslim {3}) could not be checked against Muslim. The Bukhari parts match bukhari:1782 («فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ») and bukhari:1863 («تَقْضِي حَجَّةً مَعِي»)."},
+  {"h": "ae67b9", "what": "No source is cited for Umar's (RA) ruling, or for 'the majority add a sacrifice; Hanafis owe none'. The only citation is tirmidhi:889, which covers 'Hajj is Arafah'. The translation follows the English and could not be checked further."}
+ ]
+}

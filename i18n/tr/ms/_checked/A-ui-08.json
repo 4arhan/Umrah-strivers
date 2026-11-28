@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "p2rrkj",
+   "what": "\"keep the Haram version of you\" was rendered \"kekalkan peribadi anda semasa di Masjidil Haram\", which reads as \"keep your character while you are at Masjidil Haram\". The line is shown after the pilgrim is back home, so it has to mean keeping the self they were in the Haram. Changed to \"kekalkan diri anda seperti semasa di Masjidil Haram\", the wording the pack already uses in A-ui-02, A-ui-07 and A-ui-11."
+  },
+  {
+   "h": "1nuf1ta",
+   "what": "\"prep items\" was \"item persiapan\", but the Prepare tab and the \"Prep\" metric in this batch are \"Persediaan\" (term sheet). Changed to \"item persediaan\" so the line names the tab the items are in."
+  },
+  {
+   "h": "2astt5",
+   "what": "Same fix: \"item persiapan\" changed to \"item persediaan\" to match the Prepare tab name."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

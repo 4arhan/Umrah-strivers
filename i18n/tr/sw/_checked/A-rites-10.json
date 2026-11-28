@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "12hnbmv",
+   "what": "\"Those who had a sacrificial animal with them\" was rendered Wale waliokuwa na mnyama wa kuchinjwa pamoja nao, where pamoja nao sits straight after kuchinjwa and can be read as \"an animal to be slaughtered together with them\". Changed to Wale waliokuja na mnyama wa kuchinjwa (those who came with a sacrificial animal), which matches the hady driven from Madinah and removes the misreading."
+  },
+  {
+   "h": "1h9nr3k",
+   "what": "The hadith \"until the last thing he does is the House\" was a word-for-word calque, jambo la mwisho analolifanya liwe ni Nyumba (\"the last thing he does be the House\"), which does not make sense in Swahili. The Arabic is «حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ», his last contact being at/with the House. Changed to liwe kwenye Nyumba, which stays with the English and follows the Arabic."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "34n0n4",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari {1} for \"nothing is owed for forgetting or not knowing\". The hadith is about a man who did not know the ruling: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ». He is told only «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ», and that no fidyah is owed is drawn from what the text leaves out. Forgetting is not in the text at all: there is no نسي or نسيان. This is the same issue already reported for A-rites-01 fj65oi."
+  },
+  {
+   "h": "87jvif",
+   "ref": "tirmidhi:959",
+   "issue": "The English says \"Seven is the number the Prophet ﷺ performed; keeping count is itself part of the reward (Tirmidhi {1})\". The cited text is a saying, not a report of what he did: «مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ». It does not say that the Prophet ﷺ performed seven. It also does not make counting part of the reward: the reward (like freeing a slave) is for a seven-round tawaf that is counted or done properly (فَأَحْصَاهُ)."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "The English says he did the farewell tawaf \"before setting out for Madinah (Anas, Bukhari {2})\". Anas's text ends at the tawaf: «صَلَّى الظُّهْرَ وَالْعَصْرَ، وَالْمَغْرِبَ وَالْعِشَاءَ، وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ». It does not mention leaving or Madinah. The same line also cites \"Muslim\" with no number."
+  },
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "The English says he \"permitted only those with a duty elsewhere to miss them (Bukhari {2})\". The hadith records one permission, given to one man for his water-giving: «أَنَّ الْعَبَّاسَ اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». The word \"only\" and the rule for everyone \"with a duty elsewhere\" are drawn from this by scholars. The text does not state them."
+  }
+ ],
+ "unsure": []
+}

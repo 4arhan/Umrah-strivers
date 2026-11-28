@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1g4thom",
+   "what": "Auxiliary است dropped from «آغاز شده» before a clause in a different person («انجام داده‌اید»), and the possessive split from عادت ماهانه by the bracket; now «اگر عادت ماهانهٔ شما (یا خون نفاس) آغاز شده است و …»."
+  },
+  {
+   "h": "12u97pm",
+   "what": "«آن را در دل و بر زبان بیاورید» is not idiomatic for the half about the heart («در دل آوردن»); now «آن را در دل و به زبان بگویید», which is what «Say it with your heart and tongue» says."
+  },
+  {
+   "h": "1wx2zra",
+   "what": "«ساعت‌های عرفه» used bare عرفه for the day; the term sheet gives روز عرفه for the day, so it is now «این ساعت‌های روز عرفه»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1nmv08",
+   "ref": "bukhari:1679",
+   "issue": "The English says «Asma stoned before Fajr», and in this sentence Fajr means dawn (it is set against «valid only from Fajr»). The Arabic only says «وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا», with «مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا». That shows she stoned before she prayed Subh, while it was still dark. It does not say she stoned before dawn; that is the inference the Shafi'is draw. The app's own cite record (cites.js) puts it more exactly: «stoned before praying Fajr». The translation keeps the English as written («پیش از طلوع فجر»)."
+  }
+ ],
+ "unsure": []
+}

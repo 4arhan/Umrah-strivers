@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "orxu7h", "what": "'just north of the Haram' was rendered 正北面 (due north); changed to 北侧不远处 (a little way north)."},
+  {"h": "q5fmgh", "what": "'Viewed from outside' was rendered 只在外面观看 (view only from outside), which adds a restriction the English does not state; changed to 从外面观看."},
+  {"h": "1r423u9", "what": "'free timed permit' was rendered 限时段许可证; changed to 分时段许可证, the wording the other zh batches use for the same Rawdah permit."},
+  {"h": "wwh3ap", "what": "'Walk it at sunset' was rendered 步行走完全程 (walk the whole course on foot), which is redundant and adds 'whole course'; changed to 沿街步行."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

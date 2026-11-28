@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "changed": 0,
+  "serious": [],
+  "source_issues": [
+    {
+      "h": "1nmv08",
+      "ref": "bukhari:1679",
+      "issue": "The line says 'Asma stoned before Fajr' and uses this as evidence that stoning is valid before Fajr time. The cited Arabic does not say the stoning came before dawn. It only gives the order of events: \"فَارْتَحَلْنَا، وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا\" (she stoned, then went back and prayed Subh in her lodging), plus her servant's remark \"مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا\" (we came in the dark). 'Before Fajr' is an inference from these words. Other versions say it outright, for example Abu Dawud's \"رَمَيْنَا الْجَمْرَةَ بِلَيْلٍ\". The Russian keeps the English ('до намаза Фаджр', as every other Russian batch has it)."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "azmzx",
+      "what": "'drank milk at Arafah in front of the people (Bukhari {1}, {2})': the detail 'in front of the people' is not in the Arabic of bukhari:1988, the only text refs shows. That text has \"فَأَرْسَلَتْ إِلَيْهِ بِقَدَحِ لَبَنٍ وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ\". The detail should come from the second number, Bukhari 1989 (Maymunah, \"وَالنَّاسُ يَنْظُرُونَ\"), which refs does not include, so I could not check it. The translation ('на глазах у людей') follows the English."
+    }
+  ]
+}

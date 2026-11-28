@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1p2l9mc", "what": "'then uncover again' was «y después volvían a descubrirse». On its own, «descubrirse» means baring your head, like taking off a hat. In a line about covering, a sister could read that the women took off their head covering. The Arabic كَشَفْنَاهُ uncovers the face, so it now says «volvían a descubrirse la cara»."},
+  {"h": "gzlmi3", "what": "'Ladies' wudu and toilet blocks' was «Los espacios de wudu y los baños de mujeres». The repeated article ties «de mujeres» to the toilets alone, so the wudu areas read as shared. Now «Para las mujeres, los espacios de wudu y los baños están separados…»."},
+  {"h": "1phjo2h", "what": "The quote that follows a colon began in lower case («dijo: «la mujer en ihram…»). Spanish writes a direct quote after a colon with a capital letter, so it is now «La mujer en ihram…». The wording still matches وَلاَ تَنْتَقِبِ الْمَرْأَةُ الْمُحْرِمَةُ وَلاَ تَلْبَسِ الْقُفَّازَيْنِ."},
+  {"h": "11zcjum", "what": "'Leaving for the Hijrah' was «Al partir en la Hégira», which is not idiomatic. Now «Al emprender la Hégira»."},
+  {"h": "1wqkmi4", "what": "'if you are still bleeding when you leave' was «si al irte sigues con el sangrado», an awkward calque. Now «si al irte sigues sangrando». The ruling is unchanged: «no se exige»."}
+ ],
+ "source_issues": [
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English sets the saying at the start of the Hijrah ('Leaving for the Hijrah'). The cited text names no occasion. It says only «رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ», so he was standing at al-Hazwarah in Makkah. The past tense of «وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ» ('had I not been driven out of you, I would not have left') does not show that it was said as he left for the Hijrah."},
+  {"h": "12zoj5s", "ref": "bukhari:1778", "issue": "The English quotes Anas as naming four Umrahs, ending with 'the Umrah with his Hajj', and calls the second one 'al-Qada'. Bukhari 1778 says «أَرْبَعٌ» but names only three: «عُمْرَةُ الْحُدَيْبِيَةِ … وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ … وَعُمْرَةُ الْجِعْرَانَةِ». It then moves on to «قُلْتُ كَمْ حَجَّ قَالَ وَاحِدَةً». Neither shown text uses the name 'al-Qada'. The fourth Umrah must come from the second reference ({2}, Bukhari 1780 in data.js), which refs does not show, so the quote is a composite of two narrations set out as one statement."}
+ ],
+ "unsure": [
+  {"h": "12zoj5s", "what": "The line cites Bukhari {1}, {2} (1778 and 1780 in data.js), but refs gives only 1778, along with 1784 for {3}. Without the text of 1780 I could not confirm that it names 'the Umrah with his Hajj'. The Spanish follows the English."}
+ ]
+}

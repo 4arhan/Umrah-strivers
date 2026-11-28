@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "t8lbv0", "what": "'The Kaaba has been rebuilt several times — by Quraysh in the Prophet's ﷺ youth' was «La Kaaba se ha reconstruido varias veces — la de Quraysh, …». The «la» has no feminine noun to refer to except la Kaaba, so it reads as 'the Kaaba of Quraysh' rather than 'one of the rebuildings, by Quraysh'. Now «— una de ellas, por Quraysh, en la juventud del Profeta ﷺ (…)»."},
+  {"h": "9aj3bf", "what": "'where dua is beloved' was «donde la dua es amada», a word-for-word calque that sounds odd in Spanish. Now «un lugar amado para hacer dua», which keeps the meaning and adds no ruling."}
+ ],
+ "source_issues": [
+  {"h": "by06j6", "ref": "bukhari:1745", "issue": "The English says 'the Prophet ﷺ excused those with a duty elsewhere'. The hadith is about one man and one duty: «أَنَّ الْعَبَّاسَ ـ رضى الله عنه ـ اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». Al-Abbas asked permission so that he could provide water, and he was given it. The text has no plural group, and it says nothing about the sick or their carers, whom the line excuses by analogy. The same text elsewhere in data.js also cites Abu Dawud 1975 (the camel herders), but this line cites only Bukhari."},
+  {"h": "46gt3k", "ref": "bukhari:3", "issue": "The English says everything 'traces back to that night in that cave'. Neither cited text mentions night. Bukhari 3 says only «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ», and Quran 96:1 gives only the words. The night comes from Laylat al-Qadr (Quran 97:1), which the line does not cite. Also, Bukhari 3 calls the one who came «الْمَلَكُ» ('the angel'). He is Jibril only through Waraqa's «النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى»."},
+  {"h": "1uzsdu", "ref": "bukhari:3364", "issue": "The English says Hajar ran between Safa and Marwah 'searching for water'. In the cited text she climbed each hill looking for a person: «تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا … فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ». She was thirsty (عَطِشَتْ) but is not said to be looking for water. Bukhari 3364 also calls him only «الْمَلَكُ» and leaves the narrator's doubt in «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ» ('with his heel, or he said his wing'). The line's second reference ({2}, Bukhari 3365 in data.js) probably names Jibril and the heel, but refs does not show its text, so I could not check it."}
+ ],
+ "unsure": [
+  {"h": "1uzsdu", "what": "The line cites Bukhari {1}, {2} (3364 and 3365 in data.js), but refs gives only 3364. Without the text of 3365 I could not confirm that it names Jibril and the heel. The Spanish follows the English."}
+ ]
+}

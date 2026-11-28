@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "changed": 0,
+  "serious": [],
+  "source_issues": [
+    {
+      "h": "1ak8vwh",
+      "ref": "ibnmajah:1412",
+      "issue": "The title 'Masjid Quba — an Umrah every visit' says each visit is an Umrah. The Arabic says the visit brings a reward like that of an Umrah ('كَانَ لَهُ كَأَجْرِ عُمْرَةٍ'), and only for someone who purifies himself at home and then prays there ('مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً'). The Learn body states this correctly; the title drops 'like the reward of' and the conditions. The Hindi follows the English."
+    },
+    {
+      "h": "b7nucp",
+      "ref": "tirmidhi:810",
+      "issue": "The title 'It removes poverty' gives the virtue to one act (Umrah, under Virtues). The Arabic gives it to Hajj and Umrah done one after the other: 'تَابِعُوا بَيْنَ الْحَجِّ وَالْعُمْرَةِ فَإِنَّهُمَا يَنْفِيَانِ الْفَقْرَ وَالذُّنُوبَ' ('the two of them remove poverty and sins'). The Learn body quotes it correctly. Minor. The Hindi follows the English."
+    }
+  ],
+  "unsure": []
+}

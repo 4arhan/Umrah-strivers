@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1mmlv99",
+   "ref": "quran:37:102-107",
+   "issue": "Minor. The heading names Isma'il as the son of the great sacrifice, but the cited verses never name him. They say only «يَٰبُنَيَّ إِنِّيٓ أَرَىٰ فِي ٱلۡمَنَامِ أَنِّيٓ أَذۡبَحُكَ» and «وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمࣲ». That the son was Isma'il is the majority view, drawn from the passage as a whole (the glad tidings of Ishaq come only afterwards, at 37:112), not from these words. The published Hindi translation adds the name itself (इस्माईल). The Hindi follows the English."
+  },
+  {
+   "h": "ohiapz",
+   "ref": "muslim:1337, quran:3:97",
+   "issue": "Minor. The quiz stem says Hajj is obligatory on an 'able adult Muslim'. The cited texts give the obligation and the ability: «قَدْ فَرَضَ اللَّهُ عَلَيْكُمُ الْحَجَّ فَحُجُّوا» and «وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلۡبَيۡتِ مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلࣰا». Neither says anything about being an adult (بلوغ). That condition is agreed upon, but it rests on other evidence. The cited texts support the point the question tests, once in a lifetime. The Hindi follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "hhoa9v",
+   "what": "'Shifa for…' is a starter chip. duaSuggest() copies the chip's text into the dua input and puts the cursor at the end, so the pilgrim types the name after it. In Hindi the name belongs before के लिए, so 'शिफ़ा इनके लिए… अम्मी' reads awkwardly, and इनके is a pronoun the English does not have. The line is understandable, and I found no Hindi wording that works both as a chip and as the start of an entry. It needs a decision on how the chip is used."
+  },
+  {
+   "h": "o8ijjh",
+   "what": "'Later▶' (एक दिन बाद▶) is right for its aria-label 'No, it is one day later'. Its partner '◀Earlier', in another batch (1kqmmax), is ◀पहले. The pair is uneven, and पहले alone can be read as 'first'. One of the two should be brought in line with the other, for example ◀एक दिन पहले."
+  }
+ ]
+}

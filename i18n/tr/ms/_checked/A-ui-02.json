@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "5gzhfb", "what": "In the Mina lost-pilgrim line, 'the guides for lost pilgrims' was 'petugas panduan' ('guidance staff'). That reads awkwardly and does not say what the staff do. Changed to 'petugas penunjuk arah bagi jemaah yang sesat jalan' so a lost pilgrim knows who to look for."},
+  {"h": "185cr6h", "what": "'Moon sighting' was 'Rukyah hilal'. The rest of the pack (A-ui-03 vphhnf) calls the same thing 'cerapan anak bulan'. Aligned so the Hajj-date setting uses one name."},
+  {"h": "1smjlrt", "what": "Same as 185cr6h: 'Rukyah hilal' changed to 'Cerapan anak bulan' to match the rest of the pack."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

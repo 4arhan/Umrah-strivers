@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1e2pyux",
+   "what": "\"The journey itself is for the two Harams\" was rendered \"El viaje en sí es a los dos Haram\", which reads as a destination and is not natural Spanish. Changed to \"es para los dos Haram\" (the journey is made for them). Minor: every other line was checked and is correct."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1saffq8",
+   "ref": "muslim:450",
+   "issue": "The English says a group of jinn came to the Prophet ﷺ, heard him recite and pledged allegiance (cf. Muslim). Muslim 450 says only «أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ»: the caller of the jinn came, the Prophet ﷺ went with him and recited to them. After that they asked him for provision («وَسَأَلُوهُ الزَّادَ»). There is no pledge of allegiance (no بيعة or بايعوه), and the place is given only as «مِنْ قِبَلِ حِرَاءٍ»."
+  },
+  {
+   "h": "crp3eh",
+   "ref": "bukhari:4083",
+   "issue": "Inside quotation marks the English has \"Uhud is a mountain that loves us and we love it\". The cited narration reads «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ» (\"This is a mountain...\"). The name أُحُد is not in the quoted words. Other narrations have «أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ», so either the wording or the reference should be changed."
+  },
+  {
+   "h": "1ij0w3c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says every prayer here \"is worth {2}\". The Arabic says it is better than a hundred thousand prayers elsewhere: «وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ». That is \"better than\" (أفضل من), not \"equal to\". The line for the Prophet's Mosque (2wfqu9) does say \"better than\"."
+  },
+  {
+   "h": "87vftl",
+   "ref": "tirmidhi:876",
+   "issue": "Minor. The line says the Hijr \"was part of Ibrahim's original building\" and cites Tirmidhi 876. That narration says only that the Hijr is part of the House and that the Quraysh left it out when they built the Kaaba: «فَإِنَّمَا هُوَ قِطْعَةٌ مِنَ الْبَيْتِ وَلَكِنَّ قَوْمَكِ اسْتَقْصَرُوهُ حِينَ بَنَوُا الْكَعْبَةَ فَأَخْرَجُوهُ مِنَ الْبَيْتِ». It does not mention Ibrahim. The part about praying in it is supported: «صَلِّي فِي الْحِجْرِ إِنْ أَرَدْتِ دُخُولَ الْبَيْتِ»."
+  },
+  {
+   "h": "w88bna",
+   "ref": "quran:2:144",
+   "issue": "The verse gives the command «فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». It does not name Jerusalem. It also does not say the command came during a prayer or that the congregation turned. Those details come from hadith reports that the line does not cite."
+  },
+  {
+   "h": "y9mym5",
+   "ref": "bukhari:3364",
+   "issue": "Minor. The English says the angel dug \"with his heel\". The narration keeps the narrator's doubt: «فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ» (with his heel, or he said: with his wing)."
+  },
+  {
+   "h": "19a2npj",
+   "ref": "ibnmajah:1412",
+   "issue": "Minor. The English says the prayer \"earns the reward of an Umrah\". The Arabic says «كَانَ لَهُ كَأَجْرِ عُمْرَةٍ», a reward like that of an Umrah. It also speaks of one prayer, «فَصَلَّى فِيهِ صَلاَةً». The meaning is close."
+  }
+ ],
+ "unsure": []
+}

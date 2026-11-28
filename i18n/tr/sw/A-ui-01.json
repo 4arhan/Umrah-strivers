@@ -11,9 +11,15 @@
  "1lm9fiq": "Kadi ya kambi",
  "1m4s1tz": "Kambi {1} · maktab {2} · {U1} · +{3} {4} {5} {6}",
  "1o4w7vq": "Bado haijahifadhiwa — ifikapo {1} am mahema yote yanafanana.",
- "1jia0yz": {"one": "Hatua <1>{1}</1> ya tarehe {2} haijawekewa alama", "other": "Hatua <1>{1}</1> za tarehe {2} hazijawekewa alama"},
+ "1jia0yz": {
+  "one": "Hatua <1>{1}</1> ya tarehe {2} haijawekewa alama",
+  "other": "Hatua <1>{1}</1> za tarehe {2} hazijawekewa alama"
+ },
  "86gbd5": "Sasisha",
- "1ymlc7s": {"one": "Hatua <1>{1}</1> ya usiku wa Muzdalifa haijawekewa alama", "other": "Hatua <1>{1}</1> za usiku wa Muzdalifa hazijawekewa alama"},
+ "1ymlc7s": {
+  "one": "Hatua <1>{1}</1> ya usiku wa Muzdalifa haijawekewa alama",
+  "other": "Hatua <1>{1}</1> za usiku wa Muzdalifa hazijawekewa alama"
+ },
  "19ct9pn": "Ukaguzi wa mwisho — pasipoti, ihramu, orodha ya dua.",
  "utb9pr": "Jiandae kwa ubora — siku zimeanza kuhesabiwa.",
  "boa25a": "Weka tarehe yako na uone siku zikiyoyoma",
@@ -72,28 +78,43 @@
  "1kp1upc": "Ziandike kabla ya kusafiri kwa ndege; ziwekee alama kila unapoziomba ndani ya Haram.",
  "cln8nl": "Ziandike kabla ya kusafiri kwa ndege; ziwekee alama kila unapoziomba — hasa Arafa.",
  "1ww7q3i": "Orodha yako ni tupu. Anza na watu waliokuomba uwaombee dua — au gusa dua ya kuanzia:",
- "t5mxw2": {"one": "Orodha yangu ya dua · {1} kati ya {2} imeombwa", "other": "Orodha yangu ya dua · {1} kati ya {2} zimeombwa"},
- "yjh4p6": {"one": "Kadi {1} iko tayari.", "other": "Kadi {1} ziko tayari."},
- "8feojr": {"one": "Kadi {1} ya kurudia leo.", "other": "Kadi {1} za kurudia leo."},
- "2f59zo": {"one": "{1} kati ya {2} umeifahamu kikamilifu", "other": "{1} kati ya {2} umezifahamu kikamilifu"},
+ "t5mxw2": {
+  "one": "Orodha yangu ya dua · {1} kati ya {2} imeombwa",
+  "other": "Orodha yangu ya dua · {1} kati ya {2} zimeombwa"
+ },
+ "yjh4p6": {
+  "one": "Kadi {1} iko tayari.",
+  "other": "Kadi {1} ziko tayari."
+ },
+ "8feojr": {
+  "one": "Kadi {1} ya kurudia leo.",
+  "other": "Kadi {1} za kurudia leo."
+ },
+ "2f59zo": {
+  "one": "{1} kati ya {2} umeifahamu kikamilifu",
+  "other": "{1} kati ya {2} umezifahamu kikamilifu"
+ },
  "1u0j9hg": "Dakika chache kila siku — kurudia kwa vipindi kila kitu kilicho hapo juu na makosa yako ya maswali, kwa kasi inayolingana na tarehe yako ya kuondoka.",
  "d9vk2v": "Dakika chache kila siku — kurudia kwa vipindi ngazi za Hija kwanza, kisha kila kitu kilicho hapo juu na makosa yako ya maswali, kwa kasi inayolingana na tarehe yako ya kuondoka na siku za Hija.",
  "uvas28": "skrini inabaki ikiwaka",
  "1fl8td3": "gusa popote ili kuhesabu",
  "fnugrj": "gusa popote ili kuhesabu · skrini inabaki ikiwaka",
  "1czof0y": "Jamra ya Aqaba {1} kati ya {2}",
- "1rmtubh": "Jamra ndogo {1} kati ya {2}",
+ "1rmtubh": "Jamra ya Kwanza {1} kati ya {2}",
  "1x9v8cm": "Mzunguko wa {1} kati ya {2}",
  "1rtrnnt": "Mzunguko wa {1} kati ya {2}",
  "1nsxx4t": "{1} leo",
  "av80cf": "bila lengo",
  "1qb0wow": "bila lengo · leo {1}",
- "1rvcdk5": {"one": "kati ya kijiwe {1} · {2} kati ya {3}", "other": "kati ya vijiwe {1} · {2} kati ya {3}"},
+ "1rvcdk5": {
+  "one": "kati ya kijiwe {1} · {2} kati ya {3}",
+  "other": "kati ya vijiwe {1} · {2} kati ya {3}"
+ },
  "1qs3tcr": "kati ya {1} · leo {2}",
  "ezu89t": "leo {1}",
  "72twxb": "Tamka hesabu",
  "svfs5q": "Jamra ya Aqaba",
- "1t2a3p3": "Jamra ndogo",
+ "1t2a3p3": "Jamra ya Kwanza",
  "1ljrm9g": "Dua ya Arafa",
  "lbioiz": "Udhu?",
  "t543pb": "Udhu✓",
@@ -109,7 +130,7 @@
  "1a8ppk3": "Kambi / hema {1} · Maktab {2} · {U1}",
  "e61nk1": "Nakili kiungo cha kuweka safari ambacho kiongozi wa kikundi chako alikituma (WhatsApp, SMS, barua pepe) na ukibandike hapa. Tarehe, ratiba ya safari, mji wa nyakati za swala na kadi ya hoteli — na kwa kikundi cha Hija, safari, aina ya Hija na kambi — vinanakiliwa. Orodha zako za kukagua zinabaki kama zilivyo.",
  "35gxi5": "Tarehe zinafuata kalenda ya Umm al-Qura; mwanzo rasmi unaweza kutofautiana kwa siku moja.",
- "1kpo8hd": "Usianze tawafu. Ichelewesha tawafu — na sa'yi inayoifuata — hadi utakapotwahirika, kisha ghusli, tawafu na sa'yi. Hakuna kinachopotea.",
+ "1kpo8hd": "Usianze tawafu. Ahirisha tawafu — na sa'yi inayoifuata — hadi utakapotwahirika, kisha ghusli, tawafu na sa'yi. Hakuna kinachopotea.",
  "1n5e290": "Dua: <1>x</1>",
  "9ieo9e": "Kila taarifa inaonyesha mwaka inaouelezea — njia na kanuni hubadilika, kwa hiyo hakikisha kabla ya kuitegemea. Nauli hazitajwi.",
  "15fau03": "Hariri dawa",
@@ -165,6 +186,9 @@
  "ofob10": "Toleo {1}",
  "tdi9bu": "Hoteli yako iko wapi?",
  "1ngln50": "Ihramu yako bado ni sahihi — endelea kubaki katika ihramu.",
- "6dx7i6": {"one": "Mstari {1}, wa karibuni kwanza. Umehifadhiwa kwenye simu hii tu; hamisha nakala rudufu katika Zaidi▶Mipangilio ili uuhifadhi.", "other": "Mistari {1}, ya karibuni kwanza. Imehifadhiwa kwenye simu hii tu; hamisha nakala rudufu katika Zaidi▶Mipangilio ili uihifadhi."},
+ "6dx7i6": {
+  "one": "Mstari {1}, wa karibuni kwanza. Umehifadhiwa kwenye simu hii tu; hamisha nakala rudufu katika Zaidi▶Mipangilio ili uuhifadhi.",
+  "other": "Mistari {1}, ya karibuni kwanza. Imehifadhiwa kwenye simu hii tu; hamisha nakala rudufu katika Zaidi▶Mipangilio ili uihifadhi."
+ },
  "en24k3": "{U1} · mahali pa kukutana: {U2}"
 }

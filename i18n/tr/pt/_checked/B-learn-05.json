@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "changed": 2,
+  "serious": [
+    {
+      "h": "13putpl",
+      "what": "The hadith 'Umrah to Umrah is an expiation...' was 'Uma Umrah até a outra', but every other line in the pack that quotes it (A-ui-02 gzuoe5, A-ui-03 19j0eqv, drloe2, 1t0wqkb, B-quiz-02 szyeo5) says 'Uma Umrah até a próxima'. It now says 'até a próxima', so the same hadith reads the same everywhere."
+    },
+    {
+      "h": "1phjo2h",
+      "what": "The translator added a colon before the quoted hadith ('o Profeta ﷺ disse: \"a mulher em ihram...'), and the quote then began in lowercase. Direct speech after a colon takes a capital in Portuguese, and B-quiz-02 15vhin5 quotes the same words with a capital. It now reads 'disse: \"A mulher em ihram não deve usar niqab nem luvas\"'."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "11zcjum",
+      "ref": "tirmidhi:3925",
+      "issue": "The English places the saying at 'Leaving for the Hijrah'. The cited text does not. It says only 'رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ' (I saw the Messenger of Allah standing at al-Hazwarah, and he said...). It names no occasion. The Hijrah departure was a secret night journey to the cave of Thawr, which does not fit a public address at the Makkah market of al-Hazwarah. The quoted words themselves ('وَاللَّهِ إِنَّكِ لَخَيْرُ أَرْضِ اللَّهِ وَأَحَبُّ أَرْضِ اللَّهِ إِلَى اللَّهِ وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ') match the English."
+    },
+    {
+      "h": "1bpeyp",
+      "ref": "bukhari:305",
+      "issue": "Minor; the same point was made for B-learn-04 189lxxb. The line tells a woman whose period starts before the miqat to 'enter ihram anyway — ihram does not require purity', and backs this with the Sarif hadith. In that hadith Aishah's period began at Sarif, after she was already in ihram ('فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ'). So the text supports 'do everything except tawaf' ('فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي'), but it is not itself evidence for entering ihram at the miqat while menstruating."
+    },
+    {
+      "h": "1mf6jq3",
+      "ref": "ibnmajah:2901",
+      "issue": "Minor. The English says Aishah 'asked if women have jihad'. The Arabic asks whether jihad is binding on them: 'عَلَى النِّسَاءِ جِهَادٌ' (is jihad upon women?). The answer 'نَعَمْ عَلَيْهِنَّ جِهَادٌ لاَ قِتَالَ فِيهِ الْحَجُّ وَالْعُمْرَةُ' (Yes, upon them is a jihad in which there is no fighting: Hajj and Umrah) is shortened in the quote, which drops 'نَعَمْ عَلَيْهِنَّ'. The sense of obligation is softened, but nothing false is added."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "12zoj5s",
+      "what": "The quotation lists four Umrahs, ending with 'the Umrah with his Hajj', and cites '(Bukhari {1}, {2})'; data.js fills these in as 1778 and 1780. The refs output shows only bukhari:1778. Its Arabic says 'أَرْبَعٌ' but lists just three: Hudaybiyyah, 'عُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ', and al-Ji'ranah. It does not contain the fourth, and it does not use the name 'al-Qada', which the English puts inside the quotation marks in parentheses. The fourth presumably comes from Bukhari 1780, which refs does not supply, so I could not check it. The Portuguese follows the English faithfully."
+    }
+  ]
+}

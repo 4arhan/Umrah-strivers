@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "gzuoe5",
+   "what": "The path More▶After▶My journeys called the After tab “वापसी के बाद”, but the tab is labelled “सफ़र के बाद” (A-ui-10 1akqxyh), and A-ui-01 emhp3w was already changed to match it. A pilgrim looking for that name would not find the tab. Changed to ज़्यादा▶सफ़र के बाद▶मेरे सफ़र. The hadith part was checked against the Arabic (الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا) and left as it was."
+  },
+  {
+   "h": "p7u44f",
+   "what": "The same mismatch with the After tab label in the path: changed to ज़्यादा▶सफ़र के बाद▶मेरे सफ़र. The hadith part (وَالْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ) was checked and left as it was."
+  },
+  {
+   "h": "1bug5kg",
+   "what": "“सुरक्षा कर्मचारियों, किसी स्काउट या Nusuk Care पॉइंट पर दिखाएँ” put one पर on the whole list, so it read “show it on the security staff / on a scout”. Each now has its own postposition: “सुरक्षा कर्मचारियों को, किसी स्काउट को या किसी Nusuk Care पॉइंट पर दिखाएँ”. A-packs-04 18na1wi still uses the old wording (outside this batch)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

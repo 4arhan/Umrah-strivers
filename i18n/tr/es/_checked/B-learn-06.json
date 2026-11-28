@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1shruki",
+   "what": "'webs' (colloquial, regional for sitios web) replaced with 'sitios web', the form the rest of the Spanish pack uses; 'falsos' placed before the nouns so it plainly covers both the sites and the apps."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The English attributes to Bukhari 305 that she 'delays tawaf — and the sa'i after it — until she is pure'. The Arabic only says «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي»: it exempts only tawaf of the House, and sa'i is not mentioned (the addition «ولا بين الصفا والمروة» is in other narrations, e.g. the Muwatta, not this one). The narration also does not cover assuming ihram at the miqat while menstruating: Aisha's period began at Sarif after she was already in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1vpxpc0",
+   "what": "\"unified number\" was rendered «شمارهٔ واحد», which a Persian reader can take as \"unit number\"; changed to «شمارهٔ تماس یکپارچهٔ», as the same sentence reads in A-packs-02 (1cx9z5u)."
+  },
+  {
+   "h": "168r2f8",
+   "what": "\"less from its Mina side, more from its Arafah side\" was rendered «از سمت منا کمتر و از سمت عرفات بیشتر», which can be read as coming from Mina or from Arafah rather than from the parts of Muzdalifah near them; changed to «از بخشی که به منا نزدیک است کمتر، و از بخشی که به عرفات نزدیک است بیشتر», as in A-packs-04 (j21baq)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

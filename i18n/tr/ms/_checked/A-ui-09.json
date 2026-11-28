@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1peg1kh", "what": "Wayfinding title 'Muzdalifah and Mina: where they begin and end' read 'di mana bermula dan berakhirnya', which has no subject and joins -nya to one verb only. Now 'di mana kawasannya bermula dan berakhir', the wording of the same title in A-packs-01."},
+  {"h": "8g5uwf", "what": "'Ghusl & grooming' was 'Mandi dan membersihkan diri', but the Umrah step this link points to reads 'Mandi dan merapikan diri' (A-ui-10). 'membersihkan diri' also repeats what mandi already says. Aligned so the link matches the step title."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

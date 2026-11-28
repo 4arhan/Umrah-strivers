@@ -1,0 +1,61 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1octp8j",
+   "what": "'you meet Allah's House purified inside and out' was «вы встречаете Дом Аллаха очищенными…». In Russian, встречать is used for people and events, not for a building, so the phrase read as a calque. Now «вы приходите к Дому Аллаха очищенными внутренне и внешне»."
+  },
+  {
+   "h": "62ck6n",
+   "what": "'(Then salam upon Abu Bakr and 'Umar.)' had «салам». That breaks the sheet's soft-l rule and the pack's own usage («салям» in B-learn-03). Now «(Затем — салям Абу Бакру и Умару.)»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "mdk3xe",
+   "ref": "ibnmajah:3062",
+   "issue": "The line gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' as reported from Ibn Abbas. The only reference, Ibn Majah 3062, is narrated by Jabir («سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ») and contains only «مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ». It has neither the dua (اللهم إني أسألك علمًا نافعًا ورزقًا واسعًا وشفاءً من كل داء) nor Ibn Abbas."
+  },
+  {
+   "h": "1atps9g",
+   "ref": "bukhari:1736 (and the second Bukhari number, 1723 in hadith.json)",
+   "issue": "The English cites these hadiths for the Prophet's own order: he stoned, then slaughtered, then shaved, then went to the House. Neither text narrates that order. Bukhari 1736 has only the questions and his answers («اذْبَحْ وَلاَ حَرَجَ», «ارْمِ وَلاَ حَرَجَ», «افْعَلْ وَلاَ حَرَجَ»). Bukhari 1723 has only «رَمَيْتُ بَعْدَ مَا أَمْسَيْتُ… لاَ حَرَجَ… حَلَقْتُ قَبْلَ أَنْ أَنْحَرَ… لاَ حَرَجَ». The rami, nahr, ifadah sequence is in Muslim 1218 («فَرَمَاهَا… ثُمَّ انْصَرَفَ إِلَى الْمَنْحَرِ فَنَحَرَ… فَأَفَاضَ إِلَى الْبَيْتِ»), which this line does not cite. The second reference is also missing from the line's refs."
+  },
+  {
+   "h": "pbye1h",
+   "ref": "muslim:1218, quran:2:198",
+   "issue": "The cited texts support only the Muzdalifah part: «فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا» and «فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ». Neither has this wording of the takbir (line 1koonia credits it to Ibn Mas'ud via Ibn Abi Shaybah). Neither mentions takbir 'after every prayer in the days of Mina'."
+  },
+  {
+   "h": "1pljfvj",
+   "ref": "abudawud:1984",
+   "issue": "Minor. The English puts 'women do not shave, they trim' in quotation marks as the Prophet's words. The Arabic «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» says what is due from women (shaving is not on them, only shortening). It does not describe what women do. Line 1cn3i7v quotes the same hadith accurately. The Russian follows the English."
+  },
+  {
+   "h": "rb44ic",
+   "ref": "bukhari:1556",
+   "issue": "Minor. Inside Aishah's quoted words the English says 'they performed another tawaf [between Safa and Marwah]'. The Arabic is «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» ('one tawaf'). It does not say the tawaf was between Safa and Marwah: the bracket is an interpretation placed inside a quotation. The narration speaks only of «الَّذِينَ جَمَعُوا الْحَجَّ وَالْعُمْرَةَ», so 'Ifrad = one' does not come from this text."
+  },
+  {
+   "h": "1rlom4i",
+   "ref": "bukhari:1745, abudawud:1975",
+   "issue": "Minor. The English says 'he exempted only the water-carriers of Zamzam and the herdsmen'. Bukhari 1745 records one permission, given to al-Abbas by name («اسْتَأْذَنَ النَّبِيَّ… لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ»). Abu Dawud 1975 is «رَخَّصَ لِرِعَاءِ الإِبِلِ فِي الْبَيْتُوتَةِ». Neither text says 'only': the exclusivity is the scholars' inference."
+  },
+  {
+   "h": "awigtz",
+   "ref": "tirmidhi:894, bukhari:1750",
+   "issue": "Minor. 'seven pebbles, saying Allahu akbar with each' is said of the Prophet ﷺ. Tirmidhi 894 gives only the time («يَرْمِي يَوْمَ النَّحْرِ ضُحًى»). Bukhari 1750 narrates Ibn Mas'ud's own stoning («فَرَمَى بِسَبْعِ حَصَيَاتٍ يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ») and only links it to the Prophet by «مِنْ هَا هُنَا… قَامَ الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ». The Prophet's own act on that day is explicit in Muslim 1218 («فَرَمَاهَا بِسَبْعِ حَصَيَاتٍ يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ»), which the line does not cite. Also, 'After Aqabah he did not stop for dua' comes from Bukhari 1753, which describes the days of tashriq («ثُمَّ يَأْتِي الْجَمْرَةَ الَّتِي عِنْدَ الْعَقَبَةِ… وَلاَ يَقِفُ عِنْدَهَا»), not the Day of Nahr."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1koonia",
+   "what": "The Ibn Abi Shaybah report from Ibn Mas'ud has no text in refs and could not be checked. The Muslim 1218 part is supported («فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ»). The translation follows the English."
+  },
+  {
+   "h": "9wd5r8",
+   "what": "The step title '{1} rounds complete — use the counter' is kept as a noun phrase («{1} полных кругов — пользуйтесь счётчиком»). Every other step title in the list is an imperative. If 'complete' is meant as an instruction, «Совершите {1} кругов…» (with plural forms) would match them. The English is ambiguous, so it was left as is."
+  }
+ ]
+}

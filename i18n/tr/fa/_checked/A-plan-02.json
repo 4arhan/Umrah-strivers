@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {
+   "h": "1w6l1q5",
+   "what": "«برای کودک خردسال، ولی او نیت می‌کند» reads first as «but he makes the intention», so the guardian’s role was lost to a garden-path reading; now «ولی‌اش نیت می‌کند» (his guardian makes the intention)."
+  },
+  {
+   "h": "9atx1v",
+   "what": "«بستهٔ سفر دارای مجوز شما» tied «شما» to «مجوز» (‘the package that holds your permit’) instead of ‘your licensed package’, and ‘confirm the current rule’ was weakened to «بپرسید»; now «بستهٔ سفر مجاز شما» and «استعلام کنید»."
+  },
+  {
+   "h": "18m6ce5",
+   "what": "‘(women)’ was «(بانوان)» here and in 14czgpy, y4y18h, 5n5mld, while this batch (1mp0bpi) and the rest of the pack say «زنان»; made «(زنان)»."
+  },
+  {
+   "h": "1rwo4by",
+   "what": "‘(men)’ was the courtesy form «(آقایان)» here and in 9syubp, while the pack writes «(مردان)»; made «(مردان)»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation ‘completes the whole night’. The Arabic says «وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ»: it is as if he prayed the whole night, on its own; it says nothing of Fajr completing what Isha began (that reading comes from another narration that joins Isha and Fajr). The first half matches: «فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ». Translated faithfully to the English."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The citation follows ‘Tamattu’ and Qiran pilgrims owe a sacrifice’, but the verse names only «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». Qiran is not in its words (scholars include it by counting qiran as tamattu’ in the wider sense, and from the Sunnah), and nothing in it says Ifrad owes none. Translated faithfully to the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "91bqug",
+   "what": "muslim:2733 has no text in refs, so «آمین، و برای تو نیز همانند آن» could only be checked against the English, not the Arabic."
+  },
+  {
+   "h": "xafvrz",
+   "what": "The words a parent tells a child («اگر گم شدی، یک مأمور امنیتی پیدا کن», also in jgopz1) use تو, as Persian parents speak to children; the term sheet asks for شما in every instruction and does not cover quoted speech to a child. Kept, and worth adding to the term sheet."
+  }
+ ]
+}

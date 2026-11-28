@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1eyvreu", "what": "\"Renew your wudu and return\" was rendered 然后回来继续 (\"return and continue\"), which takes the Hanafi/Shafi'i side before the line gives the Maliki/Hanbali view that the tawaf restarts; now 然后返回."},
+  {"h": "4ecaak", "what": "The woman's question \"Is there Hajj for this one?\" (Arabic أَلِهَذَا حَجٌّ) read “这个孩子算朝觐吗？” (\"does this child count as Hajj?\"); now “这个孩子也有朝觐吗？”."},
+  {"h": "1p89t50", "what": "\"Your sadaqah does more through Ehsan...\" became 才能发挥更大的作用 (\"only then does it do more\"), which adds an \"only\" the English does not have; 才 removed."},
+  {"h": "wk08tq", "what": "\"quality and khushu come before quantity\" was the literal 先于数量 (which reads as \"come earlier in time than\"); now 比数量更重要."}
+ ],
+ "source_issues": [
+  {"h": "1q2fa7h", "ref": "abudawud:1984", "issue": "The English says \"Trim, never shave\". The hadith says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ (\"shaving is not upon women; upon women is only trimming\"). It says what women owe. It does not forbid shaving, so \"never\" is a stronger ruling than the cited wording. The ban on shaving comes from the scholars' position, not from this text."},
+  {"h": "jvpumz", "ref": "bukhari:1536", "issue": "The English says the man came \"in a perfumed cloak\". This narration describes him as وَهْوَ مُتَضَمِّخٌ بِطِيبٍ (smeared with perfume) and tells him اغْسِلِ الطِّيبَ الَّذِي بِكَ (wash off the perfume that is on you) and, separately, انْزِعْ عَنْكَ الْجُبَّةَ. It does not say the cloak was perfumed. Other narrations of the same incident do mention perfume traces on the jubbah. The narration also says \"three times\" (ثَلاَثَ مَرَّاتٍ), which the English leaves out. It is minor."}
+ ],
+ "unsure": []
+}

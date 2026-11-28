@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1kpo8hd", "what": "\"Ichelewesha tawafu\" is ungrammatical: an imperative with an object prefix needs the -e ending (Icheleweshe), and with the noun following no prefix is needed. Rewritten as \"Ahirisha tawafu — na sa'yi inayoifuata — hadi utakapotwahirika\" so a woman on her period reads a clear instruction to postpone tawaf and sa'i."},
+  {"h": "1rmtubh", "what": "Jamrat as-Sughra was \"Jamra ndogo\"; the term sheet names it Jamra ya Kwanza (jamra ndogo only for 'the small one'), matching Jamra ya Kati and Jamra ya Aqaba in the same counter. Now \"Jamra ya Kwanza {1} kati ya {2}\"."},
+  {"h": "1t2a3p3", "what": "Counter title Jamrat as-Sughra was \"Jamra ndogo\"; set to the term-sheet name \"Jamra ya Kwanza\"."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1t2a3p3", "what": "Other Swahili batches are split on Jamrat as-Sughra: A-ui-11 k2rmka and A-ui-14 10cokfx write \"Jamra ndogo\", A-ui-10 179ow6c and A-ui-15 anssgo write \"Jamra ya Kwanza\". This batch now follows the term sheet (Jamra ya Kwanza); the others need to be made the same."},
+  {"h": "i2xj06", "what": "The hadith quote keeps the plural address (\"mnazungumza\"), as in the Arabic إلا أنكم تتكلمون فيه, although the style sheet says never to use the plural for the reader. I left it because it is the Prophet's words to a group, not the app speaking to the reader. 7z5l2x (\"Someni Qur'ani\", اقرءوا) is the same case."}
+ ]
+}

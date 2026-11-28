@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "y6629v", "what": "'(Hanafis: it still counts …)' was rendered 'sigue contando', which in a counting app reads as 'keeps counting'; changed to 'cuenta igualmente' (it is still accepted)."},
+  {"h": "1i0c5a", "what": "'un viaje amado' is an unnatural, word-for-word rendering of 'a beloved journey'; changed to 'un viaje querido', and the Spain-only 'merece la pena' to the neutral 'vale la pena'."},
+  {"h": "1f49yrx", "what": "'then leave' was 'luego vete', which sounds brusque ('go away'); changed to 'luego márchate', as in the farewell-tawaf line qzadqk."}
+ ],
+ "source_issues": [
+  {"h": "pvjfa0", "ref": "bukhari:1755", "issue": "The hadith only exempts the menstruating woman: 'إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ'. Women with postnatal bleeding (النفساء) and the residents of Makkah are not in the text; those exemptions come from fiqh (analogy and the meaning of 'leaving'), not from the cited narration."},
+  {"h": "wxgxcx", "ref": "bukhari:1757", "issue": "The narration only has 'أَحَابِسَتُنَا هِيَ … قَالُوا إِنَّهَا قَدْ أَفَاضَتْ … فَلاَ إِذًا', meaning the group would have had to wait for Safiyya if she had not done ifadah. It says nothing about the Hajj being complete or nothing being owed when tawaf al-ifadah is delayed past the 13th. That is an inference from the text, not something it states."},
+  {"h": "1skkf76", "ref": "bukhari:4083", "issue": "The cited text reads 'هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ' ('This is a mountain …'). The English quote puts the name 'Uhud' into the Prophet's words; at this number the name comes only from the context and the chapter heading."},
+  {"h": "1vf02r7", "ref": "quran:9:108", "issue": "The verse says 'لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ' without naming the mosque or calling it the first mosque of Islam. Identifying it as Quba comes from tafsir (another view, from a hadith in Muslim, applies it to the Prophet's Mosque)."},
+  {"h": "1vf02r7", "ref": "ibnmajah:1412", "issue": "The Arabic has 'كَانَ لَهُ كَأَجْرِ عُمْرَةٍ' ('he will have LIKE the reward of an Umrah'). The English quote, 'has the reward of an Umrah', drops the 'like' (كَ)."},
+  {"h": "1f49yrx", "ref": "bukhari:1755", "issue": "The quoted words 'No one should depart …' ('لاَ يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ') are from Ibn Majah 3070. Bukhari 1755 is Ibn Abbas's report 'أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ', which has the same meaning but not the quoted wording."}
+ ],
+ "unsure": [
+  {"h": "lxt8ts", "what": "The English 'no backs turned in dua towards other worshippers' is ambiguous. The translation takes the literal reading ('sin dar la espalda a los demás fieles al hacer dua'). If the author meant something else, such as facing the qiblah rather than the grave while making dua, the Spanish should follow that meaning."}
+ ]
+}

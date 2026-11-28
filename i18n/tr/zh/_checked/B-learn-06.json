@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1gqnoet",
+   "what": "'the young Muhammad ﷺ' was 少年穆罕默德ﷺ, which means a boy in his early teens; the story in the section (Quraysh rebuilding the Kaaba, al-Amin setting the Stone) is of a grown man. Now 青年穆罕默德ﷺ, matching the same heading in A-ui-09 (jqgtxc) and the kids story title."
+  },
+  {
+   "h": "vy5hr2",
+   "what": "'the Mina days' was the colloquial 米纳那几天; now 米纳期间 (阿拉法特日与米纳期间的防暑计划)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The line credits '(Bukhari {1})' with 'delays tawaf, and the sa'i after it, until she is pure'. Bukhari 305 leaves out only tawaf of the House: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. It does not mention sa'i (الصفا والمروة). In 305 Aishah was also already in ihram when her period came at Sarif, so the hadith does not show ihram being entered at the miqat while menstruating. data.js now cites 'Bukhari 305, 1650'. Bukhari 1650 does support the sa'i point: وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ. But units.json still has n=[\"305\"] and refs [bukhari:305], so the inventory is behind the app on this line."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "yvedmi",
+   "what": "The established Chinese name for 'the Year of the Elephant' is 象年, used in A-ui-09 (学习 · 象年), the kids story and the birthplace note. The checker refuses it here as too short (2 characters for 24 English), so the heading stays 大象之年. That is understandable but does not match. Someone should decide whether to allow 象年 or use another form."
+  },
+  {
+   "h": "s8z4dn",
+   "what": "'The Kaaba — the first House' is 天房——第一座房屋. It is literal and matches A-ui-09, but 房屋 reads as 'building' and loses the sense of Quran 3:96 (Ma Jian: 最古的清真寺 … 天房). Left unchanged; a reviewer may prefer a wording that echoes the verse."
+  }
+ ]
+}

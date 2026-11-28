@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "14oby65",
+   "what": "\"Encurtar o cabelo no comprimento de uma ponta de dedo\" reads in Portuguese as cutting the hair down TO a fingertip's length (as in \"cortar na altura dos ombros\"), i.e. cutting off almost all of a woman's hair. The English means cutting off a fingertip's length. Now \"Encurtar o cabelo em uma ponta de dedo\" (shorten by a fingertip)."
+  },
+  {
+   "h": "4t7ims",
+   "what": "\"a sua mãe deu você à luz\" is colloquial spoken Brazilian, which the term sheet's register rule excludes, and it did not match the same hadith phrase elsewhere in the pack (B-quiz-05: \"o deu à luz\"). Now \"como no dia em que a sua mãe o deu à luz\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "14oby65",
+   "ref": "abudawud:1984",
+   "issue": "The option gives a measure, \"a fingertip's length of hair\", but the cited hadith gives none. It says only لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ (shaving is not for women; only taqsir is). The fingertip measure (anmulah) comes from other reports, not from this text."
+  },
+  {
+   "h": "87lznr",
+   "ref": "bukhari:1840",
+   "issue": "The line says you may wash with plain water AND change into a clean set of ihram garments. The cited Arabic covers only the washing: Abu Ayyub shows كَيْفَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَغْسِلُ رَأْسَهُ وَهُوَ مُحْرِمٌ … فَصَبَّ عَلَى رَأْسِهِ ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ. Nothing in it is about changing garments. The app's own explanation credits that part to Ibrahim al-Nakha'i, in a chapter heading without a chain."
+  },
+  {
+   "h": "ajnv8i",
+   "ref": "muslim:1218",
+   "issue": "\"two rakahs each\" is not in the cited Arabic. Muslim 1218 has only ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ (one adhan, two iqamahs, Dhuhr then Asr), and Bukhari 1662 has only يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ. Neither gives a number of rakahs. The app's own src for this question also lists Bukhari 1081, but this line's refs leave it out."
+  }
+ ],
+ "unsure": []
+}

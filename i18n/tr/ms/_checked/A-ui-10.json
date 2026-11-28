@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1ytqiwf", "what": "'blood type' was written 'jenis darah'; the Malaysian term, and the one this pack uses on the medical card field (A-ui-06 'Kumpulan darah'), is 'kumpulan darah'."},
+  {"h": "vuco", "what": "The Asr button 'Standard' was 'Piawai', while the explanation of that same setting says '(standard)' (A-ui-11), so the pilgrim could not match the button to the explanation. Now 'Standard'."},
+  {"h": "1rpq50n", "what": "'checked against the source texts' was a calque, 'disemak berbanding teks sumber' (berbanding means 'compared with'). Now 'disemak dengan teks sumber', which matches the pack's other review-status lines."}
+ ],
+ "source_issues": [
+  {"h": "2qk9z8", "ref": "bukhari:1728", "issue": "The English says 'He said it three times, and the fourth: …and those who shorten.' Abu Hurayrah's Arabic reads: اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ ... قَالُوا وَلِلْمُقَصِّرِينَ ... قَالَهَا ثَلاَثًا. قَالَ وَلِلْمُقَصِّرِينَ. It says 'he said it three times', then 'and those who shorten', but never says 'the fourth', and the published English reads it as 'at the third time'. The words فِي الرَّابِعَةِ ('in the fourth') belong to Ibn Umar's narration (Bukhari 1727, via Ubaydullah from Nafi'), not to this one. The English also leaves out that the Companions asked each time (قَالُوا وَلِلْمُقَصِّرِينَ)."},
+  {"h": "1yx9eyj", "ref": "bukhari:1755", "issue": "Minor. The quoted English says 'make the tawaf of the House the last thing', but the Arabic has no word for tawaf. It says أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ ('that their last contact be with the House'), and the exemption is إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ ('except that it was lightened for the menstruating woman'). 'Tawaf' is the accepted meaning, but it sits inside quotation marks as if the narration said it."},
+  {"h": "1bcvlc2", "ref": "muslim:121", "issue": "The label 'Jumu'ah' cites Muslim 121, Amr ibn al-As's deathbed narration (إِنَّ الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ ... وَأَنَّ الْحَجَّ يَهْدِمُ مَا كَانَ قَبْلَهُ). It says nothing about Jumu'ah, so the reference looks attached to the wrong line."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1bahnj1",
+   "what": "\"May it be accepted\" (the prayer the notification announces) was \"Qu'elle soit acceptée\": a feminine pronoun with nothing to refer to, since the title names a prayer such as \"Asr\", which French treats as masculine. Now \"Que votre prière soit acceptée.\""
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "5is6ge",
+   "what": "The Android shortcuts come from manifest.json, which is not translated, so the long-press menu shows \"I'm lost\" and \"Help\"/\"Help numbers\" in English, while the French toast calls them la carte « Je suis perdu » and les numéros d'aide. The meaning is right, but the names do not match what the pilgrim sees. The fix belongs in the app (the manifest), not in this line."
+  },
+  {
+   "h": "162b17p",
+   "what": "Muslim 2733 has no text in refs (note only), so the wording could not be checked against the Arabic. From the known text (آمين ولك بمثل), « Amin, et à toi de même » is faithful, but this was not confirmed from the sources given."
+  }
+ ]
+}

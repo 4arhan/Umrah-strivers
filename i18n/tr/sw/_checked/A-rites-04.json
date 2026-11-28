@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "8iupr6",
+   "what": "The hadith quote said Allah \"huwaacha huru watu wengi zaidi na Moto\". Swahili does not say \"frees from\" with \"kuacha huru ... na\", and \"na Moto\" can be read as \"and the Fire\" or \"with the Fire\". Now \"huwaacha huru watu wengi zaidi kutoka Motoni\", which matches the hadith's يعتق ... من النار."
+  },
+  {
+   "h": "1dk32hc",
+   "what": "\"Men jog lightly\" was \"Wanaume wakimbie mbio ndogo\", a word-for-word calque. Now \"mbio ndogondogo\", the usual Swahili word for jogging, so the sa'i instruction reads naturally (both plural forms)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "The line cites this narration for \"Shafi'is and Hanbalis allow the stoning from after midnight\" for \"the weak who left Muzdalifah early\". The Arabic does not mention midnight. Asma' waits until the moon has set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا), stones the Jamrah (حَتَّى رَمَتِ الْجَمْرَةَ), and then prays Fajr at her lodging (ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا). The permission she reports is for the women in litters (إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ), not for the weak in general. So the text supports stoning before Fajr after moonset. The midnight cut-off and the wider group are the schools' own reading. The Swahili follows the English as written (\"kuanzia baada ya nusu ya usiku\")."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "8iupr6",
+   "what": "The line quotes a hadith in quotation marks, cited only as \"(Sahih Muslim)\", and has no refs entry, so the Swahili could be checked only against the English. From memory it is Muslim 1348 (ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة). The English and the corrected Swahili match it in substance. Adding the ref would let it be checked properly."
+  },
+  {
+   "h": "9nszfe",
+   "what": "The line quotes the Prophet ﷺ answering \"no harm\" (\"hakuna ubaya\") but has no refs entry. From memory, Bukhari 1736 has فما سئل يومئذ عن شيء قدم ولا أخر إلا قال افعل ولا حرج, so his full answer was \"do it, no harm\". The English is a fair summary and the Swahili matches the English, but the line could not be checked against a source shown by refs."
+  }
+ ]
+}

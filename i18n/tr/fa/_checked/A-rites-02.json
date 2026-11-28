@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "mefu4q", "what": "Hanafi ruling was given as «هم دم دارد» instead of the sheet's word for 'is owed' (لازم است). Rewritten as «اگر بدون عذر پس از نیمه‌شب بروید هم دم لازم است». The clumsy «کسانی که … چیزی بر آنان لازم نیست» also became «بر کسانی که … چیزی لازم نیست»."},
+  {"h": "23u22j", "what": "«عطر و لباسی را که از روی فراموشی یا ناآگاهی بوده است» tied the 'forgetfully or unknowingly' condition grammatically to the clothing only. It is now «عطر زدن و پوشیدن لباس را اگر از روی فراموشی یا ناآگاهی باشد», so the Shafi'i/Hanbali excuse covers both acts, as in the English."},
+  {"h": "svj8pi", "what": "«رو به کعبه الله را حمد کنید» had no comma, so it could be read as «کعبهٔ الله». A comma now separates the two: «رو به کعبه، الله را حمد کنید»."},
+  {"h": "rnuele", "what": "The Maliki clause «این بودن باید لحظه‌ای … را هم در بر بگیرد» read as machine-made. It now says «وقوف باید …», with the meaning unchanged."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «الطِّيبَ الَّذِي بِكَ»), not on the cloak. He was also told to wash it off three times as well as take off the cloak: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». So 'simply told to remove it' drops the washing. The point the line relies on, that no fidyah was ordered, does hold. data.js elsewhere words it correctly: 'told to take it off and wash off the scent'."}
+ ],
+ "unsure": []
+}

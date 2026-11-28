@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1qq8epe", "what": "\"hingga hari cerah\" reads as 'until the weather is fine'; the dhikr after Fajr at Muzdalifah lasts until it is light (asfara jiddan), so it is now \"hingga hari terang\"."},
+  {"h": "1pvlz9f", "what": "\"Juga melontar untuk:\" did not say the stoning is done on behalf of the people named; now \"Juga melontar bagi pihak:\", the phrase Malaysian Hajj guides use."},
+  {"h": "un7r01", "what": "\"ketik untuk paparkan\" is the spoken construction; standard Malay and the other lines in this batch use the meN- verb after untuk: \"ketik untuk memaparkan\"."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

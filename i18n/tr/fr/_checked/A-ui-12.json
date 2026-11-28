@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1g7o9cg", "what": "Gender agreement clash: 'Dhohr + Asr regroupés ... deux rak'as chacune' mixed a masculine plural (regroupés, agreeing with le Dhohr / l'Asr as the term sheet genders them) with a feminine 'chacune' that has no antecedent in the line; corrected to 'chacun'. The same step title in A-rites-08 (Dhuhr + Asr together at Dhuhr time, two rakahs each) still has 'chacune' and should be aligned."},
+  {"h": "15vepie", "what": "'la sira d'Ibn Hicham' lowercase: the Sira is the title of the work and is capitalised everywhere else in the French pack (la Sira, musées de la Sira); corrected to 'la Sira d'Ibn Hicham'."},
+  {"h": "pcmba4", "what": "Same capitalisation fix: 'la sira d'Ibn Hicham' -> 'la Sira d'Ibn Hicham'."},
+  {"h": "1wzeruq", "what": "Same capitalisation fix on the piece 'the seerah of Ibn Hisham' -> 'la Sira d'Ibn Hicham'."},
+  {"h": "paumva", "what": "Same capitalisation fix on the piece 'the seerah of Ibn Hisham (Ibn Ishaq)' -> 'la Sira d'Ibn Hicham (Ibn Ishaq)'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

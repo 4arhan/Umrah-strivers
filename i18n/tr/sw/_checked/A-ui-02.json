@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {"h": "1b92fgd", "what": "'Record it once these are ticked' was rendered 'Irekodi hatua hizi zikishawekewa alama', which reads as 'record these steps' (and the object marker i- does not even agree with plural hatua hizi). The thing to record is the Hajj, which the list of steps unlocks; now 'Rekodi Hija baada ya kuweka alama kwenye hatua hizi:', matching how other batches say 'tick' (weka alama kwenye hatua)."},
+  {"h": "16q9uan", "what": "Same misreading in the full list that starts with the ihram of Hajj; corrected the same way."},
+  {"h": "9bgb89", "what": "Same misreading in the list that starts with standing at Arafah; corrected. The pieces that are part of these lines (cw2bqu, 1hn2w65, 1iw7cla, xaqfpp, 1fyqsij) got the same fix so each piece still matches its whole line."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

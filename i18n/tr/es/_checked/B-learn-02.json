@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "1r3tfa2", "what": "'changing ihram garments' was «cambiar la ropa del ihram por otra», which reads as swapping the ihram cloths for other (ordinary) clothes, a prohibition the same list warns against. Now «cambiar la ropa del ihram por otra del ihram». In the same line, «cortarse el cabello» became «cortarse el pelo» (see 1s3d4e3)."},
+  {"h": "1s3d4e3", "what": "Item in the list of ihram prohibitions. 'Cutting hair or nails' was «Cortarse el cabello o las uñas». In Spanish, cabello means hair of the head only, so a reader could think removing body hair is allowed, though it is forbidden in ihram. Now «Cortarse el pelo o las uñas»."},
+  {"h": "xgttbf", "what": "'count you a resident and pray four rakahs here' was «te consideran residente y rezan aquí cuatro rak'as» ('they pray four'), which left the pilgrim's own ruling unstated and did not match the Hanbali clause («aquí rezas cuatro»). Now «te consideran residente, y rezas aquí cuatro rak'as»."},
+  {"h": "1cefkdh", "what": "The 'only' in 'slots open only a short time ahead' had been dropped. Now «las franjas horarias solo se abren con poca antelación»."},
+  {"h": "ij6xnx", "what": "«el hady de Corán {2}» was ungrammatical. Now «el hady del Corán {2}». Also 1a60v54: the 'one' plural form «en la {1} vuelta» would read as 'the 1st round'. Now «en {1} vuelta»."}
+ ],
+ "source_issues": [
+  {"h": "rwudrb", "ref": "bukhari:1607", "issue": "The line cites this hadith for 'Tawaf & sa'i: a wheelchair, the electric carts and the upper floors are fully valid'. The text has only tawaf done riding a camel: «طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ». Wheelchairs and carts follow from it by analogy. It says nothing about sa'i or the upper floors. (data.js now reads 'riding: Bukhari 1607; Muslim 1273', which is not this chunk's English.)"},
+  {"h": "xgttbf", "ref": "bukhari:1653", "issue": "The line says Dhuhr to Fajr at Mina are 'shortened not combined (Bukhari {2}, {3})'. Bukhari 1653 says only where Dhuhr and Asr were prayed on Tarwiyah: «أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى». It does not mention shortening (قصر), not combining, or Maghrib, Isha and Fajr. The second number (1655 in data.js) has no refs entry, so it could not be checked."},
+  {"h": "uyxg4g", "ref": "ibnmajah:3038", "issue": "The line cites this narration for delegating the stoning of the elderly or unwell to someone who has stoned for themselves. The text is about children only: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». The women were with them, but no one stoned on their behalf. It says nothing about the sick, the elderly or the condition that the delegate has stoned first. (data.js now adds 'the Companions stoned on behalf of the children', which this chunk's English lacks.)"},
+  {"h": "12014pl", "ref": "bukhari:1691", "issue": "This is minor. The line cites the narration for Qiran being 'what the Prophet ﷺ himself did'. Ibn Umar's own word is tamattu': «تَمَتَّعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ بِالْعُمْرَةِ إِلَى الْحَجِّ». In substance it describes Qiran («فَأَهَلَّ بِالْعُمْرَةِ، ثُمَّ أَهَلَّ بِالْحَجِّ ... ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ»), so the claim rests on the scholars' reading of تمتع here as Qiran."}
+ ],
+ "unsure": [
+  {"h": "1s3d4e3", "what": "Other es batches use «cortarse el cabello o las uñas» for the same prohibition (5 lines, outside this batch). This check changed it to «pelo» here (1s3d4e3, 1r3tfa2), because cabello means head hair only. The term sheet should fix one form, and the other batches should be aligned."},
+  {"h": "1k030yh", "what": "The term sheet does not give a gender for yihad. This line and the rest of the pack mostly use «el yihad». The RAE gives yihad as feminine, and two lines elsewhere in the pack write «la yihad». The term should be added to the sheet with one gender."}
+ ]
+}

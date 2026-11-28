@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "2w06hf", "what": "Misspelling in the heading: «همههٔ» (stray ه before the ezafe) corrected to «همهٔ». Also «باید آن را دوباره انجام دهید» made «باید طواف را دوباره انجام دهید» so that 'it' cannot be read as the errand or the bus; it is the farewell tawaf that must be repeated."},
+  {"h": "5jvouy", "what": "Awkward machine-like «از پس از نیمه‌شب جایز می‌دانند» changed to «از نیمه‌شب به بعد جایز می‌دانند» (same wording the line already uses for leaving), and the comma that split subject from predicate in «برای افراد ضعیف، مورد اتفاق علماست» removed."}
+ ],
+ "source_issues": [
+  {"h": "5jvouy", "ref": "bukhari:1679", "issue": "The English says 'Asma stoned before Fajr'. The Arabic says only «فَارْتَحَلْنَا، وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا» and «مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا»: she left after moonset, stoned, then prayed Subh at her lodging, and they had come while it was still dark (ghalas). It does not say the stoning was before dawn (طلوع الفجر). 'Before Fajr' is an inference (she stoned before praying Subh), and the explicit 'before Fajr' wording belongs to the Umm Salamah narration (Abu Dawud, «فرمت الجمرة قبل الفجر»), not to this one. Translated faithfully to the English."}
+ ],
+ "unsure": []
+}

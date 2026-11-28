@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "r3wvas",
+   "what": "\"touchez une fois accomplie en assemblée\" can be heard as \"tap once\" (une fois = one time) rather than \"tap when it has been prayed\"; rewritten as \"touchez après avoir prié en assemblée\", matching the sibling line 1k7bvky for the other prayers."
+  },
+  {
+   "h": "b8cbfn",
+   "what": "\"Porte du Haram la plus proche, facultatif\" put a masculine adjective after a feminine noun, so it read as a wrong agreement; changed to the usual form-field tag \"(facultatif)\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

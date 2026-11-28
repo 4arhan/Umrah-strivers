@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "15bdee1",
+   "what": "'until sunset on the {8}th ... or the {9}th according to many contemporary scholars' had the second limit as a bare «تا روز {9}», which can be read as 'up to (the start of) the {9}th', so a pilgrim could think the time ends a day early. Now «تا غروب آفتاب روز {9}», which matches the first limit as the English does."
+  },
+  {
+   "h": "sbp0cs",
+   "what": "'even if that means months later or a return trip' was «حتی اگر چند ماه بعد یا با سفری دوباره باشد». The clause had no subject, so it could attach to the ban on intimacy rather than to doing the tawaf, and 'a return trip' did not clearly mean coming back to do it. Now «حتی اگر انجامش چند ماه بعد یا در سفری دوباره باشد»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "fj65oi",
+   "ref": "bukhari:1536",
+   "issue": "The English cites this hadith for 'nothing is owed for forgetting or not knowing'. In the narration a man asks about someone who entered ihram for Umrah drenched in perfume and wearing a cloak («كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ»), and he is told only «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». Because no fidyah is ordered, it can support the 'not knowing' part, but only by that silence. Forgetting (نسي / نسيان) does not appear anywhere in the text."
+  },
+  {
+   "h": "cpplf6",
+   "ref": "bukhari:1536",
+   "issue": "The English cites the same hadith for 'many contemporary scholars excuse all forgetting', applied to perfume, cutting nails, niqab and gloves. The text is about a man who did not know the ruling and wore perfume and a cloak («أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ» … «اغْسِلِ الطِّيبَ … وَانْزِعْ عَنْكَ الْجُبَّةَ»). It mentions neither forgetting nor fidyah, and nothing about nails, niqab or gloves. Excusing forgetting, and cutting nails in particular, is the scholars' analogy, not something the cited text says."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1nhbb2y",
+   "what": "The translation follows the English. But the English may have the Hanbali views the wrong way round, and the line cites no source to check it against. It gives a dam for one missed Mina night as the relied-upon Hanbali view and a mudd as the other view. As far as I know, the later Hanbali manuals (al-Iqna', al-Muntaha, with al-Insaf naming it the madhhab) say that one night owes what one hair owes (feeding one poor person), and that a dam is owed only when all the nights are missed. This needs checking against a Hanbali source. The term sheet also has no entry for 'mudd'. I kept «مد», the spelling Persian fiqh books use."
+  }
+ ]
+}

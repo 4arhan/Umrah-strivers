@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "m42gjr", "what": "The woman's question (Arabic أَلِهَذَا حَجٌّ, 'Is there Hajj for this one?') was rendered 这个孩子算朝觐吗？, which literally asks whether the child counts as Hajj. Changed to 这个孩子的朝觐算数吗？, which asks whether the child's Hajj counts."},
+  {"h": "1tinjfp", "what": "Ibn Umar's words (كُنَّا نَتَحَيَّنُ فَإِذَا زَالَتِ الشَّمْسُ, 'We used to wait till the sun declined') were rendered with the translationese 我们过去常常等到太阳偏西. Changed to the natural habitual 我们总是等到太阳偏西; the meaning is unchanged."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

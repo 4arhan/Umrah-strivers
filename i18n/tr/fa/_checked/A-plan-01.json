@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 24,
+ "serious": [
+  {"h": "1ehymrf", "what": "The ezafe mark was written on the letter before a dropped silent ه, so «رمی جمرهٔ عقبه» read «جمرٔ عقبه», a misspelled rite name; the same fault in 1qbmgm5 and cs5kbs."},
+  {"h": "ubm8p2", "what": "«روضٔ شریفه» had lost its ه; restored to the term-sheet form «روضهٔ شریفه»."},
+  {"h": "wul0dc", "what": "«عمرٔ دوم» had lost its ه; restored to «عمرهٔ دوم»."},
+  {"h": "llyr6z", "what": "«دهٔ آخر» put the ezafe mark on ده (ten), whose ه is not silent; the established phrase for the last ten nights of Ramadan is «دههٔ آخر». Same fix in loiftg, lp42rk, 1ykbhxj, 190m4tt, yobmum."},
+  {"h": "40vugx", "what": "The same broken ezafe (ه dropped before ٔ) throughout the batch: برنامٔ, شمارٔ, همٔ, ذخیره‌شدٔ, وصیت‌نامٔ, موزٔ, آیٔ were restored to برنامهٔ, شمارهٔ, همهٔ, ذخیره‌شدهٔ, وصیت‌نامهٔ, موزهٔ, آیهٔ in 15 lines (8twwio, t15vqb, kopji4, 40vugx, vqzsd7, ut6oed, cgyua5, kca6fx, 1sarfpu, jc1jjr, dzutle, 1mtnx08, 1fqdp0t and the jamrah lines)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

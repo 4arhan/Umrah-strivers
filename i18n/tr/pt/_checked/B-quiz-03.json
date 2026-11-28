@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1hd700l", "what": "'Quem mora em Meca também não o deve' came straight after 'já tinha feito o tawaf al-ifadah', so the pronoun 'o' read as tawaf al-ifadah, a pillar no one is excused. It could tell a Makkah resident they may skip it. The question is about the farewell tawaf, so the line now says it: 'Quem mora em Meca também não deve o tawaf de despedida.'"},
+  {"h": "irs71x", "what": "'Os seus dois companheiros mais próximos e sucessores' reads as 'your two closest companions', because the app calls the reader 'seu' everywhere. The English means the Prophet's companions (Abu Bakr and Umar). Now: 'Os dois companheiros mais próximos e sucessores dele'."},
+  {"h": "m07ago", "what": "'Quem faz o Ifrad não deve nenhum' had nothing to refer to. The El-Hayek quote before it says 'oferenda' (feminine), and the line never says 'hady'. Now: 'não deve nenhum hady'."}
+ ],
+ "source_issues": [
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The quote has Aishah say they 'performed another tawaf (between Safa and Marwah) after returning from Mina'. The Arabic is ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى: 'one tawaf', not 'another', and it does not name Safa and Marwah. The words in brackets are the English translator's gloss, but they are printed inside the quote. The second sa'i of the Tamattu pilgrim is stated by Ibn Abbas in bukhari:1572 (جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ), not by Aishah in this narration. (The current data.js already reads 'performed one tawaf [between Safa and Marwah]'.)"},
+  {"h": "1fsal6v", "ref": "muslim:1305", "issue": "The whole sequence is given under 'Anas (RA):', but 'and then rode to the House' is not in Anas's narration. Muslim 1305 ends with the barber (ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ). Riding to the House is Jabir's wording in muslim:1218 (ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ). (The current data.js already splits it: 'Jabir (RA): then he rode to the House'.)"},
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "'exceeded only by Masjid al-Haram' says more than the Arabic. The Arabic, خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ, only leaves al-Masjid al-Haram out of the comparison. It does not say that a prayer there is worth more. That comes from other narrations, which this line does not cite. (The current data.js adds Ibn Majah 1406.)"},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited text is only هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ. It does not mention Hamza (RA) or the seventy martyrs of Uhud, but the line puts them straight after 'Bukhari {1} —' as if the hadith said so."},
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak'. In the Arabic the man himself is perfumed (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he is told to wash off 'the perfume that is on you' (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ). Taking off the cloak is a separate order (وَانْزِعْ عَنْكَ الْجُبَّةَ). The text does not say the cloak was perfumed. This is minor. The current data.js already reads 'in a cloak, wearing perfume'."}
+ ],
+ "unsure": [
+  {"h": "z3qb1w", "what": "bukhari:1778 says أَرْبَعٌ but names only three Umrahs: الحديبية, من العام المقبل and الجعرانة. The fourth, 'the one with his Hajj', must come from the second reference {2} (Bukhari 1780 in data.js). refs has no text for it, so it could not be checked."},
+  {"h": "mf218e", "what": "The English says the angel 'struck the ground with his heel'. The Arabic of bukhari:3364 is فَبَحَثَ بِعَقِبِهِ, which means he dug or scraped with his heel. The Portuguese 'golpeou o chão com o calcanhar' follows the English. I left it because both describe the same act. If the English changes to 'dug', change this to 'cavou o chão com o calcanhar'."}
+ ]
+}

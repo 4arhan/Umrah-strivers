@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1atn0hw", "what": "'it does not end at the arrival tawaf as it does in an Umrah' was «umrede olduğu gibi Mekke'ye varınca yapılan tavafta kesilmez». In Turkish «X'te olduğu gibi … kesilmez» readily reads as 'as in an Umrah, it does not stop at the arrival tawaf', which carries the negation over to the Umrah and loses the contrast. Now «umreden farklı olarak … kesilmez»."},
+  {"h": "1kiq6d6", "what": "The same ambiguity as 1atn0hw («umrede olduğu gibi … kesilmez»). Now «umreden farklı olarak … kesilmez», so it says the Umrah talbiyah stops at that tawaf and this one does not."},
+  {"h": "ksr7es", "what": "'Aishah (RA) perfumed the Prophet ﷺ at this point, before his tawaf' was «Aişe (r.a.) bu aşamada, tavafından önce Peygamberimize ﷺ güzel koku sürdü». Because «tavafından» came before «Peygamberimize», it read most naturally as Aisha's own tawaf. The Arabic «وَلِحِلِّهِ قَبْلَ أَنْ يَطُوفَ بِالْبَيْتِ» is his tawaf. Now «Peygamberimiz ﷺ tavaf etmeden önce, ona güzel koku sürdü»."},
+  {"h": "rnmyu", "what": "Spending the night at Mina as a rite was «Mina'da geçirmek» twice («bir gece daha Mina'da geçirip», «artık geceyi Mina'da geçirir»). The term sheet fixes «gecelemek», and other batches use «Mina'da geceleyin». Now «bir gece daha Mina'da geceleyip» and «artık Mina'da geceler»."}
+ ],
+ "source_issues": [
+  {"h": "5jvouy", "ref": "bukhari:1679", "issue": "The English gives '(Asma stoned before Fajr, Bukhari {3})' as support for stoning from after midnight, and the line sets it against 'valid only from Fajr', so it means before the Fajr time came in. The Arabic says «فَارْتَحَلْنَا، وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»: she stoned and then prayed Subh in her lodging. It gives no hour. Her servant says only «مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا» ('we went while it was still dark'). So the text supports 'before she prayed Fajr'. 'Before the Fajr time' is an inference from it, and the Hanafis and Malikis do not draw it. Her departure is tied to moonset («هَلْ غَابَ الْقَمَرُ … فَارْتَحِلُوا»), not to midnight. The permission she cites is «أَذِنَ لِلظُّعُنِ», which is for the women. The line's wider 'for the weak' rests on other narrations. The Turkish follows the English («Esma imsak vaktinden önce taşladı»), as the term sheet renders 'before Fajr'."}
+ ],
+ "unsure": [
+  {"h": "1v5zev8", "what": "The heading «Zemzem suyu için» ('Drink Zamzam water') can also be read as 'For Zamzam water', because «için» is both the imperative and a postposition. «Zemzem suyundan için» would be unambiguous. It is left as is because the same English label is «Zemzem suyu için» in other Turkish batches (1xckjyg, 1pjrs9l), and changing it here alone would split the term."}
+ ]
+}

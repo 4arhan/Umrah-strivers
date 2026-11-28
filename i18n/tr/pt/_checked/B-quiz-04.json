@@ -1,0 +1,55 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1h4nxbk",
+   "what": "\"e a Aisha (RA): ...\" reads in Brazilian Portuguese as \"and Aisha [said]: ...\" (article before a name), so the Prophet's answer looked like her own words; now \"e, para Aisha (RA): ...\" (said to her), as the English and Ibn Majah 2901 have it."
+  },
+  {
+   "h": "xln660",
+   "what": "\"no meio de uma única oração\" added \"in the middle of\" to the English \"in a single prayer\"; now \"durante uma única oração\"."
+  },
+  {
+   "h": "1bx3b07",
+   "what": "\"A Ka'b ibn Ujrah foi dito:\" is stilted, inverted word order; now \"Foi dito a Ka'b ibn Ujrah:\". The command itself was already right (احلق رأسك ... أو أطعم ستة مساكين أو انسك بشاة)."
+  },
+  {
+   "h": "ffnl5",
+   "what": "\"o que você precisar\" used a bare \"você\" where the verb already shows who is meant, against the term sheet's rule on address; now \"o que precisar\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "o98lft",
+   "ref": "ibnmajah:1412",
+   "issue": "The cited hadith is only about the reward for praying at Quba: مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ فَصَلَّى فِيهِ صَلاَةً كَانَ لَهُ كَأَجْرِ عُمْرَةٍ. It says nothing about the Prophet ﷺ visiting Quba every Saturday. That is Ibn Umar's report (كان يأتي قباء كل سبت), which is in Bukhari and Muslim and is not cited here."
+  },
+  {
+   "h": "j30mzi",
+   "ref": "tirmidhi:889",
+   "issue": "The quoted words of Ibn Umar (whoever is at Mina at sunset on the middle day of tashreeq must not leave until he has stoned the next day) appear in neither cited source. Tirmidhi 889 is Abd al-Rahman ibn Ya'mar's hadith: الْحَجُّ عَرَفَةُ ... أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ. Quran 2:203 is the verse. The Ibn Umar statement (من غربت له الشمس من أوسط أيام التشريق وهو بمنى فلا ينفرن حتى يرمي الجمار من الغد) is in Malik's Muwatta."
+  },
+  {
+   "h": "xln660",
+   "ref": "quran:2:144",
+   "issue": "The verse commands the change of qibla (فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ... وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ). It does not mention Jerusalem, and it does not say that a congregation turned during a single prayer. That event is known from hadith, not from the verse cited."
+  },
+  {
+   "h": "c8nqj5",
+   "ref": "bukhari:305",
+   "issue": "The Prophet ﷺ exempts only the tawaf: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي. Bukhari 305 does not mention the sa'i. The sa'i waits only because it must follow a tawaf. The wording 'ولا بين الصفا والمروة' is in other narrations, such as the Muwatta, not in the one cited."
+  },
+  {
+   "h": "k107rc",
+   "ref": "bukhari:1764",
+   "issue": "Anas reports only صَلَّى الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ. He says nothing about setting out for Madinah afterwards, and 'at night' is only implied by the order of events. No cited source supports 'before setting out for Madinah'."
+  },
+  {
+   "h": "1xz2ohw",
+   "ref": "muslim:1218, muslim:1288, bukhari:1673",
+   "issue": "The line says Ibn Mas'ud (RA) describes the calls differently, but none of the cited texts is from Ibn Mas'ud. Muslim 1218 is Jabir (بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ). Muslim 1288 and Bukhari 1673 are both Ibn Umar (بِإِقَامَةٍ وَاحِدَةٍ / كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ). Ibn Mas'ud's report is uncited."
+  }
+ ],
+ "unsure": []
+}

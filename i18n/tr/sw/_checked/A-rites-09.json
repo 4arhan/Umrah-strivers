@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1u1xlbo",
+   "what": "\"Safiyya (r.a.) alipata hedhi ..., naye akasema 'basi hatatuchelewesha'\": naye follows Safiyya as the last subject, so the line read as if Safiyya herself said it. In Bukhari 1757 the Prophet says it (فَلاَ إِذًا). Changed to \"na Mtume akasema\". No ﷺ added, because the English has none there."
+  },
+  {
+   "h": "fikkqp",
+   "what": "\"madhehebu ya Maliki na Hanbali yanasema anza tawafu upya\" put a bare imperative inside reported speech. Changed to the subjunctive \"yanasema uanze tawafu upya\". The ruling's weight is unchanged (safer = salama zaidi)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "mdk3xe",
+   "ref": "ibnmajah:3062",
+   "issue": "The line gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' and says it is reported from Ibn Abbas. The cited text is Jabir's hadith, سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ ... مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ. It has no dua and does not mention Ibn Abbas (اللهم إني أسألك علما نافعا ورزقا واسعا وشفاء من كل داء is not in it). The attribution needs its own source."
+  },
+  {
+   "h": "pbye1h",
+   "ref": "muslim:1218, quran:2:198",
+   "issue": "Muslim 1218 supports takbir, tahlil and dua at al-Mash'ar until it was very bright: فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا. Quran 2:198 supports فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ. Neither source gives this wording of the takbir (1koonia credits it to Ibn Mas'ud via Ibn Abi Shaybah). Neither mentions saying it 'after every prayer in the days of Mina'."
+  },
+  {
+   "h": "1pljfvj",
+   "ref": "abudawud:1984",
+   "issue": "The quotation marks hold 'women do not shave, they trim', which is a paraphrase. The Arabic, لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ, says shaving is not required of women and only shortening is; it is not a description of what women do. Line 1cn3i7v quotes it accurately."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1atps9g",
+   "what": "The translation is faithful. The line cites (Bukhari {1}, {2}) but refs holds only bukhari:1736. That hadith contains the questions and افعل ولا حرج but not the order the Prophet ﷺ followed (stoned, slaughtered, shaved, went to the House). I could not check that part or the second citation against a source."
+  }
+ ]
+}

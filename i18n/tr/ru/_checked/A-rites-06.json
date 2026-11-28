@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "11cbshl", "what": "\"Imam Ahmad's apparent view\" was rendered «явное мнение имама Ахмада» (his clear, explicit view), which makes a hedged report from al-Mughni sound certain. Now «судя по словам имама Ахмада»."},
+  {"h": "b9beoo", "what": "\"a dam is owed by all for a day's stoning left undone\" was rendered «за бросание, не выполненное за один день», which can be read as stoning not finished within one day. Now «за невыполненное бросание камешков целого дня», with the parenthetical «по мнению всех мазхабов» set off by commas."},
+  {"h": "1sxo1hs", "what": "\"if unsure, wait for Fajr\" was rendered «дождитесь его», where «его» could point to sunrise, midnight or the time just named. Now it names the time: «дождитесь времени намаза Фаджр»."},
+  {"h": "ez0q0m", "what": "\"not after Aqabah\" was rendered «не после аль-Акаба», which is ungrammatical (Акаба is left undeclined after a preposition) and makes the pillar unclear. Now «не после джамарата аль-Акаба», which follows the term sheet."},
+  {"h": "162nxub", "what": "«засчитывается по мнению всех мазхабов» lacked the comma Russian requires before the parenthetical «по мнению…». Reworded to «засчитывают все мазхабы», as the batch says it elsewhere (same fix in 1qen80b)."}
+ ],
+ "source_issues": [
+  {"h": "lgndrn", "ref": "muslim:1232", "issue": "The printed formula \"Labbayk Allahumma 'Umrah\" is not in the cited hadith. Its only wording is the combined «لَبَّيْكَ عُمْرَةً وَحَجًّا», for Hajj and Umrah together and without «اللَّهُمَّ». The hadith has no wording for Umrah alone."},
+  {"h": "1h5q9ft", "ref": "muslim:1232", "issue": "The printed formula \"Labbayk Allahumma Hajjan\" is not in the cited hadith. For Hajj alone it has only Ibn Umar's report «لَبَّى بِالْحَجِّ وَحْدَهُ» and «أَهْلَلْنَا بِالْحَجِّ», which describe the talbiyah without quoting its words. The only quoted wording is «لَبَّيْكَ عُمْرَةً وَحَجًّا», with no «اللَّهُمَّ»."}
+ ],
+ "unsure": [
+  {"h": "uc6ek2", "what": "Applied strictly, the sheet's rule \"a final h after a vowel is dropped\" would turn wahdah, wa'dah and 'abdah into вахда, ва'да and 'абда. Here the h is the pronoun ه, not a ta marbuta, so the translation keeps вахдах, ва'дах and 'абдах (and лях in tvpy4m), as other batches do. The term sheet should say so explicitly."},
+  {"h": "1s1tgmm", "what": "ضُحًى (\"in the forenoon\") is rendered «в утренние часы». That fits the meaning, but a reviewer may prefer «в первой половине дня, до полудня»."}
+ ]
+}

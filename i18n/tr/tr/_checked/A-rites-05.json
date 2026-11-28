@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "u9fi2q",
+   "what": "'Pilgrims at Mina do not hold the Eid prayer' had become 'Mina'daki hacılar bayram namazı kılmaz' (pilgrims at Mina do not pray the Eid prayer). That is stronger than the English, and the same line later says the Shafi'is let the pilgrim pray it alone. It now says 'Mina'daki hacılar için bayram namazı kılınmaz' (no Eid prayer is held for pilgrims at Mina). This matches the Hanafi clause 'Mina'da kılınmaz'."
+  },
+  {
+   "h": "yiv5j6",
+   "what": "'{1} Dhul Hijjah · Arafah' is the name of the day (DH_NAME[9]), like Tarwiyah and Yawm an-Nahr in the lines beside it. It was rendered as the place, 'Arafat'. The term sheet says the day is 'arefe günü', and every other pack line with this heading uses 'Arefe günü'. Now '{1} Zilhicce · Arefe günü · Adım {2}/{3}'."
+  },
+  {
+   "h": "1kt30y9",
+   "what": "'Prayed them separately, or at Asr time?' had been made into an either/or question, 'Bunları ayrı ayrı mı, yoksa İkindi vaktinde mi kıldınız?', which asks which of the two the pilgrim did. The English is a yes/no 'missed it?' question for anyone who did either. Now 'Onları ayrı ayrı ya da İkindi vaktinde mi kıldınız?'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "Minor. The English cites the verse for a hady owed by a pilgrim doing 'Tamattu' or Qiran'. The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». The qarin's hady comes from the jurists, who read tamattu' in its wider sense, and from the Sunnah, not from the wording of the verse. Also, 'seven when you are home' is one reading of «وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ» ('when you have returned'). The Turkish follows the English."
+  },
+  {
+   "h": "1a9dxde",
+   "ref": "abudawud:1936",
+   "issue": "Minor. The English says the hady 'is slaughtered within the Haram' and backs this with the quotation. The hadith speaks only of Mina: «وَنَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ فَانْحَرُوا فِي رِحَالِكُمْ». It does not speak of the whole sacred territory. The quoted words themselves are accurate. The Turkish follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1edt9v",
+   "what": "The line says the Prophet ﷺ shortened the four-rakah prayers at Mina (Bukhari {1}, {2}, {3}; Muslim {4}). refs shows only Bukhari 1653 («أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى») and Muslim 1218 («فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ»). Neither mentions shortening. The other two Bukhari numbers are not in refs, so the shortening could not be checked against the Arabic. The Turkish follows the English."
+  },
+  {
+   "h": "svl35c",
+   "what": "This line has no refs. Two things could not be checked: the wording of Ibn Mas'ud's takbir in Ibn Abi Shaybah's al-Musannaf, and the claim that the editor grades it sahih. The Turkish translates the English meaning as it stands."
+  }
+ ]
+}

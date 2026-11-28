@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1tnyi3a", "what": "The journal line chosen for the keepsake was called \"Ayat\", which a Malay reader in an Islamic app takes for a Quran verse; the journal screens in this pack call these lines \"baris\" ({1} baris, Baris dipadam). Changed to \"Baris yang dipilih\"."},
+  {"h": "28uep3", "what": "\"Sebut dengan perlahan\" reads as \"say it softly/quietly\", not \"slowly\"; changed to \"Sebut perlahan-lahan, berulang kali\" to match the same Arafah instruction in A-rites-08."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1rd1ss5", "what": "Footer: the English ends \"accept your\" before a separate span that the app fills with Umrah / Hajj / Hajj and Umrah. Malay puts anda after the noun, so the translation must drop \"your\" (\"...dan menerima\" + span). The span's own Malay (\"Umrah\", \"Haji\", \"Haji dan umrah\" in other batches) starts with a capital, so the footer reads \"menerima Haji dan umrah.\" mid-sentence; that is outside this batch."}
+ ]
+}

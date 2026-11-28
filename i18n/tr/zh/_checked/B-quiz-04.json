@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "changed": 4,
+  "serious": [
+    {
+      "h": "11fld41",
+      "what": "\"cut the hair\" was given as 剃发或剪发 (shave or trim), which adds shaving. The English says cut, and the cited text says وَلْيُقَصِّرْ (trim). Now 剪发. The steps are also joined with 、 as the punctuation rule asks."
+    },
+    {
+      "h": "s7kxhl",
+      "what": "\"so pray close to the wall\" was 所以要靠近墙壁礼拜, where 要 can read as a requirement. The English is advice, so it is now 所以请靠近墙壁礼拜."
+    },
+    {
+      "h": "ffnl5",
+      "what": "带着一个具体的杜阿 was unnatural and used the wrong measure word (the term sheet has 一段杜阿, 做杜阿). Now 喝的时候做一段具体的杜阿：求知识、求痊愈、求饶恕……"
+    },
+    {
+      "h": "1yq788r",
+      "what": "\"pray each at its own time\" was the stilted 各按其时礼每番拜. Now 按各自的时间分别礼这两番拜. The meaning is unchanged and it is clearer."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "o98lft",
+      "ref": "ibnmajah:1412",
+      "issue": "The cited hadith is only about the reward for praying at Quba: «مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ». It says nothing about visiting Quba every Saturday (كُلَّ سَبْتٍ). That report is in Bukhari and Muslim, which the line does not cite."
+    },
+    {
+      "h": "j30mzi",
+      "ref": "tirmidhi:889, quran:2:203",
+      "issue": "Ibn Umar's quoted words (whoever is at Mina at sunset on the middle day of tashreeq must not leave until he has stoned the next day) are in neither cited text. Tirmidhi 889 is Abdur-Rahman ibn Ya'mar: «الْحَجُّ عَرَفَةُ ... أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ». The Ibn Umar saying (مَنْ غَرَبَتْ لَهُ الشَّمْسُ مِنْ أَوْسَطِ أَيَّامِ التَّشْرِيقِ وَهُوَ بِمِنًى فَلاَ يَنْفِرَنَّ حَتَّى يَرْمِيَ الْجِمَارَ مِنَ الْغَدِ) is in the Muwatta and needs that reference."
+    },
+    {
+      "h": "xln660",
+      "ref": "quran:2:144",
+      "issue": "The verse commands the change of qiblah: «فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ». It does not mention Jerusalem, or a congregation turning in the middle of a single prayer. That detail comes from hadith reports, which are not cited."
+    },
+    {
+      "h": "1xz2ohw",
+      "ref": "muslim:1218, muslim:1288, bukhari:1673",
+      "issue": "The line says Ibn Mas'ud describes the calls at Muzdalifah differently, but no cited text is from him. The cited reports are Jabir («بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ») and Ibn Umar («كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ», «بِإِقَامَةٍ وَاحِدَةٍ»). Ibn Mas'ud's report is uncited. Minor."
+    },
+    {
+      "h": "c8nqj5",
+      "ref": "bukhari:305",
+      "issue": "The hadith holds back only the tawaf: «غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». '(and its sa'i)' is the app's own inference (sa'i must follow a tawaf) and is not in the text. Minor."
+    },
+    {
+      "h": "k107rc",
+      "ref": "bukhari:1764",
+      "issue": "The cited text says he prayed the four prayers, slept a while at al-Muhassab, then rode to the House and did tawaf: «وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ». 'Before setting out for Madinah' is in no cited text, and 'at night' is only implied by the order of events. Minor."
+    },
+    {
+      "h": "1p52gcx",
+      "ref": "bukhari:1753",
+      "issue": "The English says 'a long dua' after both the small and the middle jamrah. The cited text mentions length only after the first («وَكَانَ يُطِيلُ الْوُقُوفَ»). After the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو». Minor."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "knse9g",
+      "what": "The Maliki point (stop the Umrah talbiyah on entering the Haram) is not in the cited texts. 'the Haram' is translated 禁地 (the sacred territory), as the Maliki ruling refers to the Haram boundary for one who entered ihram at a miqat, not to the mosque (禁寺). A scholar should confirm both the English and that reading."
+    },
+    {
+      "h": "q83dk6",
+      "what": "The quoted \"his first tawaf\" (طَوَافَهُ الأَوَّلَ) is kept as 他的第一次巡游, faithful to the English. In the Arabic the word refers to going between Safa and Marwah, while the term sheet keeps 巡游 for tawaf of the Kaaba, so a reader may find it confusing. Left as is."
+    }
+  ]
+}

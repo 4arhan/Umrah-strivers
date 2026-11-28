@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "changed": 2,
+  "serious": [
+    {
+      "h": "1h2qv84",
+      "what": "\"En La Meca la dirección cambia de una calle a otra\" reads in Spanish as \"the address changes from street to street\" (dirección = address) in a toast about location. The English means the qibla direction: now \"la dirección de la qibla cambia de una calle a otra\"."
+    },
+    {
+      "h": "1bahnj1",
+      "what": "\"el Haram se llena pronto\" means \"fills soon\" to Latin American readers rather than \"fills early\". Changed to \"se llena temprano\", which reads the same in every region."
+    }
+  ],
+  "source_issues": [],
+  "unsure": [
+    {
+      "h": "162b17p",
+      "what": "refs returns no text for muslim:2733, so the line could not be checked against the Arabic. The wording matches the well-known hadith of dua for a brother in his absence (\"آمين ولك بمثل\"), and the translation follows the English exactly."
+    },
+    {
+      "h": "5is6ge",
+      "what": "The Spanish gives the shortcut names as «Me he perdido» and «Números de ayuda», but the Android shortcuts come from manifest.json, which is not translated. A Spanish user will see \"I'm lost\" and \"Help numbers\" in English. This is an app-level mismatch, and every language has it."
+    }
+  ]
+}

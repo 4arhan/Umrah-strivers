@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  { "h": "jt622n", "what": "\"Invoquez pour vos parents\" used invoquer with no object, which is not French and goes against the term sheet ('make dua' = invoquer Allah). It now reads \"Invoquez Allah pour vos parents et pour ceux qui vous l'ont demandé.\", as the other batches write it." },
+  { "h": "10b7xjf", "what": "'overdue' was \"dépassé\", which on its own reads as 'outdated'. The app uses this label for a blocking item whose date has passed, so it is now \"hors délai\", which keeps it apart from 'late' = \"en retard\"." },
+  { "h": "1pgd5hx", "what": "\"vérifiés au regard des sources\" means 'considered in the light of the sources' and is officialese. It is now \"✓Hadiths vérifiés sur les sources\", matching the same trust line in A-ui-11." }
+ ],
+ "source_issues": [
+  { "h": "6x5w9c", "ref": "ibnmajah:1406", "issue": "Minor. The English says one prayer in the Haram 'is worth {1} prayers elsewhere'. The Arabic says it is better than that number: وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ ('better than one hundred thousand prayers elsewhere'), not equal to it. The French follows the English (vaut)." }
+ ],
+ "unsure": []
+}

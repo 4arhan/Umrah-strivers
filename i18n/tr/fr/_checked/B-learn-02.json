@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "1k030yh", "what": "« des jeunes » for al-saghir (الصغير) in the Nasai hadith reads in French as young people (teens and young adults), who are not among the weak; changed to « des enfants », which is what the Arabic and the English 'the young' mean."},
+  {"h": "ij6xnx", "what": "« le hady prévu en Coran {2} » is not French; now « le hady prévu au verset {2} du Coran ». The ruling and its weight were already right."},
+  {"h": "a7ll9d", "what": "Pleonasm « dans le territoire sacré, y chasser ou en couper les plantes »; now « chasser ou couper ses plantes est haram pour tous »."},
+  {"h": "oxw897", "what": "« trop éloignés pour s'y rendre à pied » had a 'y' with nothing to refer to; now « situés trop loin du Haram pour y aller à pied »."},
+  {"h": "1b8ztdj", "what": "The list mixed a noun and an infinitive (« les vêtements cousus ajustés au corps, se couvrir la tête »); now « ..., le fait de se couvrir la tête », in line with the noun list around it."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "xgttbf", "what": "The line cites (Bukhari {2}, {3}) for 'Dhuhr to Fajr prayed there, shortened not combined', but refs gives only bukhari:1653, and that hadith only says where he prayed Dhuhr and Asr on Tarwiyah (أين صلى الظهر والعصر يوم التروية قال بمنى), with nothing on shortening, not combining, or Fajr. The second number (1655 in data.js) has no text in refs, so I could not check the claim. data.js now also reads '(Bukhari 1653, 1655; Muslim 1218)' while the unit has '(Bukhari {2}, {3})', so this unit may no longer match the app's English until it is extracted again. The translation follows the unit."}
+ ]
+}

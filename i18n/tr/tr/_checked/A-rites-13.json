@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "81e7hz",
+   "what": "'Şafiilere göre bir müd yiyecek, Hanefilere göre bir şey gerekmez' had no verb in the Shafi'i clause. Turkish fills a missing verb from the last one in the sentence, so it could read 'for the Shafi'is a mudd of food is not required (gerekmez)', the opposite of the ruling. The bare 'bir müd yiyecek' can also be read as 'will eat a mudd'. The Shafi'i clause and the other Hanbali view in brackets now both end in 'gerekir', as in the checked sibling line ikiaas (A-rites-11)."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same as 81e7hz, in the HAJJ_RITES.miss text: the Shafi'i 'bir müd yiyecek' could take the following 'gerekmez', and the bracketed Hanbali view had no verb. Both now end in 'gerekir'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "81e7hz",
+   "what": "The translation follows the English. The English gives a dam for one missed night of Mina as the Hanbalis' relied-upon view, and 'a mudd of food' as another Hanbali view. As I recall the later Hanbali manuals (al-Iqna', al-Muntaha, Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة), the relied-upon view for one night is what is owed for one hair (food for one poor person), and a dam is owed only for all the nights. If so, the English has the two Hanbali views the wrong way round. The line has no refs, so the sources cannot settle it; a fiqh editor should check the English (the same point was raised for ikiaas in A-rites-11)."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same English text as 81e7hz, so the same doubt applies to the Hanbali relied-upon view for a single night."
+  }
+ ]
+}

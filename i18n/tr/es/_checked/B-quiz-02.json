@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {"h": "cac7sg", "what": "«Empiecen por lo que Allah empezó» said 'begin with what Allah started', not 'begin with what Allah began with'. Changed to «Empiecen por aquello por lo que Allah empezó», the same wording A-rites-10 uses for this hadith."},
+  {"h": "fhptm6", "what": "فجاج مكة was rendered «los pasos de La Meca», which a tired reader takes as 'the steps of Makkah'. Changed to «todos los caminos de La Meca»."},
+  {"h": "cl9clp", "what": "This lock message used different wording from its ten sibling lock lines in B-quiz-01 ('aprueba' / 'respuestas correctas' / '¿No es tu primer viaje, o…'). Aligned it to the shared form: «Primero supera el nivel {1} · … — {2} de {3} aciertos ({4} %). ¿Ya has ido antes o quieres ahora…». m4a119 got the same fix."},
+  {"h": "a3g7se", "what": "«Todos los tawaf y sa'i de tu Hajj» leaves sa'i without a plural, and it did not match the B-quiz-01 line for the same level. Changed to «Cada tawaf y cada sa'i de tu Hajj». rvpv1w got the same fix."},
+  {"h": "cq7fb2", "what": "This level description added «El día de» before Tarwiya, and it did not match the same description with its question count in B-quiz-01. Aligned to «Tarwiya, el wuquf y la dua de Arafat». hzm79k was aligned the same way (dam, fidya without articles)."}
+ ],
+ "source_issues": [
+  {"h": "plwy02", "ref": "tirmidhi:894", "issue": "The quoted words \"We used to wait till the sun declined, then do the rami\" are Ibn Umar's in Bukhari 1746 (كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا). Tirmidhi 894 is a different narration, from Jabir (كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ). It supports the timing but does not contain the quoted words, so citing it inside the quote's reference attributes wording to it that it does not have."}
+ ],
+ "unsure": []
+}

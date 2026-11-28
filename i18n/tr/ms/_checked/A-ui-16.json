@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 12,
+ "serious": [
+  {"h": "1sbdsds", "what": "\"skip if anyone is tired\" was tinggalkan jika ada sesiapa yang letih. In a family plan that can read as \"leave them behind if anyone is tired\". It is now langkau, the word the pack uses for Skip. The same fix is in the full line 1wckxe5."},
+  {"h": "64383m", "what": "\"Quran & Seerah museums\" (two museums) was Muzium al-Quran dan Sirah, which reads as one museum of the Quran and Sirah. It is now Muzium al-Quran dan Muzium Sirah. The same fix is in the piece atj1lx."},
+  {"h": "so72sw", "what": "The flashcard source label \"Read · …\" used Bacaan, but the same .fc-src label in B-quiz-01 (Read, Read · Know before you go) uses Baca. The six Read · lines (4z8ne, 1ba9vpi, so72sw, 1hx53vw, 13bnqgh, zuh806) now use Baca, so the cards match each other."},
+  {"h": "1ebtoib", "what": "The kids' tile title \"Patient in the crowd\" was Sabar dalam kesesakan orang ramai, while its aria-label (A-ui-15 1q81psn) says Sabar dalam kesesakan. It now uses the shorter wording, which fits a tile."},
+  {"h": "aqogqw", "what": "\"Keep your group in sight.\" was sentiasa dalam pandangan, which is stiff and literal. It is now sentiasa kelihatan, as in the tawaf tip in A-ui-17 (srj1ec)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "ikiaas",
+   "what": "'Şafiilere göre bir müd yiyecek, Hanefilere göre bir şey gerekmez' left the Shafi'i clause with no verb. Turkish fills a missing verb from the last one in the sentence, so it could read 'for the Shafi'is a mudd of food is not required (gerekmez)', the opposite of the ruling. The bare 'bir müd yiyecek' can also be read as 'will eat a mudd'. Both clauses, and the other Hanbali view in brackets, now end in 'gerekir'."
+  },
+  {
+   "h": "s8bd9s",
+   "what": "'a dam is owed by all' was 'hepsine göre' (according to all of them). The schools were named two sentences earlier, and the sentence starts with 'Herhangi bir günün', so a reader could take 'all' to mean the days. It now reads 'bütün mezheplere göre', as in A-rites-06."
+  },
+  {
+   "h": "4fkifi",
+   "what": "'bu, aylar sonra ya da yeniden bir yolculuk demek olsa bile' was clumsy, and 'yeniden bir yolculuk' (a journey again) did not clearly mean coming back to do the tawaf. It now reads 'aylar sonra yapmak ya da yeniden gelmek demek olsa bile', the wording the checked A-rites-01 uses for the same line."
+  },
+  {
+   "h": "uo7y7k",
+   "what": "'ilk tahallülü tek başına taşlama sağlar' put 'tek başına' (alone) right before 'taşlama', so it could be read as 'stoning on your own' rather than 'the stoning by itself'. It now reads 'taşlama tek başına ilk tahallülü sağlar'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ, الطِّيبَ الَّذِي بِكَ), and the cloak is not said to be perfumed. He is given two orders: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ (wash the perfume off you three times, and take off the jubbah). So 'simply told to remove it' leaves out the washing. The text does support the line's point that no fidyah was ordered. It is also a case of not knowing the ruling, not of forgetting."
+  },
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "The hadith is cited for 'many contemporary scholars excuse all forgetting'. The narration says nothing about forgetting (no نسي or نسيان). It is a man asking about one who أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ, which is a case of not knowing, and he is told only اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ, with no fidyah. Applying it to forgetting, and to nails, niqab or gloves, is the scholars' analogy, not the text. The current data.js has since added Quran 2:286 for forgetting, so the chunk is behind the app."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "The translation follows the English. The English gives a dam for one missed night of Mina as the Hanbalis' relied-upon view, and 'a mudd of food' as another Hanbali view. As I recall the later Hanbali manuals (al-Iqna', al-Muntaha, Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة), the relied-upon view for one night is what is owed for one hair, food for one poor person, and a dam is owed only for all the nights. If so, the English has the two views the wrong way round. The line has no refs, so the sources cannot settle it; a fiqh editor should check the English."
+  }
+ ]
+}

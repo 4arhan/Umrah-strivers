@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1kqmmax", "what": "The date-shift button \"◀Earlier\" (means: no, today is one day earlier) was a bare \"◀पहले\", which can be read as \"first\" and did not pair with its partner \"एक दिन बाद▶\" (A-ui-06 o8ijjh) in the same row; now \"◀एक दिन पहले\"."},
+  {"h": "182qyp", "what": "\"आदत-दिन\" was a coined, machine-like compound; aligned with the full line in A-ui-08 (p2rrkj): \"आदतों के {2} में से {1} दिन दर्ज\"."},
+  {"h": "9s08zv", "what": "The screen path ran into the sentence (\"…▶नया क्या है में मिलेगा\" reads as a stray question); put the path in “ ” as the term sheet asks for a screen name inside a sentence."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1sp6d09", "what": "The flashcard button \"✓Got it\" is \"✓याद है\" here (and matches this batch's swipe hint yreolh and summary g994lj), but the keyboard hint for the same button in A-ui-08 (yrkllh) says \"ठीक है\". One of the two batches should be aligned; याद है fits a flashcard better."},
+  {"h": "rzf8m3", "what": "The chip \"Lost\" follows the term sheet (मुझे रास्ता नहीं मिल रहा), but it sits in a no-wrap header row beside the hotel name and the Driver and SOS chips (.tripc .tc-h); at phone width the long label may squeeze out the hotel name. Needs a look on screen; a shorter form would need a term-sheet decision."}
+ ]
+}

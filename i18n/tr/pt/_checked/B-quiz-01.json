@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "15pnhnn",
+   "what": "'nenhuma oração entre elas' pointed back to 'duas iqamah', so it read as 'no prayer between the two iqamahs'. Dhuhr itself is prayed between them. The English and the Arabic (وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا) mean nothing was prayed between the two prayers. Now: 'sem orar nada entre as duas orações'."
+  },
+  {
+   "h": "1bxar80",
+   "what": "'dias de comida, de bebida e de lembrança de Allah' ('days of food, of drink') is unnatural, and أَكْلٍ وَشُرْبٍ names the acts of eating and drinking. Now: 'dias de comer, de beber e de lembrar Allah'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "vdq6av",
+   "ref": "bukhari:1753",
+   "issue": "The English says a long dua follows both the small and the middle jamrah. In bukhari:1753 only the first stop is said to be long: «فَوَقَفَ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو، وَكَانَ يُطِيلُ الْوُقُوفَ». At the second it says only «فَيَقِفُ مُسْتَقْبِلَ الْقِبْلَةِ رَافِعًا يَدَيْهِ يَدْعُو», with no length. A long standing at the middle one is in bukhari:1751 («فَيَقُومُ طَوِيلاً وَيَدْعُو»), which this line does not cite. Add bukhari:1751 to the refs, or drop 'long' for the middle one."
+  }
+ ],
+ "unsure": []
+}

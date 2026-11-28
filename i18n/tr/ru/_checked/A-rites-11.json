@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1t8q77z", "what": "'delegation for the one unable is permitted by all four schools' was rendered 'поручение за того, кто не в силах, допускают', which is not Russian ('поручение за того'); now 'такое поручение для того, кто не в силах, допускают все четыре мазхаба', as the checked twin of this line in A-rites-01 (1ojd89t) reads."}
+ ],
+ "source_issues": [
+  {"h": "uo7y7k", "ref": "bukhari:1536", "issue": "The English cites this hadith for 'many contemporary scholars excuse all forgetting'. The narration is about a man who entered ihram for Umrah not knowing the ruling: 'أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ', and he is told 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ'. Nothing in it is about forgetting (no نسيان), and it says nothing about fidyah either way. Its silence supports excusing ignorance at most, not 'all forgetting'."},
+  {"h": "jj2klp", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ'), and nothing says it was on the cloak. He is also told to do two things: 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ' (wash the perfume off you three times, and take off the cloak). The app's point holds, because no fidyah is ordered. But 'simply told to remove it' leaves out the order to wash, and 'perfumed cloak' is not in this text. The hadith is also about not knowing, so it fits 'unknowingly' but not 'forgetfully'."}
+ ],
+ "unsure": []
+}

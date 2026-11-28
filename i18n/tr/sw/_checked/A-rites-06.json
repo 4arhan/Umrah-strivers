@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "1tjwp95", "what": "'a pebble that lands just beside the jamrah also counts' was 'kinachoangukia kando kabisa ya jamra', which can be read as 'lands right off to the side', the opposite of what al-Hidayah allows (a pebble that lands close by). Now 'karibu kabisa na jamra'."},
+  {"h": "1asxdil", "what": "'then that day's' was 'kisha za siku hiyo'. Coming straight after 'siku iliyokupita', it read as the missed day's jamarat a second time, so the make-up order was unclear. Now 'kisha za siku hiyo inayofuata'."},
+  {"h": "1dcobwn", "what": "'al-Mughni reports no disagreement on this' was 'hakuna tofauti iliyotajwa', which reads as 'no difference (between the places) is mentioned'. That loses the claim that the scholars do not disagree. Now 'hakuna tofauti ya wanazuoni iliyotajwa'."},
+  {"h": "ok8bqr", "what": "'Throw another pebble in its place' was 'mahali pake'. In a stoning line that can be read as 'at the spot where it fell'. Now 'badala yake' (instead of it)."},
+  {"h": "11cbshl", "what": "'Ibn Baz also excused a doubt about a single pebble' was 'alisamehe shaka', which reads as Ibn Baz personally forgiving it. Now 'aliona kwamba shaka kuhusu kijiwe kimoja inasamehewa' (he held that such a doubt is excused)."}
+ ],
+ "source_issues": [
+  {"h": "lgndrn", "ref": "muslim:1232", "issue": "The line is the formula 'Labbayk Allahumma 'Umrah'. The cited text has only Anas's «لَبَّيْكَ عُمْرَةً وَحَجًّا», which is Umrah and Hajj together and has no «اللَّهُمَّ», and Ibn Umar's «لَبَّى بِالْحَجِّ وَحْدَهُ». There is no talbiyah for Umrah alone in it. The text fits 1rhqm3k ('Labbayk Allahumma 'Umratan wa Hajjan') better, and that line cites nothing."},
+  {"h": "1h5q9ft", "ref": "muslim:1232", "issue": "The line is 'Labbayk Allahumma Hajjan'. The cited text reports only that the Prophet ﷺ made the talbiyah for Hajj alone («لَبَّى بِالْحَجِّ وَحْدَهُ», «أَهْلَلْنَا بِالْحَجِّ»). The only words it quotes are «لَبَّيْكَ عُمْرَةً وَحَجًّا». The wording «لَبَّيْكَ اللَّهُمَّ حَجًّا» is not in it."},
+  {"h": "yi3swj", "ref": "muslim:1218, quran:2:198", "issue": "Minor. The card title also names 'the takbir of tashriq', but neither cited text mentions it. Both are about Muzdalifah only: «فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ» in the verse, and «حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ» in Jabir's hadith. Nothing about the days of tashriq (أيام التشريق) is cited for that half of the title."}
+ ],
+ "unsure": [
+  {"h": "162nxub", "what": "The chunk quotes Malik directly ('\"That is disliked, and I see nothing owed by you\"'). data.js now gives it as reported speech ('that it is disliked and nothing is owed'), so this inventory line looks stale and will change at the next extract. The translation follows the chunk. There is no al-Mudawwanah text in refs, so neither the wording nor the detail that Ibn al-Qasim himself lost the pebble could be checked."},
+  {"h": "1e7wb90", "what": "The Prophet's words quoted from al-Nasa'i ('Pebbles like these. And beware of going to extremes in religion') have no refs entry; refs has only muslim:1299, for the Jabir part. 'Mfano wa vijiwe hivi. Na jihadharini na kupita kiasi katika dini' matches the Arabic as I remember it («بِأَمْثَالِ هَؤُلَاءِ، وَإِيَّاكُمْ وَالْغُلُوَّ فِي الدِّينِ»), with the plural jihadharini for the plural إياكم. That could not be checked against a source text here."},
+  {"h": "1qen80b", "what": "'hazelnut' (البندق in al-Mughni) is 'kokwa ya hazeli'. Hazelnuts are not familiar in East Africa, so many readers may not picture the size. It was kept because a more familiar comparison would change the size the Hanbalis give."},
+  {"h": "ncj36r", "what": "'Add to Home Screen' is 'Ongeza kwenye Skrini ya kwanza'. If the phone's own Swahili menu writes 'Skrini ya Kwanza' with a capital K, the label should match it exactly so the pilgrim can find it. This could not be checked on a device here."}
+ ]
+}
