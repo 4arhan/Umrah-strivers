@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1xdwygk",
+   "ref": "bukhari:3",
+   "issue": "Minor. The English says “Jibril (AS) came to the Prophet ﷺ with the first words of the Quran” and cites this hadith. The cited Arabic does not name him: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ» (“the angel came to him”), and Waraqah later calls him «النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى». That this angel is Jibril is the standard identification, not words of this text. Translated faithfully as the English has it."
+  }
+ ],
+ "unsure": []
+}

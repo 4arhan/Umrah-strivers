@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "14a1t0r",
+   "what": "The Prophet's ﷺ slaughter of his hady after stoning («ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ») was translated “কুরবানি করলেন”. The term sheet keeps কুরবানি for the Eid udhiyah and says the pilgrim's sacrifice is the হাদী; the same line goes on “ইফরাদে হাদী নেই”, so a Bengali reader could take the step as the Eid qurbani that an Ifrad pilgrim skips. Changed to “হাদী জবাই করলেন”, as A-rites-05 says it."
+  },
+  {
+   "h": "2pfqh",
+   "what": "The Prophet's ﷺ answer «افْعَلْ وَلاَ حَرَجَ» was “করো, কোনো ক্ষতি নেই” (“no damage”). حرج is blame or sin, and the quiz option this explains (B-quiz-05 oycerf) and A-rites-16 already say “করো, কোনো দোষ নেই”. Changed to “কোনো দোষ নেই” so the question and its explanation quote the hadith the same way."
+  },
+  {
+   "h": "xlrw17",
+   "what": "«نَحَرْتُ هَا هُنَا» (“I slaughtered here”) was “আমি এখানে কুরবানি করেছি”. It is the Prophet's ﷺ hady, for which the term sheet and A-rites-09 (“নবী ﷺ মিনায় জবাই করেছিলেন”) use জবাই করা. Changed to “আমি এখানে জবাই করেছি”, and “কুরবানির স্থান” is kept for “place of sacrifice”, as the sheet says."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
