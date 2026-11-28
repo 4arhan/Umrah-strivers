@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "dyqoa0",
+   "what": "'başınızdan su dökmek' and 'kendi başından su döktürdü' used the ablative, which reads as water poured from the head. Without 'aşağı' that is not how Turkish says it. Now 'başınıza su dökmek' and 'kendi başına su döktürdü', matching 'فَصَبَّ عَلَى رَأْسِهِ' and the dative later in the same line."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

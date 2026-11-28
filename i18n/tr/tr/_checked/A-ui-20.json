@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1t0vz4y",
+   "what": "The pack's review note mixed 'hiçbir' with 'bir' ('henüz hiçbir âlim ya da ana dili Türkçe olan bir editör bunları gözden geçirmedi'), which reads awkwardly. Now 'henüz ne bir âlim ne de ana dili Türkçe olan bir editör bunları gözden geçirdi', the same construction the A-ui-19 note was given, so the statement that no scholar or native editor has reviewed the pack reads clearly."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fsmsen",
+   "what": "refs has no text for muslim:2733, so the angel's words could not be checked against the Arabic. The English and the Turkish (\"Âmin, aynısı senin için de olsun\") match the hadith as I remember it, 'قال الملك الموكل به آمين ولك بمثل', but that should be confirmed against the source text. 'Âmin' keeps the circumflex used everywhere else in the pack."
+  }
+ ]
+}
