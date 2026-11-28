@@ -337,6 +337,7 @@ module.exports = {
         'Choose the language when you first open the app, or any time in More › Settings › Language. Arabic, Urdu and Persian read right to left.',
         'Every translated line that cites a hadith was read against the hadith’s Arabic text. Verses are quoted from a named, published translation; Miqah never translates the Quran itself.',
         'The translations were made by software and checked line by line. No scholar or native-speaking editor has reviewed them yet, and a line without a translation stays in English.',
+        'The hadith and Quran references were read again against their Arabic texts. Where a line said more than its source, quoted it loosely or gave the wrong number, it has been corrected.',
         'The nights in Mina are now named so they cannot be mixed up: the night after the 10th, the night after the 11th, the night before the 13th.',
       ],
     },
