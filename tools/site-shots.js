@@ -52,10 +52,12 @@ function serve() {
     await p.goto(BASE + '/manifest.json');
     await p.evaluate(([s, t, x, ul, du, jr]) => {
       localStorage.clear();
-      if (!s.onboarded) return; // a first visit: nothing stored
+      // the app's language: English unless the scene names one; null means never chosen, so a first run shows the language sheet
+      const lg = x && 'us-lang' in x ? x['us-lang'] : 'en'; if (lg) localStorage.setItem('us-lang', lg);
+      if (!s.onboarded) return; // a first visit: nothing else stored
       localStorage.setItem('us-settings', JSON.stringify(Object.assign({}, s, { theme: t }, s.journey === 'umrah' && s.name === 'Bilal' && s.umrahs ? { journal: jr } : {})));
       localStorage.setItem('us-umrahlog', JSON.stringify(ul)); localStorage.setItem('us-dualist', JSON.stringify(du));
-      Object.keys(x || {}).forEach(k => localStorage.setItem(k, JSON.stringify(x[k])));
+      Object.keys(x || {}).forEach(k => { if (k !== 'us-lang') localStorage.setItem(k, JSON.stringify(x[k])); });
     }, [st, theme, extra, ULOG, DUAS, JR]);
     await p.goto(BASE + '/index.html'); await p.waitForTimeout(700);
     const r = await p.evaluate(async ([g, top]) => {

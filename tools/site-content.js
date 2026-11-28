@@ -308,6 +308,17 @@ module.exports = {
 
   // Newest first. One entry per version that changed what a pilgrim sees.
   updates: [
+    {
+      v: '6.11.0',
+      date: '2026-11-28',
+      title: 'Miqah in your language',
+      items: [
+        'Choose the language when you first open the app, or any time in More › Settings › Language. Arabic, Urdu and Persian read right to left.',
+        'Every translated line that cites a hadith was read against the hadith’s Arabic text. Verses are quoted from a named, published translation; Miqah never translates the Quran itself.',
+        'The translations were made by software and checked line by line. No scholar or native-speaking editor has reviewed them yet, and a line without a translation stays in English.',
+        'The nights in Mina are now named so they cannot be mixed up: the night after the 10th, the night after the 11th, the night before the 13th.',
+      ],
+    },
     { v: '6.10.2', date: '2026-11-11', title: 'A home of its own: miqah.app',
       items: ['Miqah moved to its own address, miqah.app, with a new QR code to match.', 'The earlier address keeps working, and nothing saved there is lost.'] },
     { v: '6.10', date: '2026-11-11', title: 'Sources you can check',
