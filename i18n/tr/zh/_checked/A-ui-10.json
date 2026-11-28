@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1ogouye", "what": "'(also in Muslim)' was （穆斯林也有收录）, which reads as 'Muslims also recorded it'. It refers to the book, which the term sheet writes 《穆斯林圣训实录》: now （《穆斯林圣训实录》也有收录）."},
+  {"h": "8v7xno", "what": "The Prophet's ﷺ answer 'Yes, and you will have a reward' (نَعَمْ وَلَكِ أَجْرٌ) was “是的，你也会得到回赐”. The 也 ('you too') is not in the English or the Arabic. Now “是的，而且你会得到回赐”, the same wording as B-learn-04 4ecaak."},
+  {"h": "1b5tdl9", "what": "'Stone now, there is no harm' (ارْمِ وَلاَ حَرَجَ) was cut to “现在射吧”, a bare 'shoot'. Now “现在射石吧，无妨。”, with the term sheet's word for the rite."},
+  {"h": "1akqxyh", "what": "The More-tab label 'After' (the after-the-journey guide, next to Duas and Settings) was a bare 之后 ('after'), which says nothing on its own. Now 回家后, in line with 'After you return' = 回家之后 (A-ui-13) and 'Back home' = 回到家后 (A-ui-08)."}
+ ],
+ "source_issues": [
+  {"h": "1yx9eyj", "ref": "bukhari:1755", "issue": "The quotation marks say 'ordered to make the tawaf of the House the last thing ... who were excused'. The Arabic is أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ، إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ ('that their last contact be with the House, except that it was lightened for the menstruating woman'). The word طواف is not in this text, and 'excused' paraphrases خُفِّفَ. This is the standard reading, but it is presented as the narration's own words. The translation follows the English."},
+  {"h": "1b5tdl9", "ref": "bukhari:1736", "issue": "Minor. 'Slaughter now' and 'Stone now' are inside quotation marks, but the Arabic is only اذْبَحْ وَلاَ حَرَجَ and ارْمِ وَلاَ حَرَجَ. 'now' is a gloss: the published English puts it in brackets."},
+  {"h": "8v7xno", "ref": "Sahih Muslim (no number and no refs; the text is muslim:1336 in hadith.json)", "issue": "The line quotes a hadith but cites no reference, so refs showed no Arabic. The quoted words match Muslim 1336: فَرَفَعَتْ إِلَيْهِ امْرَأَةٌ صَبِيًّا فَقَالَتْ أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ. muslim:1336 should be added to the line's refs. The hadith is about حَجٌّ. The next sentence, 'A child's Umrah is valid and rewarded', is the app's own extension and is not in the text."},
+  {"h": "1bcvlc2", "ref": "muslim:121", "issue": "The prayer-time label 'Jumu'ah' cites muslim:121, the narration of Amr ibn al-As (إِنَّ الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ ... وَأَنَّ الْحَجَّ يَهْدِمُ مَا كَانَ قَبْلَهُ), which has nothing to do with Jumu'ah. The ref looks attached to the wrong line. The translation 主麻拜 is right either way."}
+ ],
+ "unsure": []
+}

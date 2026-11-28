@@ -7,20 +7,20 @@
  "958toa": "Ofrece iftar",
  "49akaj": "Ramadán · Ofrece iftar",
  "h6242g": "Primer día de Tashriq",
- "19q68fl": "Ayuda del Hajj · Llegué a Arafat después de la puesta del sol / se me pasó el wuquf",
+ "19q68fl": "Ayuda en el Hajj · Llegué a Arafat después de la puesta del sol / se me pasó el wuquf",
  "p4hdgc": "Pasos del Hajj · {1} de Dhul Hiyya · Arafat",
  "lqdgzs": "Pasos del Hajj · {1} de Dhul Hiyya · Primer día de Tashriq",
  "1p7pqrz": "Se usa en",
  "o4vmg5": "Una guía paso a paso con cada dua en árabe, transliteración y audio, y un «¿Por qué?» detrás de cada paso. Contadores táctiles gigantes para el tawaf y el sa'i, con un modo de concentración a pantalla completa para que nunca pierdas la cuenta, un mapa del mataf y una cronología automática que se convierte en un recuerdo.",
  "1kl3xfd": {
-  "one": "Un seguimiento de hábitos de {1} día para las oraciones a su hora, el Corán y el dhikr diarios, y además un diario de reflexiones — para que perdure la persona que volvió del Haram.",
-  "other": "Un seguimiento de hábitos de {1} días para las oraciones a su hora, el Corán y el dhikr diarios, y además un diario de reflexiones — para que perdure la persona que volvió del Haram."
+  "one": "Un registro de hábitos de {1} día para las oraciones a su hora, el Corán y el dhikr diarios, y además un diario de reflexiones — para que perdure la persona que volvió del Haram.",
+  "other": "Un registro de hábitos de {1} días para las oraciones a su hora, el Corán y el dhikr diarios, y además un diario de reflexiones — para que perdure la persona que volvió del Haram."
  },
  "ugmfds": {
   "one": "Empieza por tu intención — luego, listas de control para los documentos, el equipaje y la salud, una cuenta atrás para la salida y un itinerario día a día generado automáticamente. Después, aprende: la historia de la Kaaba y de Medina, las virtudes, las preguntas y respuestas de fiqh, una guía para reconocer estafas — y demuéstralo en un test de {1} nivel.",
   "other": "Empieza por tu intención — luego, listas de control para los documentos, el equipaje y la salud, una cuenta atrás para la salida y un itinerario día a día generado automáticamente. Después, aprende: la historia de la Kaaba y de Medina, las virtudes, las preguntas y respuestas de fiqh, una guía para reconocer estafas — y demuéstralo en un test de {1} niveles."
  },
- "d4lvb9": "Cada lugar sagrado e histórico, con el porqué de su importancia, un consejo de etiqueta y Google Maps con un solo toque. Guarda tu hotel para ver las distancias a pie, ordena por lo que tienes cerca, planifica una ruta empezando por lo más cercano y reserva el autobús turístico de Medina, en el que subes y bajas cuando quieres.",
+ "d4lvb9": "Cada lugar sagrado e histórico, con el porqué de su importancia, un consejo de etiqueta y Google Maps con un solo toque. Guarda tu hotel para ver las distancias a pie, ordena por lo que tienes cerca, planifica una ruta empezando por lo más cercano y reserva el bus hop-on hop-off de Medina.",
  "6x5w9c": {
   "one": "Una oración en el Haram equivale a {1} oración en otros lugares (Ibn Mayah {2}) — registra las cinco en congregación, el tahayyud, el Corán, el dhikr y las obras adicionales. Horarios de oración con recordatorios, una brújula de la qibla, un contador de tasbih, tu lista personal de duas y un contador de agua, con rachas y logros.",
   "other": "Una oración en el Haram equivale a {1} oraciones en otros lugares (Ibn Mayah {2}) — registra las cinco en congregación, el tahayyud, el Corán, el dhikr y las obras adicionales. Horarios de oración con recordatorios, una brújula de la qibla, un contador de tasbih, tu lista personal de duas y un contador de agua, con rachas y logros."
@@ -37,7 +37,7 @@
  "1cstpei": "Durante tu Hajj",
  "17xf8o2": "Durante tu Umra",
  "1j9fyjp": "Cada día en los dos Haram",
- "ugnukh": "Ihram→Tawaf→Sa'i→Halq/Taqsir (afeitarse la cabeza o recortarse el cabello)",
+ "ugnukh": "Ihram→tawaf→sa'i→halq/taqsir (afeitarse la cabeza o recortarse el cabello)",
  "1691o4s": "Haz que cada oración cuente",
  "1u5kmd9": "Prepárate con ihsan",
  "p25r11": "Primero la Umra→Mina→Arafat→Muzdalifa→el día {1}→Tashriq",
@@ -125,7 +125,7 @@
  "1uteah": "Hombres: pasos cortos y rápidos (raml); mujeres: paso normal. Toca la esquina yemení solo si es fácil, y luego «Rabbana atina…».",
  "1fezdh": "Paso normal para todos — sin raml ni idtiba en un tawaf voluntario. Toca la esquina yemení solo si es fácil, y luego «Rabbana atina…».",
  "cotm3z": "Paso normal para todos — sin raml ni idtiba en este tawaf (hanafíes y shafi'íes: raml si le sigue un sa'i). Toca la esquina yemení solo si es fácil, y luego «Rabbana atina…».",
- "7419m3": "Próximamente",
+ "7419m3": "Más adelante",
  "b7dq9q": "Ya debería estar hecho — toca para marcar",
  "1nvt7jn": "Esta semana",
  "1flzefg": "+ {1} más▾",
@@ -174,12 +174,12 @@
  "rwhezp": "en {1} sem.",
  "dm0rtf": "esta semana",
  "9sg4yc": "Estudiar→",
- "zzu6kr": "próximamente",
+ "zzu6kr": "más adelante",
  "k495j5": "primero",
  "10b39cx": "con retraso",
  "10b7xjf": "vencido",
  "u5htz5": "Añadir",
- "55y1ew": "Añade primero tu campamento o tu número de maktab",
+ "55y1ew": "Añade primero tu número de campamento o de maktab",
  "16jyyq5": "Se ha movido al día {1} de {2}",
  "1yqcje8": "Usa «Guardar como PDF» en el cuadro de impresión para conservar una copia",
  "4ehgs0": "Oh Allah, Tú eres Perdonador y amas perdonar, así que perdóname.",

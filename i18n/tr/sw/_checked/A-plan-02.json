@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "18fcio6", "what": "'Unscented' was attached only to the soap (Sabuni isiyo na manukato, mafuta ya kujikinga na jua...), so sunscreen and lip balm read as if any kind will do. The item's own explanation says perfumed products are prohibited in ihram, so all three must be unscented: now '..., visivyo na manukato' covers the whole list."},
+  {"h": "1217kx", "what": "Ungrammatical opening 'Ziwe ni sehemu ya kifurushi chako au umeweka nafasi mwenyewe' (subjunctive ziwe followed by ni) for 'Whether they come with your package or you book them yourself'; rewritten with the normal iwe ... au ... construction: 'Iwe zimo katika kifurushi chako au umeziwekea nafasi mwenyewe'."},
+  {"h": "gedlps", "what": "'basi la ziara Madina' lacked the connective; now 'basi la ziara za Madina' (Madinah ziyarah bus)."}
+ ],
+ "source_issues": [
+  {"h": "w7zds6", "ref": "quran:2:196", "issue": "The verse makes the hady owed only by whoever does tamattu': 'فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ'. It does not name Qiran; the Qiran pilgrim's hady comes from the Sunnah and from scholars counting qiran as tamattu'. The verse also limits the duty: 'ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ' (only for someone whose family does not live by al-Masjid al-Haram), and the English line leaves that out. 'Ifrad pilgrims owe none' is also not in the verse."},
+  {"h": "k2lmlo", "ref": "muslim:656", "issue": "Muslim's wording gives Fajr in congregation on its own the reward of the whole night: 'وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ' (as if he prayed the whole night). The English 'completes the whole night' adds a cumulative meaning (Isha's half plus Fajr). That meaning comes from a different narration (Abu Dawud/Tirmidhi: 'ومن صلى العشاء والفجر في جماعة كان كقيام ليلة'), not from this text. The translation follows the English as written."}
+ ],
+ "unsure": [
+  {"h": "91bqug", "what": "refs returned no text for muslim:2733, so the quoted words of the angel could only be checked against the English, not the Arabic. 'Amin, na wewe upate vivyo hivyo' matches the English and the well-known wording 'آمين ولك بمثل', but someone should confirm this once the source text is available."}
+ ]
+}

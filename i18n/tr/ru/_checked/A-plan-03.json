@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "1ix9c5w", "what": "The chip 'How to wear it' was «Как его надевать→», but the row's label speaks of «одежды ихрама» (feminine), so «его» pointed to nothing. Changed to «Как её надевать→»."},
+  {"h": "14sdccu", "what": "The same label for the same ihram item (PLAN.goL) had the same «его» mismatch. Changed to «Как её надевать»."},
+  {"h": "l0tpo4", "what": "«С детскими колясками нельзя на первый этаж матафа» left out its verb and read as spoken Russian. Changed to «Детские коляски не разрешены на первом этаже матафа», with the meaning unchanged."},
+  {"h": "1o9dosm", "what": "'the circuit' was rendered as «весь курс», but the row's label calls it «полный круг знаний» and the term sheet's word for circuit is круг. Changed to «когда круг знаний будет пройден полностью». Same fix in gfgui8."},
+  {"h": "1gdpfjd", "what": "«долгая ходьба ... натирает кожу» is an unnatural calque. Changed to «при долгой ходьбе во время тавафа и сая в ихраме натирается кожа»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

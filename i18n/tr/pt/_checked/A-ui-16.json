@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "7qarw8", "what": "'indoors' was rendered 'local fechado', which beside 'museu' reads as 'the museum is closed' (the same batch says another museum is 'fechado para restauração'); now 'ambiente interno e fresco'."},
+  {"h": "9dwhpe", "what": "Same 'local fechado' ambiguity in the full Makkah day line; now 'ambiente interno e fresco', matching its piece 7qarw8."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

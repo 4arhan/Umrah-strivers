@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "16ird73", "what": "'the {5}th is allowed for the one who owes this fast' was rendered 须守此斋者允许在{5}日斋戒, which reads as if the person owing the fast is the one who allows it. Now 对须守此斋的人，允许在{5}日斋戒."}
+ ],
+ "source_issues": [
+  {"h": "90ynz1", "ref": "bukhari:1745", "issue": "'permitted only those with a duty elsewhere to miss them': the text records one permission, to al-Abbas for his water duty: «اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». The text does not say 'only', and it does not widen the permission to anyone with a duty. Both are inferences."},
+  {"h": "hjsjow", "ref": "bukhari:1764", "issue": "'before setting out for Madinah' is not in the text, which ends «وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ». 'At night' is only implied by Isha and the sleep. Also, bukhari:1755 is passive («أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ»): it does not name the Prophet ﷺ as the one who gave the order."},
+  {"h": "12hnbmv", "ref": "bukhari:1725", "issue": "The quoted words are the Prophet ﷺ speaking about himself to Hafsa: «إِنِّي لَبَّدْتُ رَأْسِي، وَقَلَّدْتُ هَدْيِي، فَلاَ أَحِلُّ حَتَّى أَنْحَرَ». The text does not mention 'those who had a sacrificial animal' (plural) or 'after the arrival tawaf and sa'i'. The plural is in muslim:1218 («إِلاَّ النَّبِيَّ صلى الله عليه وسلم وَمَنْ كَانَ مَعَهُ هَدْىٌ»), which this line does not cite."},
+  {"h": "87jvif", "ref": "tirmidhi:959", "issue": "The text is a saying about reward, «مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ». It does not report how many rounds the Prophet ﷺ made. 'Keeping count is itself part of the reward' is one reading of «فَأَحْصَاهُ»: the text ties the reward to seven rounds that are counted."},
+  {"h": "ad2wjh", "ref": "muslim:1214", "issue": "The quotation 'we assumed ihram for Hajj from al-Abtah' puts 'for Hajj' inside the quotation marks. This narration says only «فَأَهْلَلْنَا مِنَ الأَبْطَحِ»; Hajj is implied by «أَنْ نُحْرِمَ إِذَا تَوَجَّهْنَا إِلَى مِنًى». The words «فَأَهَلُّوا بِالْحَجِّ» are in muslim:1218."}
+ ],
+ "unsure": [
+  {"h": "f6t17k", "what": "ahmad:15243 has only a note in refs (not in the API), so I could not check against the Arabic that he ﷺ drank Zamzam and poured some on his head after the two rakahs and before sa'i. The line is translated as the English has it."}
+ ]
+}

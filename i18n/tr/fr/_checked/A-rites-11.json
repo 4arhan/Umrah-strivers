@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1t8q77z",
+   "what": "Day of Nahr: 'today's first, in order' was rendered « d'abord celles d'aujourd'hui », a plural that tells the pilgrim there were several stèles to stone today. On this day only the stèle d'Al-Aqaba is stoned. Now « d'abord celle d'aujourd'hui ». Also 'a dam if it waits until the next day' read oddly as « si la lapidation attend le lendemain ». Now « un dam si vous attendez le lendemain »."
+  },
+  {
+   "h": "ikiaas",
+   "what": "'missing all the nights owes a dam for the majority' was « Pour toutes les nuits manquées, un dam est dû ». That can be read as a dam for each missed night. Now « Si vous avez manqué toutes les nuits, un dam est dû selon la majorité des savants ». 'Valid excuses remove it' was « Les excuses valables le suppriment », whose « le » has no clear referent. Now « Une excuse valable vous en dispense »."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself (« وَهْوَ مُتَضَمِّخٌ بِطِيبٍ », « الطِّيبَ الَّذِي بِكَ »), and the cloak is not said to be perfumed. He is given two commands: « اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ », wash off the perfume three times and take off the jubbah. So 'simply told to remove it' leaves out the washing. The text does support the line's point that no fidyah was ordered, since none is named. The man had not known the ruling; nothing in the text says he forgot. It supports 'unknowingly', not 'forgetfully'. The French follows the English."
+  },
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "The hadith is cited for 'many contemporary scholars excuse all forgetting'. The narration never mentions forgetting (no نسي or نسيان). A man asks « كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ », a case of not knowing the ruling. He is told to wash off the perfume and take off the jubbah, and no fidyah is mentioned. Applying it to forgetting, and to nails, niqab or gloves, is the scholars' analogy, not what the text says. The French follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "The translation follows the English. The English gives a dam for one missed night at Mina as 'the Hanbalis in their relied-upon view', and 'a mudd of food' as another Hanbali view. As I recall the later Hanbali manuals (al-Iqna', al-Muntaha, Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة), the relied-upon view for one night is what is owed for one hair: food for one poor person. A dam is owed only for all the nights. If so, the English has the two views the wrong way round. The line cites no source, so this cannot be settled here. A fiqh editor should check the English."
+  }
+ ]
+}

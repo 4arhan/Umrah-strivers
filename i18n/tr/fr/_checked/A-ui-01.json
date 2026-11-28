@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1u0j9hg", "what": "'paced to your departure' was rendered 'au rythme de votre départ' (at the pace of your departure), which does not say anything clear in French; now 'à un rythme calé sur votre départ'."},
+  {"h": "d9vk2v", "what": "Same calque 'au rythme de votre départ et des jours du Hajj'; now 'à un rythme calé sur votre départ et sur les jours du Hajj'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

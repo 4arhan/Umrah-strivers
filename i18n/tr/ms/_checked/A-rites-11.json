@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "s8bd9s", "what": "Two ungrammatical phrases in the stoning make-up line. 'Hanafis allow before midday only on the {1}th' was 'mazhab Hanafi membenarkan sebelum gelincir matahari', where membenarkan had no object. Now 'membenarkan lontaran sebelum gelincir matahari'. 'If the {4}th passes with any day undone' was 'masih ada hari yang belum dilontar', which says a day is stoned rather than the jamrah. Now 'masih ada lontaran mana-mana hari yang belum dilakukan'."}
+ ],
+ "source_issues": [
+  {"h": "jj2klp", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the perfume is on the man himself: 'أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ'. He is told two things, to wash it off three times and to take off the cloak: 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ'. The point the line relies on, that no fidyah was ordered, holds only because the text is silent on it. 'Simply told to remove it' leaves out the washing, and the text does not say the cloak was perfumed. The man is also not said to have forgotten. He asks what the ruling is, so the case is one of not knowing."},
+  {"h": "uo7y7k", "ref": "bukhari:1536", "issue": "The line cites this hadith for 'many contemporary scholars excuse all forgetting'. The hadith is about a man who entered ihram for Umrah drenched in perfume ('أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ') and asked what the ruling was. That is a case of not knowing. Nothing in the text speaks of forgetting (نسيان). Applying it to forgetting is the scholars' analogy, not something the narration says."}
+ ],
+ "unsure": [
+  {"h": "ikiaas", "what": "The line has no refs, so this could not be checked against a source. The English gives the Hanbali relied-upon view for one missed night at Mina as a dam, with 'a mudd of food' as the other Hanbali view. As far as I recall, the later Hanbali manuals (Muntaha, Kashshaf al-Qina', al-Insaf) make the madhhab for a single night 'ما في حلق شعرة', which is feeding one poor person, and give the dam only for leaving all the nights. If so, the English has the two Hanbali views the wrong way round. The translation follows the English faithfully. A scholar should confirm the English."}
+ ]
+}

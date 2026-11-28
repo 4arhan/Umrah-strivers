@@ -13,10 +13,13 @@
  "2gbwc4": "Jua utatia nia ya Hija ya aina gani",
  "7xbv1f": "Safari imegharimiwa kwa mapato ya halali",
  "18m6ce5": "Pini za hijabu, kofia za ndani na mitandio ya ziada (wanawake)",
- "gedlps": "Nafasi ya basi la ziara Madina imewekwa (hiari)",
+ "gedlps": "Nafasi ya basi la ziara za Madina imewekwa (hiari)",
  "e4thqj": "Nafasi za hoteli zimewekwa (karibu na Haram ikiwezekana)",
  "1m5zwg9": "Vitakasa mikono na barakoa vimewekwa kwenye begi",
- "1rwo4by": {"one": "Seti {1} ya ihramu (wanaume)", "other": "Seti {1} za ihramu (wanaume)"},
+ "1rwo4by": {
+  "one": "Seti {1} ya ihramu (wanaume)",
+  "other": "Seti {1} za ihramu (wanaume)"
+ },
  "zkjp52": "Ihramu kwa wavulana",
  "1x66gh7": "Ihramu kwa wavulana · nguo pana za staha kwa wasichana",
  "85spkj": "nguo pana za staha kwa wasichana",
@@ -45,7 +48,10 @@
  "bfgyw8": "Nimeweka nia yangu na malengo yangu ya kiroho kwa Hija hii",
  "evlr0d": "Programu ya Nusuk imesakinishwa na akaunti imefunguliwa",
  "167ywlk": "Tayari kwa kukosa mtandao — fanya ukaguzi",
- "vpax16": {"one": "Pasipoti halali kwa mwezi {1} au zaidi", "other": "Pasipoti halali kwa miezi {1} au zaidi"},
+ "vpax16": {
+  "one": "Pasipoti halali kwa mwezi {1} au zaidi",
+  "other": "Pasipoti halali kwa miezi {1} au zaidi"
+ },
  "aneg9w": "Mfuko wa vijiwe + vitambaa vya kufutia visivyo na manukato",
  "14czgpy": "Muulize daktari kuhusu dawa ya kuchelewesha hedhi ikihitajika (wanawake)",
  "1sx163u": "Nimekamilisha mzunguko kamili wa maarifa (ngazi zote za Maswali kwa {1}% au zaidi)",
@@ -57,7 +63,7 @@
  "7uqcgd": "Nimehifadhi talbiya",
  "cm1zg4": "Nimefanya toba ya kweli",
  "x3tann": "Mwavuli wa kujikinga na jua",
- "18fcio6": "Sabuni isiyo na manukato, mafuta ya kujikinga na jua na mafuta ya midomo",
+ "18fcio6": "Sabuni, mafuta ya kujikinga na jua na mafuta ya midomo, visivyo na manukato",
  "b091vg": "Vaselini / mafuta ya kuzuia michubuko",
  "ofj3op": "Viza ya Umra / eVisa imepatikana (Nusuk)",
  "1o4urd9": "Mazoezi ya kutembea (hatua elfu {1}–{2} kwa siku)",
@@ -91,7 +97,7 @@
  "1y2l1q9": "Jeddah (JED) ikiwa unaanzia Makka, au Madina (MED) ikiwa unaanzia Madina.",
  "w7zds6": "Inawalazimu wenye kufanya Tamattu na Qiran kutoa hadyi (Qur'ani {1}). Inunue kama vocha ya Adahi kupitia kifurushi chako au jukwaa rasmi la Adahi kabla ya kusafiri — huchinjwa Mina kwa niaba yako; hifadhi risiti. Wenye kufanya Ifrad hawalazimiki kutoa hadyi.",
  "1pes8g1": "Hija inawezekana kwa kibali tu: kupitia mawakala rasmi wa mgao wa Hija wa nchi yako au jukwaa la Nusuk Hajj (hajj.nusuk.sa) — kamwe si kupitia \"viza ya uhakika\" kwenye mitandao ya kijamii. Hakikisha nafasi imewekwa kwa jina lako, hifadhi uthibitisho kwa matumizi nje ya mtandao, na uandike namba ya maktab (kambi) yako mara tu itakapotolewa.",
- "1217kx": "Ziwe ni sehemu ya kifurushi chako au umeweka nafasi mwenyewe, hakikisha tarehe za ndege na hoteli zinajumuisha tarehe {1}–{2} Dhul Hijja pamoja na siku zako za kusafiri, na uhifadhi uthibitisho kwa matumizi nje ya mtandao.",
+ "1217kx": "Iwe zimo katika kifurushi chako au umeziwekea nafasi mwenyewe, hakikisha tarehe za ndege na hoteli zinajumuisha tarehe {1}–{2} Dhul Hijja pamoja na siku zako za kusafiri, na uhifadhi uthibitisho kwa matumizi nje ya mtandao.",
  "1sfka0j": "Kiongozi wa kikundi chako anajua kifurushi chako kinafuata aina ipi — kwa kawaida ni Tamattu. Ichague hapa: hatua, dua na orodha za kukagua zitaifuata.",
  "yrl3v5": "Viza ya Hija hutolewa pamoja na kifurushi chenye leseni na imefungamana nacho; viza ya utalii au ya Umra hairuhusu kuhiji. Hakikisha tarehe zinajumuisha tarehe {1}–{2} Dhul Hijja pamoja na siku zako za kusafiri.",
  "1p8xl0b": "Safari ya ibada inayogharimiwa kwa mali safi ina uwezekano mkubwa zaidi wa kukubaliwa.",
@@ -109,7 +115,10 @@
  "b81hjb": "Jina, namba yako inayopatikana ukiwa Saudi Arabia na hoteli viandikwe kwenye bangili; picha ya simu ya kila mtoto akiwa na nguo za leo hurahisisha kumwelezea papo hapo ukitengana naye. Pia kila asubuhi andika namba ya kiongozi wa kikundi kwenye karatasi na uiweke mfukoni mwa mtoto.",
  "9atx1v": "Kila mtoto anahitaji kibali chake cha Hija na viza yake kupitia kifurushi chako chenye leseni. Saudi Arabia imebadilisha umri wa chini wa kuhiji katika misimu ya hivi karibuni (watoto hawakuruhusiwa mwaka {1}, na kikomo cha mwaka {2} kilibadilika muda mfupi kabla ya Hija) — thibitisha kanuni ya sasa kwa Nusuk Hajj au kwa ujumbe wa Hija wa nchi yako kabla ya kuweka nafasi.",
  "512rk8": "Paracetamol/ibuprofen kwa dozi za watoto, pakiti za chumvi za kurejesha maji mwilini, plasta, mafuta ya kujikinga na jua (yasiyo na manukato ikiwa mtoto yuko katika ihramu).",
- "fe4f2x": {"one": "Wizara ya Afya ya Saudi Arabia inataka chanjo ya ACWY kwa watoto pia (UK Travel Health Pro inataja umri wa mwaka {1} au zaidi; hakiki na kliniki yako kanuni ya sasa ya Wizara ya Afya, na chanjo inayofaa umri wa mtoto wako) — itolewe angalau siku {2} kabla ya kuwasili.", "other": "Wizara ya Afya ya Saudi Arabia inataka chanjo ya ACWY kwa watoto pia (UK Travel Health Pro inataja umri wa miaka {1} au zaidi; hakiki na kliniki yako kanuni ya sasa ya Wizara ya Afya, na chanjo inayofaa umri wa mtoto wako) — itolewe angalau siku {2} kabla ya kuwasili."},
+ "fe4f2x": {
+  "one": "Wizara ya Afya ya Saudi Arabia inataka chanjo ya ACWY kwa watoto pia (UK Travel Health Pro inataja umri wa mwaka {1} au zaidi; hakiki na kliniki yako kanuni ya sasa ya Wizara ya Afya, na chanjo inayofaa umri wa mtoto wako) — itolewe angalau siku {2} kabla ya kuwasili.",
+  "other": "Wizara ya Afya ya Saudi Arabia inataka chanjo ya ACWY kwa watoto pia (UK Travel Health Pro inataja umri wa miaka {1} au zaidi; hakiki na kliniki yako kanuni ya sasa ya Wizara ya Afya, na chanjo inayofaa umri wa mtoto wako) — itolewe angalau siku {2} kabla ya kuwasili."
+ },
  "hceolu": "Kila mtoto anahitaji pasipoti yake mwenyewe iliyo halali kwa miezi sita kuanzia siku ya kuwasili — katika baadhi ya nchi maombi ya watoto yanaweza kuhitaji hatua za ziada (kufika ana kwa ana, ridhaa ya wazazi wote wawili), kwa hiyo omba mapema.",
  "155js1p": "Kubaliana nao namba ya mlango wa kukutania baada ya kila swala. Wafundishe wabaki hapo hapo na wamwombe msaada mlinzi aliyevaa sare, wasizunguke kamwe wakikutafuta. Beba vitafunio na kitu wanachokizoea kwa ajili ya kusubiri kwa muda mrefu.",
  "y19j48": "Watoto wanahitaji viza zao wenyewe kwenye Nusuk / kupitia wakala wako, zikiunganishwa na mzazi au mlezi aliye kwenye uwekaji nafasi uleule. Viza ya Umra ya kuingia mara moja hufutwa isipotumika ndani ya siku {1} tangu ilipotolewa, kwa hiyo omba karibu na wakati wa kusafiri.",

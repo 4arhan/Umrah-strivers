@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "15bdee1",
+   "what": "\"bu yüzden üç gün daha sonra kaza edilir\" reads in Turkish as \"so it is made up three days later\", not \"so the three days are made up later\". It now reads \"bu yüzden üç günlük oruç sonradan kaza edilir\". In the same sentence \"esas alınan görüş ise caiz görmez\" (the view does not allow it) became \"esas alınan görüşe göre ise caiz değildir\"."
+  },
+  {
+   "h": "sbp0cs",
+   "what": "\"bu, aylar sonrası ya da yeniden bir yolculuk demek olsa bile\" was clumsy, and \"yeniden bir yolculuk\" (a journey again) did not clearly mean coming back to do the tawaf. It now reads \"bu, aylar sonra yapmak ya da yeniden gelmek demek olsa bile\"."
+  },
+  {
+   "h": "16m3z4j",
+   "what": "\"mazeretsiz olarak\" used the unneeded olarak that the register rules out. It now reads \"Geceyi mazeretsiz Mekke'de ya da Aziziye'de mi geçirdiniz?\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "cpplf6",
+   "ref": "bukhari:1536",
+   "issue": "The line cites this hadith for \"many contemporary scholars excuse all forgetting\". The hadith is about a man who entered ihram for Umrah in a cloak and drenched in perfume and asked what to do: \"كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\". He was told only \"اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ\". That makes it a case of not knowing, and the excuse comes only from the fact that no fidyah is mentioned. The text says nothing about forgetting (no نسي), so \"all forgetting\" is the scholars' analogy and not what the hadith says."
+  },
+  {
+   "h": "fj65oi",
+   "ref": "bukhari:1536",
+   "issue": "This is the same point in a weaker form. The line cites the hadith for \"nothing is owed for forgetting or not knowing\". The Arabic (\"رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\", answered only with \"اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ\" and no fidyah) supports \"not knowing\" by implication. It does not mention forgetting."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "cpplf6",
+   "what": "\"{1} Zilhicce'ye kadar keserseniz\" follows the term sheet's \"until the {1}th\". \"By the {1}th\" may mean that the {1}th itself is still included, and \"Zilhicce'ye kadar\" can be read as stopping before that day starts. I could not tell from the sources which day {1} is, so I left it unchanged."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "ooe9zv", "what": "'In {2} ({3})' (1447 (2026)) was 'В {2} ({3}) году', which runs a Hijri and a Gregorian year together as one year with no marker; now 'В {2} г. х. ({3} г.)'."},
+  {"h": "14ghp99", "what": "'For the {1} season' (a Hijri year, 1448) was 'На сезон {1} года' with no г. х., although the same line marks the Hijri date beside it; now 'На сезон {1} г. х.'."},
+  {"h": "155vq0k", "what": "Tirmidhi 806 (kutiba lahu qiyamu laylah): 'записывается намаз за целую ночь' read awkwardly; now 'записывается намаз в течение целой ночи'."},
+  {"h": "1327nxq", "what": "Odd nights 'ночи на {4}-е … {8}-е Рамадана' had ordinal endings beside a month name, which the term sheet rules out; now 'ночи на {4}, {5}, {6}, {7} и {8} Рамадана'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

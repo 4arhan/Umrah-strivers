@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "30tjgt", "what": "Badge rule 'Quran on {1} days' was 'Alcorão em {1} dias', which a Portuguese reader takes as 'finish the Quran in {1} days'; the badge counts days on which Quran was read. Now '{1} dias com Alcorão'. The aria-label vm20ow in another batch still has 'Alcorão em {3} dias' and should be aligned."},
+  {"h": "1kqmmax", "what": "'◀Anterior' did not pair with its neighbour 'Depois▶' (o8ijjh) in the same Hijri-day correction group; now '◀Antes'."},
+  {"h": "1n3tkdr", "what": "'Ummah' capitalised against the term sheet (a ummah) and the other pt lines ('Feito para a ummah'); now lowercase."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

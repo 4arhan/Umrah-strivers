@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1kl3xfd",
+   "what": "\"让从禁寺归来的那个您一直延续下去\" is unnatural Chinese (a demonstrative on the polite 您, and a person that \"continues\"); now 让您一直保持从禁寺归来时的样子, which says what the English means: you stay the person who came back from the Haram."
+  },
+  {
+   "h": "d4lvb9",
+   "what": "\"每一处神圣和历史地点\" read like a word-for-word rendering of \"sacred and historic site\"; now 每一处圣地和历史遗迹. The rest of the line is unchanged."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

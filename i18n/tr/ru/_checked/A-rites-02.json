@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "qwjg4u", "what": "'a dam is owed for a day's stoning left undone' was rendered 'за бросание, не выполненное за один день', which reads as 'for stoning not completed within one day'; now 'за невыполненное бросание камешков одного дня'."},
+  {"h": "12hcbal", "what": "Missing comma before 'или' joining two independent clauses ('вас сразу отвезли на Арафат, или вы добрались до Мины только ночью?')."},
+  {"h": "1e4jjjk", "what": "'Men:' at the head of the instruction was 'Мужчины:'; made 'Мужчинам:' in all four plural forms, as the other Russian batches write it (cf. 'Сёстрам:' on the term sheet)."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ'), not said of the cloak, and he is told to do two things: 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ' (wash the perfume off you three times, and take off the cloak). The point the app makes, that no fidyah was ordered, holds. But 'simply told to remove it' leaves out the order to wash, and 'perfumed cloak' is a detail this narration does not have."}
+ ],
+ "unsure": []
+}

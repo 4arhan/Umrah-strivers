@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "vt8nr8", "what": "'if your school counts you a resident of Makkah' read 'menganggap anda penduduk Makkah'. In Malay, penduduk Makkah means the people of Makkah (ahl Makkah), which is a different fiqh category: the Malikis have even the people of Makkah shorten at Mina. The status that decides shortening is residency against travel, so it now reads 'menganggap anda bermukim di Makkah'."},
+  {"h": "5ch2j2", "what": "'what the group is doing next' read 'apa yang akan dilakukan oleh rombongan seterusnya'. With seterusnya straight after rombongan, a Malay reader takes it as 'the next group'. It now reads 'apa yang rombongan anda akan lakukan seterusnya', so seterusnya goes with the verb."},
+  {"h": "23u22j", "what": "The fidyah list read 'memberi makan {3} orang miskin, atau seekor kambing', which can be read as 'feed six poor people or one sheep'. The third option is to sacrifice the sheep (Bukhari 1814: أَوِ انْسُكْ بِشَاةٍ). It now reads 'atau menyembelih seekor kambing', the same fix the A-rites-01 check made for this list."},
+  {"h": "n7iqmf", "what": "'Left without it while pure?' read 'Sudah bertolak tanpa melakukannya dalam keadaan suci?', which can be read as 'without doing it in a state of purity' (as if the tawaf were done impure). Moved the phrase so it goes with leaving: 'Sudah bertolak dalam keadaan suci tanpa melakukannya?'."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the man himself is perfumed («رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ»), and he is told to do two things: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ» (wash the perfume on you off three times, and take off the cloak). 'Simply told to remove it' leaves out the washing, and this narration does not say the cloak was perfumed. The point of the citation, that no fidyah was ordered, does hold. data.js already has corrected wording, so this batch line is stale. The Malay follows the batch English."},
+  {"h": "qwjg4u", "ref": "ibnmajah:3038", "issue": "The line cites this report for delegating the stoning when a pilgrim is unable. The Arabic speaks only of children: «وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ». Women were present, but nothing was done on their behalf. Extending this to an adult who is unable is the scholars' analogy, not what the text says. The current data.js adds 'the Companions stoned on behalf of the children', which this batch line does not have. The Malay follows the batch English."}
+ ],
+ "unsure": [
+  {"h": "by7yn6", "what": "The line cites (Bukhari {1}, {2}), which data.js gives as 1988 and 1989, but refs shows only bukhari:1988. That narration says he drank while standing on his camel («وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ») and does not say 'in front of the people'. The detail is probably in Bukhari 1989 (Maymunah: «وَالنَّاسُ يَنْظُرُونَ»), but refs did not show that text, so I could not check it. The Malay follows the English."}
+ ]
+}

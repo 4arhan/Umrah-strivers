@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1hrz6qi",
+   "what": "In the walking route Mina→…→the Jamarat→the Haram, 'the Jamarat' is the place you walk to, but it was rendered 'les stèles' (the pillars themselves). The term sheet keeps stèles for the pillars and le complexe des Jamarat for the building, and every other French line naming it as a destination says le complexe des Jamarat; changed to 'Mina→le complexe des Jamarat→le Haram'."
+  },
+  {
+   "h": "sns7qg",
+   "what": "Word order: 'un séjour court' read as unnatural; changed to the set phrase 'un court séjour'. Meaning and the ruling (tawaf waits for purity; ihram, invocations and sa'y after a valid tawaf are not prevented) were already right."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

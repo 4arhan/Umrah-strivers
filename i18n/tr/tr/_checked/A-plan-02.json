@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "w7zds6", "what": "'Ifrad pilgrims owe none' was 'kurban kesmesi gerekmez', which a Turkish reader can take as 'no sacrifice at all' (including the Eid udhiyah). The line is about the hady, so it now says 'hedy kurbanı kesmesi gerekmez', as the first sentence and the term sheet do."},
+  {"h": "1217kx", "what": "'İster turunuzla gelsin' had no clear subject: it could read as 'whether he comes with your package'. It now names the flight and hotel: 'Uçuş ve otel ister turunuza dahil olsun ister kendiniz ayırtın, tarihlerin ... kapsadığını kontrol edin'."},
+  {"h": "155js1p", "what": "Agreement error: 'Onlara olduğu yerde kalmayı' (them / singular). Fixed to 'oldukları yerde'. 'Pack snacks' was 'alın', which reads as 'buy'. Now 'yanınıza alın'."},
+  {"h": "fe4f2x", "what": "'UK Travel Health Pro yaşı {1} ve üzeri olarak verir' copied the English 'gives' word for word. Now 'belirtir'."},
+  {"h": "h4qzzk", "what": "'Mina numaralı kamplardan oluşan' could read as 'Mina-numbered camps'. Added the comma after the subject: 'Mina, numaralı kamplardan oluşan bir şehirdir'."}
+ ],
+ "source_issues": [
+  {"h": "k2lmlo", "ref": "muslim:656", "issue": "The English says Fajr in congregation 'completes the whole night', which makes it add to Isha. Muslim's wording does not say that. It is 'وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ', 'as if he prayed the whole night', with nothing that ties Subh to the Isha. The added-to reading comes from the Abu Dawud/Tirmidhi wording, 'ومن صلى العشاء والفجر في جماعة كان كقيام ليلة', not from Muslim {1}. The translation was kept faithful to the English."},
+  {"h": "w7zds6", "ref": "quran:2:196", "issue": "The line cites the verse for 'Tamattu' and Qiran pilgrims owe a sacrifice'. The verse names only tamattu': 'فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ'. The qiran hady rests on the Sunnah, and on scholars reading tamattu' broadly, not on the verse's wording. 'Ifrad pilgrims owe none' is not in the verse either, though the line does not tie that part to it."}
+ ],
+ "unsure": [
+  {"h": "351jg5", "what": "The term sheet gives 'a travel companion = refakatçi'. Here, for the family and fellow travellers you teach the rites (#pw-family), the translation keeps 'yol arkadaşlarıma'. 'Refakatçilerime' would read as carers or attendants, and another batch also uses 'yol arkadaşları' for the people one travels with. Left as it is. The term sheet may need to separate the app's saved 'companion' (refakatçi) from travel companions in general."},
+  {"h": "91bqug", "what": "'Âmin' has a circumflex, matching A-ui-17. The term sheet does not list the word, and I could not confirm whether TDK writes it 'amin' or 'âmin'. The muslim:2733 text was also not available from refs. The wording matches the known hadith 'آمين ولك بمثل', but I could not check it against the refs text."}
+ ]
+}

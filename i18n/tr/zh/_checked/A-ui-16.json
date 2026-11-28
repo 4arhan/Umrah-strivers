@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  { "h": "1sbdsds", "what": "'skip if anyone is tired' was rendered 就省去, a dangling verb that reads unnaturally; now 就跳过." },
+  { "h": "1wckxe5", "what": "Same fix as 1sbdsds in the full plan line (就省去 -> 就跳过), so the piece and the whole line match." },
+  { "h": "ddg8o8", "what": "管住您的目光和口舌 used 您的 where the owner is already clear, against the term sheet's address rule; now 管住自己的目光和口舌。" }
+ ],
+ "source_issues": [],
+ "unsure": [
+  { "h": "t762wn", "what": "'{1}–{2}pm rest in hotel' is rendered 下午{1}–{2}点 (and the same in every line ending with it). The app fills in 12–4, giving 下午12–4点; 中午12点至下午4点 would read better, but it only works if {1} is always 12, so the generic form was kept." }
+ ]
+}

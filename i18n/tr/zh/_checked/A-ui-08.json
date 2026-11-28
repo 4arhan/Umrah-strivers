@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  { "h": "yrkllh", "what": "The keyboard hint named the flashcard buttons “重来” and “知道了”, but the buttons themselves read “↻再来一遍” and “✓记住了” (A-ui-07). A pilgrim could not match the hint to the buttons. It now uses the buttons' own names." },
+  { "h": "pql44d", "what": "Stoning for a child was written 投石子 instead of the term sheet's 射石 (代人射石). The line also added a word: “one parent goes” had become 父母一人去射石 (“goes to stone”). It is now 父母一人前往." },
+  { "h": "5jrjna", "what": "与团队一起晌礼与晡礼并礼 had no verb. It is now 与团队一起将晌礼与晡礼并礼, the form used for the same ruling in A-rites-10." },
+  { "h": "1je9skq", "what": "“The schools differ” was 各学派对须承担什么观点不同, which is clumsy and not the fixed wording. It now uses the term sheet's 意见不一: 各学派对须承担什么意见不一." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

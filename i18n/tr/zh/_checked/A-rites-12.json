@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "iktnu4", "what": "Heading 'The takbir of the days of Mina' read 米纳日子里的大赞, an unnatural phrase; now 米纳期间的大赞. No line in this batch had a wrong ruling, rite, day, number or source: the other 48 lines were checked against the English, the term sheet and the Arabic of bukhari:1549, 1551, 1562, 1572, 1685, 3293, muslim:2691 and tirmidhi:3585, and left as they were."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "145xq6v", "what": "'stay{1}' (HAJJ_RITES.opt, from opt:'stay13' in data.js) looks like an internal key, not on-screen text, so it was left in English. If it is ever shown, it needs a translation."},
+  {"h": "v2bgxq", "what": "'{1}n' (HAJJ_RULINGS.d, the '9n' Muzdalifah-night code in data.js) looks like an internal code, not on-screen text, so it was left as it is."}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "171eqto",
+   "what": "The Learn card is called «El tawaf al-wada — las normas» everywhere else in the pack (B-learn-06), but its source-list label left out the article («Aprender · Tawaf al-wada — las normas»). It now matches the card's title. This is a consistency fix, not a meaning error."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

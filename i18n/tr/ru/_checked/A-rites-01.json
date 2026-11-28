@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1ojd89t", "what": "Hanafi deadline 'before Fajr of the {1}th' was rendered до намаза Фаджр (before the Fajr prayer); the limit is the start of Fajr time, so a pilgrim could stone after dawn thinking it still counts. Now до наступления времени намаза Фаджр {1}-го, as the other rites batches write it."},
+  {"h": "15bdee1", "what": "'until sunset on the {8}th ... or the {9}th' had the second date as a bare '— {9}-го', which reads as 'on the {9}th' rather than 'until sunset on the {9}th'; now '— до заката {9}-го'. Also the awkward 'так же гласит прежнее мнение аш-Шафии' is now 'это допускает и прежнее мнение аш-Шафии'."},
+  {"h": "1ojd89t", "what": "'поручение за того, кто не в силах' is not Russian; now 'такое поручение для того, кто не в силах, допускают все четыре мазхаба'."},
+  {"h": "1b6gku2", "what": "'a dam is owed by all': the parenthetical по мнению всех мазхабов had no commas (Russian rule in the term sheet); now 'то, по мнению всех мазхабов, полагается искупительная жертва', matching A-rites-11. Same fix in 1ojd89t and 188wgbm."}
+ ],
+ "source_issues": [
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "The English cites this hadith for 'many contemporary scholars excuse all forgetting'. The narration is about a man who entered ihram for Umrah not knowing the ruling: أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ, and he is told اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ. It says nothing about forgetting (no نسيان), and it is silent on fidyah. At most it supports excusing ignorance through that silence, not 'all forgetting'. fj65oi cites it the same way ('forgetting or not knowing'), where only the 'not knowing' half fits."}
+ ],
+ "unsure": []
+}

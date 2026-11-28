@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "155vq0k",
+   "what": "Bad grammar in the Bukhari 2009 hadith: «شب‌های رمضان را به نماز بایستد» puts را on an intransitive verb. Changed to «در شب‌های رمضان به نماز بایستد» (Arabic: مَنْ قَامَ رَمَضَانَ), worded like the Laylat al-Qadr line."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "eaqirr",
+   "what": "The English bracket «(al-Masjid an-Nabawi)» is left out. In Persian «مسجد نبوی» already is the Arabic name, so writing it twice would be redundant. Left as it is; flagging it because it is an omission."
+  }
+ ]
+}

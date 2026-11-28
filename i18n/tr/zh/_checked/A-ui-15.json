@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "lthrf5", "what": "Placeholder for 'My phone' read 我此行随身携带的号码, a calque ('the number I carry about on me') that is unclear as a phone-number hint; now 我此行使用的手机号码."},
+  {"h": "kqk9zm", "what": "'Ziyarah with purpose' was 有意义地参观圣迹 while the card title it labels is 有目的地参观圣迹 (A-ui-13); the screen reader now speaks the same name as the card."},
+  {"h": "1efztrl", "what": "Kids tile 'Zamzam + a dua' read 渗渗泉水加一段杜阿 (no verbs, and different from the visible tile 喝渗渗泉水，做一段杜阿 in A-ui-16); aligned."},
+  {"h": "bqnz7s", "what": "'Learned one thing' was 学会一件事 (sounds like 'learn to do one thing', present) while the visible tile is 学到了一件事 (A-ui-16); aligned."},
+  {"h": "1nzxoxu", "what": "Example landmarks spelled 阿布拉吉·拜特 and 阿卜杜勒·阿齐兹国王门, differing from the app's own 阿卜拉吉·拜特塔楼 (B-places-01) and 阿卜杜勒阿齐兹国王门 (A-ui-06); aligned."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

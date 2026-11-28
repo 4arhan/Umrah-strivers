@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "yzvkzw", "what": "Grammar changed the meaning of the ruling: \"bu yasağın ... kapsadığında görüş birliği içindedir\" says scholars agree *when* the ban covers a cap, hat or ghutra, not *that* it covers them. Now \"kapsadığı konusunda görüş birliği içindedir\"."},
+  {"h": "m7w8wo", "what": "\"Soğuk su ya da suyla karıştırılmış oral rehidrasyon tuzları için.\" ends on \"için\", which a tired reader takes as \"for\", not \"drink\", so the step about drinking was lost. Now \"Soğuk su için ya da oral rehidrasyon tuzunu suyla karıştırıp için.\""},
+  {"h": "99th36", "what": "'drowsy' was \"uyuşuk\" (sluggish, lazy). In a first-aid warning not to give drink to someone who is drowsy it is now \"uykulu\"."},
+  {"h": "1bi3o2d", "what": "\"En yakın bina ya da belirgin bir nokta\" applied 'nearest' only to the building and made it 'a landmark'. Now \"En yakın bina ya da belirgin nokta\", which matches A-plan-01."},
+  {"h": "1azegq1", "what": "Allah's command took the plain verb \"söyledi\". The term sheet keeps the verb of reverence for Allah, so it is now \"buyurdu\". 1grg5g was also changed: \"Umre\" was capitalised inside a sentence-case label and is now \"Hac ve umre destek hattı\"."}
+ ],
+ "source_issues": [
+  {"h": "1rkoq08", "ref": "tirmidhi:889", "issue": "Minor. The kids' question calls Arafah 'the biggest day of Hajj'. The cited text says only \"الْحَجُّ عَرَفَةُ\" ('Hajj is Arafah'). That supports Arafah being the heart of Hajj but says nothing of a 'biggest day' or of making dua. In the hadith, 'the day of the greater Hajj' (يَوْمُ الْحَجِّ الأَكْبَرِ) is the Day of Nahr. Something like 'the most important day of Hajj' would match the source."}
+ ],
+ "unsure": [
+  {"h": "1lcjwot", "what": "The Turkish follows the English: 'Arabic first, English underneath'. But i18n.js does not skip .say-en, and the SAY.en phrases in this batch are translated, so with the Turkish pack the line under the Arabic is Turkish, not English. This is a question for the app, not the translation."}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "nhss82", "what": "The Prophet's words to the Companion, 'Fast if you wish, and do not fast if you wish', were 'Berpuasalah jika mahu, dan jangan berpuasa jika mahu'. The second half can be read as 'do not fast if you want to [fast]', which would turn a free choice (إِنْ شِئْتَ فَصُمْ، وَإِنْ شِئْتَ فَأَفْطِرْ) into a prohibition. Now the condition comes first: 'Jika mahu, berpuasalah, dan jika mahu, janganlah berpuasa'."},
+  {"h": "eaqirr", "what": "The Arabic name in brackets was written with an assimilated article, '(al-Masjid an-Nabawi)'. The term sheet says al- keeps its hyphen and is not assimilated in any name, so it is now '(al-Masjid al-Nabawi)'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1fwqdsl", "what": "'Ibn Umm Maktum' is written 'Ibn Ummi Maktum', the form Malay writers commonly use (with the genitive, as in ابْنُ أُمِّ مَكْتُومٍ). The term sheet has Umm X = Ummu X only for names like Ummu Salamah and says nothing about this name. Applied literally, that rule would give 'Ibn Ummu Maktum', which is wrong in Arabic and unusual in Malay. I kept Ummi. This name should be added to the term sheet."}
+ ]
+}

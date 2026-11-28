@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "m7g4ym", "what": "Agreement: 'kikundi chako ni mojawapo' used the n-class form for a ki-class noun; corrected to 'ni kimojawapo'."},
+  {"h": "wdpbel", "what": "Punctuation: the list of five stations had a comma before the final 'na', which the term sheet's style rule (A, B na C) does not allow; removed."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

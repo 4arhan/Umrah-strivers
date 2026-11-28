@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1r04w8w", "what": "The CTA part read 'Empezar la preparación', while the visible stage button it labels is 'Empezar los preparativos→' (A-ui-13). A screen-reader user heard a different name than the button on screen. Aligned to 'Empezar los preparativos'."},
+  {"h": "bmz24n", "what": "The CTA part read 'Registrar el día de hoy', while the visible stage button is 'Registrar hoy→' (A-ui-13). Aligned so the spoken label matches the button."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

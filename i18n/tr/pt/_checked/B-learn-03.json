@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "changed": 3,
+  "serious": [
+    {
+      "h": "19wmvyb",
+      "what": "\"deixar cair um pano da cabeça\" reads as letting a cloth fall off the head, the opposite of the reported practice (lowering a cloth from the head, سَدَلَتْ ... مِنْ رَأْسِهَا); now \"deixar um pano pender da cabeça\"."
+    },
+    {
+      "h": "1pex6bs",
+      "what": "\"dado aos seus pobres\" could be read as \"given to your (own) poor\", in a line where seu means 'your' throughout; the dam goes to the poor of the Haram. Now \"dado aos pobres de lá\". Also mended the quotation of Ibn Abbas: \"quem deixar de fazer um rito, ou esquecê-lo\" put 'forget' under 'deixar de' (fail to forget); now \"ou o esquecer\"."
+    },
+    {
+      "h": "8vpk0f",
+      "what": "\"no Haram, que é justamente o sentido de estar lá\" made the Haram itself 'the whole point'; the English 'which' refers to praying in congregation there. Now \"o que é justamente\"."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "wxgxcx",
+      "ref": "bukhari:1757",
+      "issue": "The narration is about Safiyya: أَحَابِسَتُنَا هِيَ ... إِنَّهَا قَدْ أَفَاضَتْ ... فَلاَ إِذًا. It supports waiting for tawaf al-ifadah (she would have held the group back), but it does not say that an ifadah delayed past the {1}th leaves 'the Hajj complete and nothing owed'. That ruling is not in the cited text."
+    },
+    {
+      "h": "pvjfa0",
+      "ref": "bukhari:1755",
+      "issue": "The text names only the menstruating woman: إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ. The cited source says nothing about postnatal bleeding (nifas) or the residents of Makkah; those exemptions come from the jurists, not from this text."
+    },
+    {
+      "h": "1vf02r7",
+      "ref": "quran:9:108",
+      "issue": "The verse says لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَى مِنْ أَوَّلِ يَوْمٍ ('a mosque founded on taqwa from the first day'). It does not name Quba and does not say 'the first mosque of Islam'. Which mosque it means is a tafsir question (one narration in Muslim names the Prophet's Mosque)."
+    },
+    {
+      "h": "1skkf76",
+      "ref": "bukhari:4083",
+      "issue": "Minor: the cited wording is هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ ('This is a mountain that loves us and we love it'). The English puts 'Uhud' inside the quotation where this narration has هَذَا. Other narrations read أُحُدٌ جَبَلٌ, so the meaning holds, but the quoted words differ from the text cited."
+    }
+  ],
+  "unsure": []
+}

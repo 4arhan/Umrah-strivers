@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "cn48de",
+   "what": "\"or stay for the {1}th\" was rendered \"au baki hadi tarehe {1}\" (stay until the 13th). In the Islamic reckoning the 13th begins at sunset on the 12th, so \"until the 13th\" can be read as leaving at that sunset, the opposite of the choice to stay over and stone on the 13th. Now \"au baki kwa ajili ya tarehe {1}\", the same wording the batch uses for \"save your strength for the {1}th\"."
+  },
+  {
+   "h": "pu73fp",
+   "what": "The same fix in the part line: \"baki hadi tarehe {1}\" became \"baki kwa ajili ya tarehe {1}\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "d5vcrn",
+   "ref": "bukhari:1556, bukhari:1784",
+   "issue": "The link \"Ji'ranah\" cites two hadiths that name only Tan'im: in Bukhari 1556 Aisha says \"فَأَرْسَلَنِي ... إِلَى التَّنْعِيمِ\", and Bukhari 1784 has \"وَيُعْمِرَهَا مِنَ التَّنْعِيمِ\". Neither mentions الجعرانة, so these refs support the Tan'eem link but not the Ji'ranah one. A narration about an Umrah from al-Ji'ranah (for example Anas's report \"وَعُمْرَةً مِنَ الْجِعْرَانَةِ\") would need to be cited."
+  }
+ ],
+ "unsure": []
+}

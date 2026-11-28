@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "1njp3h", "what": "'{P1} y {P2}' renders as 'Maghrib y Isha' (the only use of this line, as the full line shows). Spanish turns y into e before the sound i, and the full-line translations already say 'Maghrib e Isha'. Changed to '{P1} e {P2} en la Mezquita del Profeta'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "11n5ith", "what": "The term sheet's transliteration rule (j = y) would give 'aywa' for Ajwa (عجوة). The es pack mostly writes 'dátiles ajwa' (lowercase), once 'aywa', and this batch has 'dátiles Ajwa'. Left as it is. The sheet should fix one spelling for the whole pack (also in 64383m and 11rp7ob)."}
+ ]
+}

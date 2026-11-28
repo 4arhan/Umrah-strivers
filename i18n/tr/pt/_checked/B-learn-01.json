@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "ov8cik",
+   "what": "'Os malikitas e os hanbalitas ... permitem os dias de Tashriq' (both plural forms) said they 'permit the days' without saying what for. Now 'permitem jejuar nos dias de Tashriq', which is what the English means and what Bukhari 1997 says (أَنْ يُصَمْنَ ... إِلاَّ لِمَنْ لَمْ يَجِدِ الْهَدْىَ). This matches the wording already used in A-rites-01 (15bdee1)."
+  },
+  {
+   "h": "18ajgtm",
+   "what": "'o Profeta ﷺ enviou à frente os fracos da sua família' came right after 'com o seu acompanhante' (the reader's), so 'da sua família' could be read as the pilgrim's own family. Now 'da família dele', which follows the term sheet's dele/dela rule. Bukhari 1678 has ضَعَفَةِ أَهْلِهِ, his family."
+  },
+  {
+   "h": "1e5jf45",
+   "what": "'as suas pegadas ficaram preservadas nela' could be read as 'your footprints' in a text that speaks to the reader as você. Now 'as pegadas dele' (Abraão's), as the term sheet's dele/dela rule asks."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "qah78l",
+   "ref": "quran:2:144",
+   "issue": "The English ties 'Then mid-prayer the revelation came ... and the congregation turned as one' to Quran {2}. The verse has only قَدۡ نَرَىٰ تَقَلُّبَ وَجۡهِكَ فِي ٱلسَّمَآءِ ... فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ. It says nothing about the revelation coming during a prayer or about a congregation turning. The mid-prayer turning is in Bukhari 399, where the news reached a congregation of the Ansar during Asr. data.js already has the reworded text that cites Bukhari 399, so this chunk is older than the app."
+  },
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "'She ran seven times between Safa and Marwah searching for water': in the Arabic she was looking for a person, تَنْظُرُ هَلْ تَرَى أَحَدًا فَلَمْ تَرَ أَحَدًا ... فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ, not for water. Also, 3364 calls him only بِالْمَلَكِ (the angel) and says فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ (heel, or wing). The name Jibril is presumably from the second citation {2} (Bukhari 3365), whose text refs does not fetch. data.js already reads 'searching for help'."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "'traces back to that night in that cave': Bukhari 3 does not mention night. It says جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. The angel is unnamed there (الْمَلَكُ, and Waraqa calls him النَّامُوسُ). data.js already reads 'that moment'."
+  },
+  {
+   "h": "18ajgtm",
+   "ref": "bukhari:1679",
+   "issue": "'Shafi'is and Hanbalis allow it from after midnight (Asma stoned before Fajr, Bukhari {2})': the hadith gives moonset, not midnight (هَلْ غَابَ الْقَمَرُ ... قَالَتْ فَارْتَحِلُوا). It says she stoned and then prayed Subh in her lodging (حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا), which is before praying Fajr, not plainly before Fajr time began. data.js already reads 'Asma left at moonset and stoned before praying Fajr'."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "'the Prophet ﷺ excused those with a duty elsewhere': the hadith is about one man, al-Abbas, given leave for his water-giving (أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ). The sick and their carers are excused only by analogy, which the line does not say. data.js already reads 'by analogy with the leave ... Bukhari 1745, Abu Dawud 1975'."
+  },
+  {
+   "h": "t8lbv0",
+   "ref": "bukhari:1583",
+   "issue": "'when funds ran short, they left out part of the original foundation': the only text cited, Bukhari 1583, says only اقْتَصَرُوا عَنْ قَوَاعِدِ إِبْرَاهِيمَ and gives no reason. The shortage of funds (قَصَّرَتْ بِهِمُ النَّفَقَةُ) is in Bukhari 1584, which data.js now cites."
+  }
+ ],
+ "unsure": []
+}

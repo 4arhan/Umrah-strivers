@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "55y1ew", "what": "'Add your camp or maktab number first' read 'Añade primero tu campamento o tu número de maktab', so it asked for the camp itself. The app checks for the camp/tent number (c.n) or the maktab number (c.m), so the line now asks for either number: 'Añade primero tu número de campamento o de maktab'."},
+  {"h": "7419m3", "what": "The timeline heading 'Coming up' was 'Próximamente'. On a Spanish screen that reads as 'coming soon', a feature that is not ready yet, and not as the list of tasks still ahead. It sits under 'Ya debería estar hecho' and 'Esta semana', so it is now 'Más adelante'. The matching status label zzu6kr 'coming up' is now 'más adelante' too."},
+  {"h": "19q68fl", "what": "The 'Hajj help' prefix was 'Ayuda del Hajj'. Every other Hajj help line (A-ui-12) uses 'Ayuda en el Hajj', so the breadcrumb did not match its own section. Now 'Ayuda en el Hajj · …'."},
+  {"h": "1kl3xfd", "what": "'habit keeper' was 'Un seguimiento de hábitos', but the feature is called 'Registro de hábitos' everywhere else in the app (A-ui-07, A-ui-11). Now 'Un registro de hábitos de {1} días…' in both plural forms."},
+  {"h": "d4lvb9", "what": "'the Madinah hop-on hop-off bus' was spelled out as 'el autobús turístico de Medina, en el que subes y bajas cuando quieres', an explanation the English does not have. The app's own name for this bus is 'Bus hop-on hop-off' (A-ui-07, A-ui-11, A-ui-14, A-ui-16), so the line now ends 'reserva el bus hop-on hop-off de Medina'. ugnukh was also put in sentence case to match A-ui-10: 'Ihram→tawaf→sa'i→halq/taqsir'."}
+ ],
+ "source_issues": [
+  {"h": "6x5w9c", "ref": "ibnmajah:1406", "issue": "The English says one prayer in the Haram 'is worth {1} prayers elsewhere'. The Arabic says it is better than them: 'وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ'. 'أَفْضَلُ مِنْ' means 'better than', not 'equal to'. The hadith also names 'الْمَسْجِدِ الْحَرَامِ' (the Sacred Mosque), where the line says 'the Haram'. The Spanish ('equivale a') follows the English as the brief requires."}
+ ],
+ "unsure": []
+}

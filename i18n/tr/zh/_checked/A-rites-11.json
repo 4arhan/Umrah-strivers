@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1xvb2ks",
+   "what": "Punctuation only: two 'school: ruling' clauses, each with its own colon, were run together with a comma (沙斐仪派和罕百里派：……，哈乃斐派和马立克派：……), which blurs where one school's ruling ends. Set to ；, as the sibling lines s8bd9s and 1t8q77z do. No line in the batch had an error of meaning, ruling weight, term or placeholder."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the perfume is on the man himself (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ; اغْسِلِ الطِّيبَ الَّذِي بِكَ), and this narration does not say the cloak was perfumed. He was also given two commands: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ (wash off the perfume three times, and take off the jubbah), so 'simply told to remove it' leaves out the washing. What the text does support is that no fidyah was ordered. The man did not know the ruling (he came asking كَيْفَ تَرَى); nothing in the text says he forgot, so it supports 'unknowingly' but not 'forgetfully'. The Chinese follows the English faithfully."
+  },
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "The line cites this hadith for 'many contemporary scholars excuse all forgetting'. The narration has no word about forgetting (no نسي or نسيان). It is about a man who asks the ruling for one who entered ihram for Umrah while perfumed (كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), a case of not knowing, and he is told to wash off the perfume and take off the jubbah, with no fidyah mentioned. Extending it to forgetting is the scholars' analogy, not the text. The Chinese follows the English faithfully."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "No refs. The translation follows the English, which gives the Hanbali relied-upon view for one missed night at Mina as a dam and 'a mudd of food' as the other Hanbali view. As I understand the later Hanbali manuals (al-Iqna', al-Muntaha: one night carries what is owed for one hair, i.e. food for one poor person, with a dam only for all the nights), the English may have the two views the wrong way round. This cannot be settled from the sources given; a fiqh editor should check the English."
+  }
+ ]
+}

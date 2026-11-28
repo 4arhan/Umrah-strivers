@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1ezby8y", "what": "The deadline for reaching Arafah was given as 晨礼之前 ('before the Fajr prayer') three times, including inside the Tirmidhi quotation. That can be read as 'before the group prays Fajr', which is later than dawn, and a pilgrim who arrives after dawn has missed the Hajj. The Arabic is قَبْلَ طُلُوعِ الْفَجْرِ (before dawn breaks), so the line now says 晨礼时间之前, and the quotation says 晨礼时间到来之前, as A-rites-10 does."},
+  {"h": "dt2oo4", "what": "须守此斋者允许在{6}日斋戒 read as 'the one who owes the fast permits fasting on the {6}th', which makes the pilgrim the one granting the permission. It now says 对须守此斋的人，允许在{6}日斋戒, as A-rites-10 does."},
+  {"h": "1ncn29u", "what": "'only with real hardship' was strengthened to 确实十分艰难 ('extremely hard'). That raised the bar for delegating the stoning. It now says 确实艰难."}
+ ],
+ "source_issues": [
+  {"h": "47m3a1", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. The Arabic says the man himself was smeared with perfume (أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ). He was told to wash it off three times and to take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ). The text does not say the perfume was on the cloak, and he was not only told to remove the cloak. The point the line makes, that no fidyah is mentioned, still holds. The translation keeps the English wording."}
+ ],
+ "unsure": []
+}

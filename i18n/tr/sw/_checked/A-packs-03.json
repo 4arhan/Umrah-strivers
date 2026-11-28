@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1qv72x1", "what": "'unaweza kuweka nafasi ya kibali kingine baada ya muda wake kuisha' read as 'book another permit after its (the new permit's) time runs out'; now says after that (current) permit expires: 'baada ya kibali hicho kuisha muda wake'."},
+  {"h": "ooe9zv", "what": "'hasa kupanda hadi Daraja la Jamarat' added 'climbing up' to the golf-cart sentence; the English 'up to the Jamarat Bridge' means as far as it, now 'hasa hadi Daraja la Jamarat'."},
+  {"h": "1md37n1", "what": "Second command joined by na used the bare imperative ('na fuata vibao'); standard Swahili and the rest of the batch use the subjunctive: 'na ufuate vibao'."},
+  {"h": "1ejxowv", "what": "Awkward word order 'Nakala nyingi zilizochapishwa za al-Tirmidhi' changed to 'Nakala nyingi za al-Tirmidhi zilizochapishwa'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

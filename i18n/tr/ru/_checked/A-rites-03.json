@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "5jvouy",
+   "what": "'between about {1} and {2} am, in the last third of the night' (the app shows 2 and 4 am) was 'между {1} и {2} утра'. Hours after midnight in the dark are ночи in Russian, and 'в 2 утра' reads wrongly; now 'между {1} и {2} ч ночи', the form the A-plan-01 check already chose ('В {1} ч ночи')."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "5jvouy",
+   "ref": "bukhari:1679",
+   "issue": "The line says '(Asma stoned before Fajr, Bukhari {3})' as evidence for stoning from after midnight. The Arabic says she left when the moon had set ('هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا'), stoned, and then prayed Subh ('حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا'). It shows she stoned before praying Fajr, not that it was before the Fajr time came in, and she left at moonset, not at midnight. The app's current data.js already reads 'Asma left at moonset and stoned before praying Fajr', so this batch holds the older English. The Russian already says 'до намаза Фаджр' (before the Fajr prayer), which the Arabic supports; it was not changed."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "5jvouy",
+   "what": "The term sheet says am = утра with no exception for hours after midnight. I wrote 'ч ночи' because the line itself says 'on this night ... in the last third of the night'. The sheet should allow ночи for about midnight to 4 am, the way it allows вечера for evening pm. The same English in A-rites-08 (1nmv08) still has 'между {1} и {2} утра', so the two need to match."
+  }
+ ]
+}

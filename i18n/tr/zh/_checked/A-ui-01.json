@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "9ieo9e", "what": "依据之前请先核实 used 依据 as a verb with no object, so 'check before you rely on one' read as broken Chinese; now 请先核实再作依据."},
+  {"h": "ctuaqq", "what": "并礼，并做短礼 used 并 twice in two different senses (combine / and), which made the Arafah ruling awkward to read; now {P1}与{P2}并礼，都做短礼 (combined, both shortened)."},
+  {"h": "m381hb", "what": "做好无信号准备了吗 was missing 的 and read as clipped; now 做好无信号的准备了吗？"}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

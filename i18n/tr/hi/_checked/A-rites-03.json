@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "ksr7es", "what": "The Maliki clause 'they also dislike perfume until tawaf al-ifadah, with nothing owed' was written with जिस पर कुछ लाज़िम नहीं, which can be read as 'on whom nothing is owed' (the same problem fixed in A-rites-02 itt3n1). Now और इस पर कुछ लाज़िम नहीं होता, which states the ruling plainly."},
+  {"h": "74q33b", "what": "'you assume it where you are staying in Makkah, Aziziyah included' had अज़ीज़िया समेत tacked on after the verb, where it reads loosely and does not plainly say that a pilgrim staying in Aziziyah enters ihram there. Now अज़ीज़िया भी इसमें शामिल है."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

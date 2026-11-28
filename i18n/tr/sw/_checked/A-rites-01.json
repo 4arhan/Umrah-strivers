@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "16m3z4j",
+   "what": "The plural of usiku was written usiku hizo, usiku zote (singular form with zi- agreement). Standard Swahili, and the rest of the sw pack (A-rites-12 r62brd, A-rites-11, A-rites-13), writes nyusiku hizo, nyusiku zote. Corrected all three."
+  },
+  {
+   "h": "1nhbb2y",
+   "what": "The same wrong plural, usiku hizo and usiku zote, in the Mina-night ruling. Changed to nyusiku hizo and nyusiku zote so the line matches its sibling A-rites-11 ikiaas."
+  },
+  {
+   "h": "1b6gku2",
+   "what": "\"If the {4}th passes with any day undone\" was rendered Tarehe {4} ikipita na kuna siku ambayo hukurusha, which is awkward and leaves the verb without its object. Changed to na bado kuna siku ambayo hukurusha vijiwe, as in A-rites-11 s8bd9s."
+  },
+  {
+   "h": "1ojd89t",
+   "what": "\"before Fajr of the {1}th\" had lowercase alfajiri. The English names Fajr, the term sheet maps Fajr to Alfajiri, and the pack writes kabla ya Alfajiri ya tarehe {1} elsewhere (sibling A-rites-11 1t8q77z). Capitalised it."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "cpplf6",
+   "ref": "bukhari:1536",
+   "issue": "The English says many contemporary scholars \"excuse all forgetting (Bukhari {2})\". The cited hadith is about a man who did not know the ruling, not one who forgot: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ». He is told only «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». The text never mentions forgetting (no نسي or نسيان), fidyah, nails, niqab or gloves. Excusing the one who did not know is drawn from the silence about a fidyah; excusing the one who forgot is an analogy, not the text. data.js now reads \"excuse all forgetting (Quran 2:286) and not knowing (Bukhari 1536)\", so this chunk English is older than the app."
+  },
+  {
+   "h": "fj65oi",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari {1} for \"nothing is owed for forgetting or not knowing\". The hadith supports only the \"not knowing\" half, and only by its silence: after «اغْسِلِ الطِّيبَ … وَانْزِعْ عَنْكَ الْجُبَّةَ» no fidyah is ordered. Forgetting does not appear in the text. data.js now cites Quran 2:286 for forgetting and Bukhari 1536 for not knowing, so this chunk is out of date."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1nhbb2y",
+   "what": "The translation follows the English, but the line cites no source to check the Hanbali views against. The English gives a dam for a single missed Mina night as the relied-upon Hanbali view and a mudd as the other view. As I recall the later Hanbali manuals (al-Muntaha, al-Iqna), the relied-upon view is the reverse: one night owes what one hair owes (feeding one poor person), and a dam is owed only for all the nights. This needs checking against a Hanbali source."
+  },
+  {
+   "h": "vfhvyp",
+   "what": "\"a package\" is rendered kifurushi chako. Tanzanian and Kenyan Hajj agents do advertise vifurushi vya Hija, but a reader could also take kifurushi as a parcel or a data bundle. I kept it because it matches the sibling line A-rites-12 dq867. If the term sheet wants a fixed word, it should add one (kifurushi cha Hija, or wakala wa Hija for the operator)."
+  }
+ ]
+}

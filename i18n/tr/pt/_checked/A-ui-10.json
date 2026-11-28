@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "r4t7hr", "what": "Badge name in title case ('Preparação Completa'); the term sheet puts labels in sentence case and the other badge names in the pack follow it ('Vez após vez'): now 'Preparação completa'."},
+  {"h": "4bw7sf", "what": "Badge name in title case ('Pequeno Peregrino'): now 'Pequeno peregrino'."},
+  {"h": "1cl0a2i", "what": "Badge name in title case with a capital on quiz ('Mestre do Quiz'), where the pack writes 'o quiz' in running text: now 'Mestre do quiz'."}
+ ],
+ "source_issues": [
+  {"h": "1yx9eyj", "ref": "bukhari:1755", "issue": "The English quotes the narration as 'ordered to make the tawaf of the House the last thing', but the Arabic says only أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ ('that their last contact be with the House'). The word طواف is not in this text. 'who were excused' is also a paraphrase of إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ ('except that it was lightened for the menstruating woman'). The reading is the standard one, but the quotation marks present it as the wording of the narration."},
+  {"h": "1b5tdl9", "ref": "bukhari:1736", "issue": "Inside the quotation marks the English has 'Slaughter now' and 'Stone now', but the Arabic is just اذْبَحْ وَلاَ حَرَجَ and ارْمِ وَلاَ حَرَجَ. 'now' is a gloss (the published English puts it in brackets), not a word of the narration. Minor."}
+ ],
+ "unsure": [
+  {"h": "14ec1xv", "what": "The El-Hayek text fetched by refs reads 'perante os Monumento Sagrado', and the same verse starts with another misprint ('Não serei censurados'). The translation has 'perante o Monumento Sagrado'. That is grammatical and, I believe, what the printed edition says, but this misprint is not on the term sheet's list of fixes that are allowed. Please confirm against the printed text and add it to that list."}
+ ]
+}

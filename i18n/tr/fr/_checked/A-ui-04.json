@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "uumv6e",
+   "what": "'of {1} days with worship logged' was 'jours sur {1} avec…'. The plural of 'jours' then depends on the big number the app shows before the line, not on {1}, so with one day logged the screen read '1 jours sur 12'. It now reads 'sur {1} jours avec des actes d'adoration notés', and {1} (the trip length, at least 3) always takes the plural."
+  },
+  {
+   "h": "ovb130",
+   "what": "'Certificat de vaccination méningite ACWY' left out 'contre la'. That is ungrammatical, and the rest of the pack (A-plan-02) says 'Certificat de vaccination contre la méningite ACWY'. Now aligned."
+  },
+  {
+   "h": "2j63le",
+   "what": "'Il a interrogé son fils' means he questioned or interrogated his son. In the story, and in the verse (فَانظُرْ مَاذَا تَرَىٰ), he consults him. Changed to 'Il a demandé son avis à son fils'. The two Hamidullah quotations in the line were already exact and are unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ro3blk",
+   "ref": "bukhari:2731, quran:105",
+   "issue": "Minor. Surah 105 is cited by name only, with no text in refs. Bukhari 2731 supports only that the elephant was held back: «حَبَسَهَا حَابِسُ الْفِيلِ». Neither cited text has the other details: the year of the Prophet's ﷺ birth, the name Abrahah, his own building meant to replace the Kaaba, or the people of Makkah leaving the city to watch from the hills. These come from the sira. The translation follows the English."
+  },
+  {
+   "h": "1s0nkfo",
+   "ref": "tirmidhi:877",
+   "issue": "Minor. The cited text supports only the opening: «نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ». It goes on «فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ», which the line leaves out; that does not change the meaning. The rest of the story is not in the cited text: the rebuilding of the Kaaba, the quarrel between the tribes, the name al-Amin, and the cloth held by one man from each tribe. It comes from the sira. The translation follows the English."
+  },
+  {
+   "h": "193t4vo",
+   "ref": "bukhari:1542, abudawud:3878",
+   "issue": "Minor. The line puts 'he told us to wear white clothes and said they are among the best' inside the ihram story, so a reader may take it as a ruling on the colour of ihram. Abu Dawud 3878 is general and covers everyday clothes and shrouds: «الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ وَكَفِّنُوا فِيهَا مَوْتَاكُمْ». Bukhari 1542 only lists what the muhrim does not wear: «لاَ يَلْبَسُ الْقُمُصَ وَلاَ الْعَمَائِمَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْبَرَانِسَ وَلاَ الْخِفَافَ». Neither text mentions white ihram or two cloths. The translation follows the English."
+  },
+  {
+   "h": "10w47az",
+   "ref": "bukhari:3364",
+   "issue": "Minor. The story is simplified but does not contradict the text. In the Arabic an angel brings out the water: «فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ ـ حَتَّى ظَهَرَ الْمَاءُ». The English says only 'Allah had sent it'. The baby 'cried' where the text has «يَتَلَوَّى ـ أَوْ قَالَ يَتَلَبَّطُ» (writhing). Hajar's two sayings match the Arabic («آللَّهُ الَّذِي أَمَرَكَ بِهَذَا»، «إِذًا لاَ يُضَيِّعُنَا»), and the French keeps them faithfully."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "2j63le",
+   "what": "The refs text of Hamidullah 37:102 reads 'fais ce qui t'es commandé'. The translation writes 't'est', the correct French and, I believe, the printed text. I kept 't'est' as a fix of a typing error in the data; please confirm against the printed Hamidullah."
+  }
+ ]
+}

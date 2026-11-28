@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "vkw4fa",
+   "what": "'Call leader' was 'Pigia kiongozi simu', which has no object marker. Standard Swahili needs one when the person called is a person ('Mpigie mama simu'). The app already writes 'Mpigie simu {U1}' (A-ui-06 uhmfn9). Now 'Mpigie kiongozi simu'. 'Pigia hoteli simu' stays, because a hotel is not a person."
+  },
+  {
+   "h": "87xbcf",
+   "what": "'also called the first' was 'pia huitwa ya kwanza'. The term sheet names this pillar Jamra ya Kwanza, and the checked joined line in A-packs-05 (vvdi1g) says 'pia huitwa Jamra ya Kwanza'. Now the same here, so the piece and the joined text match."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1rkoq08",
+   "ref": "tirmidhi:889",
+   "issue": "This is a minor point in a children's quiz. The cited text says only «الْحَجُّ عَرَفَةُ» ('the Hajj is Arafah'). That supports Arafah as the core of the Hajj. It says nothing about a 'biggest day' or about making dua. In the Sunnah, 'the greatest day of Hajj' (يَوْمُ الْحَجِّ الْأَكْبَرِ) is the name given to the Day of Sacrifice, not to Arafah. Other languages' checks of this batch report that data.js now reads 'the most important day of Hajj', so this chunk line may be out of date. The Swahili ('siku kubwa zaidi ya Hija') follows the chunk's English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1lcjwot",
+   "what": "'Kiarabu kwanza, Kiingereza chini yake' translates 'Arabic first, English underneath' faithfully. But the lines under the Arabic (.ck-en, .lost-en, SAY.en) are in this batch and are not on the i18n.js SKIP list. In the Swahili interface they show in Swahili, so on screen this note would be wrong. The same goes for 1nnt3tc ('kwa Kiarabu na Kiingereza'). The owner should decide whether those lines stay in English for a Saudi helper or this note should say Kiswahili. I left both lines unchanged."
+  },
+  {
+   "h": "16d6t22",
+   "what": "Both quotations match the Arabic of Bukhari 1782 («فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ») and Bukhari 1863 («تَقْضِي حَجَّةً مَعِي»). refs had no text for muslim:1256, and none at all for the fourth citation (Muslim {4}), so I could not check the Muslim wording."
+  },
+  {
+   "h": "yzvkzw",
+   "what": "The translation is faithful and matches the checked pieces in A-packs-02 (139elm0, 1obg7x5, ahham, 7o2mn9). Its Bukhari 1542, Muslim 1218 (Namirah tent) and Muslim 1298 (shading at Jamrat al-Aqabah) claims match the Arabic. The line also lists Khalil among those who allowed a hand-held umbrella, and no ref covers that. As I remember Mukhtasar Khalil, it records a disagreement about whether fidyah is owed for shade from a cloth on a stick (كثوب بعصا ففي وجوب الفدية خلاف), not a plain permission. Someone should check this against the text."
+  }
+ ]
+}

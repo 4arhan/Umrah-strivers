@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "changed": 1,
+  "serious": [
+    {
+      "h": "1wx2zra",
+      "what": "\"membebaskan lebih ramai orang daripada neraka\" puts the comparative daripada (than) right after lebih ramai orang, so the hadith reads as \"frees more people than the Fire\". Changed to \"dari neraka\" (from the Fire, a place, per term sheet rule 10), the same wording the checked line 8iupr6 in A-rites-04 uses."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "1nmv08",
+      "ref": "bukhari:1679",
+      "issue": "The line cites this hadith for \"Shafi'is and Hanbalis allow it from after midnight (Asma stoned before Fajr)\". The Arabic mentions no midnight and does not say the stoning came before dawn. Asma' leaves once the moon has set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا), stones (حَتَّى رَمَتِ الْجَمْرَةَ), then goes back and prays Subh (ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا), and the permission she reports is for the women in howdahs (أَذِنَ لِلظُّعُنِ). So the text supports stoning before praying Fajr, after moonset, which is how data.js now words it (\"Asma left at moonset and stoned before praying Fajr\"). It does not support a time limit of before Fajr or after midnight. The midnight limit is the schools' own inference. The translation keeps the English (\"Asma' melontar sebelum Subuh\")."
+    }
+  ],
+  "unsure": [
+    {
+      "h": "7j1q0v",
+      "what": "\"{P1} di awal waktu\" (and the same words in the joined line 17jt96m). Rule 10 of the term sheet puts pada before a time (pada awal waktu), but the identical checked lines in A-rites-04 and A-ui-12 use \"Subuh di awal waktu\", which is also the everyday Malaysian phrase. I left it as it is so the pack stays consistent. The term sheet should settle one form for every batch."
+    }
+  ]
+}

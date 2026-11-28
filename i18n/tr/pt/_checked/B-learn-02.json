@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1k030yh", "what": "In the Nasai hadith, 'dos jovens' (youths, young adults) renders الصغير, which here means the young child or minor, set against الكبير. A healthy young man is exactly the one jihad is for, so 'jovens' bends the sense. Now 'das crianças'. The same hadith still reads 'dos jovens' in other pt batches, which this check could not edit. They should be aligned."},
+  {"h": "1s3d4e3", "what": "Item in the list of ihram prohibitions. 'Cortar o cabelo ou as unhas' reads in Portuguese as head hair only, but the English 'hair' covers body hair too, and removing it is forbidden in ihram. Now 'Cortar o cabelo, os pelos ou as unhas'."},
+  {"h": "ij6xnx", "what": "'o hady de Alcorão {2}' was ungrammatical. Now 'o hady do Alcorão {2}', the form the rest of the pack uses."}
+ ],
+ "source_issues": [
+  {"h": "rwudrb", "ref": "bukhari:1607", "issue": "The line cites this hadith for wheelchairs, electric carts and upper floors being fully valid for tawaf and sa'i. The Arabic says only طَافَ النَّبِيُّ صلى الله عليه وسلم فِي حَجَّةِ الْوَدَاعِ عَلَى بَعِيرٍ، يَسْتَلِمُ الرُّكْنَ بِمِحْجَنٍ, that he did tawaf riding a camel and touched the corner with a crooked staff. It supports being carried in tawaf, so wheelchairs and carts follow by analogy. It says nothing about sa'i or the upper floors."}
+ ],
+ "unsure": [
+  {"h": "xgttbf", "what": "The line cites two Bukhari numbers for 'Dhuhr to Fajr prayed there, shortened not combined', but refs gives only bukhari:1653. That hadith says only أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى: Dhuhr and Asr were prayed at Mina on the day of Tarwiyah. It does not mention shortening, not combining, or Maghrib through Fajr. The second number ({3}) has no text here, so I could not check whether it covers shortening. The translation follows the English faithfully."}
+ ]
+}

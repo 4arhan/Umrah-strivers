@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "15w68sx",
+   "what": "Badge name written 'Preparação Completa' (title case). The badge grid shows it as 'Preparação completa' (A-ui-10 r4t7hr), and the term sheet wants sentence case. Aligned so the spoken label matches the badge on screen."
+  },
+  {
+   "h": "1oxi94e",
+   "what": "Badge name written 'Pequeno Peregrino'. The badge grid shows it as 'Pequeno peregrino' (A-ui-10 4bw7sf). Aligned to the visible badge name and sentence case."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

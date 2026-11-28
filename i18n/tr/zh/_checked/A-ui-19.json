@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "rc28nb",
+   "what": "The bracket read \"米纳的晌礼≈{2}，计算得出，±{3}分钟\": it set the prayer itself equal to a clock time and left the ±{3}分钟 hanging. It now reads 米纳的晌礼时间≈{2}，计算得出，误差±{3}分钟, so it says Dhuhr time is about {2} with a margin of ±{3} minutes."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "136qpf1",
+   "what": "Yalamlam is not on the term sheet. This batch and B-learn-02 write it 叶兰姆兰, while B-quiz-07 writes 叶莱姆莱姆 (also in Yalamlam (As-Sa'diyyah)). I kept 叶兰姆兰. One form should go on the sheet and the other batch should be aligned to it. The other miqat names (朱哈法, 祖勒胡莱法, 盖尔恩·麦纳齐勒) agree across batches but are not on the sheet either."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "vj42hm",
+   "what": "'book only on the official Haramain website or app' was 'हरमैन की सरकारी वेबसाइट'. Two sentences earlier the same line uses हरमैन for the two Harams (as the term sheet defines it), so this read as the official website of the Two Holy Mosques, a different site. Changed to 'हरमैन रेलवे की सरकारी वेबसाइट या ऐप', matching the card title हरमैन हाई स्पीड रेलवे."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "sbhm0m",
+   "what": "The term sheet does not cover 'bracelet'. Here 'pilgrim bracelet' is हाजी का कड़ा, as in its piece 1ekzc17 (A-packs-04), but other batches translate 'wristband' (the same ID band) as रिस्टबैंड. Left as it is to stay consistent with A-packs-04. Add a term for it (कड़ा or रिस्टबैंड) and apply it everywhere. The same applies to 'train bracelet' (ट्रेन वाला कड़ा) in 4rtfzx."
+  },
+  {
+   "h": "sbhm0m",
+   "what": "The term sheet does not cover 'Mashaer train'. This line has मशाइर, like klknq4, but other batches have मशाएर (jiilds, 1rohss3, ooe9zv). Pick one form for the term sheet."
+  }
+ ]
+}

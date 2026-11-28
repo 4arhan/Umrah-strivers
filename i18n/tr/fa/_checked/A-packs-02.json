@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1cx9z5u", "what": "'unified number' was «شمارهٔ واحد وزارت حج و عمره», which a Persian reader can take as 'the number of the ministry's unit (department)', since واحد after an ezafe reads as the noun 'unit'. Now «شمارهٔ تماس یکپارچهٔ وزارت حج و عمره»."},
+  {"h": "1bygod5", "what": "'Arrive long before the prayer' was «مدت‌ها پیش از نماز برسید»; مدت‌ها means a very long time (months, years: مدت‌ها پیش = long ago) and reads as a calque. Now «خیلی زودتر از نماز برسید»."},
+  {"h": "1iisdug", "what": "The heading 'where to pause for dua' was the calque «کجا برای دعا توقف کنید», a bare indirect question that does not stand as a Persian heading. Now «جای توقف برای دعا», matching the sibling heading «جای ایستادن در جمرهٔ عقبه» (c2ffk5)."}
+ ],
+ "source_issues": [
+  {"h": "4i39q3", "ref": "bukhari:1840", "issue": "The English says Abu Ayyub 'passed his hands over it from front to back'. The Arabic says «ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ»: he moved his hands forward and then back, both ways (the published English has 'from back to front and from front to back'). The English gives only one direction. It is minor and does not change the ruling, but the line narrows what was narrated. The translation follows the English."}
+ ],
+ "unsure": []
+}

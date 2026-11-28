@@ -16,11 +16,14 @@
  "gedlps": "Bus de ziyara à Médine réservé (facultatif)",
  "e4thqj": "Hôtels réservés (près du Haram si possible)",
  "1m5zwg9": "Gel hydroalcoolique et masques dans les bagages",
- "1rwo4by": {"one": "{1} tenue d'ihram (hommes)", "other": "{1} tenues d'ihram (hommes)"},
+ "1rwo4by": {
+  "one": "{1} tenue d'ihram (hommes)",
+  "other": "{1} tenues d'ihram (hommes)"
+ },
  "zkjp52": "Ihram pour les garçons",
  "1x66gh7": "Ihram pour les garçons · vêtements amples et pudiques pour les filles",
  "85spkj": "vêtements amples et pudiques pour les filles",
- "9syubp": "Mise de l'ihram essayée à la maison (hommes)",
+ "9syubp": "Je me suis exercé à mettre l'ihram à la maison (hommes)",
  "1i0a23n": "Assurance voyage souscrite",
  "13n8icb": "Vaccins courants / vaccin contre la grippe à jour",
  "10oc50m": "Bracelet d'identification étanche + une photo de chaque enfant chaque matin",
@@ -38,7 +41,10 @@
  "sye817": "Médicaments + ordonnances",
  "1r83mz2": "Certificat de vaccination contre la méningite ACWY",
  "6c1cku": "Kit pour Mina : tapis de couchage, petit oreiller, couverture légère",
- "pidhgx": {"one": "Médicaments et produits de base pour {1} jour à Mina", "other": "Médicaments et produits de base pour {1} jours à Mina"},
+ "pidhgx": {
+  "one": "Médicaments et produits de base pour {1} jour à Mina",
+  "other": "Médicaments et produits de base pour {1} jours à Mina"
+ },
  "10grt1a": "Sandales faciles à enfiler, casquette ou parapluie, tenue d'ihram de rechange",
  "2mikar": "Riyals saoudiens + carte de voyage prêts",
  "1hw1gg8": "J'ai fixé mon intention et mes objectifs spirituels pour cette Omra",
@@ -76,11 +82,14 @@
  "k2lmlo": "Prier l'Icha en commun, c'est comme prier la moitié de la nuit ; prier le Fajr en commun complète la nuit entière. (Mouslim {1})",
  "1173ds7": "Pousser un fauteuil roulant, partager de l'eau, indiquer le chemin — rendre service est un acte d'adoration.",
  "1ojab9g": "Après chaque prière obligatoire de ces jours. Les écoles divergent sur le moment où il commence et où il finit — pour le pèlerin, les malikites et les chaféites : du Dhohr du {1} au Fajr du {2} ; les hanbalites : du Dhohr du {3} à l'Asr du {4} ; les hanafites : du Fajr du {5} à l'Asr du {6}. Suivez l'école de votre groupe.",
- "l9sjed": "Le plus grand acte surérogatoire, possible seulement à La Mecque — faites-en autant que vous le pouvez.",
+ "l9sjed": "Le plus grand des actes surérogatoires propres à La Mecque — faites-en autant que vous le pouvez.",
  "1i6v9cf": "Pas de bousculade, pas de dispute — la patience dans la foule fait partie de l'épreuve.",
  "5dqla2": "Le Haram à {1} du matin est une expérience que vous n'oublierez jamais.",
  "1mp0bpi": "En état d'ihram, les femmes portent leurs vêtements pudiques habituels — pas de voile sur le visage tant qu'elles sont en état d'ihram et, selon la majorité des savants, pas de gants (Al-Boukhari {1} ; les hanafites les autorisent).",
- "19lwp9x": {"one": "L'Arabie saoudite utilise des prises de type britannique à {1} broche. Une batterie externe vous dépannera au Haram.", "other": "L'Arabie saoudite utilise des prises de type britannique à {1} broches. Une batterie externe vous dépannera au Haram."},
+ "19lwp9x": {
+  "one": "L'Arabie saoudite utilise des prises de type britannique à {1} broche. Une batterie externe vous dépannera au Haram.",
+  "other": "L'Arabie saoudite utilise des prises de type britannique à {1} broches. Une batterie externe vous dépannera au Haram."
+ },
  "psjpmj": "Garde vos documents et votre argent en sécurité — l'ihram n'a pas de poches.",
  "hdobem": "Il y a des fontaines de Zamzam partout au Haram — hydratez-vous bien.",
  "118ny2h": "Copies papier et dans le cloud du passeport, du visa, des réservations ; partagez votre itinéraire avec votre famille.",
@@ -92,7 +101,7 @@
  "w7zds6": "Les pèlerins du tamattou' et du qiran doivent un sacrifice (Coran {1}). Achetez-le sous forme de bon Adahi via votre forfait ou la plateforme officielle Adahi avant de prendre l'avion — il est égorgé à Mina en votre nom ; gardez le reçu. Les pèlerins de l'ifrad n'en doivent aucun.",
  "1pes8g1": "Le Hajj n'est possible qu'avec un permis : par les agences officielles du quota de votre pays ou la plateforme Nusuk Hajj (hajj.nusuk.sa) — jamais par un « visa garanti » sur les réseaux sociaux. Vérifiez que la réservation est à votre nom, gardez la confirmation hors ligne et notez le numéro de votre maktab (camp) dès qu'il est attribué.",
  "1217kx": "Qu'ils soient inclus dans votre forfait ou que vous les réserviez vous-même, vérifiez que les dates des vols et des hôtels couvrent la période du {1} au {2} Dhoul-Hijja, plus vos jours de voyage, et gardez les confirmations hors ligne.",
- "1sfka0j": "Votre responsable de groupe sait lequel votre forfait prévoit — le tamattou' est le plus courant. Choisissez-le ici : les étapes, les invocations et les check-lists le suivent.",
+ "1sfka0j": "Votre responsable de groupe sait lequel prévoit votre forfait — le tamattou' est le plus courant. Choisissez-le ici : les étapes, les invocations et les check-lists s'y adaptent.",
  "yrl3v5": "Le visa de Hajj est fourni avec le forfait agréé et lui est lié ; un visa touristique ou un visa de Omra ne permet pas de faire le Hajj. Vérifiez que les dates couvrent la période du {1} au {2} Dhoul-Hijja, plus vos jours de voyage.",
  "1p8xl0b": "Un pèlerinage financé par ce qui est pur a plus de chances d'être accepté.",
  "1bslbt0": "Le vent sur l'esplanade et des heures de prosternation — un bonnet sous-hijab maintient tout en place. Le hijab se porte normalement en état d'ihram ; seul le voile du visage est ôté — ainsi que les gants, selon la majorité des savants.",
@@ -109,10 +118,16 @@
  "b81hjb": "Sur le bracelet : le nom, votre numéro joignable en Arabie saoudite et l'hôtel ; une photo de chaque enfant prise au téléphone avec ses vêtements du jour permet de le décrire immédiatement en cas de séparation. Chaque matin, mettez aussi dans la poche de l'enfant le numéro du responsable de groupe écrit sur papier.",
  "9atx1v": "Chaque enfant a besoin de son propre permis de Hajj et de son propre visa, par votre forfait agréé. L'Arabie saoudite a modifié l'âge minimum pour le Hajj ces dernières saisons (les enfants n'étaient pas autorisés en {1}, et en {2} la limite a changé peu avant le Hajj) — vérifiez la règle actuelle auprès de Nusuk Hajj ou de la mission Hajj de votre pays avant de réserver.",
  "512rk8": "Paracétamol/ibuprofène en doses pour enfant, sachets de réhydratation orale, pansements, crème solaire (sans parfum si l'enfant est en état d'ihram).",
- "fe4f2x": {"one": "Le vaccin ACWY est exigé par le ministère saoudien de la Santé, pour les enfants aussi (le site britannique Travel Health Pro indique un âge de {1} an ou plus ; vérifiez la règle actuelle du ministère de la Santé, et le vaccin adapté à l'âge de votre enfant, auprès de votre centre médical) — administré au moins {2} jours avant l'arrivée.", "other": "Le vaccin ACWY est exigé par le ministère saoudien de la Santé, pour les enfants aussi (le site britannique Travel Health Pro indique un âge de {1} ans ou plus ; vérifiez la règle actuelle du ministère de la Santé, et le vaccin adapté à l'âge de votre enfant, auprès de votre centre médical) — administré au moins {2} jours avant l'arrivée."},
+ "fe4f2x": {
+  "one": "Le vaccin ACWY est exigé par le ministère saoudien de la Santé, pour les enfants aussi (le site britannique Travel Health Pro indique un âge de {1} an ou plus ; vérifiez la règle actuelle du ministère de la Santé, et le vaccin adapté à l'âge de votre enfant, auprès de votre centre médical) — administré au moins {2} jours avant l'arrivée.",
+  "other": "Le vaccin ACWY est exigé par le ministère saoudien de la Santé, pour les enfants aussi (le site britannique Travel Health Pro indique un âge de {1} ans ou plus ; vérifiez la règle actuelle du ministère de la Santé, et le vaccin adapté à l'âge de votre enfant, auprès de votre centre médical) — administré au moins {2} jours avant l'arrivée."
+ },
  "hceolu": "Chaque enfant a besoin de son propre passeport, valable six mois à compter de l'arrivée — dans certains pays, les demandes pour les enfants peuvent exiger des démarches supplémentaires (rendez-vous en personne, consentement des deux parents) ; faites donc la demande tôt.",
  "155js1p": "Convenez d'un numéro de porte où vous retrouver après chaque prière. Apprenez-leur à rester sur place et à s'adresser à un agent en uniforme, et à ne jamais partir à votre recherche. Emportez des en-cas et un objet familier pour les longues attentes.",
- "y19j48": {"one": "Les enfants ont besoin de leur propre visa sur Nusuk / par votre agence, lié à un parent ou à un tuteur sur la même réservation. Un visa de Omra à entrée unique est annulé s'il n'est pas utilisé dans un délai de {1} jour après sa délivrance ; faites donc la demande peu avant le voyage.", "other": "Les enfants ont besoin de leur propre visa sur Nusuk / par votre agence, lié à un parent ou à un tuteur sur la même réservation. Un visa de Omra à entrée unique est annulé s'il n'est pas utilisé dans un délai de {1} jours après sa délivrance ; faites donc la demande peu avant le voyage."},
+ "y19j48": {
+  "one": "Les enfants ont besoin de leur propre visa sur Nusuk / par votre agence, lié à un parent ou à un tuteur sur la même réservation. Un visa de Omra à entrée unique est annulé s'il n'est pas utilisé dans un délai de {1} jour après sa délivrance ; faites donc la demande peu avant le voyage.",
+  "other": "Les enfants ont besoin de leur propre visa sur Nusuk / par votre agence, lié à un parent ou à un tuteur sur la même réservation. Un visa de Omra à entrée unique est annulé s'il n'est pas utilisé dans un délai de {1} jours après sa délivrance ; faites donc la demande peu avant le voyage."
+ },
  "1rb8ig7": "Révisez l'onglet Omra de cette application jusqu'à ce que chaque étape vous soit familière.",
  "gtali5": "Révisez l'onglet Hajj de cette application jusqu'à ce que chaque étape vous soit familière.",
  "vgzt1s": "Lisez la partie {1} des rites — du {2} au {3} — jusqu'à pouvoir dire ce qui se passe chaque jour et quels actes sont des piliers. Passez ensuite le niveau Hajj du quiz.",

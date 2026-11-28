@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "162nxub",
+   "what": "'one of the Jamarat pebbles' was rendered 'l'un des cailloux des Jamarat', against the term sheet (the pillars are les stèles; Jamarat only for the building); now 'l'un des cailloux des stèles'. In the same line Malik's 'I see nothing owed by you' read as the stilted 'je ne vois rien que tu doives'; now 'je ne vois rien à ta charge' (لا أرى عليك شيئا)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "lgndrn",
+   "ref": "muslim:1232",
+   "issue": "The line gives the wording 'Labbayk Allahumma 'Umrah' and cites Muslim 1232, but that hadith has only Anas's «لَبَّيْكَ عُمْرَةً وَحَجًّا» (Umrah together with Hajj, and without «اللَّهُمَّ») and Ibn Umar's «لَبَّى بِالْحَجِّ وَحْدَهُ» / «أَهْلَلْنَا بِالْحَجِّ». A talbiyah for Umrah alone, and the word Allahumma in it, are not in the cited text. The line that matches 1232 best, 1rhqm3k 'Labbayk Allahumma 'Umratan wa Hajjan', has no reference."
+  },
+  {
+   "h": "1h5q9ft",
+   "ref": "muslim:1232",
+   "issue": "The line gives the wording 'Labbayk Allahumma Hajjan' and cites Muslim 1232. That hadith only reports, from Ibn Umar, that he «لَبَّى بِالْحَجِّ وَحْدَهُ» (made the talbiyah for Hajj alone) and «أَهْلَلْنَا بِالْحَجِّ». It does not give the words «لَبَّيْكَ اللَّهُمَّ حَجًّا». The only words it quotes are «لَبَّيْكَ عُمْرَةً وَحَجًّا»."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "162nxub",
+   "what": "The chunk's English quotes Malik directly («That is disliked, and I see nothing owed by you»), but RAMI_PROB in data.js now words it as reported speech ('that it is disliked and nothing is owed'), so this inventory line may be stale. refs has no al-Mudawwanah text to check the quoted words against. Translated as the chunk stands."
+  }
+ ]
+}

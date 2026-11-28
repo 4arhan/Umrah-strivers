@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "qwjg4u", "what": "The Maliki clause was ungrammatical (\"मालिकी, जो ख़ुद न कर सके उस पर दम भी लाज़िम कहते हैं\") and could be misread. Rewritten as \"मालिकी कहते हैं कि जो ख़ुद न कर सके उस पर दम भी लाज़िम है\", which is what the English says."},
+  {"h": "itt3n1", "what": "\"मालिकी इसे सुन्नत मानते हैं, जिस पर कुछ लाज़िम नहीं\" can be read as 'on whom nothing is owed'. Now \"मालिकी इसे सुन्नत मानते हैं, और उनके नज़दीक कुछ लाज़िम नहीं\", which states their ruling plainly."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the man himself was smeared with perfume (\"وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\") and was told two things: wash off the perfume three times, and take off the cloak (\"اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ\"). So he was not 'simply' told to remove the cloak. The point being cited, that no fidyah was ordered, does hold. The current data.js already says this correctly ('told to wash off the perfume and take off the cloak, and no fidyah was ordered'), so this batch carries the older English."},
+  {"h": "qwjg4u", "ref": "ibnmajah:3038", "issue": "The English cites Ibn Majah for delegating the stoning when you are unable, but the narration is only about children: \"فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ\" (we said the talbiyah for the children and stoned for them). Extending it to an adult who cannot go is the scholars' analogy, not the text. The current data.js already adds 'the Companions stoned on behalf of the children'; this batch has the older wording."}
+ ],
+ "unsure": []
+}

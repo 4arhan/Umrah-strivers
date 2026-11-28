@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {
+   "h": "1bygod5",
+   "what": "Ordinary spaces sat between placeholders and the abbreviations after them ('{3} г. х.', '{5} г.', '{12} млн'), so a narrow screen could break a year or the 'million' away from its number. The sheet asks for a no-break space there. Fixed, and the same fix made in 1fj8r93, 1g6cgbn, i8jfom, 1rjik7q and jpabit."
+  },
+  {
+   "h": "7o2mn9",
+   "what": "'Зонты-шляпы…: лучше избегать' had no object. Now 'их лучше избегать', matching the same sentence in A-packs-04 yzvkzw."
+  },
+  {
+   "h": "s6nhdm",
+   "what": "'пока ждёте помощь' is now 'пока ждёте помощи'. The genitive is the standard case after ждать with an abstract noun, and it matches the same first-aid text in A-packs-04 99th36."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "4i39q3",
+   "ref": "bukhari:1840",
+   "issue": "The English says Abu Ayyub 'passed his hands over it from front to back'. The Arabic says 'ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ': he moved his hands forward and back, in both directions. The published English also gives 'from back to front and from front to back'. The English line keeps only one direction. This is a narrowing, not a contradiction; the translation follows the English."
+  }
+ ],
+ "unsure": []
+}

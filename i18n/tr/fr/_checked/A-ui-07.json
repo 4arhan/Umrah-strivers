@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "101voj7",
+   "what": "Plain space between the placeholder and \"min\" in \"±{1} min\"; the term sheet requires U+00A0 before a unit so the unit never wraps onto a new line on a phone."
+  },
+  {
+   "h": "1npu7z5",
+   "what": "Same: \"±{1} min\" used a plain space; set U+00A0."
+  },
+  {
+   "h": "1bopayz",
+   "what": "Same: \"±{1} min\" used a plain space; set U+00A0 (Arafat timing hedge)."
+  },
+  {
+   "h": "1wtg3h",
+   "what": "Same: \"±{1} min\" used a plain space; set U+00A0 (Mina timing hedge)."
+  },
+  {
+   "h": "1k1b3nr",
+   "what": "Same: \"±{1} min\" used a plain space; set U+00A0 (Makkah Ramadan timetable line)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

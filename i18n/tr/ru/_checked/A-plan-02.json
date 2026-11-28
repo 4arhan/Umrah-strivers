@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {
+   "h": "155js1p",
+   "what": "\"never to wander looking for you\" was softened to \"а не бродить\" (a safety instruction to children lost its \"never\"); also \"встречаетесь\" put the agreed meeting in the present. Now \"и никогда не бродить в поисках вас\", \"будете встречаться\"."
+  },
+  {
+   "h": "5jd6az",
+   "what": "\"Особенно детей и тех, кто едет впервые, — повторите шаги вместе\" left an accusative with no verb to govern it; now \"Особенно с детьми и с теми, кто едет впервые, — повторите шаги вместе\"."
+  },
+  {
+   "h": "1217kx",
+   "what": "\"Входят ли … или вы бронируете их сами, проверьте\" is not a Russian concessive construction; now \"Независимо от того, входят ли … или вы бронируете их сами, проверьте …\"."
+  },
+  {
+   "h": "s7r4wz",
+   "what": "Term sheet not followed inside a sentence: bare \"Ухуд\" and \"аль-Баки\" now \"гору Ухуд\" and \"кладбище аль-Баки\"."
+  },
+  {
+   "h": "evlr0d",
+   "what": "Two clauses joined by и without the comma Russian requires; now \"Приложение Nusuk установлено, и аккаунт создан\". (Also fixed: f1d3vx word order \"Сертификаты о вакцинации детей\", 512rk8 medical term \"пероральной регидратации\".)"
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation \"completes the whole night\", as if it adds to the Isha half. The Muslim text treats each prayer on its own: \"وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ\" (whoever prays Subh in congregation, it is as if he prayed the whole night). The cumulative reading comes from other narrations (Abu Dawud/Tirmidhi: \"من صلى العشاء والفجر في جماعة\"), not this one. The translation follows the English."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The verse names only tamattu: \"فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ\". Qiran is included by the scholars, not named in the verse. The verse also limits the duty: \"ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ\" (only for those whose family does not live at al-Masjid al-Haram). And whoever finds no animal fasts instead (\"فَمَن لَّمۡ يَجِدۡ فَصِيَامُ …\"). The English line says Tamattu and Qiran pilgrims owe a sacrifice and cites the verse with no qualification. The translation follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "91bqug",
+   "what": "refs has no text for muslim:2733, so the wording could not be checked against the source. The Russian follows the English (\"Амин, и тебе того же\"), which matches the well-known wording آمين ولك بمثل. It keeps the singular ты because it is the angel speaking to one person in a hadith, not the app addressing the reader."
+  },
+  {
+   "h": "j6dzs0",
+   "what": "Wasiyyah is not on the term sheet. The translator wrote \"Васыя\". Russian Muslim usage varies (васыя, васийя, васият), so this was left as it is; the term should be added to the sheet."
+  }
+ ]
+}

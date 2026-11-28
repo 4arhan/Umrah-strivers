@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "15qf114",
+   "what": "The medicine-dose example wrote the unexplained abbreviation «comp.» where the English spells out «tablet»; now «comprimido», which a lay reader understands at a glance (the app fills in 1, so the singular is right)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

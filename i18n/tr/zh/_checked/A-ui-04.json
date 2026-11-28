@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {"h": "10w47az", "what": "Hajar's seven runs were rendered 来回跑了七趟 ('ran back and forth seven times'), which can be read as seven round trips (fourteen lengths). The Arabic says فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ and a sa'i lap is one length, so the line is now 她在两座山之间跑了七趟."},
+  {"h": "4rctu7", "what": "'travel-blocking' was weakened to 影响出行 ('affects travel'). These are the items without which the pilgrim cannot travel (permit, passport, visa, MenACWY), so it is now 阻碍出行. The same fix went into m6j3o4 and au62y8."},
+  {"h": "ro3blk", "what": "The surah's name al-Fil was dropped and only 象章 was kept, without book-title marks. It is now 《象章》（菲勒）, Ma Jian's title with the Arabic name the English gives."},
+  {"h": "193t4vo", "what": "The talbiyah's meaning followed the transliteration after a bare comma (俩拜克，安拉混麦，俩拜克，“我来了，主啊！”), so it read as one more item of the Arabic. It is now joined with 即."},
+  {"h": "1s0nkfo", "what": "Two dashes in one sentence made 诚实可信的人 read as a new clause. It is now 称他为艾敏，即诚实可信的人, matching B-learn-01."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "c3savb", "what": "'the far (Muzdalifah) end of Mina' was rendered 'hujung jauh Mina (hujung Muzdalifah)', which reads as 'the end of Muzdalifah' and could send a pilgrim's distance estimate to the wrong place; now 'hujung Mina yang jauh (sebelah Muzdalifah)', matching 'sebelah Mina / sebelah Arafah' in j21baq."},
+  {"h": "j6aglb", "what": "'{1} is free from any phone' was '{1} percuma daripada mana-mana telefon', an unclear phrase in an emergency header (the number itself as 'free'); now 'panggilan ke {1} percuma daripada mana-mana telefon' (calling it is free)."},
+  {"h": "133pdt4", "what": "'Add each child by name' was 'Tambah setiap anak mengikut nama', which reads as 'sorted by name'; now 'Tambah nama setiap anak'."},
+  {"h": "1sqlpz7", "what": "'checked letter by letter against its sources' used 'berbanding sumbernya' (compared to, a comparison word, not checked against); now 'disemak huruf demi huruf dengan sumbernya'."}
+ ],
+ "source_issues": [
+  {"h": "1rkoq08", "ref": "tirmidhi:889", "issue": "The cited text says only 'الْحَجُّ عَرَفَةُ' (Hajj is Arafah) and speaks of reaching Jam (Muzdalifah) before Fajr and the three days of Mina; it says nothing of a 'biggest day', a plain or making dua. 'The biggest/greatest day of Hajj' echoes 'يوم الحج الأكبر', which hadith outside this ref identify with the Day of Nahr, not Arafah. The running app (data.js KIDSQ) already reads 'the most important day of Hajj', so this inventory line may be stale."}
+ ],
+ "unsure": [
+  {"h": "c38l3b", "what": "'Which gate of the Haram is nearest to the hotel?' is a generic hotel phrase (Arabic: أَبْوَابِ الْحَرَمِ) used in Makkah and Madinah alike; kept 'Masjidil Haram' per the term sheet default, but in Madinah the Haram is Masjid Nabawi."},
+  {"h": "1ozihhb", "what": "'Kids' day' = 'Hari kanak-kanak' is left as translated, but a Malay reader may take it for Children's Day (Hari Kanak-kanak); no better short label is fixed in the term sheet."}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1b76k27", "what": "“禁寺里的那个您” is an awkward, unnatural phrase for “the Haram version of you”; changed to “在禁寺时的那个自己”, the form the other zh batches already use for this phrase. The Bukhari quotation itself was checked against أحب الأعمال أدومها إلى الله وإن قل and left as it was."},
+  {"h": "jf3vpq", "what": "“附证据解答” is clumsy, and 证据 is the forensic word, not the word for a fiqh proof (dalil). Changed to “解答都附有依据”."},
+  {"h": "1yguv5l", "what": "Quiz option “Adam alone” (who raised the Kaaba's foundations) was “阿丹独自一人”, which can read as “Adam all by himself”. Changed to “只有阿丹”, which means “only Adam” and matches the same option in B-quiz-05."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

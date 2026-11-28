@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "changed": 1,
+  "serious": [
+    {
+      "h": "iuuqd7",
+      "what": "For 'Hanafis: returning before sunset removes it; Hanbalis: returning any time before Fajr removes it', the translation had 'volver ... lo anula'. With 'el Hajj' in the same passage, 'lo anula' can be read as 'returning annuls the Hajj', the opposite of the ruling. It now says 'si vuelves antes de la puesta del sol, ya no se debe' (and the same for the Hanbali case), so the subject is clearly the dam."
+    }
+  ],
+  "source_issues": [],
+  "unsure": []
+}

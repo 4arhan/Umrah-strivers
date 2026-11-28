@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "1dqzfe4",
+   "what": "\"the last one you reach\" was \"до него вы доходите последним\": the masculine \"последним\" agrees with вы, so it marks the reader as male and can be read as \"you are the last to arrive\". Now \"последний, до которого вы доходите\"."
+  },
+  {
+   "h": "yzvkzw",
+   "what": "\"to shade him from the heat\" was rendered \"от солнца\" (from the sun). The English and Muslim 1298 [b] (يَسْتُرُهُ مِنَ الْحَرِّ) both say heat. Now \"от зноя\", the same as A-packs-02."
+  },
+  {
+   "h": "klknq4",
+   "what": "The Mashaer train was \"поезд аль-Машаир\" here and \"метро Машаир\" everywhere else in the pack, so a pilgrim would see two names for one train. Now \"ездит на метро Машаир\"."
+  },
+  {
+   "h": "1kq403i",
+   "what": "\"ID wristband\" was \"идентификационный браслет\", but A-plan-02 calls the same kids to-do item \"именной браслет\". Now \"именной браслет\"."
+  },
+  {
+   "h": "1w58pbl",
+   "what": "\"the Prophet’s mosque\" had a lowercase \"мечеть Пророка\". The term sheet writes Мечеть Пророка with a capital М. Now fixed."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1rkoq08",
+   "ref": "tirmidhi:889",
+   "issue": "The line calls Arafah \"the biggest day of Hajj\". The cited text says only «الْحَجُّ عَرَفَةُ» (Hajj is Arafah), which supports \"most important\" but not \"biggest day\". \"The greatest day of Hajj\" (يَوْمَ الْحَجِّ الْأَكْبَرِ, Quran 9:3) is the Day of Nahr in the majority view. \"makes dua\" is not in the cited text either. data.js already says \"On the most important day of Hajj\", so this inventory line is out of date and will need translating again once the inventory is regenerated."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "16d6t22",
+   "what": "refs returned no text for muslim:1256, so the two Muslim citations ({2}, {4}) could not be checked against the Arabic. The Bukhari parts match 1782 (حَجَّةٌ) and 1863 (تَقْضِي حَجَّةً مَعِي)."
+  },
+  {
+   "h": "1d84hcq",
+   "what": "\"Я вместе с: {U1}.\" follows the term sheet: an undeclined {U1} goes after a colon. But it reads awkwardly, and {U1} can be a person’s name or \"my group\". I found no natural wording that leaves {U1} undeclined and shows no gender, so it is unchanged."
+  },
+  {
+   "h": "1lcjwot",
+   "what": "\"English underneath\" is translated faithfully. If the app translates the say-en line under the Arabic into Russian, this note will be wrong on screen. That is an app question, not a translation one."
+  }
+ ]
+}

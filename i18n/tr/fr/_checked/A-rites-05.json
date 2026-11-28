@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1qnvfq2",
+   "what": "« Maymouna a rapporté la même chose, sous les yeux des gens » made it read as if Maymouna reported the hadith in front of people. The English and the Arabic (فَشَرِبَ مِنْهُ وَالنَّاسُ يَنْظُرُونَ) mean that he drank while the people watched. Now: « a rapporté la même chose : il a bu sous les yeux des gens »."
+  },
+  {
+   "h": "zvg4q4",
+   "what": "« l'avis connu de l'école malikite » made 'the well-known (mashhur) Maliki view' weaker, as if it were only a known view. Now « l'avis bien connu »."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1xa5r9s",
+   "ref": "bukhari:1990",
+   "issue": "The Arabic is a prohibition by the Prophet: نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صِيَامِهِمَا (he forbade fasting these two days, the day of Fitr and the day you eat from your sacrifices). The English 'No one fasts on the Day of Eid' turns this into a description and loses the weight of the ruling."
+  },
+  {
+   "h": "1edt9v",
+   "ref": "bukhari:1653, muslim:1218",
+   "issue": "Neither cited text mentions shortening to two rak'as. Bukhari 1653 says only that he prayed Dhuhr and Asr on the day of Tarwiyah at Mina (أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى). Muslim 1218 lists the prayers with no rak'a count (فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ). The shortening may be in the hadiths behind Bukhari {2} and {3}, which refs does not list."
+  },
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "The verse names only tamattu': فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. It does not name qiran. The hady of the qarin comes from the Sunnah and from the scholars reading tamattu' broadly. The English cites the verse for both 'Tamattu' or Qiran' (minor)."
+  },
+  {
+   "h": "1a9dxde",
+   "ref": "abudawud:1936",
+   "issue": "The English says the hady 'is slaughtered within the Haram' and quotes this hadith, but the hadith speaks only of Mina (وَمِنًى كُلُّهَا مَنْحَرٌ فَانْحَرُوا فِي رِحَالِكُمْ), not of the whole sacred territory (minor)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1nykx56",
+   "what": "Bukhari {4} is not in refs, so I could not read it. Bukhari 1673 (كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ) gives an iqamah for each prayer but says nothing about one adhan. The 'one adhan' rests on Muslim 1218 in the joint citation."
+  },
+  {
+   "h": "y29sqw",
+   "what": "« Dispense pour moi — j'ai mes règles (sœurs) ou j'habite à La Mecque » is a noun phrase that shows no gender. That fits because the line is for both women on their period and Makkah residents, but it is a little stiff. A native editor may prefer another wording that also shows no gender. Left as is."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "d5vcrn",
+   "ref": "bukhari:1556, bukhari:1784",
+   "issue": "The line names Ji'ranah as a starting point for a second Umrah, but neither cited text mentions al-Ji'ranah (الجعرانة). Both are about Aisha's Umrah from at-Tan'im: 'أَرْسَلَنِي النَّبِيُّ صلى الله عليه وسلم مَعَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ إِلَى التَّنْعِيمِ فَاعْتَمَرْتُ' (1556) and 'وَيُعْمِرَهَا مِنَ التَّنْعِيمِ' (1784). These refs fit the Tan'eem link (1pnv666), not this one. The app's own place entry for al-Ji'ranah cites Bukhari 1778, which would be the right reference here. The translation follows the English (Al-Ji'rana)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "15mvt8a",
+   "what": "Cites muslim:2733, but refs returned no text for it, so I could not check the English 'Made dua for family & the ummah' against the Arabic. The translation is a plain label, 'J'ai invoqué Allah pour ma famille et l'oumma', and does not depend on the wording of the source."
+  }
+ ]
+}

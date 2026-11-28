@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "ooe9zv", "what": "'this season's rules' was 'bu sezonun kurallarını'. The term sheet calls the Hajj season 'hac mevsimi', and so does every other batch. Now 'bu hac mevsiminin kurallarını'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "fksr6b", "what": "'(Bukhari {1}, {2})' cites two Bukhari numbers for breaking the fast as soon as the sun has set, but refs gives only bukhari:1954 (إذا أقبل الليل ... وغربت الشمس فقد أفطر الصائم). That text says when the fast ends, not that it should be broken at once. The second number, which I could not see, probably carries the hastening (عجلوا الفطر). The translation follows the English."}
+ ]
+}

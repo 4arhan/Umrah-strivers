@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "18zw7y2", "what": "The family meeting-point chip (\"Meet: {U1}\") was «Encuentro: {U1}», which reads as \"Meeting: …\" rather than the place to meet. Changed to «Punto de encuentro: {U1}», matching A-ui-10 and A-ui-14."},
+  {"h": "9uiz8a", "what": "«la Ciudad del Profeta ﷺ» used a capital C on a common noun. The sheet's capitalisation rules and the quiz title in B-quiz-05 both have «la ciudad del Profeta ﷺ»."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1nlkvf", "what": "The sheet has no entry for 'jihad'. «El yihad de los débiles» matches B-learn-06 and most es lines, but B-quiz-03 writes «la yihad», which is also the RAE form. One gender should be fixed in the term sheet."}
+ ]
+}

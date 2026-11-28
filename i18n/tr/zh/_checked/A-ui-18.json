@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "changed": 1,
+  "serious": [
+    {
+      "h": "1vo0byo",
+      "what": "\"精度取整到约一公里\" (the accuracy rounded to about a kilometre) is a stilted collocation; the English says the location itself is rounded. Now \"已取整到约一公里\"."
+    }
+  ],
+  "source_issues": [],
+  "unsure": []
+}

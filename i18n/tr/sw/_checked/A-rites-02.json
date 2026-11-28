@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "mefu4q", "what": "\"kondoo, anayechinjwa na kupewa maskini\" put the sheep as the receiver (\"a sheep that is slaughtered and given the poor\"); now \"kondoo anayechinjwa, na nyama yake hugawiwa maskini wa ardhi tukufu ya Haram\"."},
+  {"h": "qwjg4u", "what": "\"madhehebu ya Maliki yanaongeza damu kwa asiyeweza\" used bare damu, which can be read as \"blood\" (term sheet note 10). Now \"yanaongeza kuwa asiyeweza inamlazimu kutoa damu\"."},
+  {"h": "2znfuu", "what": "\"hujawahi kuhirimia\" means \"you have never in your life entered ihram\", not \"you never entered ihram\" this time. Now \"bado hujahirimia\", and the opening \"hujaingia katika ihramu\" now uses the term sheet's kuhirimia."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says a man in a perfumed cloak was simply told to remove it. In the Arabic the man himself was covered in perfume (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he was told two things: wash the perfume off three times and take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ). The narration does not call the cloak perfumed, and he was told to do more than remove it. It does support the point that no fidyah was ordered."}
+ ],
+ "unsure": [
+  {"h": "by7yn6", "what": "The translation follows the English. But \"in front of the people\" is not in the Arabic of Bukhari 1988, which says only وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ. The detail is in Bukhari 1989 (Maymunah: وَالنَّاسُ يَنْظُرُونَ), which is probably {2}, but refs does not show {2}, so I could not confirm it."},
+  {"h": "12hcbal", "what": "Kept \"Kifurushi chako kilikupeleka\" for \"Your package took you\". Swahili agencies sell Hajj packages as vifurushi, but saying the package took you somewhere is a little loose. A native editor may prefer \"Ratiba ya kifurushi chako\" or \"Wakala wako wa Hija\"."}
+ ]
+}

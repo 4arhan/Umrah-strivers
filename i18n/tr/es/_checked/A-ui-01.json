@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "5w1mpp",
+   "what": "Weekday date written '{d1} {1} de {M1}' with no comma after the weekday. The term sheet's weekday pattern ('{D1}, {1} de {M1}') and the other batches (A-ui-02, A-ui-14) write '{d1}, {1} de {M1}'. Now '{d1}, {1} de {M1} · {2} de {H1} de {3} H'. This is a style and consistency fix: the meaning was already right."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

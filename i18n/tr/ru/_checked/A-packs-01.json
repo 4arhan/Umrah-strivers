@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "3f511y",
+   "what": "'In Hajj {2} ({3})' is Hajj 1447 (2026): the Hijri year and the Gregorian year were run together as '{2} ({3}) года', which reads as one Gregorian year. Now '{2} г. х. ({3} г.)', the sheet's form for a Hijri year beside a Gregorian one (as in A-packs-02 1rjik7q)."
+  },
+  {
+   "h": "1h5g99d",
+   "what": "'they should feel better within about {1} minutes' was 'примерно через {1} мин' (after about 30 minutes), which tells the carer to wait for that moment rather than expect improvement during it. Now 'в течение примерно {1} мин', matching the same sentence in A-packs-04 m7w8wo."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "changed": 3,
+  "serious": [
+    {
+      "h": "71ophn",
+      "what": "'(ou que, jamrah por jamrah, lance as suas pedrinhas depois das dele)': the subject is the proxy, so 'as suas pedrinhas' reads as the proxy's own pebbles. The English means the proxy throws yours after his own at each jamrah. It now reads 'apedreje por você depois de apedrejar por si mesmo'. In the same line, 'permite as horas da noite' had no verb; it is now 'permite apedrejar nas horas da noite'."
+    },
+    {
+      "h": "29hstd",
+      "what": "'os malikitas a desaprovam em nome de uma pessoa viva' can be read as the Malikis disapproving 'in the name of' a living person. The English qualifier is about badal done for a living person. It now reads 'quando é por uma pessoa viva'."
+    },
+    {
+      "h": "1r4d7eb",
+      "what": "'touts' was 'atravessadores', but this card's own heading elsewhere in the pack is 'Aliciadores de \"acesso VIP\"'. It is now 'aliciadores', so the same thing has the same name."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "189lxxb",
+      "ref": "bukhari:305",
+      "issue": "The English cites the hadith for '<1>delays tawaf — and the sa'i after it — until she is pure</1>'. The Arabic says only 'فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي'. That forbids tawaf of the House until she is pure and says nothing about sa'i. Delaying the sa'i is a fiqh inference: sa'i follows a valid tawaf. Also, Aisha's period began at Sarif after she was already in ihram ('فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ'), so this text does not itself show entering ihram at the miqat while menstruating."
+    },
+    {
+      "h": "jvpumz",
+      "ref": "bukhari:1536",
+      "issue": "Minor. The English says the man came 'in a perfumed cloak'. This narration says he was himself drenched in perfume ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ') and was told 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ' (wash off the perfume that is on you three times, and take off the jubbah). It does not say the cloak was perfumed; other narrations mention traces of khaluq on it. 'Nothing more' is fair in the sense that no fidyah is ordered, but the text also tells him 'وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ'."
+    }
+  ],
+  "unsure": []
+}

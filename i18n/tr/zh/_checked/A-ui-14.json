@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "changed": 2,
+  "serious": [
+    {
+      "h": "15w68sx",
+      "what": "\"Tick every Prepare checklist item\" was rendered 勾选“准备”中的每一项清单 (\"tick every checklist in Prepare\"), so the badge read as asking for whole checklists, not each item. Now 勾选“准备”清单中的每一项."
+    },
+    {
+      "h": "16i5yru",
+      "what": "\"Medicine reminders\" was 服药提醒, but the same feature is 用药提醒 elsewhere in the pack (用药提醒已关闭, 用药提醒也会发出通知). Changed to 用药提醒 so it has one name."
+    }
+  ],
+  "source_issues": [],
+  "unsure": []
+}

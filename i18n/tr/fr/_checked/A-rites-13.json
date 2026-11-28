@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "81e7hz", "what": "\"Manqué sans excuse ?\" left the missed night (la nuit, feminine) with a masculine participle and differed from the same sentence in A-rites-01 and A-rites-11; now \"Nuit manquée sans excuse ?\"."},
+  {"h": "1dhyag1", "what": "Same fix as 81e7hz: \"Manqué sans excuse ?\" became \"Nuit manquée sans excuse ?\" so it agrees with the night and matches the other batches."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

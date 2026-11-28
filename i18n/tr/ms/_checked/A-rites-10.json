@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1a6ugw8",
+   "what": "Ibn Umar's words lost their 'used to': «Kami menunggu sehingga matahari tergelincir» reads as one time ('we waited'). The Arabic «كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا» and the English 'We used to wait' describe what they always did. Now «Kami biasa menunggu sehingga matahari tergelincir, kemudian barulah kami melontar»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "The English says he ﷺ 'permitted only those with a duty elsewhere to miss them'. The text records one permission, given to one man for one reason: «أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». It says neither 'only' nor that anyone with a duty is covered. Both are juristic inferences."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "'before setting out for Madinah' is credited to (Anas, Bukhari {2}), but the text ends at the tawaf: «وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ». It does not mention Madinah. 'At night' is only implied by Isha and the sleep. Also, bukhari:1755 is passive, «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ»: it does not name the Prophet ﷺ as the one who gave the order."
+  },
+  {
+   "h": "ad2wjh",
+   "ref": "muslim:1214",
+   "issue": "The English puts 'for Hajj' inside the quotation, \"we assumed ihram for Hajj from al-Abtah\". The narration says only «فَأَهْلَلْنَا مِنَ الأَبْطَحِ», after «أَنْ نُحْرِمَ إِذَا تَوَجَّهْنَا إِلَى مِنًى», so Hajj is implied but not said. The words «فَأَهَلُّوا بِالْحَجِّ» are in Muslim 1218, not 1214."
+  },
+  {
+   "h": "12hnbmv",
+   "ref": "bukhari:1725",
+   "issue": "The quoted words are the Prophet ﷺ answering Hafsa about himself: «إِنِّي لَبَّدْتُ رَأْسِي، وَقَلَّدْتُ هَدْيِي، فَلاَ أَحِلُّ حَتَّى أَنْحَرَ». The text does not speak of 'those who had a sacrificial animal' as a group, and it does not mention 'the arrival tawaf and sa'i'. The group is in Muslim 1218 («إِلاَّ النَّبِيَّ صلى الله عليه وسلم وَمَنْ كَانَ مَعَهُ هَدْىٌ»), which this line does not cite."
+  },
+  {
+   "h": "87jvif",
+   "ref": "tirmidhi:959",
+   "issue": "The cited text is a saying about reward, not a report of how many rounds the Prophet ﷺ made: «مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ». It makes seven rounds and «أَحْصَاهُ» (keeping count) the condition for a reward 'like freeing a slave'. It does not say that keeping count is itself part of the reward."
+  },
+  {
+   "h": "1htnnzo",
+   "ref": "bukhari:1685",
+   "issue": "Minor. The English quotes \"kept on reciting the talbiyah till he did the rami of Jamrat al-Aqabah\", but the Arabic says only «لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ» ('the Jamrah'). That it was Jamrat al-Aqabah is clear from the context, and the published English adds it in brackets. Inside the quotation marks, though, it reads as the narrator's words."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "f6t17k",
+   "what": "ahmad:15243 has no text in refs, only a note ('check against a printed edition'). I could not check that this narration has him ﷺ drink Zamzam and pour some on his head after the two rak'ahs and before sa'i. In Muslim 1218 he goes from the two rak'ahs back to the Corner and then to Safa, with no Zamzam. The Malay follows the English."
+  },
+  {
+   "h": "tt5f30",
+   "what": "The quotation 'days of eating, drinking and the remembrance of Allah' is cited only as '(Sahih Muslim)', with no refs entry, so I could not read it against the Arabic. It is probably Muslim 1141, «أَيَّامُ أَكْلٍ وَشُرْبٍ وَذِكْرٍ لِلَّهِ», which «mengingati Allah» fits. The claim that takbir after the prayers is the practice of the companions cites no source."
+  },
+  {
+   "h": "gagw40",
+   "what": "'Labbayka 'umratan wa hajjan' (Muslim {1}) has no refs entry, so the wording could not be checked against a source. Only the term sheet's spelling rule was applied («Labbaika 'umratan wa hajjan»)."
+  },
+  {
+   "h": "1n05c0d",
+   "what": "The line cites Bukhari {2}, {3} and Tirmidhi {4}, but refs lists only bukhari:1746 and tirmidhi:894, and both give only the time (after the sun declines). The order small→middle→Aqabah, the takbir with every pebble and the dua after the first two are in bukhari:1753 and abudawud:1973, which other lines cite. I could not see which hadith {3} stands for. The Malay follows the English."
+  }
+ ]
+}

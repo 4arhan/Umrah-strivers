@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says '(Bukhari {1} — a man in a perfumed cloak was simply told to remove it)' and cites it for 'nothing is owed' under 'Forgetting or not knowing'. In the Arabic the perfume is on the man himself (أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ; اغْسِلِ الطِّيبَ الَّذِي بِكَ), and nothing calls the cloak perfumed. He was told two things: wash the perfume off three times and take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ), so 'simply ... remove it' leaves out the washing. The man did not know the ruling. Forgetting (نسي / نسيان) is not in the text, and 'nothing is owed' rests only on the fact that no fidyah is mentioned. The app's own line in B-learn-04 already says 'told to wash off the perfume and take the cloak off'. The Portuguese follows the English."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "ibnmajah:3038",
+   "issue": "This is minor. The line cites Ibn Majah {3} for an unable adult appointing someone to stone. The Arabic is about children only: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. The women were there and nothing was done on their behalf, so applying it to an unable adult is an analogy, not the text. The line's 'its meaning is accepted' only hints at this. The Portuguese follows the English."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679",
+   "issue": "This is minor. '(Asma stoned before Fajr, Bukhari {2})' is cited for 'Shafi'is and Hanbalis allow it from after midnight'. The narration never mentions midnight. Her departure is tied to moonset (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا). In the words, she stoned and then prayed Subh at her lodging (حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا), and the permission she cites is given لِلظُّعُنِ (to the women). 'Before Fajr' meaning before dawn is the usual inference from قَدْ غَلَّسْنَا, not the wording. The Portuguese follows the English."
+  },
+  {
+   "h": "amudi9",
+   "ref": "ibnmajah:3038",
+   "issue": "The line cites Ibn Majah {3} for delegating the stoning when 'you cannot physically go'. The Arabic speaks only of children: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. The women were present and nothing was done for them. Extending it to an unable adult, and to 'someone who has already stoned for themselves', is an analogy, not the text. The Portuguese follows the English."
+  },
+  {
+   "h": "dt2oo4",
+   "ref": "quran:2:196",
+   "issue": "This is minor. The bold paraphrase of the verse says 'seven when you return home'. The Arabic is وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ ('when you return') and has no word for home. 'Home' is Saheeh International's bracketed gloss, and the schools differ over whether the return means reaching home or finishing the rites. The Portuguese quotes El-Hayek ('e sete, depois do seu regresso'), so it is not affected."
+  }
+ ],
+ "unsure": []
+}

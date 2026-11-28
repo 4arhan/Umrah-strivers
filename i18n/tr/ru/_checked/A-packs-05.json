@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "4rtfzx",
+   "what": "'In Hajj {2} ({3})' (1447 AH, 2026) was written 'Во время хаджа {2} ({3}) года', so the Hijri year 1447 read like a Gregorian year. Changed to 'Во время хаджа {2} г. х. ({3} г.)', as the term sheet writes Hijri years and as the same paragraph is translated in A-packs-01 (3f511y)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "10y37iz",
+   "what": "\"Apa perlu dilakukan dan bila\" dropped the relative 'yang' and read as spoken Malay; changed to the standard \"Apa yang perlu dilakukan dan bila\", which A-packs-02 also uses."
+  },
+  {
+   "h": "dzutle",
+   "what": "\"Putuskan diri daripada gangguan duniawi\" is not a natural Malay collocation for 'cut ties with'; changed to \"Putuskan hubungan dengan gangguan duniawi\". The rest of the line is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "d5vcrn",
+   "ref": "bukhari:1556, bukhari:1784",
+   "issue": "The line is only the place-link label \"Ji'ranah\" and claims nothing itself. But both refs attached to it name only al-Tan'im ('إِلَى التَّنْعِيمِ' in 1556, 'وَيُعْمِرَهَا مِنَ التَّنْعِيمِ' in 1784), and neither mentions al-Ji'ranah (الجعرانة). The app's own Ji'ranah entry cites Bukhari 1778 for the Prophet's Umrah from al-Ji'ranah, so these refs belong to the Tan'eem link, not this one."
+  }
+ ],
+ "unsure": []
+}

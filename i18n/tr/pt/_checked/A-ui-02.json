@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1aym6ai", "what": "\"se o seu grupo combinou as orações\" can read in Portuguese as \"if your group arranged the prayers\"; changed to \"juntou as orações\", the term the rest of the pack uses for combining (jam') Dhuhr and Asr."},
+  {"h": "17ldix0", "what": "The card title \"Minhas jornadas\" did not match A-ui-01 (emhp3w), which sends the pilgrim to Mais▶Depois▶Minhas viagens, so the path named a card that did not exist under that name. Changed the title to \"Minhas viagens\", matching A-ui-01 and how most of the pack translates journey."},
+  {"h": "gzuoe5", "what": "Changed the path to Minhas viagens to match the card title. The same quote of Bukhari 1773 now reads as it does in A-ui-03 (19j0eqv): \"Uma Umrah até a próxima é uma expiação pelo que há entre elas\" (Arabic: الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا)."},
+  {"h": "p7u44f", "what": "Changed the path to Mais▶Depois▶Minhas viagens to match the card title."},
+  {"h": "sp7mo9", "what": "Changed \"Nenhuma jornada registrada\" to \"Nenhuma viagem registrada\", the same word as the card title."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "17ldix0", "what": "The term sheet does not cover journey. Most batches use viagem and A-ui-01 names this card Minhas viagens, but A-ui-12 uses jornada (yr7xgf \"Minha jornada\", 18o3nu9 \"Fase da jornada\"). The word should go on the term sheet, and A-ui-01 and A-ui-12 should be checked against it."}
+ ]
+}

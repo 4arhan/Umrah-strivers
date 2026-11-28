@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1rjd7pi", "what": "“男子最后一圈快步” reads as “men walk briskly on the last round”, i.e. raml in round 7, the opposite of the ruling; the English means this (round 3) is the last round of raml. Now “男子快步的最后一圈。”"},
+  {"h": "3qfgew", "what": "“sections” was rendered 各部分, the word the app uses for Part {1} (第{1}部分) of the rites, so the tip pointed at the wrong thing; now 各栏目, as the same instruction is worded elsewhere (滑动切换栏目)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "162b17p", "what": "refs has no text for muslim:2733, so the angel's words (“阿米乃，你也得到同样的”) could not be checked against the Arabic; the translation follows the English faithfully and matches the same line in A-plan-02."}
+ ]
+}

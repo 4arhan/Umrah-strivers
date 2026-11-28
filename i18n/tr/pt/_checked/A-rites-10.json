@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "r2a7wp",
+   "what": "'depois ficou de pé em al-Mash'ar al-Haram' says he stood on his feet. Muslim 1218 has him ride al-Qaswa there (ركب القصواء حتى أتى المشعر الحرام) and then فلم يزل واقفا, which means he stayed halted there, mounted. Changed to 'depois permaneceu em al-Mash'ar al-Haram', the wording 1vstnns and the quiz already use for wuquf."
+  },
+  {
+   "h": "er0pdk",
+   "what": "'e o melhor do que eu e os profetas antes de mim dissemos' can be read as a comparative ('better than I and the prophets'). Changed to 'e o melhor que eu e os profetas antes de mim dissemos', which matches خير ما قلت أنا والنبيون من قبلي."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "The English says the Prophet 'permitted only those with a duty elsewhere to miss them'. The Arabic reports one permission given to one person: أن العباس استأذن النبي صلى الله عليه وسلم ليبيت بمكة ليالي منى من أجل سقايته فأذن له. The word 'only' and the general group 'those with a duty elsewhere' are inferred. The text does not say them."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "The English says he did the farewell tawaf 'before setting out for Madinah (Anas, Bukhari)'. The Arabic ends at the tawaf: صلى الظهر والعصر والمغرب والعشاء ورقد رقدة بالمحصب ثم ركب إلى البيت فطاف به. It does not mention leaving for Madinah. 'At night' is also only implied, by the Isha prayer and the sleep (رقد رقدة)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "17prhhc",
+   "what": "The fetched El-Hayek text of 2:198 reads 'perante os Monumento Sagrado', a misprint for 'o'. The translation writes 'o Monumento Sagrado' here and in r2a7wp, as every other pt batch does. The term sheet does not list this mend among the typesetting faults it allows, so I left it and flag it so the sheet can name it."
+  }
+ ]
+}

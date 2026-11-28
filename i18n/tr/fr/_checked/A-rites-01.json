@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1nhbb2y", "what": "\"Pour toutes les nuits manquées, un dam est dû\" could be read as covering any missed nights; the English says a dam is owed when all the nights are missed. Now \"Si toutes les nuits sont manquées\". The bare \"Manqué sans excuse ?\" had nothing to agree with and is now \"Nuit manquée sans excuse ?\"."},
+  {"h": "1b6gku2", "what": "\"alors qu'un jour n'a pas été fait\" (a day not done) did not say what was left undone. Now \"alors que la lapidation d'un des jours n'a pas été faite\"."},
+  {"h": "1ojd89t", "what": "\"un dam si la lapidation attend le lendemain\" was unidiomatic, with the stoning as the subject of \"wait\". Now \"si la lapidation est reportée au lendemain\"."},
+  {"h": "sbp0cs", "what": "\"sauf si des règles ont causé le retard\" read as machine-made. Now \"sauf si le retard est dû aux règles\", same meaning."}
+ ],
+ "source_issues": [
+  {"h": "fj65oi", "ref": "bukhari:1536", "issue": "The English cites Bukhari 1536 for 'nothing is owed for forgetting or not knowing'. The hadith is about a man who did not know the ruling (كيف ترى في رجل أحرم بعمرة وهو متضمخ بطيب). He was told only اغسل الطيب الذي بك ثلاث مرات، وانزع عنك الجبة. It says nothing about forgetting (no نسي or نسيان), and its 'nothing owed' is inferred from its silence on fidya. It supports 'not knowing' only. The live data.js wording already cites Quran 2:286 for forgetting and Bukhari 1536 for not knowing, so this chunk's English seems out of date."},
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "The English cites Bukhari 1536 for 'many contemporary scholars excuse all forgetting'. The hadith concerns a man who did not know (رجل أحرم بعمرة وهو متضمخ بطيب ... اغسل الطيب ... وانزع عنك الجبة). Nothing in it is about forgetting, so it does not support the claim as cited. The live data.js wording already reads 'forgetting (Quran 2:286) and not knowing (Bukhari 1536)', so this chunk's English seems out of date."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "dt2oo4",
+   "what": "The bold part says what the Quran itself gives (\"fast three days during Hajj and seven when you return home — ten in all\", the wording of 2:196, تلك عشرة كاملة). The translator wrote their own Spanish version of the verse (\"ayunar tres días durante el Hajj y siete cuando vuelvas a casa — en total diez días\"). I replaced it with Muhammad Isa García's published wording, shortened to the part quoted and set in « »: «ayunar tres días durante la peregrinación y siete a su regreso [a su lugar de origen]: en total diez días». The B-learn-01 and A-rites-09 lines that quote the same verse do the same."
+  },
+  {
+   "h": "47m3a1",
+   "what": "The term sheet says 'an excuse' = una excusa válida. The Hanafi ruling that the choice of fidyah is given only 'when there was an excuse' had plain \"una excusa\". Changed it to \"una excusa válida\" so it matches every other ruling line."
+  },
+  {
+   "h": "nb4uix",
+   "what": "The imperative \"Si puedes, está pendiente de la hora\" also reads as the indicative \"it is pending on the time\", so a tired reader could miss that it is an instruction to keep track of the stoning time. Changed it to the unambiguous imperative \"estate pendiente de la hora\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says \"a man in a perfumed cloak was simply told to remove it\". In the Arabic the man is مُتَضَمِّخٌ بِطِيبٍ (smeared with perfume, on himself), and the Prophet ﷺ tells him two things: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ (wash the perfume that is on you three times) and وَانْزِعْ عَنْكَ الْجُبَّةَ (take off the cloak). \"Simply told to remove it\" leaves out the order to wash, and in this narration the perfume is on the man, not the cloak. The point the line makes still holds: no fidyah is mentioned."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679",
+   "issue": "Minor. The English says \"Asma stoned before Fajr\". The Arabic says رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا (she stoned the Jamrah, then went back and prayed Subh in her lodging), and her servant says غَلَّسْنَا (we came in the last darkness). So she stoned before the Fajr prayer. The text does not say outright that it was before dawn, which is how the line uses it for the after-midnight view. That reading is the standard Shafi'i and Hanbali one, but the cited narration only implies it."
+  }
+ ],
+ "unsure": []
+}

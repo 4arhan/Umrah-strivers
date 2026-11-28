@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "18gh9vq", "what": "\"nyusiku mbili\" is not a standard plural of usiku and reads as made-up; changed to \"usiku mbili\" (with zi- agreement kept: ziwe za kupumzika)."},
+  {"h": "c25iwb", "what": "\"safari huanza moyoni, si uwanja wa ndege\" set a locative against a bare noun (\"begins in the heart, not the airport\"); made it parallel: \"si kwenye uwanja wa ndege\"."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

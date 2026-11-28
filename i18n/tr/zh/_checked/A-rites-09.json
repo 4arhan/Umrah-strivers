@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "rb44ic", "what": "In Aishah's quote, the English 'another tawaf [between Safa and Marwah]' had become 又做了一次［在赛法与麦尔维之间的］奔走. That puts 'sa'i' outside the brackets, as if the hadith said it. The Arabic says only طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى. The line now reads 又做了一次巡游［在赛法与麦尔维之间］, so the brackets mark the app's reading as the English does, matching the parallel quote myyqkc in B-quiz-03."},
+  {"h": "1u1xlbo", "what": "'Safiyyah (RA) got her period after it' was 在那之后来了月经. Placed right after the Dhuhr prayer, that reads as 'after that prayer or that day'. The point of the hadith is that she had already done the ifadah (قَالُوا إِنَّهَا قَدْ أَفَاضَتْ). It now says 在这次巡游之后来了月经."}
+ ],
+ "source_issues": [
+  {"h": "1pljfvj", "ref": "abudawud:1984", "issue": "The quotation marks make 'women do not shave, they trim' the Prophet's words. The Arabic is لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ: shaving is not required of women and only shortening is due from them. It does not say that women do not shave. The same hadith is rendered accurately in line 1cn3i7v ('Shaving is not a duty laid on women; only clipping the hair is incumbent on them'). The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "1atps9g", "what": "The refs show only bukhari:1736. Its Arabic records questions about rites done out of order (حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ, نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ) and the answer افْعَلْ وَلاَ حَرَجَ. It does not describe the Prophet's own order: stone, slaughter, shave, then go to the House. The line cites a second number ({2}, which data.js shows is Bukhari 1723), but that text is not in refs, so I could not check whether it supports the order. Please add bukhari:1723 to the refs."},
+  {"h": "mdk3xe", "what": "The only ref is ibnmajah:3062: Jabir's مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ. It does not contain this dua or the Ibn Abbas attribution. data.js credits the dua to al-Daraqutni (Ibn Abbas's own words), which is not in refs, so the dua's wording could not be checked against its source. The translation follows the English."},
+  {"h": "1koonia", "what": "The part sourced to Muslim 1218 is supported: at al-Mash'ar al-Haram the text says فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ. The wording credited to Ibn Mas'ud (Ibn Abi Shaybah) is not in refs and could not be checked."}
+ ]
+}

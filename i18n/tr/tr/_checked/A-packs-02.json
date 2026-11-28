@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "139elm0", "what": "Grammar changed the meaning: 'kapsadığında görüş birliği içindedir' says scholars agree *when* the ban covers a cap, hat, ghutra or cloth, not *that* it covers them. Now 'kapsadığı konusunda görüş birliği içindedir'."},
+  {"h": "4dzb9p", "what": "Broken conditional: 'kendinizi halsiz hissediyor veya başınız dönüyorsa' left 'hissediyor' with no person or condition. Now 'kendinizi halsiz hissediyorsanız ya da başınız dönüyorsa'."},
+  {"h": "ahham", "what": "The English says the cloth shaded him 'from the heat' (Muslim 1298 [b]: يَسْتُرُهُ مِنَ الْحَرِّ), but the translation said 'güneşten' (from the sun). Now 'sıcaktan', to match the English."},
+  {"h": "i8jfom", "what": "Dangling apposition: 'hemen su için, tercihen oral rehidrasyon solüsyonu:' had no verb for the second item. Now 'hemen su, tercihen de oral rehidrasyon solüsyonu için:'."}
+ ],
+ "source_issues": [
+  {"h": "4i39q3", "ref": "bukhari:1840", "issue": "Minor. The English says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic is ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ, so he moved his hands both forward and back, and the English gives only one direction. The translation stays faithful to the English ('önden arkaya')."}
+ ],
+ "unsure": [
+  {"h": "1fj8r93", "what": "'about {4} pm' is filled with 12:17. Following the term sheet's pm = öğleden sonra, it reads 'öğleden sonra yaklaşık 12.17'. That is correct but slightly odd for a time just after noon ('öğlen' would read more naturally). Left as the sheet prescribes."}
+ ]
+}

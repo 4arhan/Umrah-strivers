@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "itzjgs",
+   "what": "Quiz option began with a lowercase \"al-Yuhfa\" after the \"A.\" label. Capitalised to \"A. Al-Yuhfa\", matching the other quiz options and the same answer elsewhere (B-quiz-05 11j9y2t)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

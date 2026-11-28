@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1vy6429",
+   "what": "'one sa'i covers both for a Qarin' came out as 'un seul sa'y vaut pour les deux pour le qarin', with two 'pour' in a row that read as machine-made and made it unclear who it applies to. It now reads 'le qarin n'a besoin que d'un seul sa'y pour les deux'. The ruling and the 'majority' qualifier are unchanged. The other 64 lines were checked one by one against the English, the term sheet and the Arabic of each reference, and are right as they stand."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "The line says the Prophet ﷺ rested at al-Muhassab (al-Abtah) 'on the way into Makkah'. Aishah's narration says only «إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ ... يَعْنِي بِالأَبْطَحِ»: it was only a stopping place, used so that his departure (خُرُوجِهِ) would be easier. That supports 'a sunnah of convenience, not a rite'. But the text links the stop to his leaving, not to his going into Makkah, and it does not use the name al-Muhassab. The detail is not contradicted (other narrations have him going on to the House), but it is not in the cited text."
+  }
+ ],
+ "unsure": []
+}

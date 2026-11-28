@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 9,
+ "serious": [
+  {"h": "141bmsh", "what": "'encurte o cabelo no comprimento da ponta de um dedo' can be read as cutting the hair down TO a fingertip's length; the English means cutting a fingertip's length OFF. Now matches the same step title in A-rites-07: 'encurte o cabelo, cortando o comprimento da ponta de um dedo'."},
+  {"h": "8ye20q", "what": "Same ambiguity in the Hajj step for sisters (first tahallul). Fixed the same way, matching A-rites-07."},
+  {"h": "180bmbl", "what": "'em al-Muwatta' did not follow the term sheet (o Muwatta) or the identical citation chips in B-quiz-08 ('Ibn Umar no Muwatta'). Now 'Ibn Abbas no Muwatta (Hajj; mawquf, sahih)'."},
+  {"h": "18o3nu9", "what": "'Fase da jornada' / 'Minha jornada' (yr7xgf): everywhere else the pack calls the journey 'viagem' and its stages 'fases' ('a sua viagem em {1} fases', 'A sua viagem', 'Status da viagem'). Now 'Fase da viagem' and 'Minha viagem'."},
+  {"h": "37l3ch", "what": "'some graders weaken its chain' was 'alguns especialistas'. The same claim in the dua text (A-packs-03) says 'alguns avaliadores', which is also the exact sense of 'graders'. Fixed here and in the part zvxdc7."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

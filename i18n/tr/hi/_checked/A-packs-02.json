@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "4i39q3",
+   "ref": "bukhari:1840",
+   "issue": "Minor. The English says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic «ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ» says he moved them both forward and back (the published English also has both directions). data.js already reads 'moved his hands over it forward and back', so this batch line is out of date. The Hindi follows the batch English («आगे से पीछे की तरफ़») and needs updating when the line is extracted again."
+  },
+  {
+   "h": "1f4wlfa",
+   "ref": "bukhari:1751",
+   "issue": "Minor. 'Move a little ahead and out of the path' and 'step aside to the left, out of the path' are presented as what Ibn Umar did. The Arabic «ثُمَّ يَتَقَدَّمُ حَتَّى يُسْهِلَ» and «ثُمَّ يَأْخُذُ ذَاتَ الشِّمَالِ فَيَسْتَهِلُ» says he went forward, or to the left, until he reached level ground. 'Out of the path' is the app's own practical advice, not part of the narration."
+  },
+  {
+   "h": "7ujx4j",
+   "ref": "muslim:1296",
+   "issue": "Minor. The quoted words «هَكَذَا رَمَى الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ» are Bukhari 1748's. Muslim 1296 [d] has the same stance («وَجَعَلَ الْبَيْتَ عَنْ يَسَارِهِ وَمِنًى عَنْ يَمِينِهِ») but different words: «هَذَا مَقَامُ الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ» ('this is the standing-place of the one to whom Surat al-Baqarah was revealed'). The joint citation supports the event and the meaning, but the exact quoted wording is only in Bukhari."
+  }
+ ],
+ "unsure": []
+}

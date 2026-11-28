@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "b9beoo",
+   "what": "The cross-reference to another section gave its title as “不确定已投了几颗”, but that section is titled “不确定自己已经投了几颗” in the Chinese pack (A-ui-12), so a pilgrim could not find it. Now it quotes the title exactly."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

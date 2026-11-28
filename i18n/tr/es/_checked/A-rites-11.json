@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ikiaas",
+   "what": "'missing all the nights' was rendered 'por perder todas las noches' (literally 'for losing all the nights'), which reads oddly for not spending the nights in Mina; now 'si no pernoctas ninguna de las noches'. In the same line, 'consideran las noches sunna' became 'consideran sunna pernoctar esas noches', so it is clear that spending the nights is what they count as sunna."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. The Arabic says the perfume was on the man himself (أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he was told two things: wash it off three times and take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ). It does not call the cloak perfumed, and 'simply remove it' leaves out the washing. The point that no fidyah was ordered does hold, because the text names none. The man had not known the ruling. Nothing in the text says he forgot."
+  },
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "This hadith is cited for 'many contemporary scholars excuse all forgetting'. The man in it put on ihram while covered in perfume before the ruling had come (كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ). That is not knowing the ruling, not forgetting. The text names no fidyah, but it supports excusing forgetfulness only by analogy."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "The translation follows the English, but the English fiqh may be the wrong way round. The English says the relied-upon Hanbali view owes a dam for a single missed night in Mina, and another Hanbali view owes a mudd of food. As I recall the later Hanbali manuals (al-Iqna', al-Muntaha, Kashshaf al-Qina'), the relied-upon view is the same as for one hair: feeding one poor person, with a dam only for all the nights. This line cites no source, so I could not settle it here. Someone should check it against the Hanbali texts."
+  }
+ ]
+}

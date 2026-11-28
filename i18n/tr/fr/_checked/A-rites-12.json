@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "iuuqd7",
+   "what": "'Left before sunset?' had become the noun question 'Départ avant le coucher du soleil ?', which reads as a question about leaving now or later, not about having already left Arafat, and the dam rulings that follow depend on that. Now 'Vous avez quitté Arafat avant le coucher du soleil ?' (past tense, shows no gender)."
+  },
+  {
+   "h": "bqbg7x",
+   "what": "'Continuez à répéter' with no object is a calque: used on its own, French répéter means 'rehearse'. Now 'Continuez à la répéter jusqu'au coucher du soleil' (la = the dua of Arafat), which matches how the talbiya label 15oa0vm is written."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "iuuqd7",
+   "what": "The French follows the English. The English gives the Hanbali view as 'returning any time before Fajr removes it' (the dam for leaving Arafat early). Hanbali texts such as Zad al-Mustaqni' word it 'ودفع قبل الغروب ولم يعد قبله فعليه دم', where قبله means before sunset. Some Hanbalis accept a return during the night, so this may be a deliberate choice. The line cites no source, so the English could not be checked against one. Worth a look by whoever owns the English rulings."
+  }
+ ]
+}

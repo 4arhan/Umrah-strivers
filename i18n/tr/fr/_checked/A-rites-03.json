@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "jiilds", "what": "\"Les prières de quatre rak'as se prient en deux\" did not say two what (two parts?); the English says they are prayed as two rak'as. Now \"se font en deux rak'as\", as the parallel line in A-rites-08. \"quel avis suit votre groupe\" could be read as \"which view follows your group\"; now \"lequel de ces avis votre groupe suit\". \"est pour les voyageurs\" was unidiomatic; now \"concerne les voyageurs\", as in A-rites-08."},
+  {"h": "1g6636x", "what": "\"un tel résident prie aussi les deux chacune à son heure\" was ungrammatical (feminine chacune after the masculine Maghrib and Icha, with les deux hanging). Now \"prie aussi le Maghrib et l'Icha chacun à son heure\", the wording of the parallel line in A-rites-08."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "it6rqd", "what": "The English says the udhiyah is 'obligatory' for the Hanafis, and it is translated as obligatoire. In Hanafi terms the udhiyah is wajib, not fard, and the term sheet keeps obligatoire for fard and wajib apart for the Hanafis. No source is cited, so I kept the English's word; the English may want 'wajib' here."}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "c1lqog", "what": "Heading \"A jihad dos fracos\" made jihad feminine, while the body of the same card (1mf6jq3) and every other line in the pack (1k030yh, 1h4nxbk) say \"o jihad\". Now \"O jihad dos fracos\", so the heading and its text agree. The breadcrumb 1nlkvf (\"Aprender · A jihad dos fracos\", another batch) should be changed to match."},
+  {"h": "12rilp", "what": "There was a comma before the \"e\" that closes the list of what she does (\"as súplicas, e adia\"), which the term sheet does not allow. It is removed. \"se o voo for antes\" is now \"se o voo vier antes\", the wording already used for the same English in B-learn-04 (189lxxb). Meaning unchanged."}
+ ],
+ "source_issues": [
+  {"h": "12rilp", "ref": "bukhari:305", "issue": "The English cites Bukhari for \"delays tawaf — and the sa'i after it — until she is pure\", and the sa'i part is inside the bold text that the reference covers. The Arabic holds back only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». Sa'i is not named. Delaying it is a fiqh conclusion (sa'i must follow a tawaf), not words of this narration. Also, Aisha was already in ihram when her period began at Sarif («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), so this text does not itself show a menstruating woman entering ihram at the miqat. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "9ea2ik", "what": "\"Marcos e o que significam\": at the start of a heading, \"Marcos\" can be read for a moment as the man's name. \"Os marcos e o que significam\" would avoid that. I left it because the breadcrumb 9wjyk1 in another batch uses the same words, and both should change together if at all."},
+  {"h": "1fm2my2", "what": "\"Na prática:\" for the label \"Practical:\" is acceptable, but it can read as \"in effect\". \"Nota prática:\" is closer. I left it to match the breadcrumb k7od5p in another batch."}
+ ]
+}

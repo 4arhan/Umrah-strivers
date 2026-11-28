@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "88wcq8", "what": "Dua starter chip 'Guidance for family' was 'Guidée pour la famille': without an article 'Guidée' reads as the past participle 'guided (fem.)', not the noun. Now 'La guidée pour la famille'. The chip text goes into the pilgrim's dua list as typed, so it has to read as a topic."}
+ ],
+ "source_issues": [
+  {"h": "1mmlv99", "ref": "quran:37:102-107", "issue": "The title 'Ibrahim, Isma'il and the great sacrifice' names the son as Isma'il as a fact. The cited verses never name him: they say only يَٰبُنَيَّ ('O my son') and قَالَ يَٰٓأَبَتِ ٱفۡعَلۡ مَا تُؤۡمَرُ. Naming him is the view of most scholars, and the app's own story text says 'most scholars say it was Isma'il', so the title states as settled what the body qualifies. Minor."},
+  {"h": "1wkj4wp", "ref": "tirmidhi:877", "issue": "The title 'Young Muhammad ﷺ and the Black Stone' rests on the story of the Prophet ﷺ setting the Stone back when Quraysh rebuilt the Kaaba. The only cited text says just نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ (the Stone came down from Paradise, whiter than milk, and was blackened by the sins of the children of Adam). The episode comes from the seerah of Ibn Hisham, which the story's src names but refs does not carry. Minor: a missing reference, not a wrong one."}
+ ],
+ "unsure": [
+  {"h": "1adcxfz", "what": "'Sultanah' is written 'Soultana' here, following term-sheet note 1(d) (ou for u). B-places-02 and B-places-03 write the same Madinah district 'Sultana'. The term sheet has no entry for it, so the pack spells it two ways; one of them should be changed to match."},
+  {"h": "o04hpv", "what": "'Read the ruling' = 'Lire la règle' matches the pack's 'Règles du Hajj'. But the button appears only on the menstruation sheet, right next to 'règles' (period), so a reader could stumble. 'Lire le statut juridique' would avoid that. Kept for consistency."}
+ ]
+}

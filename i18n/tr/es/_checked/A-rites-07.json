@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1lovbda",
+   "what": "The sentence about a bus stuck inside Mina's boundary was recast as 'Si te quedas atascado ... te excusan', which makes the reader's own adjective masculine where the term sheet asks for wording that shows no gender, and differs from the same sentence already shipped in A-rites-03. It now reads 'Si el autobús en el que sales se queda atascado dentro del límite, la mayor parte de los sabios lo consideran una excusa válida', which keeps 'most scholars' and the excuse."
+  },
+  {
+   "h": "v5jvqz",
+   "what": "The hadith «ماء زمزم لما شرب له» was given as «... para aquello por lo que se bebe», but the purpose in لِمَا ... لَهُ is rendered «para aquello para lo que se bebe» in most Spanish lines (A-rites-03, A-rites-09, A-ui-04, B-learn-06). It now uses the same wording so the quoted hadith reads the same everywhere."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "The English calls the stop at al-Muhassab 'a sunnah of convenience'. Aisha's words are «إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ»: it was ONLY (إِنَّمَا) a place where he stopped, to make his DEPARTURE (خُرُوجِهِ) easier. She does not call it a sunnah, and إِنَّمَا argues against treating it as one. The reason she gives is his leaving, not 'the way into Makkah'. 'Not a rite' is supported; 'sunnah' and 'on the way into Makkah' are not in this text. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

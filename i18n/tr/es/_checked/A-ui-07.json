@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "28uep3", "what": "The Arafah dua counter: 'Toca después de cada una' could be read as tapping after each of the pilgrim's own duas, which would make the count wrong; now 'Toca cada vez que la digas'. 'Dilo' did not agree with la dua (feminine), now 'Dila'; the colloquial 'entre medias' became 'intercalando tus propias duas'."},
+  {"h": "1lyzm80", "what": "'Informar de una corrección' reads as announcing a correction that was already made; the button opens a mail asking what should be corrected, so it is now 'Proponer una corrección'."},
+  {"h": "9s08zv", "what": "'Vuelve a encontrarlo en…' was an unnatural command; it is now 'Lo encontrarás de nuevo en Más▶Ajustes▶Novedades.'"}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

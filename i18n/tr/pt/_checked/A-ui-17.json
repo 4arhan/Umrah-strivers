@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1diclsw",
+   "what": "Women's trim read 'encurte o cabelo no comprimento da ponta de um dedo', which in Portuguese reads as 'cut the hair down to a fingertip's length' (the length left), not 'cut off a fingertip's length'. A woman could cut off almost all her hair. Now 'encurte o cabelo, cortando o comprimento da ponta de um dedo', the wording the rest of the pack uses (A-rites-07, A-ui-12)."
+  },
+  {
+   "h": "ds9nm1",
+   "what": "The same ambiguity in the post-sa'i toast ('as mulheres encurtam o cabelo no comprimento da ponta de um dedo'). Now 'encurtam o cabelo, cortando o comprimento da ponta de um dedo'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "162b17p",
+   "what": "Cites Muslim 2733, and refs returns no text for that number, so the angel's words 'Amin, and for you the same' (as remembered: آمين ولك بمثل) could not be checked against the Arabic. The translation follows the English and matches A-plan-02 91bqug."
+  },
+  {
+   "h": "1dfq7e4",
+   "what": "The English line has a 🕋 icon that i18n.js drops, and the translated line replaces the whole run, so the icon is lost. The translator wrote 'o ícone da Caaba' so the sentence still makes sense. I kept that because it matches what the English shows, but it is words the English text does not have."
+  }
+ ]
+}

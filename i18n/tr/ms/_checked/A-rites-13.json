@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "81e7hz",
+   "what": "The Malay matches the English and the wording already used in A-rites-01 and A-rites-11. The doubt is about the English, which cites no source: it says the relied-upon Hanbali view for missing a single Mina night is a dam, with a mudd as the other view. As far as I recall, the Hanbali manuals (al-Muntaha, al-Iqna') give 'ما في حلق شعرة', food for one poor person, for one night, and a dam only for all three. That would reverse the two views. A Hanbali reference should be checked."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same English text as 81e7hz, without the 'Missed it?' label, so it has the same doubt about the Hanbali relied-upon view for a single missed night (dam versus food for one poor person). The translation follows the English faithfully."
+  }
+ ]
+}

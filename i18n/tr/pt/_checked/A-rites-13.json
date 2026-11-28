@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "81e7hz", "what": "'quem deixa de pernoitar todas as noites deve um dam' can be read as 'whoever does not spend every night (i.e. misses any night) owes a dam', which turns the majority's rule for missing all the nights into one for missing a single night. Now 'quem não pernoita em nenhuma das noites deve um dam'."},
+  {"h": "1dhyag1", "what": "Same scope-of-negation ambiguity as 81e7hz in the HAJJ_RITES.miss copy of the line; fixed the same way so the two stay identical."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1dhyag1", "what": "The translation follows the English faithfully. The line has no refs, so I could not check the English's fiqh from a source: it says that in the Hanbali relied-upon view missing a single night owes a dam, with a mudd as the other Hanbali view. Later Hanbali manuals are commonly read as giving the amount due for one hair (feeding one poor person, a mudd) for one missed night of Mina and a dam only for all of them. If that reading is right, the two views are the wrong way round. A scholar should look at this. The same applies to 81e7hz."}
+ ]
+}

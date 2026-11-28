@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "nevfin", "what": "Added a detail the English does not have: 'were only held up' became 'got stuck on the way' (रास्ते में अटक गए थे), which narrows who the scholars excuse to those already on the road. Now बस अटक गए थे."},
+  {"h": "15bdee1", "what": "'so the three days are made up later' was ये तीन रोज़े बाद में क़ज़ा होंगे; in common usage रोज़े क़ज़ा होना means the fasts are missed, so the line could read as 'these fasts will be missed later'. Now इन तीन रोज़ों की क़ज़ा बाद में होती है."},
+  {"h": "1b6gku2", "what": "'Hanafis allow before midday only on the {1}th' left out what is allowed (ज़वाल से पहले की इजाज़त); now ज़वाल से पहले रमी की इजाज़त. The Maliki clause had a broken word order (मालिकी, जो ख़ुद न जा सके उस पर दम भी लाज़िम कहते हैं); now मालिकी यह भी कहते हैं कि जो ख़ुद न जा सके, उस पर दम लाज़िम है, as in 1ojd89t."},
+  {"h": "188wgbm", "what": "Same broken Maliki clause as 1b6gku2; rewritten the same way so that 'Malikis add a dam for the one unable' reads plainly."}
+ ],
+ "source_issues": [
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "The English cites Bukhari {2} for 'many contemporary scholars excuse all forgetting'. The hadith is about a man who did not know the ruling and asked: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ». He was told only «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». The text does not mention forgetting (no نسي), a fidyah, nails, niqab or gloves. Excusing someone who did not know is inferred because no fidyah was ordered. Excusing someone who forgot is an analogy, not the text."},
+  {"h": "fj65oi", "ref": "bukhari:1536", "issue": "The English cites Bukhari {1} for 'nothing is owed for forgetting or not knowing'. The hadith supports at most the 'not knowing' half, and only by its silence: after «اغْسِلِ الطِّيبَ … وَانْزِعْ عَنْكَ الْجُبَّةَ» no fidyah is ordered. Forgetting does not appear in the text."}
+ ],
+ "unsure": []
+}

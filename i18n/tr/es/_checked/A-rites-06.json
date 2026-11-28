@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "dj4t6h", "what": "Book title left in English spelling: 'Mukhtasar Khalil' (مختصر خليل). The term sheet applies kh (خ) = j to every name not in the sheet (Khalid = Jalid), so it is 'Mujtasar Jalil', as Spanish Maliki texts write it."},
+  {"h": "1wz7q3p", "what": "Same book title, 'Mukhtasar Khalil', corrected to 'Mujtasar Jalil' (kh = j under the term sheet's transliteration rule)."}
+ ],
+ "source_issues": [
+  {"h": "yi3swj", "ref": "muslim:1218, quran:2:198", "issue": "The heading also names 'the takbir of tashriq', but both cited texts speak only of al-Mash'ar al-Haram: Muslim 1218 'حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ', Quran 2:198 'فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ'. Nothing about a takbir on the days of tashriq (أيام التشريق) is in either, so that half of the card has no cited source."},
+  {"h": "lgndrn", "ref": "muslim:1232", "issue": "The line gives the wording 'Labbayk Allahumma 'Umrah', but the cited text has only the combined wording from Anas, 'لَبَّيْكَ عُمْرَةً وَحَجًّا', with no اللَّهُمَّ and no wording for Umrah on its own."},
+  {"h": "1h5q9ft", "ref": "muslim:1232", "issue": "The line gives the wording 'Labbayk Allahumma Hajjan', but the cited text has only 'لَبَّيْكَ عُمْرَةً وَحَجًّا' (Anas) and Ibn Umar's report 'لَبَّى بِالْحَجِّ وَحْدَهُ' / 'أَهْلَلْنَا بِالْحَجِّ', which say he made talbiyah for Hajj alone but do not give the words 'لَبَّيْكَ اللَّهُمَّ حَجًّا'."}
+ ],
+ "unsure": [
+  {"h": "dj4t6h", "what": "Changed 'Mukhtasar Khalil' to 'Mujtasar Jalil' (also in 1wz7q3p) to follow the transliteration rule. A-ui-05 still has 'Mukhtasar Khalil', so whoever checks that batch should use the same form; consider adding the title to the term sheet."},
+  {"h": "1ft2on3", "what": "'Me he perdido — por favor, ayúdame' uses tú with the stranger who reads the lost screen. The term sheet rules out usted, so I left it, but a native editor may want a form with no address at all (e.g. 'por favor, ayuda')."}
+ ]
+}

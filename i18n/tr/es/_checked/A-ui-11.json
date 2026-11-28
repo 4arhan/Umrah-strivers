@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "eionq",
+   "what": "The Asr setting note read «Sombra de una vez la longitud (estándar) o de dos (hanafí)», which is not grammatical Spanish and does not say clearly that the shadow equals the object's length (standard) or twice it (Hanafi). Now: «Sombra igual a la longitud del objeto (estándar) o al doble (hanafí)»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

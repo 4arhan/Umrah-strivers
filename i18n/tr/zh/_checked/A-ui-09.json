@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "i1c5dc", "what": "'Young Muhammad ﷺ' was rendered 少年穆罕默德ﷺ (an adolescent boy). The story is the rebuilding of the Kaaba before prophethood, when he was a grown man; changed to 青年穆罕默德ﷺ, the form the same title already has in A-ui-06 (1wkj4wp). The same 少年 still stands in B-learn-06 (1gqnoet), outside this batch."},
+  {"h": "jqgtxc", "what": "Same error in 'The Black Stone & the young Muhammad ﷺ': 少年 changed to 青年 (黑石与青年穆罕默德ﷺ)."}
+ ],
+ "source_issues": [
+  {"h": "1ak8vwh", "ref": "ibnmajah:1412", "issue": "The heading 'Masjid Quba — an Umrah every visit' says that every visit is an Umrah. The Arabic gives the reward only to someone who purifies at home and then prays there, and it gives a reward like that of an Umrah, not an Umrah itself: مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ، فَصَلَّى فِيهِ صَلاَةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ. The card body quotes the hadith correctly. The Chinese heading (每次到访都如同一次副朝, 'each visit is like an Umrah') was left as it is because it does not present the visit as an actual Umrah."}
+ ],
+ "unsure": []
+}

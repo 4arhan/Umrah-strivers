@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "v50fn8", "what": "The question opened with a bare verb ('Menunaikan kedua-dua solat itu secara berasingan atau pada waktu Asar?'), which can be read as telling the pilgrim to pray Dhuhr and Asr separately or at Asr time. The English asks about something already done ('Prayed them separately...?'), so 'Sudah' was added, as in the Maghrib line qpdhjl and in A-rites-05."},
+  {"h": "6obl4k", "what": "'Cara yang disuruh oleh Nabi ﷺ kepada para sahabat' is ungrammatical, because menyuruh takes the person as its object. It now reads 'Cara yang diperintahkan oleh Nabi ﷺ kepada para sahabat Baginda...', which matches the command in Bukhari 1572 (اجْعَلُوا إِهْلاَلَكُمْ بِالْحَجِّ عُمْرَةً إِلاَّ مَنْ قَلَّدَ الْهَدْىَ)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

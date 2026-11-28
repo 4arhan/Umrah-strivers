@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1wkj4wp", "what": "'Young Muhammad ﷺ' was 少年穆罕默德, which a Chinese reader takes as a boy of about twelve to sixteen. The story is the Black Stone being set back during the rebuilding of the Kaaba, before prophethood, when he was a grown man (about thirty-five in the seerah). It now says 青年穆罕默德ﷺ与黑石. A-ui-09 i1c5dc ('Kids story · Young Muhammad ﷺ and the Black Stone') still has 少年 and should be changed to match."},
+  {"h": "sc0ajx", "what": "测验您所处的这一天 ('quiz the day you are located in') did not read as natural Chinese for a button. The button quizzes the rites of the current day of Hajj (hajjDay() in app.js), so it now says 测验当天的内容."},
+  {"h": "1l18b6e", "what": "测验朝觐的各个日子 ('quiz the various days of Hajj') was unnatural Chinese. It now says 测验朝觐各日的内容, which matches sc0ajx."}
+ ],
+ "source_issues": [
+  {"h": "1mmlv99", "ref": "quran:37:102-107", "issue": "The title 'Ibrahim, Isma'il and the great sacrifice' names Isma'il as the son. The cited verses never name him: they only say يَٰبُنَيَّ ('O my son') and وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمࣲ. The story's own text says 'most scholars say it was Isma'il', so the title states as fact what the body gives as the majority view. This is a minor point; the translation follows the English."},
+  {"h": "1wkj4wp", "ref": "tirmidhi:877", "issue": "The only cited hadith says نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ. It says nothing about the young Muhammad ﷺ or about setting the Stone in place. That episode comes from the seerah of Ibn Hisham, which the story's src names but refs does not include. The gap is in refs, not an error in the English."}
+ ],
+ "unsure": [
+  {"h": "1c9aubr", "what": "The app name 'Life with Allah' was given as Life with Allah（与真主同在）. The added gloss is needed because the checker refuses a Latin-only line over 14 characters. I could not confirm that the app has an established Chinese name, so the gloss may not match what pilgrims would search for."}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "47m3a1",
+   "what": "\"la fidya est due ... dès qu'elle atteint le seuil propre à chaque école\": the pronoun elle pointed to the fidya, so the line said the fidya reaches the threshold. The English means the violation reaches each school's threshold. Changed to \"dès que la violation atteint le seuil fixé par chacune\"."
+  },
+  {
+   "h": "47m3a1",
+   "what": "The list of deliberate violations had a group of people (\"hommes qui se couvrent la tête ...\") where it should have had acts, and the threshold amounts read as machine-made (\"par cheveu en dessous de trois cheveux\", \"en dessous d'un quart de la tête\"). Rewritten as \"et pour les hommes, tête couverte ou vêtements cousus\" and \"pour moins de trois cheveux\" / \"pour moins d'un quart de la tête\". The meaning and the weight of the ruling are unchanged."
+  },
+  {
+   "h": "u3rf7y",
+   "what": "The transliteration kashaf did not follow the sheet's sh = ch rule for Arabic words. Changed to kachaf, so a French reader says it the right way."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says \"a man in a perfumed cloak was simply told to remove it\". The Arabic says the man was himself smeared with perfume (\"أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ\"), not that the cloak was perfumed. He was told to do two things: wash the perfume off three times and take off the jubbah (\"اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ\"). The point being made still holds, since no fidyah is mentioned. But \"perfumed cloak\" and \"simply told to remove it\" do not match the text. The French follows the English."
+  }
+ ],
+ "unsure": []
+}

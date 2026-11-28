@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "fj65oi", "what": "The fidyah list read 'memberi makan {3} orang miskin atau seekor kambing', which a Malay reader can take as 'feed six poor people or one sheep'. The third option is sacrificing the sheep (Bukhari 1814: أَوِ انْسُكْ بِشَاةٍ). Changed it to 'atau menyembelih seekor kambing', the way Malay fiqh books state it."},
+  {"h": "cpplf6", "what": "Same ambiguity in the women's version of the fidyah list ('memberi makan {4} orang miskin atau seekor kambing'). Changed it to 'atau menyembelih seekor kambing'."},
+  {"h": "1b6gku2", "what": "'mazhab Hanafi membenarkan sebelum gelincir matahari' had no object ('allow before midday'). Changed it to 'membenarkan lontaran sebelum gelincir matahari'. Also, 'masih ada hari yang belum dilontar' ('a day that has not been stoned') became 'masih ada lontaran bagi mana-mana hari yang belum dilakukan'."},
+  {"h": "vfhvyp", "what": "'Jika pakej anda berkeras supaya anda membayarnya' has an inanimate package 'insisting', which does not read naturally in Malay. Changed it to 'Jika pakej anda tetap mengenakan bayaran untuk hadyu' (if your package still charges for a hady)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

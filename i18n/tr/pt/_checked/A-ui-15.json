@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "vm20ow", "what": "Badge requirement 'Quran on {3} days' was 'Alcorão em {3} dias', which reads as finishing the Quran within that many days; now '{3} dias com Alcorão', matching the badge description elsewhere in the pack."},
+  {"h": "3dw8ms", "what": "'{1} de {2} níveis aprovados' read as levels being approved; now 'Passou em {1} de {2} níveis', matching 'Passou em {1}/{2}' elsewhere."},
+  {"h": "1pesmi9", "what": "Badge name written 'Mestre do Quiz'; the badge is 'Mestre do quiz' everywhere else, so a screen reader user heard two different names."},
+  {"h": "pk6gj0", "what": "'para o cartão para o motorista' repeated 'para o' and read as machine-made; now 'usado no cartão para o motorista'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

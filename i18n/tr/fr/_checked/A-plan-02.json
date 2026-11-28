@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "l9sjed",
+   "what": "The comma in « Le plus grand acte surérogatoire, possible seulement à La Mecque » made the line say that nafl tawaf is the greatest voluntary act of all, which is a stronger claim than the English (the greatest voluntary act that can only be done in Makkah). Now « Le plus grand des actes surérogatoires propres à La Mecque »."
+  },
+  {
+   "h": "1sfka0j",
+   "what": "« les check-lists le suivent » read as 'come after it'. The English means the steps, duas and checklists adapt to the chosen Hajj type: now « s'y adaptent ». The word order « sait lequel votre forfait prévoit » was also put right (« sait lequel prévoit votre forfait »)."
+  },
+  {
+   "h": "9syubp",
+   "what": "« Mise de l'ihram essayée à la maison » was an unnatural, machine-like nominalisation and only said 'tried', not 'practised'. Now « Je me suis exercé à mettre l'ihram à la maison (hommes) », the first-person style the other daily and prep checklist items use."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation 'completes the whole night', which reads as Fajr adding the other half to Isha's half. The wording in Muslim 656 makes Fajr in congregation equal to the whole night by itself: 'وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ' ('as if he prayed the whole night'). The combined reading matches the Abu Dawud and Tirmidhi wording ('ومن صلى العشاء والفجر في جماعة كان كقيام ليلة'), which is not the text cited here. The first half fits the Arabic: 'فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ'. The French follows the English (« complète la nuit entière »)."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The line cites the verse for both Tamattu' and Qiran pilgrims owing a sacrifice. The verse names only tamattu': 'فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ'. The qarin's hady comes from the majority of scholars reading tamattu' broadly, together with the Sunnah. Another line in the app says this outright ('Quran {1} applies to both according to the majority'). This line has no such qualifier. The verse also limits the duty to 'ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ', and the line leaves that out. The French follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "91bqug",
+   "what": "Cites muslim:2733, but refs returned no text for it, so I could not check the angel's words 'Amin, and for you the same' against the Arabic. The well-known wording is 'آمين ولك بمثل', and the French « Amin, et à toi de même » fits it, but I have not checked it against the cited text."
+  }
+ ]
+}

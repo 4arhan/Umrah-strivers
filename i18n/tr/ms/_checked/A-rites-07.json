@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "13mckqq",
+   "what": "\"your body is carrying you through five days of worship\" was a word-for-word calque (\"tubuh anda sedang membawa anda melalui lima hari ibadah\") that reads as machine-made in Malay; now \"tubuh andalah yang membawa anda sepanjang lima hari ibadah\". Meaning, the Bukhari 1655 reference (two rakahs in Mina) and the four-rakah qualifier were already right."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "The English calls the halt at al-Muhassab (al-Abtah) \"a sunnah of convenience\" and cites Bukhari 1765 for a rest \"on the way into Makkah\". The cited text is Aishah saying إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ: it was only (إِنَّمَا) a stopping place, used so that his departure (لِخُرُوجِهِ) would be easier. She does not call it a sunnah; her إِنَّمَا plays down any rite. The reason she gives is his departure, not a rest on the way into Makkah. The current data.js already words this differently (\"a stop 'to make his departure easier' (Bukhari 1765): not a rite, though most scholars count stopping there as recommended\", with Bukhari 1764 cited for the stop), so this batch line is stale and should be re-extracted. The translation stays faithful to the batch English."
+  }
+ ],
+ "unsure": []
+}

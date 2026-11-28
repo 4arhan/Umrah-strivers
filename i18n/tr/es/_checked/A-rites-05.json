@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "u9fi2q", "what": "'rode on to the House' was «siguió montado hasta la Casa» (kept riding), which says he never dismounted. Muslim 1218 has «ثُمَّ رَكِبَ ... فَأَفَاضَ إِلَى الْبَيْتِ»: he mounted after slaughtering and eating, then went on to the House. Now «sacrificó y luego se dirigió montado a la Casa»."},
+  {"h": "1utcsb0", "what": "'Breaking the fast is better' was «Lo mejor es no ayunar» (it is best), which makes a comparison into a superlative. Now «Es mejor no ayunar», as the term sheet gives better = mejor."},
+  {"h": "1jkvsmg", "what": "«Además de después de las oraciones, puedes decirlo…» was clumsy and read like a machine. Now «Puedes decirlo no solo después de las oraciones, sino en cualquier momento de estos días», with the same meaning and the same weight ('you may' = puedes)."}
+ ],
+ "source_issues": [
+  {"h": "1a9dxde", "ref": "quran:2:196", "issue": "The English cites the verse for a hady owed by a pilgrim doing Tamattu' or Qiran. The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». Qiran is included by the jurists, who read tamattu' in its wider sense, and by the Sunnah, not by the words of the verse. Also, «وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ» says 'when you return'. 'When you are home' is one school's reading of it. This is a minor point. The Spanish follows the English."}
+ ],
+ "unsure": [
+  {"h": "1edt9v", "what": "The line says the prayers at Mina were shortened to two (Bukhari 1653, 1655, 1656; Muslim 1218). Refs shows text for only Bukhari 1653 («أَيْنَ صَلَّى الظُّهْرَ وَالْعَصْرَ يَوْمَ التَّرْوِيَةِ قَالَ بِمِنًى») and Muslim 1218 («فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ»). Neither mentions shortening. Bukhari 1655 and 1656 are not in refs, so the shortening could not be checked against the Arabic. The Spanish follows the English."},
+  {"h": "1kt30y9", "what": "'each shortened to two rakahs' sits right after (Jabir, Muslim {1}). The Arabic of Muslim 1218 («ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا») gives no number of rakahs, and neither does Bukhari 1662. The phrase stands outside the citation, so it is not listed as a source issue. The Spanish keeps the English order."},
+  {"h": "svl35c", "what": "This line has no refs. The takbir wording attributed to Ibn Mas'ud in Ibn Abi Shaybah's al-Musannaf, and the editor's sahih grading, could not be checked. The Spanish translates the English as it stands."}
+ ]
+}

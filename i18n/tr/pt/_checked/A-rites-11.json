@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1t8q77z",
+   "what": "The make-up order for a missed Day of Sacrifice stoning said 'primeiro as de hoje' (plural, 'today's jamarat first'), though that day has only one stoning, at Jamrat al-Aqabah. Changed to 'primeiro o apedrejamento de hoje, na ordem'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "The line cites this hadith for 'many contemporary scholars excuse all forgetting'. The narration never mentions forgetting (no نسي or نسيان). A man asks about one who entered ihram while perfumed: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», which describes someone who did not know the ruling. He is told «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ», and no fidyah is mentioned. The text bears on not knowing, and only on perfume and clothing. Extending it to forgetting, and to nails, niqab or gloves, is the scholars' analogy, not what the text says."
+  },
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «الطِّيبَ الَّذِي بِكَ»), and nothing says the cloak was perfumed. He was given two commands, «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ»: wash the perfume off three times and take off the jubbah. So 'simply told to remove it' leaves out the washing. The line's point still holds: no fidyah was ordered."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "The translation follows the English. The English says the Hanbalis' relied-upon view for one missed night of Mina is a dam, and gives a mudd of food as 'another Hanbali view'. As I recall the later Hanbali manuals (al-Iqna', al-Muntaha, Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة), the relied-upon view for one night is feeding one poor person, and a dam is owed only for all the nights. If so, the English has the two views the wrong way round. The line has no refs, so the sources cannot settle it. A fiqh editor should check the English."
+  }
+ ]
+}

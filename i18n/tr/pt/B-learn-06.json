@@ -23,7 +23,10 @@
  "gjat01": "Os cinco dias do Hajj em resumo",
  "2kzv1n": "O hady — quem o deve e como pagá-lo",
  "9rzn79": "Os três tipos de Hajj — e qual escolher",
- "thqrje": {"one": "O {1} miqat — onde começa o ihram", "other": "Os {1} miqat — onde começa o ihram"},
+ "thqrje": {
+  "one": "O {1} miqat — onde começa o ihram",
+  "other": "Os {1} miqat — onde começa o ihram"
+ },
  "cr66jg": "Transporte em detalhe: trens, ônibus, táxis",
  "sv10cv": "Transporte em detalhe: trens, ônibus, táxis, a pé",
  "198s15t": "Seu acampamento em Mina e os limites de Arafat, Muzdalifa e Mina",
@@ -35,7 +38,10 @@
  "kkm04z": "A Rawdah — um jardim do Paraíso",
  "1odrzo6": "A virtude de viver e morrer lá",
  "15575jc": "Uhud e os mártires",
- "1wfmej8": {"one": "{1} oração — Mesquita do Profeta", "other": "{1} orações — Mesquita do Profeta"},
+ "1wfmej8": {
+  "one": "{1} oração — Mesquita do Profeta",
+  "other": "{1} orações — Mesquita do Profeta"
+ },
  "1vcnf4l": "O raml e o idtiba são obrigatórios?",
  "povotm": "Posso fazer mais de uma Umrah na mesma viagem?",
  "1jvf0w8": "Posso fazer a Umrah em nome de outra pessoa?",
@@ -74,11 +80,14 @@
  "vgphyk": "Afasta a pobreza",
  "1oj8d66": "Meca — a terra mais amada",
  "1ehs3qs": "As quatro Umrah do próprio Profeta ﷺ",
- "c1lqog": "A jihad dos fracos",
+ "c1lqog": "O jihad dos fracos",
  "14n22er": "A recompensa do tawaf",
  "1gzkmwb": "A Umrah e o Hajj apagam os pecados",
  "14n0yx0": "Você é hóspede de Allah",
  "16z4wyk": "Zamzam — água abençoada",
- "sxnlsw": {"one": "{1} oração — a matemática do Haram", "other": "{1} orações — a matemática do Haram"},
- "12rilp": "Ela entra em ihram no miqat como todos (o ihram não exige pureza), continua com a talbiyah, o dhikr e as súplicas, e <1>adia o tawaf — e o sa'i que vem depois dele — até ficar pura</1> (Bukhari {1}). Orientação completa, incluindo o tawaf de despedida e o que fazer se o voo for antes: <2>Veja \"Para as irmãs\"</2>."
+ "sxnlsw": {
+  "one": "{1} oração — a matemática do Haram",
+  "other": "{1} orações — a matemática do Haram"
+ },
+ "12rilp": "Ela entra em ihram no miqat como todos (o ihram não exige pureza), continua com a talbiyah, o dhikr e as súplicas e <1>adia o tawaf — e o sa'i que vem depois dele — até ficar pura</1> (Bukhari {1}). Orientação completa, incluindo o tawaf de despedida e o que fazer se o voo vier antes: <2>Veja \"Para as irmãs\"</2>."
 }

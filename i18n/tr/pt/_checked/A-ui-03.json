@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "3dqkqn",
+   "what": "\"Toque em iniciar\" named the Start button in lowercase with no quotation marks, so it read as an ordinary verb (\"tap on to start\"). The term sheet puts a button name inside a sentence in double quotes: now 'Toque em \"Iniciar\"'. This is a style fix. No meaning changed."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "drloe2",
+   "ref": "bukhari:1773",
+   "issue": "The line follows the quoted hadith with '— minor sins; major sins need sincere tawbah', as if explaining what it covers. The Arabic sets no limit: الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا ('an expiation for what is between them'). Limiting it to minor sins is how most scholars explain it, drawing on other texts. It is not in the cited text, and the line does not say it is the scholars' explanation. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

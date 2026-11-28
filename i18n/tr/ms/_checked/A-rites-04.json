@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "18quxyb",
+   "what": "\"kebanyakan ulama membenarkan mereka yang tidak sempat untuk melontar pada waktu malam\" can be read as a permission for those who did not manage to stone at night, the reverse of the English. Rewritten as \"kebanyakan ulama membenarkan lontaran pada waktu malam bagi mereka yang tidak sempat\" (most scholars allow stoning at night for those who could not make it)."
+  },
+  {
+   "h": "8iupr6",
+   "what": "\"membebaskan lebih ramai orang daripada neraka\" puts comparative daripada (than) beside lebih, so it reads as \"more people than the Fire\". Changed to \"dari neraka\" (from the Fire, a place, as the term sheet's rule for dari and daripada asks)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "The line cites this hadith for \"Shafi'is and Hanbalis allow the stoning from after midnight\". The Arabic does not mention midnight. Asma' leaves Muzdalifah once the moon has set (هَلْ غَابَ الْقَمَرُ ... فَارْتَحِلُوا), stones the jamrah, then prays Subh (فَصَلَّتِ الصُّبْحَ). The permission it reports is for women in howdahs (أَذِنَ لِلظُّعُنِ). So it supports the weak stoning before Fajr after moonset. The 'after midnight' threshold is the schools' inference, not the text."
+  }
+ ],
+ "unsure": []
+}

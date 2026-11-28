@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1ecs6gc", "what": "'क़ैंची' put a nukta on कैंची, which Hindi writes without one (the term sheet keeps the nukta off ordinary Hindi words). The same item's label (5n5mld) already says कैंची. Now कैंची."},
+  {"h": "1n2nkyf", "what": "'ORS' was left in Latin letters inside the Hindi line. Every other line in the pack writes ओआरएस, and the term sheet keeps Latin only for Miqah, Nusuk, Adahi and web addresses. Now ओआरएस."},
+  {"h": "l0tpo4", "what": "The text called the stroller 'बच्चा गाड़ी', but the label it explains (tke2hu) asks 'स्ट्रोलर या बेबी कैरियर?'. Now स्ट्रोलर throughout, so the explanation names what the label names."},
+  {"h": "18ry7lo", "what": "The umbrella was 'छाता' while the item's label (x3tann) and most of the pack say छतरी. Now 'हल्की छतरी काम आती है', with the agreement changed to match."},
+  {"h": "4wfz2l", "what": "'छाता' became 'छतरी' to match the item's label ('टोपी या छतरी') and the rest of the pack."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

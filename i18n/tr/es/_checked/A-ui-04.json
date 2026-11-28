@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1azt0jt",
+   "what": "The button name in quotes was «Registrar Umra completada», which does not match the Spanish label the pilgrim actually sees (A-ui-03 1rcchbd: «Registrar la Umra completada y reiniciar»). Changed it to «Registrar la Umra completada» so the pilgrim can find the button."
+  },
+  {
+   "h": "xtpx5j",
+   "what": "\"wall by wall\" was translated as \"pared a pared\", which reads in Spanish as \"wall to wall\" (de pared a pared). Changed it to \"pared tras pared\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

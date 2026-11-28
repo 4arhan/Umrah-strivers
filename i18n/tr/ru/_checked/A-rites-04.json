@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "9nszfe",
+   "what": "The heading 'The sunnah order: rami→hady→halq→tawaf al-ifadah' read 'Сунна — такой порядок: …' ('The sunnah is this kind of order'). That is awkward for a heading. Now 'Порядок по Сунне: …', with the sheet's 'по Сунне'; the arrows and terms are unchanged."
+  },
+  {
+   "h": "8iupr6",
+   "what": "'with your own duas between' was 'перемежая своими дуа'. The verb перемежать needs an object, so the phrase was ungrammatical. Now 'перемежая его своими дуа' (его = the dua of Arafah)."
+  },
+  {
+   "h": "85dd44",
+   "what": "'then face the qibla and make dhikr and dua' was 'повернитесь к кибле и поминайте Аллаха и делайте дуа', a chain of three verbs joined by и that reads as machine-made. Now 'повернитесь к кибле, поминайте Аллаха и делайте дуа'. The meaning is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "The line cites this narration for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak who left Muzdalifah early'. The Arabic does not mention midnight. Asma' waits until the moon has set ('هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا'), stones ('حَتَّى رَمَتِ الْجَمْرَةَ'), and then prays Subh at her lodging ('ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا'). The permission she reports is for the women in litters ('إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ'), not for 'the weak' in general. The text supports stoning before Fajr after moonset. The midnight cut-off and the wider group are the schools' reading, not the narration's wording. The Russian follows the English as written ('уже после полуночи (аль-Бухари, {2})')."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "8iupr6",
+   "what": "The line quotes a hadith in quotation marks with only '(Sahih Muslim)' and has no refs entry, so the Russian «нет дня, в который Аллах освобождал бы от Огня больше людей, чем в день Арафа» could be checked only against the English. From memory it is Muslim 1348 ('مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ'), which has عبدًا (a servant) where the English has 'people'. The two match in substance. Adding the ref would let the line be checked properly."
+  },
+  {
+   "h": "9nszfe",
+   "what": "The line quotes the Prophet ﷺ answering \"no harm\" («Нет ничего страшного») but has no refs entry, so the quotation could not be checked against an Arabic text. From memory, Bukhari 1736 reads 'فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَيْءٍ قُدِّمَ وَلَا أُخِّرَ إِلَّا قَالَ افْعَلْ وَلَا حَرَجَ', so the full answer was 'do it, no harm'. The English is a fair summary of that."
+  }
+ ]
+}

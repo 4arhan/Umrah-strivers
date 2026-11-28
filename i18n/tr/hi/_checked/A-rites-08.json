@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1nmv08",
+   "ref": "bukhari:1679",
+   "issue": "The English says 'Asma stoned before Fajr' and uses it as evidence for stoning after midnight. The Arabic says she left once the moon had set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا), went on «حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا», and her servant said «مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا». That supports stoning before she prayed Fajr, in the dark. It does not say outright that dawn had not yet come, and it mentions no midnight. The permission it reports is «أَذِنَ لِلظُّعُنِ», for the women, not for the weak in general. data.js already says 'Asma left at moonset and stoned before praying Fajr', so this inventory line is stale. The Hindi follows the chunk (अस्मा ने फ़ज्र से पहले रमी की)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "cqd9re",
+   "what": "The heading says the elderly, the sick, sisters and their carers 'may leave after midnight'. The step's own text (1nmv08) and Bukhari 1679 put the time that is agreed on at moonset, and give midnight only as the Shafi'i and Hanbali view. The Hindi follows the English (आधी रात के बाद रवाना होना जायज़ है). Worth a look at the English, not a translation fix."
+  },
+  {
+   "h": "1wx2zra",
+   "what": "The line has no refs. I checked it against muslim:1348 in hadith.json: «مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ». The Hindi matches it, and follows the English 'people' (लोगों) for عَبْدًا ('servants'). data.js now ends the line '(Muslim 1348)', not '(Sahih Muslim)', so this inventory line is stale and will need a new entry when the inventory is extracted again."
+  }
+ ]
+}

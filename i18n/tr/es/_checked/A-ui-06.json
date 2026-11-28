@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "17tt5gl",
+   "what": "In the quoted hadith a comma before «hasta que estés pura» set off «excepto el tawaf alrededor de la Casa» as an aside, so 'until you are pure' read as limiting «Haz todo lo que hacen los peregrinos». In the Arabic (غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي) and in the English, 'until you are pure' limits only the tawaf. Removed the comma."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

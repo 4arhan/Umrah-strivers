@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "jwxrcb",
+   "what": "\"勾选“准备”中的每一项清单\" reads as \"tick every checklist in Prepare\"; the badge asks for every checklist item to be ticked. Now \"勾选“准备”清单中的每一项\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

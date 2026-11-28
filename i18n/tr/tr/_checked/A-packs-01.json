@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "vwa6ih",
+   "what": "\"Fazla giysileri gevşetin ya da çıkarın\" told the helper to loosen the extra clothes. The advice is to loosen clothing and take off what is extra, so it now reads \"Giysileri gevşetin ya da fazla olanları çıkarın.\""
+  },
+  {
+   "h": "1dy6lqf",
+   "what": "\"{1} mevsiminde\" (in the 2025 season) reads in Turkish as a season of the year. The line means the Hajj season, so it now reads \"{1} hac mevsiminde\"."
+  },
+  {
+   "h": "abmtkw",
+   "what": "The badge name was written \"Küçük Hacı\", but the badge is labelled \"Küçük hacı\" elsewhere in the pack (sentence case). The name now matches what the child sees."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1s1d3co",
+   "what": "al-Ma'zimayn is not on the term sheet. It is written Me'zimeyn, the form Turkish reference works use. It should be added to the sheet."
+  },
+  {
+   "h": "1dy6lqf",
+   "what": "\"check on your companions\" is rendered as yol arkadaşlarınız, not refakatçi, which the sheet gives for \"a travel companion, a carer\". Here the word means fellow pilgrims, and refakatçi would read as a carer. Someone should confirm the sheet entry is not meant to cover this case."
+  }
+ ]
+}

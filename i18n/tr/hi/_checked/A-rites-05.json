@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1nykx56",
+   "what": "The Prophet's words to Usamah «الصَّلاَةُ أَمَامَكَ» were written as “नमाज़ आपके आगे है”. In this pack आप always means the reader, and A-rites-04 and A-rites-08 quote the same hadith as “नमाज़ तुम्हारे आगे है”. Changed it to match, so the same quotation reads the same everywhere."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "The line cites the verse for a hady owed by a pilgrim doing Tamattu' or Qiran. The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». Qiran comes in because the jurists read tamattu' in its wider sense and because of the Sunnah, not from the verse's wording. The verse also limits the rule with «ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ», which the line leaves out, and «وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ» says 'when you return'. 'When you are home' is one school's reading of that. Minor."
+  },
+  {
+   "h": "1kt30y9",
+   "ref": "muslim:1218, bukhari:1662",
+   "issue": "'each shortened to two rakahs' describes what the Prophet ﷺ did at Arafah, but neither cited text gives a rakah count. Muslim 1218 has only «ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا». Bukhari 1662 speaks only of praying early and combining («فَهَجِّرْ بِالصَّلاَةِ», «يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ»). The English puts the phrase after the bracketed reference, so it may not be meant to rest on it, but no cited source supports it. Minor."
+  },
+  {
+   "h": "1xa5r9s",
+   "ref": "bukhari:1990",
+   "issue": "The Arabic is a prohibition: «نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صِيَامِهِمَا» (he forbade fasting the two Eid days). The English 'No one fasts on the Day of Eid' turns this into a description and drops the weight of the ruling. The Hindi follows the English."
+  }
+ ],
+ "unsure": []
+}

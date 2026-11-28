@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "fikkqp", "what": "The Maliki/Hanbali view read 'berpendapat tawaf dimulakan semula' (hold that the tawaf is restarted), a bare statement that loses the English instruction 'say restart the tawaf'. Now 'tawaf hendaklah dimulakan semula'."},
+  {"h": "1u1xlbo", "what": "'Baginda ﷺ menunggang ke Baitullah' used the transitive verb menunggang with no object, which is ungrammatical. Now 'menaiki tunggangan ke Baitullah' (rode), which adds no camel the Arabic (ركب ... فأفاض إلى البيت) does not name."},
+  {"h": "1rlom4i", "what": "Misspelling 'pengembala' for the herdsmen (رعاء الإبل). The DBP form is 'penggembala'."},
+  {"h": "7gak1g", "what": "'Diucapkan pada setiap jalan mendaki' (said at every climbing road) did not convey 'on every rise of the road' (إذا ... علا فدفدا أو شرفا). Now 'setiap kali jalan mendaki' (each time the road climbs)."},
+  {"h": "xy9p48", "what": "'raja dan buruh berdiri sama' was incomplete and did not say 'identical'. Now 'berdiri sama rata'."}
+ ],
+ "source_issues": [
+  {"h": "mdk3xe", "ref": "ibnmajah:3062", "issue": "The English gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' and says it is reported from Ibn Abbas. The cited Arabic is Jabir's hadith from the Prophet ﷺ and contains only 'مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ'. It has no dua and does not mention Ibn Abbas. The dua (اللهم إني أسألك علما نافعا ورزقا واسعا وشفاء من كل داء) is reported from Ibn Abbas elsewhere (al-Daraqutni, al-Hakim), not in this hadith."},
+  {"h": "pbye1h", "ref": "muslim:1218, quran:2:198", "issue": "For Muzdalifah, Muslim 1218 says only 'فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا', and 2:198 says only to remember Allah at al-Mash'ar al-Haram. Neither text has this takbir wording, which is Ibn Mas'ud's (line 1koonia says so). Neither supports 'after every prayer in the days of Mina'."},
+  {"h": "1pljfvj", "ref": "abudawud:1984", "issue": "The quotation 'women do not shave, they trim' is a paraphrase put in quotation marks as the Prophet's ﷺ words. The Arabic is 'لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ' (shaving is not due from women; only shortening is due from them). It says shaving is not required of women, not that women do not shave. Line 1cn3i7v renders the same hadith faithfully."},
+  {"h": "1rlom4i", "ref": "bukhari:1745, abudawud:1975", "issue": "Minor. 'He exempted only the water-carriers of Zamzam and the herdsmen' rests on an inference from silence. Bukhari 1745 is al-Abbas asking permission for himself ('اسْتَأْذَنَ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ'), and Abu Dawud 1975 is the concession to the camel herders ('رَخَّصَ لِرِعَاءِ الإِبِلِ فِي الْبَيْتُوتَةِ'). Neither says 'only', and Zamzam is not named (سقايته)."}
+ ],
+ "unsure": [
+  {"h": "1atps9g", "what": "The line cites two Bukhari numbers ({1}, {2}), but refs lists only bukhari:1736. That hadith supports 'do it, no harm' (افعل ولا حرج), but not the order 'stoned, then slaughtered, then shaved, then went to the House'. The second hadith could not be read to check that order. The translation is faithful to the English."},
+  {"h": "7gak1g", "what": "'mengalahkan tentera bersekutu dengan sendiri-Nya' for هزم الأحزاب وحده is kept as some Malay doa books print it, but it reads stiffly. A native editor may prefer 'dan Dia sendiri mengalahkan tentera bersekutu'. The same phrase is in 1wxwsqy and 9oc92i, so all three should be changed together if one is."}
+ ]
+}

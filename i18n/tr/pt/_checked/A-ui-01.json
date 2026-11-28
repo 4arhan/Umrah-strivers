@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "7z5l2x", "what": "Muslim 804 quote: \"Leiam o Alcorão ... como intercessor para os seus companheiros\" — after a plural you-address, \"seus\" reads as \"your companions\", while the Arabic (شَفِيعًا لأَصْحَابِهِ) and the English say the Quran intercedes for its own companions. Now \"intercessor dos companheiros dele\"."},
+  {"h": "1ymlc7s", "what": "\"<1>{1}</1> da noite de Muzdalifa sem marcar\" reads as a clock time once the number is filled in (\"6 da noite\" = 6 p.m.). Reordered to \"<1>{1}</1> sem marcar da noite de Muzdalifa\"."},
+  {"h": "emhp3w", "what": "Path named the screen \"Minhas viagens\", but the screen label is \"Minhas jornadas\" (A-ui-02 17ldix0, and the same path in A-ui-02), so a pilgrim would not find it. Now Mais▶Depois▶Minhas jornadas."},
+  {"h": "uvas28", "what": "\"a tela fica ligada\" differed from the same phrase elsewhere (\"a tela fica acesa\", A-ui-07); made consistent (also in fnugrj)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

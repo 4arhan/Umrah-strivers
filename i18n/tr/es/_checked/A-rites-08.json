@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "rnahb6",
+   "what": "'Si temes llegar solo después de la medianoche' can be read as 'if you fear arriving alone after midnight', which would limit the concession to pilgrims travelling alone. The English means 'arrive only after midnight'. Now reads 'Si temes no llegar hasta después de la medianoche'. The same wording appears in A-rites-03 and A-rites-05 and should be changed there too."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

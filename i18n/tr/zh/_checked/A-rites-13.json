@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1dhyag1",
+   "what": "Translation follows the English exactly. No source is cited for the school positions, so I could not check them. The English says the Hanbalis' relied-upon view is a dam for one missed night, with a mudd of food as the other view. As I recall the Hanbali manuals (al-Insaf, Kashshaf al-Qina', and Ibn Uthaymin's al-Sharh al-Mumti' on the madhhab), the madhhab position for one night is ما في حلق شعرة / إطعام مسكين, and the dam is the other riwayah. The English may have them the wrong way round. A scholar should check this; the same wording is in A-rites-11 ikiaas and A-rites-01 1nhbb2y."
+  },
+  {
+   "h": "81e7hz",
+   "what": "Same English text as 1dhyag1 with a bold 'Missed it?' in front: the Hanbali relied-upon view and the other view may be the wrong way round (see 1dhyag1). The translation is faithful to the English."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "17tt5gl": "O seu Hajj está intacto. Arafat, Muzdalifa, o apedrejamento, encurtar o cabelo — tudo é válido sem estar pura. Só o tawaf al-ifadah (e o sa'i depois dele) fica à espera: siga com todos os outros rituais e, depois do apedrejamento e de encurtar o cabelo no dia {1}, permaneça no primeiro tahallul; continue com o dhikr e as súplicas nos pátios e faça o ghusl, o tawaf e o sa'i quando estiver pura — mesmo que seja no dia {2} ou depois. A Aisha (RA), cuja menstruação chegou antes do seu tawaf, foi dito: \"Faça tudo o que os peregrinos fazem, exceto o tawaf da Casa, até ficar pura\" (Bukhari {3}, {4}). <1>O tawaf de despedida é dispensado</1> para você se ainda estiver menstruada quando partir (Bukhari {5}). Se o voo do grupo for antes de você ficar pura, os estudiosos divergem — alguns permitem o tawaf com precauções em caso de real necessidade; não decida por conta própria no aeroporto: avise o líder do seu grupo / consulte um estudioso agora, não no último dia.",
+ "17tt5gl": "O seu Hajj está intacto. Arafat, Muzdalifa, o apedrejamento, encurtar o cabelo — tudo é válido sem estar pura. Só o tawaf al-ifadah (e o sa'i depois dele) fica à espera: siga com todos os outros rituais e, depois do apedrejamento e de encurtar o cabelo no dia {1}, permaneça no primeiro tahallul; continue com o dhikr e as súplicas nos pátios e faça o ghusl, o tawaf e o sa'i quando estiver pura — mesmo que seja no dia {2} ou depois. Foi dito a Aisha (RA), cuja menstruação chegou antes do tawaf dela: \"Faça tudo o que os peregrinos fazem, exceto o tawaf da Casa até ficar pura\" (Bukhari {3}, {4}). <1>O tawaf de despedida é dispensado</1> para você se ainda estiver menstruada quando partir (Bukhari {5}). Se o voo do grupo for antes de você ficar pura, os estudiosos divergem — alguns permitem o tawaf com precauções em caso de real necessidade; não decida por conta própria no aeroporto: avise o líder do seu grupo / consulte um estudioso agora, não no último dia.",
  "4vesuu": "Abraão chama o mundo inteiro para o Hajj",
  "af9soa": "Hajar, o bebê Ismael e a água que surgiu do nada",
  "1mvn7cp": "Abraão e Ismael constroem a Caaba",
@@ -36,7 +36,10 @@
  "1geya1n": "Exportar backup",
  "15y32v6": "Importar backup",
  "1lxvvsh": "Redefinir tudo",
- "1h9m7it": {"one": "Começar com {1} cartão", "other": "Começar com {1} cartões"},
+ "1h9m7it": {
+  "one": "Começar com {1} cartão",
+  "other": "Começar com {1} cartões"
+ },
  "1lvjq1v": "Adicionar dados do acampamento",
  "1hzmxtu": "Voltar",
  "aag678": "Voltar ao contador",
@@ -80,7 +83,10 @@
  "1fawb49": "▦ Mostrar QR",
  "1p767ih": "⛶Contador grande",
  "13cn9g1": "Concluído",
- "1iky2rj": {"one": "Próximo {1}", "other": "Próximos {1}"},
+ "1iky2rj": {
+  "one": "Próximo {1}",
+  "other": "Próximos {1}"
+ },
  "1dhoow1": "Comece a sua viagem→",
  "tne7qu": "Hajj",
  "inlw2z": "Mostrar meu cartão do acampamento",
@@ -96,7 +102,10 @@
  "1th4hrb": "Privacidade",
  "3r95m0": "Toque para estudar→",
  "8if1p3": "O pilar do Hajj · Dhuhr + Asr juntos · wuquf até o pôr do sol",
- "cmlgxz": {"one": "Cartão de estudo de hoje · {1} pronto", "other": "Cartão de estudo de hoje · {1} prontos"},
+ "cmlgxz": {
+  "one": "Cartão de estudo de hoje · {1} pronto",
+  "other": "Cartão de estudo de hoje · {1} prontos"
+ },
  "1j3qmrj": "A Umrah é muitas vezes chamada de…",
  "i6h7v5": "Conquistas (",
  "12rotye": "Toque numa medalha bloqueada para ver como ganhá-la.",
@@ -129,7 +138,10 @@
  "udp36t": "Latitude",
  "sltujy": "Longitude",
  "14gwhko": "Onde",
- "yfd5ls": {"one": "+{1} dia a mais abaixo", "other": "+{1} dias a mais abaixo"},
+ "yfd5ls": {
+  "one": "+{1} dia a mais abaixo",
+  "other": "+{1} dias a mais abaixo"
+ },
  "6ausw4": "Enviar uma correção",
  "1etc9ca": "Editar em Plano▶Preparação",
  "f5qdm5": "Dispensada hoje",

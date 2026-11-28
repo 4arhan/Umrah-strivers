@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "tke2hu",
+   "what": "\"kereta sorong atau beg galas bayi\": on its own, kereta sorong means a wheelbarrow in Malaysian Malay, and the trailing 'bayi' does not carry back to it. Changed to \"kereta sorong bayi atau beg galas bayi\", the wording the other stroller lines in the pack use."
+  },
+  {
+   "h": "155js1p",
+   "what": "\"Ajar mereka supaya tunggu di situ dan minta bantuan\" uses bare spoken verb forms after 'supaya'. Changed to the standard \"supaya menunggu di situ dan meminta bantuan\". The rest of the line is unchanged."
+  },
+  {
+   "h": "5jd6az",
+   "what": "\"mereka yang baru pertama kali\" breaks off without saying what is being done for the first time. Changed to \"jemaah kali pertama\", the term the pack uses for first-timers elsewhere (1h70gcu and others)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation 'completes the whole night', as if it added the second half to Isha. The cited Muslim wording gives Subh in congregation its own reward of the whole night: 'وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ', next to 'فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ' for Isha. The reading where the two prayers add up to one night comes from another narration (Abu Dawud/Tirmidhi: 'ومن صلى العشاء والفجر في جماعة'), not from this text. The translation keeps the English ('melengkapkannya')."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The verse names only tamattu' ('فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ'). The qarin's hady comes from the Sunnah and from scholarly agreement, or from reading qiran into the verse's tamattu', not from its wording. The verse also limits the hady to 'لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ', a condition the line leaves out. The translation keeps the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "91bqug",
+   "what": "refs gives no text for muslim:2733, so the angel's words in quotation marks could not be checked against the Arabic. From memory the narration reads 'آمِينَ وَلَكَ بِمِثْلٍ', which matches the English and the Malay ('Amin, dan untuk anda juga seumpamanya'). The quoted words use 'anda' as the style rule requires, rather than the 'bagimu' of Malay hadith books."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "lkof6v", "what": "The Saudi Ministry of Health's advice 'to avoid walking on hot surfaces' was rendered 'tidak berjalan' (not to walk), turning a caution into a ban and erasing the line's own difference between 'avoid' and 'not to climb'. Now 'mengelak daripada berjalan di permukaan yang panas'."},
+  {"h": "1ukykph", "what": "'read them to see which side is Arafah' was the clipped, near-colloquial 'sebelah mana yang Arafah'. Now 'untuk mengetahui di sebelah mana kawasan Arafah', so a pilgrim checking the boundary signs reads it at once."},
+  {"h": "l17vga", "what": "The heading 'where they begin and end' was ungrammatical ('di mana bermula dan berakhirnya'). Now 'Muzdalifah dan Mina: di mana kawasannya bermula dan berakhir'."},
+  {"h": "mw3oic", "what": "Unnatural word order in what a parent tells security about a lost child ('bila anda kali terakhir melihat'). Now 'bila kali terakhir anda melihat anak anda'."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "abmtkw", "what": "The badge 'Little Pilgrim' is 'Jemaah Cilik'. 'Cilik' comes from Javanese/Indonesian, though Malaysian writing uses it too. I kept it to match the badge label 'Jemaah cilik' in A-ui-10 and A-ui-14. A native editor should confirm the word and say whether the capital C inside the sentence should match the label's sentence case."}
+ ]
+}

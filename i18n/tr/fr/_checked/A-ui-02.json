@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1jsym8",
+   "what": "'the knowledge that turns a trip into worship' was rendered 'fait d'un voyage une adoration', which does not read as French; now 'un acte d'adoration', the wording the other French batches use for worship (Actes d'adoration)."
+  },
+  {
+   "h": "11ukskg",
+   "what": "The Jamarat diagram link was 'Les Jamarat, en dessin→'. The same jamSheet link is 'Schéma des Jamarat' in B-places-01, so it now reads 'Schéma des Jamarat→' and both entry points to the drawing have the same name."
+  },
+  {
+   "h": "1aym6ai",
+   "what": "The fragment follows the bold prayer name Asr ('Asr in … · ≈ {1} · prayed with Dhuhr…'). The participle was feminine ('priée'), but the term sheet treats prayer names as masculine (le Dhohr, l'Asr), so it is now 'prié'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

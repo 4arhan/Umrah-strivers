@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1kt30y9",
+   "what": "\"tanpa apa-apa di antara keduanya\" (without anything between them) says more than Jabir's Arabic, which says only that no prayer was prayed between Dhuhr and Asr (وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا). Changed to \"tanpa solat apa-apa di antara keduanya\". This still says what the English \"nothing in between\" means, and it matches the parallel Muzdalifah line (\"tanpa solat sunat di antara keduanya\")."
+  },
+  {
+   "h": "1qnvfq2",
+   "what": "\"walaupun sebahagian ulama ada yang berpuasa pada hari itu\" doubles the subject (\"some scholars, there are those who fasted\"), which is clumsy Malay. Rewritten as \"walaupun ada sebahagian ulama yang berpuasa pada hari itu\". The meaning matches al-Tirmidhi's وَقَدْ صَامَ بَعْضُ أَهْلِ الْعِلْمِ."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "The line cites the verse for the hady being owed by a pilgrim doing \"Tamattu' or Qiran\". The verse names only tamattu': فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. The qarin's hady comes from the jurists, who count qiran as tamattu' in the broad sense, and from consensus. The verse's wording does not say it. Minor: \"seven when you are home\" picks one reading of إِذَا رَجَعۡتُمۡ (\"when you have returned\"). The Hanafis take it as returning from the rites."
+  }
+ ],
+ "unsure": []
+}

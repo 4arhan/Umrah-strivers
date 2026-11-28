@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "4wfz2l",
+   "what": "\"semasa ihram, lelaki tidak menutup kepala dan menggunakan payung\": in Malay the 'tidak' can be read as covering both verbs, so it could tell men not to use an umbrella either, the opposite of the English. Now \"lelaki membiarkan kepala terdedah dan menggunakan payung\" (men keep the head uncovered and use an umbrella)."
+  },
+  {
+   "h": "sns7qg",
+   "what": "\"ramai jemaah wanita memilih untuk tidak berbuat demikian\" pointed back to 'a doctor can advise', so it read as sisters choosing not to see a doctor. The row (#pw-perioddelay) is about period-delay medication, so it now says they choose not to delay their period: \"memilih untuk tidak melewatkan haid dan hanya menunggu\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

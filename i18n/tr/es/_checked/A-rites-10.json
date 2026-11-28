@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "kq0cv3",
+   "what": "The Safa hadith «Empiezo por lo que Allah empezó» is grammatically off: «lo que Allah empezó» reads as \"what Allah started\" (the object He started), not \"what Allah began with\" (أبدأ بما بدأ الله به). Now «Empiezo por aquello por lo que Allah empezó». B-quiz-02 has the same construction («Empiecen por lo que Allah empezó») and should be aligned."
+  },
+  {
+   "h": "f6t17k",
+   "what": "«sigues su orden paso a paso» is ambiguous: because the possessive hides the gender, «su orden» can be read as la orden (\"his command\") instead of el orden (\"his sequence\"). Now «sigues paso a paso el orden que él siguió»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "The English says the Prophet ﷺ \"permitted only those with a duty elsewhere to miss\" the Mina nights. The cited text reports one permission only: اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ (al-Abbas asked to spend the nights of Mina in Makkah for his water-giving, and he allowed him). Nothing in it says \"only\" or limits the permission to people with a duty. That restriction is a juristic inference."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "The English attributes \"before setting out for Madinah\" to (Anas, Bukhari 1764). The Arabic ends at ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ (then he rode to the House and did tawaf around it) and does not mention Madinah or setting out. The detail is in a different narration (Aisha, e.g. Bukhari 1560: ثُمَّ خَرَجَ مُتَوَجِّهًا إِلَى الْمَدِينَةِ). Also, bukhari:1755 reads أُمِرَ النَّاسُ (\"the people were ordered\", passive), while the English has \"The Prophet ﷺ ordered it\". That is a common reading of a Companion saying \"we were ordered\", but it is not literally what the text says."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "f6t17k",
+   "what": "ahmad:15243 has no text in refs (\"not in the API: check against a printed edition\"). The translation follows the English, but the claim that he ﷺ drank Zamzam and poured some on his head before the sa'i could not be checked against the Arabic."
+  }
+ ]
+}

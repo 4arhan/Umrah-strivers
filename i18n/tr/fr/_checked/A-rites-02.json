@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "mefu4q",
+   "what": "Style only, meaning unchanged: « Les savants divergent ; la plupart des savants disent… » repeated « savants » and read as machine-made. Changed to « la plupart disent… ». The other 23 lines are right in meaning, ruling weight, terms, French typography (no-break spaces) and plural forms, so I left them as they were."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "23u22j",
+   "ref": "bukhari:1536",
+   "issue": "The English says « a man in a perfumed cloak was simply told to remove it ». In the Arabic it is the man who is perfumed, not the cloak: « رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ ». He was told to do two things, « اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ » (wash the perfume off three times, and take off the cloak), so « simply… remove it » leaves out the washing. What the text does support is that no fidyah was ordered. data.js already has corrected wording (« a man in ihram wearing a cloak and perfume was told to wash off the perfume and take off the cloak, and no fidyah was ordered »), so this batch line is stale and will need translating again after the next extract. The French follows the batch English faithfully."
+  },
+  {
+   "h": "qwjg4u",
+   "ref": "ibnmajah:3038",
+   "issue": "The line cites Ibn Majah for delegating the stoning when one is unable. The Arabic speaks only of children: « وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ » (we said the talbiyah for the children and stoned on their behalf). Extending this to any adult who is unable comes from the scholars, not from the text. data.js now adds « the Companions stoned on behalf of the children », so this batch line is stale. The French follows the batch English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "by7yn6",
+   "what": "« in front of the people » is not in the cited Arabic of Bukhari 1988 (« فَأَرْسَلَتْ إِلَيْهِ بِقَدَحِ لَبَنٍ وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ »). The line's second number is Bukhari 1989 (per data.js), and refs does not show its text. From memory it says « وَالنَّاسُ يَنْظُرُونَ », which would support the line, but I could not check that against refs. The French is faithful to the English either way."
+  }
+ ]
+}

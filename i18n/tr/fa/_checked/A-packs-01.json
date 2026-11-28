@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1dy6lqf", "what": "'check on your companions through the day' was rendered as «حال همراهانتان را بپرسید» (ask how they are), which loses the point of the line: a confused person may not ask for help or answer reliably, so you watch them. Now «حال همراهانتان را زیر نظر داشته باشید»."},
+  {"h": "3f511y", "what": "'nine stations, three at each site' was «نه ایستگاه دارد، در هر کدام سه ایستگاه», where «هر کدام» can be read as each station; now «سه ایستگاه در هر محل»."},
+  {"h": "17gf3l", "what": "Ezafe after و must be written ی per the term sheet: «مترو مشاعر» corrected to «متروی مشاعر»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

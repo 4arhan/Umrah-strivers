@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "18ry7lo", "what": "'mermer çok yakar' said the courtyard marble burns (to the touch), a claim the English does not make and which the umbrella would not answer; the row is about sun protection. Now 'mermer avlu dayanılmaz olur', keeping 'brutal' without inventing a cause."},
+  {"h": "1p8jwed", "what": "'günde {2}–{3} km yürüyebilirsiniz' read as 'you are able / allowed to walk', not the English 'you may (end up) walk(ing)'. Now 'yürüdüğünüz olabilir'."},
+  {"h": "4wfz2l", "what": "'{1}+ km' was given as '{1} km'den fazla' (more than); now '{1} km ya da daha fazla' (at least), as in 1hrz6qi. Also 'ilk tahallülden sonra içindir' was ungrammatical (now 'sonrası içindir') and 'büyük' added to 'a mercy' was dropped."},
+  {"h": "1fqrwal", "what": "Awkward 'umre ve hac için gelen her hacı için ... zorunlu tutar' (double için); now 'umreye ve hacca gelen her hacı için ... zorunlu kılar'. Meaning and the Ministry naming per the term sheet unchanged."},
+  {"h": "1n2nkyf", "what": "'düzenli ilaçlarınız' is a calque of 'regular medicines'; now 'yetecek kadar düzenli kullandığınız ilaçlar'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

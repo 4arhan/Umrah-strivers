@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1pmqbd4",
+   "what": "'(yapabiliyorsanız Kâbe'ye karşı)' read awkwardly in a first-person checklist row ('I recited Quran (if you are able to do it, facing the Kaaba)'). Changed it to '(mümkünse Kâbe'ye karşı)', which keeps the 'if you can' qualifier and reads naturally. This is a language fix, not a change of meaning."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

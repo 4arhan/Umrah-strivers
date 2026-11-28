@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "18quxyb",
+   "what": "'it must land inside the basin' was «debe caer dentro del pilón» (both plural forms). «Pilón» is read in much of the Spanish-speaking world as a big pillar or pylon, so a pilgrim could take it as 'must hit the pillar', which is the opposite of the condition: the pebble must fall into the basin around the wall. Changed to «dentro del foso», the word the rest of the Spanish pack uses for the basin (A-rites-06, A-rites-07, A-ui-13, A-packs-02/03/04)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "The line cites this narration for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak who left Muzdalifah early'. The Arabic does not mention midnight. Asma' waits for moonset («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stones («حَتَّى رَمَتِ الْجَمْرَةَ»), then prays Fajr at her lodging («ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا»). The permission she reports is for the women in litters («إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ»), not for 'the weak' in general. The text supports stoning before Fajr after moonset. The midnight cut-off and the wider group 'the weak' are the schools' inference. The Spanish follows the English as written."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "8iupr6",
+   "what": "The line quotes a hadith in quotation marks, cited only as '(Sahih Muslim)', and the batch has no refs entry for it, so the Spanish «no hay día en que Allah libere del Fuego a más personas que el día de Arafat» could be checked only against the English. From memory it is Muslim 1348 («ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة»), which the English and the Spanish match in substance. Adding the ref would let it be checked properly."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "The line says the Prophet ﷺ rested at al-Muhassab (al-Abtah) \"on the way into Makkah\" and calls it \"a sunnah of convenience\". The cited text is Aishah's إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ (\"it was only a stopping place the Prophet used, so that his departure would be easier\"), يَعْنِي بِالأَبْطَحِ. It links the stop to his leaving (لِخُرُوجِهِ) and says nothing about going into Makkah. Her إِنَّمَا كَانَ مَنْزِلٌ (\"it was only a stopping place\") supports \"not a rite\", but she does not call it a sunnah; it is usually read as her saying it is not one. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

@@ -5,11 +5,20 @@
  "w1k0a3": "Formulez l'intention du Hajj (ifrad) au miqat",
  "l29ruw": "Formulez l'intention de la Omra et du Hajj ensemble (qiran) au miqat",
  "1o7511e": "Dans le sens inverse des aiguilles d'une montre, la Kaaba à votre gauche. Hommes : raml (petits pas rapides) aux tours {1}–{2} seulement ; les femmes marchent normalement. Faites tout dhikr et toute invocation que vous aimez. Passez à l'extérieur du demi-cercle du Hijr Ismaïl — le traverser ne compte pas comme un tour.",
- "9wd5r8": {"one": "{1} tour accompli — utilisez le compteur", "other": "{1} tours accomplis — utilisez le compteur"},
+ "9wd5r8": {
+  "one": "{1} tour accompli — utilisez le compteur",
+  "other": "{1} tours accomplis — utilisez le compteur"
+ },
  "1uk1na": "Montez sur Safa, faites face à la Kaaba et invoquez Allah",
  "1m3bqgs": "Récitez le verset une fois en approchant de Safa, puis louez Allah face à la Kaaba et répétez trois fois ce dhikr, avec vos propres invocations :",
- "7ba2q7": {"one": "Priez {1} rak'a (si possible)", "other": "Priez {1} rak'as (si possible)"},
- "kp3z52": {"one": "Recommandé avant l'ihram — une prière obligatoire, ou {1} rak'a après les ablutions.", "other": "Recommandé avant l'ihram — une prière obligatoire, ou {1} rak'as après les ablutions."},
+ "7ba2q7": {
+  "one": "Priez {1} rak'a (si possible)",
+  "other": "Priez {1} rak'as (si possible)"
+ },
+ "kp3z52": {
+  "one": "Recommandé avant l'ihram — une prière obligatoire, ou {1} rak'a après les ablutions.",
+  "other": "Recommandé avant l'ihram — une prière obligatoire, ou {1} rak'as après les ablutions."
+ },
  "1v34x8p": "Faites face à la Pierre, levez la main et dites « Bismillahi wallahou akbar ». Embrassez-la ou touchez-la seulement si c'est facile — ne poussez jamais.",
  "w5mr0m": "Commencez au coin de la Pierre noire",
  "mtdtus": "Les hommes à voix haute, les femmes à voix basse — continuez à la prononcer jusqu'à ce que vous commenciez le tawaf.",
@@ -51,7 +60,7 @@
  "12as400": "Seigneur ! Accorde-nous belle part ici-bas, et belle part aussi dans l'au-delà ; et protège-nous du châtiment du Feu ! (Coran {1})",
  "mfl4pe": "Pourquoi ?",
  "rvm0vb": "Couper les cheveux met fin à l'état d'ihram ; son invocation pour ceux qui se rasent la tête montre que le rasage de la tête est le meilleur choix pour les hommes (Al-Boukhari {1}).",
- "1pljfvj": "Il est prescrit aux femmes de raccourcir leurs cheveux, et non de les raser — le Prophète ﷺ a dit : « les femmes ne se rasent pas la tête, elles raccourcissent leurs cheveux » (Abou Dawoud {1}).",
+ "1pljfvj": "Il est prescrit aux femmes de raccourcir leurs cheveux, et non de les raser — le Prophète ﷺ a dit : « Les femmes ne se rasent pas la tête, elles raccourcissent leurs cheveux » (Abou Dawoud {1}).",
  "xy9p48": "Le tissu non cousu efface le rang et la richesse : le roi et l'ouvrier se tiennent devant Allah, identiques, vêtus comme ils le seront dans leur linceul.",
  "1octp8j": "Le Prophète ﷺ a fait le ghousl avant d'entrer en état d'ihram (At-Tirmidhi {1}) — vous vous présentez à la Maison d'Allah en état de pureté, intérieure et extérieure.",
  "mzbw2r": "« Quiconque a joui d'une vie normale après avoir fait l'Umra en attendant le pèlerinage, doit faire un sacrifice qui lui soit facile. S'il n'a pas les moyens qu'il jeûne trois jours pendant le pèlerinage et sept jours une fois rentré chez lui, soit en tout dix jours » (Coran {1}). Le Prophète ﷺ a égorgé à Mina et a dit : « Tout Mina est un lieu de sacrifice » (Abou Dawoud {2}).",

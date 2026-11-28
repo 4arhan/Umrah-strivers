@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "v5foug",
+   "what": "'a long stay or another errand means repeating it' was rendered « après un long séjour ou une autre course, il faut le refaire ». « Un long séjour » reads as a stay of days, and « après » could be taken as after a long stay in Makkah, before the tawaf. The English means staying on for long after the farewell tawaf. Now « si vous restez longtemps ou faites une autre course, il faut le refaire », which follows « attendre votre bus ensuite »."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1nmv08",
+   "ref": "bukhari:1679",
+   "issue": "Minor. The chunk says 'Asma stoned before Fajr'. The Arabic says she stoned the Jamrah and then prayed Subh: «حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا», with «غَلَّسْنَا» (we came in the dark). That makes it before the Fajr prayer. It does not say outright that it was before dawn. The permission it reports is «أَذِنَ لِلظُّعُنِ», for the women, not for 'the weak' generally. data.js already says 'Asma left at moonset and stoned before praying Fajr', so this inventory line is stale. The French follows the chunk."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1wx2zra",
+   "what": "The chunk ends with '(Sahih Muslim)', but data.js now has '(Muslim 1348)', so this inventory line no longer matches the app and will need a new entry when the inventory is re-extracted. Checked against the Arabic of Muslim 1348 in hadith.json (مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ); the French matches it."
+  },
+  {
+   "h": "1nmv08",
+   "what": "Stale against data.js (see source_issues), so the shipped French will not match the current app line until the inventory is re-extracted."
+  }
+ ]
+}

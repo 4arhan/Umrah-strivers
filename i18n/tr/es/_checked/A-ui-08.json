@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "fytlbd", "what": "This line only shows when {2} is 1 (the app writes 'Umrahs' for any other count, which is a separate line). It had a plural label, 'Umras completadas: {2}', so the screen read 'Umras completadas: 1'. Now '{2} Umra completada'."},
+  {"h": "2se8vc", "what": "'el wuquf es válido sentado, acostado o dormido' made the participles agree with the wuquf, as if the wuquf were the thing sitting or asleep. Now 'el wuquf es válido estando sentado, acostado o dormido', which is about the person doing it."},
+  {"h": "pql44d", "what": "'agreed fiqh' had been rendered 'los sabios coinciden en este fiqh', which is not natural Spanish. Now 'los sabios coinciden en ello'. The weight stays the same: scholars agree, and the term sheet's phrase for that is used."},
+  {"h": "11zocmq", "what": "'a pre-Fajr slot' was 'una franja antes del Fayr'. On its own, franja means a strip, not a time slot. Now 'una franja horaria antes del Fayr'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

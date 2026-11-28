@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  {"h": "13rrq8n", "what": "Journey chip 'Hajj · {1} days' is a countdown to departure; '朝觐 · {1}天' reads as 'Hajj lasts {1} days' (easily confused with the five days of Hajj). Now '朝觐 · 还有{1}天'."},
+  {"h": "gzuoe5", "what": "Path More▶After▶My journeys named the After tab '行程后', but the tab itself is labelled '之后' (A-ui-10, A-ui-01), so the pilgrim would not find it. Now '更多▶之后▶我的旅程'."},
+  {"h": "p7u44f", "what": "Same wrong tab name '行程后' in the path to My journeys; now '更多▶之后▶我的旅程'."},
+  {"h": "9wslqk", "what": "A verb clause was listed with nouns using 、 ('让改变在朝觐之后延续、必备的杜阿…'), which is ungrammatical. Now '如何让改变在朝觐之后延续、必备的杜阿，以及您的设置和数据。' (same fix in k4bn1a for Umrah)."},
+  {"h": "o3sblm", "what": "Level name 'Foundations of Umrah' was '副朝基础', but the level is titled '副朝基础知识' in the quiz list (A-ui-13, A-ui-08). Aligned, and the same for 'Foundations of Hajj' in wmvykw. pj60xi also aligned to the wording other batches use for the same Umm al-Qura sentence."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

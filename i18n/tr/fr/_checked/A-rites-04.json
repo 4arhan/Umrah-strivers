@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "6lpi2v",
+   "what": "Term sheet only, meaning unchanged: « car ils permettent le contrat » used a different word from the one the sheet fixes for what scholars allow (allowed (by scholars) = autorisé). Changed to « car ils autorisent le contrat »."
+  },
+  {
+   "h": "85dd44",
+   "what": "Language only, meaning unchanged: « au lieu de veiller en prière de nuit » is not idiomatic, because « prière de nuit » is a noun phrase. Changed to « au lieu de veiller pour la prière de nuit ». The other 27 lines are right in meaning, ruling weight, terms, French typography (no-break spaces, « ») and plural forms, so I left them as they were."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "The line cites Bukhari for « Shafi'is and Hanbalis allow the stoning from after midnight ». The Arabic does not mention midnight. Asma' asks « هَلْ غَابَ الْقَمَرُ » and leaves only when the moon has set (« قَالَتْ فَارْتَحِلُوا »), stones, and then prays Fajr (« ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا »). The permission is for « الظُّعُنِ » (the women in their litters), not for « the weak » in general. What the text supports is stoning before Fajr, after moonset. « Midnight » is the schools' ruling, not the text. data.js already has corrected wording (« Asma left at moonset and stoned before praying Fajr, Bukhari 1679 »), so this batch line is stale and will need translating again after the next extract. The French follows the batch English faithfully."
+  }
+ ],
+ "unsure": []
+}

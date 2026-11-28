@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "b9beoo", "what": "The cross-reference to another section was paraphrased (“कितनी कंकरियाँ मारीं, यह पक्का नहीं”), so it did not match that section's Hindi heading (A-ui-12 1ce4z9b: “यक़ीन नहीं कि आपने कितनी कंकरियाँ मारी हैं”). A pilgrim told to “see” it would not find it. It now quotes the heading exactly."},
+  {"h": "1yhs4c2", "what": "“ज़्यादा वाली घटा दें” could be read as ‘take off the extra one’. Someone who threw three pebbles at once might then take only one off the count. It now says ज़्यादा वाली कंकरियाँ घटा दें."},
+  {"h": "1e7wb90", "what": "Ibn Abbas was given रज़ियल्लाहु अन्हु. The rest of the pack uses रज़ियल्लाहु अन्हुमा for him (A-rites-10 m2qkmt, A-rites-05 141mknj), so it now does too."},
+  {"h": "11cbshl", "what": "“शक को माफ़ रखा” is not idiomatic for ‘excused a doubt’. It now reads शक को माफ़ माना."}
+ ],
+ "source_issues": [
+  {"h": "lgndrn", "ref": "muslim:1232", "issue": "The cited narration has the Prophet ﷺ saying “لَبَّيْكَ عُمْرَةً وَحَجًّا” (Qiran), and Ibn Umar saying “لَبَّى بِالْحَجِّ وَحْدَهُ”. Neither has the wording ‘Labbayk Allahumma ʿUmrah’. There is no اللهم, and no formula for Umrah alone. It supports naming the rite in the talbiyah, but not this exact wording."},
+  {"h": "1h5q9ft", "ref": "muslim:1232", "issue": "The narration reports only that he made talbiyah for Hajj (“لَبَّى بِالْحَجِّ وَحْدَهُ”, “أَهْلَلْنَا بِالْحَجِّ”). The spoken wording ‘Labbayk Allahumma Hajjan’ (لبيك اللهم حجًّا) is not in it."}
+ ],
+ "unsure": []
+}

@@ -1,5 +1,5 @@
 {
- "1kqmmax": "◀Anterior",
+ "1kqmmax": "◀Antes",
  "dho565": "✓Sim",
  "oay2cq": "Excluir",
  "p7fyzo": "Colocar na minha lembrança",
@@ -28,7 +28,10 @@
  "6m143t": "nusuk.sa",
  "28uep3": "Diga-a devagar, repetidas vezes, com as suas próprias súplicas entre uma e outra. <1>Toque depois de cada uma</1> — sem meta.",
  "1cx21vf": "Toque no círculo depois de cada percurso.",
- "1h7erny": {"one": "{1} percurso — comece no Safa e termine no Marwa (Safa→Marwa = {2}).", "other": "{1} percursos — comece no Safa e termine no Marwa (Safa→Marwa = {2})."},
+ "1h7erny": {
+  "one": "{1} percurso — comece no Safa e termine no Marwa (Safa→Marwa = {2}).",
+  "other": "{1} percursos — comece no Safa e termine no Marwa (Safa→Marwa = {2})."
+ },
  "10oddcx": "<1>No miqat, você diz uma destas três:</1> <2>Labbayk Allahumma 'Umrah</2> (Tamattu) · <3>Labbayk Allahumma 'Umratan wa Hajjan</3> (Qiran) · <4>Labbayk Allahumma Hajjan</4> (Ifrad). O líder do seu grupo sabe qual delas o seu pacote segue — o aplicativo pergunta de novo antes do corte do cabelo.",
  "nba6b0": "<1>Vai de avião?</1> Vista o ihram antes do embarque ou na escala; ore as {1} rak'at no aeroporto; faça a intenção quando o piloto anunciar o miqat.",
  "1lyzm80": "Informar uma correção",
@@ -99,14 +102,20 @@
  "11pvj6i": "Sequências e medalhas",
  "1ach7x2": "Tasbih",
  "1u4fs2v": "Contadores de tawaf e sa'i",
- "hcu098": {"one": "{1} lugar", "other": "{1} lugares"},
- "1691riw": {"one": "Quiz de {1} nível", "other": "Quiz de {1} níveis"},
+ "hcu098": {
+  "one": "{1} lugar",
+  "other": "{1} lugares"
+ },
+ "1691riw": {
+  "one": "Quiz de {1} nível",
+  "other": "Quiz de {1} níveis"
+ },
  "19vzxr6": "Entre o canto Yamani e a Pedra Negra · toque para ver o significado",
  "1wt51id": "No Safa e no Marwa · toque para ver o significado",
  "q4fotb": "Takbir a cada pedrinha · toque para ver o significado",
  "1t8lfmf": "Para correções, sugestões e comentários",
  "1170rs0": "fale com <1>Farhan</1>",
- "1n3tkdr": "Feito com amor para a Ummah",
+ "1n3tkdr": "Feito com amor para a ummah",
  "dya9c": "{1} DH",
  "cjqdvj": "· {1} DH",
  "1ojiym5": "Quiz das crianças→",
@@ -135,19 +144,34 @@
  "dr2rx4": "Uma criança com {1}/{2} num dia, três vezes",
  "1fi1kw": "Conclua {1} Umrah",
  "4o9itl": "Conclua {1} Umrah",
- "1qeww5n": {"one": "Marque {1} lugar como visitado", "other": "Marque {1} lugares como visitados"},
+ "1qeww5n": {
+  "one": "Marque {1} lugar como visitado",
+  "other": "Marque {1} lugares como visitados"
+ },
  "1fb9gou": "Passe em todos os níveis do quiz",
- "30tjgt": {"one": "Alcorão em {1} dia", "other": "Alcorão em {1} dias"},
+ "30tjgt": {
+  "one": "{1} dia com Alcorão",
+  "other": "{1} dias com Alcorão"
+ },
  "3onzqh": "Registre um Hajj concluído",
- "of27ap": {"one": "Tahajjud em {1} noite", "other": "Tahajjud em {1} noites"},
+ "of27ap": {
+  "one": "Tahajjud em {1} noite",
+  "other": "Tahajjud em {1} noites"
+ },
  "jwxrcb": "Marque todos os itens das listas de verificação da Preparação",
- "1srlr1s": {"one": "{1} dia com {2}%+", "other": "{1} dias com {2}%+"},
+ "1srlr1s": {
+  "one": "{1} dia com {2}%+",
+  "other": "{1} dias com {2}%+"
+ },
  "ck0qro": "Modo pós-Hajj · ativado",
  "1bipuuc": "Continuar",
  "qocp8r": "Próxima oração",
  "13usgtr": "Próxima oração em Meca",
  "p5ob08": "Modo pós-Umrah · ativado",
- "wg0p8k": {"one": "Comece aqui · leitura de {1} minuto", "other": "Comece aqui · leitura de {1} minutos"},
+ "wg0p8k": {
+  "one": "Comece aqui · leitura de {1} minuto",
+  "other": "Comece aqui · leitura de {1} minutos"
+ },
  "1i1m2nt": "Tawaf em andamento · volta {1} de {2}",
  "1bepsnn": "Seu Hajj em cinco dias",
  "182qyp": "{1} de {2} dias de hábito registrados",

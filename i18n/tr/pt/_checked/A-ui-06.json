@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "17tt5gl", "what": "The sentence about Aisha began \"A Aisha (RA) ... foi dito\", which reads as if Aisha were the subject (\"Aisha was said\"), not the one spoken to, and \"antes do seu tawaf\" in a line addressed to the reader could mean the reader's tawaf. Rewritten as \"Foi dito a Aisha (RA), cuja menstruação chegou antes do tawaf dela:\". The comma before \"até ficar pura\" in the hadith quote was removed so that \"until you are pure\" attaches to the exception, as in the Arabic (غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي), and not to \"do all\"."}
+ ],
+ "source_issues": [
+  {"h": "1mmlv99", "ref": "quran:37:102-107", "issue": "The heading names the son as Isma'il. The cited verses do not name him: they say only يَا بُنَيَّ (\"O my son\") and قَالَ يَا أَبَتِ. Identifying him as Isma'il is the majority tafsir view (drawn from the context of 37:101 and 37:112), not something the cited text says."},
+  {"h": "1wkj4wp", "ref": "tirmidhi:877", "issue": "The heading is about the young Muhammad ﷺ and the Black Stone (the story of the Quraysh arbitration). The only cited source says nothing about that. It says only نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ. The arbitration story comes from the sira (e.g. Ahmad), which is not cited."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 8,
+ "serious": [
+  { "h": "16d6t22", "what": "The Prophet's words to one Ansari woman (Arabic اعْتَمِرِي, feminine singular) were in the vous form, 'accomplissez-y la Omra', which reads as plural. Changed to 'accomplis-y la Omra', the tu the other French batches use when he speaks to one person ('Dis :', 'Jeûne si tu le veux')." },
+  { "h": "brzugw", "what": "'Des piliers aux murs' used pilier, which the term sheet keeps for a rukn of the rite (a stone pillar at Mina is not a pilier). The section's body calls the old jamarat 'de hautes colonnes'. Changed to 'Des colonnes aux murs'." },
+  { "h": "c3savb", "what": "The walking distances used a bare 'aux Jamarat', which the term sheet does not provide. The same walking card already says 'jusqu'au complexe des Jamarat'. Now 'Du Haram au complexe des Jamarat'. The same fix went into j21baq ('De Mouzdalifa au complexe des Jamarat') and into the heading 1m2amqh ('Se rendre au complexe des Jamarat'), whose body also says complexe des Jamarat." },
+  { "h": "1kq403i", "what": "'timeline' was rendered 'calendrier'. Everywhere else in French the app's timeline is 'chronologie', including 'Choses à faire pour les enfants ajoutées à votre chronologie'. Changed to 'chronologie'." },
+  { "h": "3jyxad", "what": "'Area number' was 'Numéro de secteur', but the camp field itself is 'Numéro de zone' (A-plan-01) and the camp summary says 'votre zone'. Changed to 'Numéro de zone'. Also in 1rkoq08, 'se tient sur une immense plaine' became the idiomatic 'dans une immense plaine'." }
+ ],
+ "source_issues": [
+  { "h": "1rkoq08", "ref": "tirmidhi:889", "issue": "This is a minor point in a children's quiz. The cited text says only الْحَجُّ عَرَفَةُ, 'the Hajj is Arafah'. That supports Arafah as the core of the Hajj, but the text says nothing about a 'biggest day' or about making dua. In the Sunnah, 'the greatest day of Hajj' (يَوْمُ الْحَجِّ الْأَكْبَرِ) is the name given to the Day of Sacrifice, not to Arafah. data.js already reads 'the most important day of Hajj', so this chunk predates that change. The translation follows the chunk's English." }
+ ],
+ "unsure": [
+  { "h": "1lcjwot", "what": "The English says 'Arabic first, English underneath'. The translator wrote 'le français en dessous', and A-ui-11 1ud6w9k does the same. I kept it, because the line under the Arabic (.say-en, .ck-en, .lost-en) is not on the i18n.js SKIP list and its lines are in this pack, so in the French interface it does show in French. The note is therefore true on screen but departs from the English. The owner should decide whether that line should stay in English for a Saudi helper (skip it from translation and write 'anglais' here) or stay translated. The same applies to 1nnt3tc ('en arabe et en français')." },
+  { "h": "yzvkzw", "what": "'l'un menait son chameau' is kept as it is so that it matches the identical, already checked line A-packs-02 ahham. The Arabic of muslim:1298 has رَاحِلَتَهُ (his mount) and نَاقَةِ النَّبِيِّ (the Prophet's she-camel), so 'sa chamelle' or 'sa monture' would be closer. If it changes, change both lines together." }
+ ]
+}

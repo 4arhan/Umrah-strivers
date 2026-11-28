@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1pljfvj", "what": "A quotation introduced by a colon started in lower case («las mujeres no se afeitan…»). Spanish spelling (RAE) and the rest of the pack write a capital there: «Las mujeres…»."},
+  {"h": "mzbw2r", "what": "Same fault after dijo: («toda Mina es lugar de sacrificio»), changed to «Toda Mina…»."},
+  {"h": "1u1xlbo", "what": "Same fault after dijo: («entonces no nos retrasará»), changed to «Entonces…»."},
+  {"h": "1atps9g", "what": "Same fault after dijo: («hazlo, no hay inconveniente»), changed to «Hazlo…»."}
+ ],
+ "source_issues": [
+  {"h": "1atps9g", "ref": "bukhari:1736, bukhari:1723", "issue": "The line cites these two hadiths for the Prophet's own order (stoned, then slaughtered, then shaved, then went to the House). Neither one narrates that order. Bukhari 1736 has only the questions people asked and his answers «اذْبَحْ وَلاَ حَرَجَ», «ارْمِ وَلاَ حَرَجَ» and «افْعَلْ وَلاَ حَرَجَ». Bukhari 1723, which is in i18n/src/hadith.json but was not listed by refs, has only «رَمَيْتُ بَعْدَ مَا أَمْسَيْتُ… لاَ حَرَجَ… حَلَقْتُ قَبْلَ أَنْ أَنْحَرَ… لاَ حَرَجَ». The order of his acts needs a different source, such as Anas in Muslim or Jabir in Muslim 1218. The second half of the line, «do it, no harm», is supported."},
+  {"h": "1pljfvj", "ref": "abudawud:1984", "issue": "The quoted words \"women do not shave, they trim\" loosely paraphrase the Arabic «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» (shaving is not required of women; only shortening is required of them). The hadith says what is required of women, not what women do, and the line puts the paraphrase in quotation marks as his words. Line 1cn3i7v quotes the same hadith accurately."}
+ ],
+ "unsure": []
+}

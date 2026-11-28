@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "9rsicr",
+   "what": "'nothing in between' was 'nada entre una y otra', whose nearest antecedent is 'dos iqamas'. Read that way it says nothing comes between the two iqamas, when the Dhuhr prayer itself does. Now 'nada entre las dos oraciones'."
+  },
+  {
+   "h": "rnmyu",
+   "what": "'lo consideran excusado' came right after 'el autobús', so it read as if the bus were the thing excused. Now 'lo consideran una excusa válida': being stuck is the valid excuse. This also follows the term sheet ('an excuse = una excusa válida') and shows no gender."
+  },
+  {
+   "h": "jiilds",
+   "what": "'Las oraciones de cuatro rak'as se rezan con dos' was unidiomatic and unclear (two of what?). Now 'se acortan a dos y se rezan cada una a su hora', the wording other Spanish batches use for the same ruling."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

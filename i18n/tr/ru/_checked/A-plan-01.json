@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "d5vcrn",
+   "ref": "bukhari:1556, bukhari:1784",
+   "issue": "The line is the place name Ji'ranah, shown in 'Second Umrah from Tan'eem (or Ji'ranah)'. Both cited hadiths name only Tan'im as the place a second Umrah starts from: 'أَرْسَلَنِي النَّبِيُّ صلى الله عليه وسلم مَعَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ إِلَى التَّنْعِيمِ فَاعْتَمَرْتُ' (1556) and 'وَيُعْمِرَهَا مِنَ التَّنْعِيمِ' (1784). Neither says الجعرانة, so they do not support Ji'ranah. The reference fits Tan'eem (1pnv666) only; Ji'ranah needs its own source, such as the report of the Prophet's Umrah from al-Ji'ranah. The translation 'аль-Джирана' is right and was not changed."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "8twwio",
+   "what": "'at {1} am' (the app shows 2 am) is 'В {1} ч ночи'. The term sheet's example says am = утра, but 2 am is ночь in Russian, and 'в 2 утра' reads wrongly. I kept ночи. The sheet should allow ночи for hours from midnight to about 4 am, the way it allows вечера for evening pm."
+  }
+ ]
+}

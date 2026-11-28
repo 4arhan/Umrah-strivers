@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "drloe2",
+   "ref": "bukhari:1773",
+   "issue": "Right after the citation, the English adds '— minor sins; major sins need sincere tawbah'. The cited text has no such limit: it says only «الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا», with لِمَا بَيْنَهُمَا left open. Restricting it to minor sins is how the scholars explain it (by analogy with narrations such as «مَا اجْتُنِبَتِ الْكَبَائِرُ»), not wording in Bukhari 1773. Placed straight after (Bukhari {1}), it reads as part of the hadith. It should be marked as the scholars' explanation, or cite the narration it comes from. The Spanish follows the English faithfully."
+  }
+ ],
+ "unsure": []
+}

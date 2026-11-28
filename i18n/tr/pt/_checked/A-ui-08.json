@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "l8t9dr", "what": "Jamarat diagram caption: 'a ordem em que você as encontra' used a feminine pronoun with no antecedent (the sentence's noun is 'os círculos'); now 'você os encontra', as in the English. 'lugar onde ficar' (also reads as 'where to stay') is now 'lugar onde se posicionar' for 'standing place'."},
+  {"h": "1n21qoe", "what": "'Já está reservado e feito?' was awkward and unclear for 'Booked and done?'; now 'Tudo reservado e resolvido?'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "4jel5w", "what": "The stoning was written 投 (throw) where the term sheet makes rami 射石. Now it reads 在射第一颗石子时停止. This is terminology only and the meaning was not wrong. The composite line ff8q8a in another batch still has 投 and should be aligned."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "azmzx", "what": "The refs show only bukhari:1988. Its Arabic (فَأَرْسَلَتْ إِلَيْهِ بِقَدَحِ لَبَنٍ وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ) does not say 'in front of the people'. The line also cites a second number ({2}, which data.js shows is 1989, the Maymunah narration). I believe that narration has والناس ينظرون, but its text is not in refs, so I could not check it. The translation follows the English. Please add bukhari:1989 to the refs so the line can be checked."},
+  {"h": "1u4rifp", "what": "'then nothing else' is kept literally as 之后不做其他事. The salah step context means no further prayers (the detail line says no nafl after). 之后不礼其他拜 would be clearer, but I left it unchanged to match the English and the composite line 1g6636x in another batch."}
+ ]
+}

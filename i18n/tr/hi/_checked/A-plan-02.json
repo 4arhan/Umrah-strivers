@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "l9sjed", "what": "The comma made 'The greatest voluntary act available only in Makkah' non-restrictive, so the Hindi said nafl tawaf is the greatest voluntary act of all, which can only be done in Makkah. Now restrictive, as in the English: the greatest nafl act of those that can only be done in Makkah."},
+  {"h": "1k60txq", "what": "'जमाअत से ज़्यादा नमाज़ें' reads first as 'more prayers than the congregation'. Now 'जमाअत के साथ ज़्यादा नमाज़ें': more prayers in congregation."},
+  {"h": "1bslbt0", "what": "'आम तौर की तरह' is not idiomatic for 'as normal' and sounds like 'usually'. Now 'हमेशा की तरह'."},
+  {"h": "k2lmlo", "what": "Grammar: after 'ऐसा है जैसे', the hypothetical needs the subjunctive perfect. Now 'नमाज़ में गुज़ारा हो'."}
+ ],
+ "source_issues": [
+  {"h": "k2lmlo", "ref": "muslim:656", "issue": "The English says Fajr in congregation 'completes the whole night', which implies it only adds the second half to Isha. Muslim's wording gives each prayer its own reward: 'مَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ' (whoever prays Subh in congregation, it is as if he prayed the whole night). The cumulative reading comes from other narrations (Abu Dawud and Tirmidhi: 'ومن صلى العشاء والفجر في جماعة'), not from this one. The translation follows the English."},
+  {"h": "w7zds6", "ref": "quran:2:196", "issue": "The verse names only tamattu': 'فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ'. The hady for qiran comes from the scholars' reading of 'tamattu'' and from the Sunnah, not from the wording. The verse also limits the duty: 'ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ' (for those whose family does not live at al-Masjid al-Haram). The English states it with no such limit. The translation follows the English."}
+ ],
+ "unsure": []
+}

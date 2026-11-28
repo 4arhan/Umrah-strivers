@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "l2obaw", "what": "'Nível {1} do quiz não aprovado' says the level itself was not approved, as if it were under review. In Portuguese the pilgrim passes the level (B-quiz-01: 'Passe primeiro no Nível {1}'). Now 'Não passou no Nível {1} do quiz'."},
+  {"h": "1ckl2by", "what": "'planejador e acompanhamento do Ramadan' put an agent noun (planner) and an action noun (tracking) side by side and dropped the English 'the'. Now 'para planejar e acompanhar o Ramadan', in line with 'acompanhamento' for tracker elsewhere."},
+  {"h": "1691o4s", "what": "'Faça cada oração valer' copied the English word order of 'make every prayer count'. The Portuguese idiom is 'Faça valer cada oração'."},
+  {"h": "neapuc", "what": "Same calque: 'faça cada dia valer' is now 'faça valer cada dia'."}
+ ],
+ "source_issues": [
+  {"h": "6x5w9c", "ref": "ibnmajah:1406", "issue": "The English says one prayer in the Haram \"is worth {1} prayers elsewhere\". The Arabic says \"وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ\": better than (أَفْضَلُ مِنْ) a hundred thousand prayers, not equal to them, and it names al-Masjid al-Haram (الْمَسْجِدِ الْحَرَامِ), not the Haram in general. This is a small wording point. The Portuguese ('vale {1} orações') follows the English. The pack's own quotation of this hadith (A-ui-01 w54gg0) correctly says 'é melhor do que cem mil orações'."}
+ ],
+ "unsure": []
+}

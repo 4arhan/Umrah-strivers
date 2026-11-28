@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "er0pdk",
+   "what": "Inside the hadith quote, « ce que j'ai dit de meilleur, moi et les prophètes avant moi » puts the verb in the first person singular while its subject is 'moi et les prophètes'. That is ungrammatical and reads as if only the Prophet ﷺ said it. The Arabic is «خَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي». Now « le meilleur de ce que nous avons dit, moi et les prophètes avant moi, est : la ilaha illallah… », the wording another French batch already uses for this hadith."
+  },
+  {
+   "h": "1bz4kuy",
+   "what": "« deux iqamas (Jabir, Mouslim {1}), chacune raccourcie à deux rak'as »: the feminine 'chacune' sits right after 'deux iqamas' and agrees with it, so the line said the iqamas were shortened. The nouns it should refer to, le Dhohr and l'Asr, are masculine. Now « chaque prière raccourcie à deux rak'as », as in the other French batches."
+  },
+  {
+   "h": "f6t17k",
+   "what": "« vous suivez son ordre, étape par étape » reads first as 'you obey his command'. The English means his sequence (Zamzam after the two rak'as, then sa'i). Now « vous suivez le même ordre que lui, étape par étape »."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "The English says he ﷺ 'permitted only those with a duty elsewhere to miss them'. The text records one permission, given to one man: «أَنَّ الْعَبَّاسَ ... اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ». It does not say 'only', and it does not extend the permission to anyone with a duty. Both are juristic inferences."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "'before setting out for Madinah' is credited to (Anas, Bukhari {2}), but the text ends at the tawaf: «صَلَّى الظُّهْرَ وَالْعَصْرَ، وَالْمَغْرِبَ وَالْعِشَاءَ، وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ». It never mentions Madinah, and 'at night' is only implied by Isha and the sleep. Also, bukhari:1755 is passive, «أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ»; it does not name the Prophet ﷺ as the one who gave the order, as the English does."
+  },
+  {
+   "h": "87jvif",
+   "ref": "tirmidhi:959",
+   "issue": "The cited text is a saying about reward, not a report of what the Prophet ﷺ did: «مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ». It does not say how many rounds he made. It also makes doing seven and «أَحْصَاهُ» (keeping count) the condition for a reward 'like freeing a slave'. It does not say that keeping count is itself part of the reward."
+  },
+  {
+   "h": "12hnbmv",
+   "ref": "bukhari:1725",
+   "issue": "The quoted words are the Prophet ﷺ answering Hafsa about himself: «إِنِّي لَبَّدْتُ رَأْسِي، وَقَلَّدْتُ هَدْيِي، فَلاَ أَحِلُّ حَتَّى أَنْحَرَ». The text does not speak of 'those who had a sacrificial animal' in the plural, and it does not mention 'the arrival tawaf and sa'i'. The plural is in Muslim 1218 («إِلاَّ النَّبِيَّ صلى الله عليه وسلم وَمَنْ كَانَ مَعَهُ هَدْىٌ»), which this line does not cite."
+  },
+  {
+   "h": "ad2wjh",
+   "ref": "muslim:1214",
+   "issue": "The English puts 'for Hajj' inside the quotation: \"we assumed ihram for Hajj from al-Abtah\". The narration says only «فَأَهْلَلْنَا مِنَ الأَبْطَحِ», after «أَنْ نُحْرِمَ إِذَا تَوَجَّهْنَا إِلَى مِنًى», so Hajj is implied but not said. The words «فَأَهَلُّوا بِالْحَجِّ» are in Muslim 1218, not 1214."
+  },
+  {
+   "h": "1jz1xk6",
+   "ref": "bukhari:1679",
+   "issue": "Minor, and already reported for A-rites-08 (1nmv08). 'Asma stoned the Jamrah before Fajr': the text says «وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا», with «غَلَّسْنَا». That puts the stoning before she prayed Subh, but the text gives no hour relative to dawn. The French follows the English (« avant le Fajr »)."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "f6t17k",
+   "what": "ahmad:15243 has no text in refs, only a note ('check against a printed edition'). I could not check that this narration puts drinking Zamzam and pouring it on his head after the two rak'as and before sa'i; in the Muslim 1218 text, Zamzam comes after the ifada. The French follows the English."
+  },
+  {
+   "h": "tt5f30",
+   "what": "The quote 'days of eating, drinking and the remembrance of Allah' is cited only as '(Sahih Muslim)', with no refs entry, so I could not check it against the Arabic. It is probably Muslim 1141 («أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ وَذِكْرٍ لِلَّهِ»), and the French « où l'on évoque Allah » fits that wording. The claim that takbir after the prayers is 'the practice of the companions' cites no source."
+  },
+  {
+   "h": "gagw40",
+   "what": "The Prophet's ﷺ words 'Labbayka 'umratan wa hajjan' (Muslim {1}) have no refs entry, so I could not check them against a source text. Only the term sheet's letter rule was applied (« Labbayka 'oumratan wa hajjan »). The source is probably Muslim 1251 (Anas)."
+  }
+ ]
+}

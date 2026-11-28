@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "rnmyu", "what": "'jemaah yang tersekat di dalam bas yang sedang beredar di dalam sempadan' can be read as 'a bus moving about inside the boundary', since beredar also means to circulate. The English is about a bus that is departing while still inside Mina's boundary. Changed it to 'di dalam bas yang sedang bertolak, ketika masih di dalam sempadan', the wording the same sentence has in A-rites-07."},
+  {"h": "2w06hf", "what": "'jika anda tinggal lama atau melakukan urusan lain, tawaf itu diulang' used a bare passive that reads as a description ('the tawaf is repeated'), so the need to repeat the farewell tawaf got lost. Changed it to 'tawaf itu perlu diulang', which matches the same sentence in A-rites-08."},
+  {"h": "1g6636x", "what": "'lembah Muhassir' changed to 'Wadi Muhassir', the place name the term sheet gives and the one the same sentence uses in A-rites-08."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

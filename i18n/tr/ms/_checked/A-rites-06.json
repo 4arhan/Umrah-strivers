@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1qen80b",
+   "what": "The Hanbali view, 'a very small or a big stone does not count', was rendered 'batu yang terlalu kecil atau besar tidak dikira'. Because 'terlalu' covers both words, it read as 'too small or too big'. That softens the Hanbali position on big stones. Changed to 'batu yang sangat kecil atau batu yang besar tidak dikira'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "lgndrn",
+   "ref": "muslim:1232",
+   "issue": "The cited hadith has only the combined wording لَبَّيْكَ عُمْرَةً وَحَجًّا (Anas), with no اللَّهُمَّ. The wording 'Labbayk Allahumma 'Umrah' (for Umrah alone) is not in it. Ibn Umar's part is only reported speech (لَبَّى بِالْحَجِّ وَحْدَهُ / أَهْلَلْنَا بِالْحَجِّ). The ref may have been attached from the quiz explanation, but it does not support this phrase."
+  },
+  {
+   "h": "1h5q9ft",
+   "ref": "muslim:1232",
+   "issue": "The wording 'Labbayk Allahumma Hajjan' is not in the cited hadith. It has only لَبَّيْكَ عُمْرَةً وَحَجًّا, and for Hajj alone only Ibn Umar's report لَبَّى بِالْحَجِّ وَحْدَهُ, which describes the talbiyah without giving its words."
+  }
+ ],
+ "unsure": []
+}

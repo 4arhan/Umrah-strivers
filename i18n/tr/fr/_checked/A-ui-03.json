@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1t0wqkb", "what": "The hadith quote said « une expiation de tous les (péchés) » ('all the sins'). Neither the Arabic (كَفَّارَةٌ لِمَا بَيْنَهُمَا, 'for what is between them') nor the English says 'all', and the app elsewhere limits it to minor sins. Changed to « une expiation des (péchés) commis entre les deux »."},
+  {"h": "bhbg1e", "what": "« votre ihram prend fin jusqu'au {1} Dhoul-Hijja » is not French: 'prendre fin' (to end) cannot take 'jusqu'au' (until). Changed to « vous sortez de l'état d'ihram jusqu'au {1} Dhoul-Hijja », the term sheet's wording for leaving ihram."},
+  {"h": "14o79kr", "what": "The button ended « — le cocher », which reads as 'the coachman' as easily as 'tick it'. Changed to « — cochez-le », as other batches word 'Tick it'."},
+  {"h": "2ty6je", "what": "« Intention fixée » did not match « Intention formulée » for the same status in A-ui-17 (1og7f5p), or the term sheet's 'formuler l'intention'. Made it consistent."}
+ ],
+ "source_issues": [
+  {"h": "drloe2", "ref": "bukhari:1773", "issue": "Right after the quote, the English adds '— minor sins; major sins need sincere tawbah'. Bukhari 1773 says only الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا ('for what is between them'), with no limit to minor sins. The limit is the scholars' reading, by analogy with texts such as مَا اجْتُنِبَتِ الْكَبَائِرُ, and is not in the cited text. Consider marking it as the scholars' view (e.g. 'scholars: minor sins; …'). The French translates the English as it stands."}
+ ],
+ "unsure": []
+}
