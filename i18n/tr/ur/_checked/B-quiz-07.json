@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1osod0w", "what": "'You must restart from round {1} tomorrow' was \"آپ کو کل چکر {1} سے دوبارہ شروع کرنا ضروری ہے\". With کل straight before چکر it reads as کُل چکر, 'all the rounds', so 'tomorrow' could be lost. Now \"آپ کو کل دوبارہ چکر {1} سے شروع کرنا ضروری ہے\"."},
+  {"h": "1offw9j", "what": "'how many pebbles will you have thrown in all?' used \"آپ نے کل کتنی کنکریاں ماری ہوں گی\". Here کل can be read as 'yesterday' or 'tomorrow' as easily as 'in total', and the count question is about the total. Now \"کل ملا کر\", which can only mean 'in all'."},
+  {"h": "1eqlf5i", "what": "'may leave without it' was \"اس کے لیے جائز ہے کہ اس کے بغیر روانہ ہو جائے\". The two اس do not show that 'it' means the tawaf, and the second can be read as 'without her'. Now \"کہ یہ طواف کیے بغیر روانہ ہو جائے\"."},
+  {"h": "ym94fv", "what": "'exactly like speaking in salah' ended \"جیسے نماز میں بات کرنے سے نماز۔\", leaving out the verb. The gapped ٹوٹ جاتا ہے does not fit نماز, which is feminine. Now ends \"سے نماز ٹوٹ جاتی ہے۔\"."}
+ ],
+ "source_issues": [
+  {"h": "ajnv8i", "ref": "muslim:1218, bukhari:1662", "issue": "The option says the Arafah prayers were 'two rakahs each'. Muslim 1218 has only \"ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا\" (one adhan, two iqamahs, nothing prayed between them). Bukhari 1662 has only \"يَجْمَعُونَ بَيْنَ الظُّهْرِ وَالْعَصْرِ\". Neither text gives a number of rakahs."},
+  {"h": "14oby65", "ref": "abudawud:1984", "issue": "The answer is 'Trim a fingertip's length of hair'. The cited hadith says only \"لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ\": women trim and do not shave. It gives no measure, so 'a fingertip's length' is not in the cited text."},
+  {"h": "87lznr", "ref": "bukhari:1840", "issue": "The statement says a person in ihram may wash with plain water 'and change into a clean set of ihram garments'. The cited text covers only washing: \"يَغْتَسِلُ بَيْنَ الْقَرْنَيْنِ\", \"كَيْفَ كَانَ رَسُولُ اللَّهِ ﷺ يَغْسِلُ رَأْسَهُ، وَهُوَ مُحْرِمٌ\". It says nothing about changing the ihram cloths."},
+  {"h": "si5rcr", "ref": "muslim:1141, quran:2:203", "issue": "The option dates the days of tashreeq to the 11th, 12th and 13th of Dhul Hijjah. The muslim:1141 text that refs returns has no matn of its own, only \"بِمِثْلِ حَدِيثِ هُشَيْمٍ وَزَادَ فِيهِ وَذِكْرٍ لِلَّهِ\". Quran 2:203 says \"فِيٓ أَيَّامࣲ مَّعۡدُودَٰتࣲ ... فَمَن تَعَجَّلَ فِي يَوۡمَيۡنِ\". Neither names the dates. The reference may need to point to the narration with the full text (أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ)."}
+ ],
+ "unsure": [
+  {"h": "1qwxz32", "what": "The term sheet requires ریاض الجنۃ for 'the Rawdah', and I kept it. But the name means 'garden(s) of Paradise', so in Urdu this question shows the right answer ('A garden from the gardens of Paradise') before it is asked. The English 'Rawdah' does not give it away to most readers. A term-sheet owner should decide whether this quiz line needs a different label."},
+  {"h": "9umckh", "what": "I kept \"مرد کی احرام کی چادروں کا بالکل نیا اور خالص سفید ہونا ضروری ہے\". Some editors would make the adjective agree with چادریں (نئی) or recast the line as \"ضروری ہے کہ … چادریں بالکل نئی … ہوں\". Both are used, and the meaning is right either way."}
+ ]
+}

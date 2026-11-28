@@ -616,7 +616,7 @@ function renderQz(){
   else need='<span class="qz-need">'+qzLvName(r.lv)+' · '+qzLvName(r.lv,1)+'</span>';
   var h='<div class="qz-top"><span>'+head+' · Q'+(qzI+1)+'/'+tot+(qzMode==='level'?' · '+qzScore+' ✓':'')+'</span><span class="qz-exit" role="button" tabindex="0" onclick="qzExit()">✕ Exit</span></div>'
     +'<div class="qz-needrow">'+(tag?'<span class="qz-ht">'+tag+'</span>':'')+need+'</div>'+qzDots(tot)+'<div class="qz-q">'+q.q+'</div>';
-  qzPerm.forEach(function(j,i){h+='<button class="qz-o" id="qzo-'+i+'" onclick="answerQz('+i+')">'+(q.o?'<span class="qz-l" data-i18n-skip>'+String.fromCharCode(65+i)+'.</span> ':'')+opts[j]+'</button>';});
+  qzPerm.forEach(function(j,i){h+='<button class="qz-o" id="qzo-'+i+'" onclick="answerQz('+i+')">'+(q.o?'<span class="qz-l" dir="ltr" data-i18n-skip>'+String.fromCharCode(65+i)+'.</span> ':'')+opts[j]+'</button>';});
   h+='<div id="qzFb" aria-live="polite"></div><p class="qz-keys">Keys: '+(q.o?'1–'+opts.length+' or A–'+String.fromCharCode(64+opts.length):'T or F')+' to answer · Enter for next · Esc to exit</p>';
   document.getElementById('qzArea').innerHTML=h;
 }
@@ -2006,9 +2006,9 @@ function showHelp(){var hi=hiOf(),ph=leadPhone(),h='',cp=ST.camp||{},cd=campDay(
   if(hi.p)h+=telRow(mkOr('🏨')+' '+esc(hi.n||'Hotel'),telOf(hi.p),esc(hi.p));
   h+='<small class="ck-on help-ck" id="helpCk">Saudi numbers checked '+ckDate(CK)+'</small>';
   /* the Haram meeting point does not apply in Mina or Arafah: the app's own guidance (TROUBLE_HAJJ hlost; on the 9th the verified wayfinding camp-finding-way line) takes its place */
-  if(cd){h+=(cp.n||cp.m)?'<div class="lost-kv"><span>'+mkOr('⛺')+' My camp</span><b style="text-align:right">'+esc(campChipT(cp))+'</b></div>':'<div class="lost-kv"><span>'+mkOr('⛺')+' My camp</span><button class="lnk" style="font-size:1em" onclick="closeHelp();goCampEdit()">Add it →</button></div>';
+  if(cd){h+=(cp.n||cp.m)?'<div class="lost-kv"><span>'+mkOr('⛺')+' My camp</span><b style="text-align:end">'+esc(campChipT(cp))+'</b></div>':'<div class="lost-kv"><span>'+mkOr('⛺')+' My camp</span><button class="lnk" style="font-size:1em" onclick="closeHelp();goCampEdit()">Add it →</button></div>';
     h+='<p class="help-camp" id="helpCamp" style="font-size:var(--t-3);color:var(--show-ink2);text-align:center;margin:14px 0 6px">'+(campAtArafah()||campAtMuz()?'If you are lost, show your Nusuk card to security staff, a scout or a Nusuk Care point — the Ministry calls the card the main way to identify you and get you help.':'Lost in Mina? Show your maktab / camp number (on your wristband or card) to any scout (kashaf), security officer or the guides for lost pilgrims — they will walk you there. Never leave Mina to look for your group in Makkah.')+'</p>';}
-  else{h+='<div class="lost-kv"><span>'+mkOr('🤝')+' Family meeting point</span>'+(hi.m?'<b style="text-align:right">'+esc(hi.m)+'</b>':'<button class="lnk" style="font-size:1em" onclick="closeHelp();goTab(\'plan\',\'prep\',\'hotelCard\')">Set one →</button>')+'</div>';
+  else{h+='<div class="lost-kv"><span>'+mkOr('🤝')+' Family meeting point</span>'+(hi.m?'<b style="text-align:end">'+esc(hi.m)+'</b>':'<button class="lnk" style="font-size:1em" onclick="closeHelp();goTab(\'plan\',\'prep\',\'hotelCard\')">Set one →</button>')+'</div>';
   h+='<p style="font-size:var(--t-3);color:var(--show-ink2);text-align:center;margin:14px 0 6px">If separated: go to the meeting point after the next prayer, stay put, and call.</p>';}
   /* G4 #44 / #42 / #41: the phrase cards, the child cards and who I am */
   h+='<button class="say-row" id="helpSay" onclick="showSayList()"><span class="say-rt"><b>'+mk('speaker','mkt')+'Show a phrase</b><small>Doctor, wheelchair, gate, toilets, wudu — in Arabic, full screen</small></span><span class="say-go" aria-hidden="true">'+mk('chevr')+'</span></button>';
@@ -2667,7 +2667,7 @@ function showLost(){var hi=hiOf(),ph=leadPhone(),nm=leadName(),cp=ST.camp||{},cd
     if(!bigLead&&cp.l)h+='<div class="lost-kv"><span>'+mkOr('👥')+' Group leader</span><b>'+esc(cp.l)+'</b></div>';
     if(bigLead&&ph)h+=telRow(mkOr('👥')+' '+esc(nm||'Companion'),telOf(ph),esc(ph));
     if(hi.n)h+='<div class="lost-kv"><span>'+mkOr('🏨')+' Hotel'+(hiFbL(hi)?' · in '+hiFbL(hi):'')+'</span><b>'+esc(hi.n)+'</b></div>';
-    if(hi.a)h+='<div class="lost-kv"><span>'+mkOr('📍')+' Address</span><b style="text-align:right">'+esc(hi.a)+'</b></div>';
+    if(hi.a)h+='<div class="lost-kv"><span>'+mkOr('📍')+' Address</span><b style="text-align:end">'+esc(hi.a)+'</b></div>';
     if(hi.p)h+='<div class="lost-kv"><span>'+mkOr('☎','phone')+' Hotel phone</span><a href="tel:'+telOf(hi.p)+'">'+esc(hi.p)+'</a></div>';
     h+=telRow(mkOr('🚓','alert')+' Police · ambulance','911','911')+telRow(mkOr('🕋')+' Hajj &amp; Umrah care line','1966','1966');
     if(!cp.p)h+='<button class="btn ghost" style="margin-top:16px" onclick="closeLost();goCampEdit()">'+markify('✍️ Add your group leader’s phone')+'</button>';
@@ -2677,9 +2677,9 @@ function showLost(){var hi=hiOf(),ph=leadPhone(),nm=leadName(),cp=ST.camp||{},cd
   else h+='<div class="lost-en">I am lost. Please help me reach my hotel, or call the emergency line.</div><div style="height:12px"></div>';
   h+=meLostHTML();
   if(hi.n)h+='<div class="lost-kv"><span>'+mkOr('🏨')+' Hotel'+(hiFbL(hi)?' · in '+hiFbL(hi):'')+'</span><b>'+esc(hi.n)+'</b></div>';
-  if(hi.a)h+='<div class="lost-kv"><span>'+mkOr('📍')+' Address</span><b style="text-align:right">'+esc(hi.a)+'</b></div>';
+  if(hi.a)h+='<div class="lost-kv"><span>'+mkOr('📍')+' Address</span><b style="text-align:end">'+esc(hi.a)+'</b></div>';
   if(hi.p)h+='<div class="lost-kv"><span>'+mkOr('☎','phone')+' Hotel phone</span><a href="tel:'+telOf(hi.p)+'">'+esc(hi.p)+'</a></div>';
-  if(hi.m)h+='<div class="lost-kv"><span>'+mkOr('🤝','pin')+' Family meeting point</span><b style="text-align:right">'+esc(hi.m)+'</b></div>';
+  if(hi.m)h+='<div class="lost-kv"><span>'+mkOr('🤝','pin')+' Family meeting point</span><b style="text-align:end">'+esc(hi.m)+'</b></div>';
   /* J-05: in Hajj mode the Mina camp, maktab and group leader sit on the same card — the numbers a steward or policeman needs */
   var cp=ST.camp||{};if(journey()==='hajj'&&(cp.n||cp.m||cp.l||cp.p)){
     if(cp.n||cp.m)h+='<div class="lost-ar" lang="ar" dir="rtl" style="font-size:var(--t-5);margin-top:10px">مخيمي في منى'+(cp.n?' · مخيم <bdi>'+esc(campN(cp))+'</bdi>':'')+(cp.m?' · مكتب <bdi>'+esc(campM(cp))+'</bdi>':'')+'</div>';
@@ -4335,7 +4335,7 @@ function sayGate(d){sayGateSet((ST.sayGate||1)+d);vib(6);}
 
 /* ── #66 · the hotel check-in card: the user's own hotel (name in Arabic and nearest Haram gate as they typed them) and the verified check-in phrases ── */
 function showCheckin(){var hi=hiOf(),n=riyadhNow(),ram=isRamadanFor(n.getFullYear(),n.getMonth(),n.getDate()),ids=['hotel-reservation',ram?'hotel-suhur':'hotel-breakfast','hotel-floor','hotel-nearest-gate','hotel-write-address'],h='';
-  h+='<div class="say-hotel" id="ckHotel">'+(hi.ar?'<div class="drv-arn" lang="ar" dir="rtl" style="margin:6px 0 4px">'+esc(hi.ar)+'</div>':'')+(hi.n?'<div class="drv-name">'+esc(hi.n)+'</div>':'<div class="lost-en">Your hotel</div>')+(hi.a?'<div class="drv-addr">'+esc(hi.a)+'</div>':'')+(hi.g?'<div class="lost-kv"><span>'+mk('pin')+' Nearest Haram gate</span><b style="text-align:right">'+esc(hi.g)+'</b></div>':'')+'</div>';
+  h+='<div class="say-hotel" id="ckHotel">'+(hi.ar?'<div class="drv-arn" lang="ar" dir="rtl" style="margin:6px 0 4px">'+esc(hi.ar)+'</div>':'')+(hi.n?'<div class="drv-name">'+esc(hi.n)+'</div>':'<div class="lost-en">Your hotel</div>')+(hi.a?'<div class="drv-addr">'+esc(hi.a)+'</div>':'')+(hi.g?'<div class="lost-kv"><span>'+mk('pin')+' Nearest Haram gate</span><b style="text-align:end">'+esc(hi.g)+'</b></div>':'')+'</div>';
   if(!hi.n||!hi.ar||!hi.g)h+='<button class="say-b ghost" id="ckAdd" onclick="closeSay();goTab(\'plan\',\'prep\',\'hotelCard\');setTimeout(function(){var e=document.getElementById(\''+(!hi.n?'hName':!hi.ar?'hAr':'hGate')+'\');if(e)e.focus();},700)">'+mk('pen','mkt')+(!hi.n?'Add your hotel':!hi.ar?'Add the hotel’s name in Arabic':'Add the nearest Haram gate')+'</button>';
   ids.forEach(function(id){var x=sayBy(id);if(!x)return;var v={name:ST.name||''};h+='<button class="ck-row" data-id="'+id+'" onclick="showSay(\''+id+'\',\'showCheckin\')" aria-label="'+esc(sayTitle(x))+' — show full screen"><span class="ck-ar" lang="ar" dir="rtl">'+sayFill(x.ar,v,true)+'</span><span class="ck-en">'+sayFill(x.en,v,true)+'</span></button>';});
   if(!ST.name)h+='<p class="say-note">Add your name in More › Settings › About me and the reservation line carries it.</p>';
@@ -4356,11 +4356,11 @@ function meMedHTML(px){px=px||'lost';var m=meOf(),ml=ST.medsShow?medLine():'';if
   return '<div class="lost-med" id="'+px+'Med"><b>'+mk('cross','mkt')+'Medical information</b>'+(m.med?'<p>'+esc(m.med)+'</p>':'')+(m.blood?'<p><span>Blood type</span> '+esc(m.blood)+'</p>':'')+(ml?'<p id="'+px+'Meds"><span>Medicines</span> '+esc(ml)+'</p>':'')+'</div>';}
 function meLostHTML(px){px=px||'lost';if(!meHas()&&!meMedOn())return '';var m=meOf(),nm=(ST.name||'').trim(),h='<div class="lost-me" id="'+px+'Me">',ar=meNameAr(),hp=(m.home.match(/\+?\d[\d\s\-().]{6,}\d/)||[''])[0];
   if(nm)h+='<div class="lost-me-n">'+(ar?'<span lang="ar" dir="rtl" class="lost-me-ar">'+sayFill(ar,{name:nm},true)+'</span>':'')+'<b>My name is '+esc(nm)+'</b></div>';
-  if(m.c)h+='<div class="lost-kv"><span>'+mk('compass')+' I am from</span><b style="text-align:right">'+esc(m.c)+'</b></div>';
-  if(m.lang)h+='<div class="lost-kv"><span>'+mk('speaker')+' I speak</span><b style="text-align:right">'+esc(m.lang)+'</b></div>';
+  if(m.c)h+='<div class="lost-kv"><span>'+mk('compass')+' I am from</span><b style="text-align:end">'+esc(m.c)+'</b></div>';
+  if(m.lang)h+='<div class="lost-kv"><span>'+mk('speaker')+' I speak</span><b style="text-align:end">'+esc(m.lang)+'</b></div>';
   h+=meMedHTML(px);
   if(m.ph)h+=telRow(mk('phone')+' My phone',telOf(m.ph),esc(m.ph));
-  if(m.home)h+=hp?telRow(mk('heart')+' Family at home'+(m.home.replace(hp,'').replace(/^[\s·,:\-–|()]+|[\s·,:\-–|()]+$/g,'')?' · '+esc(m.home.replace(hp,'').replace(/^[\s·,:\-–|()]+|[\s·,:\-–|()]+$/g,'')):''),telOf(hp),esc(hp)):'<div class="lost-kv"><span>'+mk('heart')+' Family at home</span><b style="text-align:right">'+esc(m.home)+'</b></div>';
+  if(m.home)h+=hp?telRow(mk('heart')+' Family at home'+(m.home.replace(hp,'').replace(/^[\s·,:\-–|()]+|[\s·,:\-–|()]+$/g,'')?' · '+esc(m.home.replace(hp,'').replace(/^[\s·,:\-–|()]+|[\s·,:\-–|()]+$/g,'')):''),telOf(hp),esc(hp)):'<div class="lost-kv"><span>'+mk('heart')+' Family at home</span><b style="text-align:end">'+esc(m.home)+'</b></div>';
   return h+'</div>';}
 
 /* ── #57 · medicines: name, dose, times. A reminder while the app is open (a notification where the phone allows it, a toast otherwise), and an optional line on the lost card. No medical advice. ── */
@@ -4417,8 +4417,8 @@ function showKids(){closeHelp();var N=kidNames(),h='<p class="say-lead">One card
   if(N.length&&!meOf().ph)h+='<button class="say-b ghost" id="kidPhAdd" onclick="closeSay();goTab(\'more\',\'settings\',\'meCard\');setTimeout(meOpen,500)">'+mk('pen','mkt')+'Add your phone — the cards need a number to call</button>';
   sayOpen(mk('kid','mkt')+'Child cards',h+sayFoot('showSayList()','All phrases'));}
 function sayKidAdd(){var v=((document.getElementById('sayKidIn')||{}).value||'').trim().slice(0,24);if(!v)return;var n=kidNames().slice();if(n.length>=6){toast('Up to 6 children');return;}n.push(v);ST.kidNames=n;saveST();renderKidNames();renderKidsDay();showKids();}
-function kidStayHTML(){var hi=hiOf(),cp=ST.camp||{},h='';if(campDay()&&(cp.n||cp.m))h+='<div class="lost-kv"><span>'+mk('tent')+' Camp</span><b style="text-align:right">'+esc(campChipT(cp))+'</b></div>';
-  if(hi.n)h+='<div class="lost-kv"><span>'+mk('hotel')+' Hotel</span><b style="text-align:right">'+esc(hi.n)+'</b></div>';if(hi.p)h+=telRow(mk('phone')+' Hotel phone',telOf(hi.p),esc(hi.p));return h;}
+function kidStayHTML(){var hi=hiOf(),cp=ST.camp||{},h='';if(campDay()&&(cp.n||cp.m))h+='<div class="lost-kv"><span>'+mk('tent')+' Camp</span><b style="text-align:end">'+esc(campChipT(cp))+'</b></div>';
+  if(hi.n)h+='<div class="lost-kv"><span>'+mk('hotel')+' Hotel</span><b style="text-align:end">'+esc(hi.n)+'</b></div>';if(hi.p)h+=telRow(mk('phone')+' Hotel phone',telOf(hi.p),esc(hi.p));return h;}
 function showKidCard(i,kind){var nm=kidNames()[i];if(!nm)return;var k=kidInfo(nm),P=sayBy((kind==='parent'?'parent-card-':'child-card-')+(k.g==='g'?'girl':'boy'));if(!P)return;var ph=kind==='parent'?meOf().ph:kidPhone(),h='',pic=kidPics()[nm],lp=leadAnyPhone();
   if(kind==='parent')h+=pic?'<div class="kid-pic"><img src="'+pic+'" alt="Photo of '+esc(nm)+'"><button class="lnk" onclick="kidPicDel('+i+')">Remove photo</button></div>':'<label class="kid-pic none" id="kidPicAdd"><input type="file" accept="image/*" class="srx" onchange="kidPicSet('+i+',this)" aria-label="Add a photo of '+esc(nm)+'"><span>'+mk('image')+'</span><b>Add a photo of '+esc(nm)+'</b><small>The card says “this is '+(k.g==='g'?'her':'his')+' photo”. It stays on this phone — or show one from your gallery.</small></label>';
   h+='<div class="say-ar long" lang="ar" dir="rtl" id="sayAr" lang="ar" dir="rtl">'+sayFill(P.ar,{name:k.ar||nm,phone:ph},true)+'</div><div class="say-en" id="sayEn">'+sayFill(P.en,{name:nm,phone:ph},true)+'</div>';

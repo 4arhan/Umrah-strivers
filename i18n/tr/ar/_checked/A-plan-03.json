@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "18gh9vq",
+   "what": "«حصيرة تلف» could be read as «تَلَف» (damage) instead of a mat that rolls up; changed to «حصيرة تطوى»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

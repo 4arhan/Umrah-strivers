@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {
+   "h": "7qarw8",
+   "what": "\"Clock Tower museum (indoors, cool)\" was «(مكان مغلق وبارد)». «مغلق» next to a museum reads as \"closed\", and the same batch uses «مغلق للترميم» for the Hijaz Railway Museum, so a pilgrim could think the museum is shut. Changed to «(مكان داخلي بارد)»."
+  },
+  {
+   "h": "9dwhpe",
+   "what": "The full line repeated «متحف برج الساعة (مكان مغلق وبارد)», which also reads as \"closed\". Changed to «(مكان داخلي بارد)» so it matches its piece 7qarw8."
+  },
+  {
+   "h": "vqqxa0",
+   "what": "\"closed for restoration — check before you go\" is one sentence, but it kept the Latin-style dash, which the term sheet replaces inside a sentence. Changed to «مغلق للترميم؛ فتحقق قبل أن تذهب», as the same notice reads in B-places-02 (1sha2kt). Its full line 1n4lew6 was changed to match."
+  },
+  {
+   "h": "aqogqw",
+   "what": "\"Keep your group in sight.\" was «أبق مجموعتك أمام عينيك.». Without a vowel mark, «أبق» can also be read as «أَبَقَ» (\"ran away\"), and the same advice in A-ui-17 (srj1ec) is «اجعل مجموعتك على مرأى منك». Changed to «اجعل مجموعتك على مرأى منك.»"
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
