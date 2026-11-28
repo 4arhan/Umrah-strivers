@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1hpu7i4",
+   "what": "\"electric carts (upper floors and roof)\" was \"mobil listrik\" (an electric car); the Haram provides electric mobility scooters, and B-learn-07 2hlbhe already says \"skuter listrik\" for the same thing. Now \"skuter listrik\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "fsmsen",
+   "what": "muslim:2733 has no text in the sources, so the angel's words (\"Amin, and for you the same\") could not be read against the Arabic; the translation follows the English and matches A-plan-04 4i5sji."
+  }
+ ]
+}

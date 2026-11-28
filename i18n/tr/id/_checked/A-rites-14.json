@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "3g9kqi",
+   "what": "\"Stone it tomorrow before that day's three\" read \"sebelum lontaran ketiga jumrah hari itu\", which can be read as \"before the third throw of that day\" rather than \"before stoning that day's three jamarat\"; the make-up order is the point of the line. Now \"sebelum melontar ketiga jumrah untuk hari itu ... lalu ketiga jumrah untuk besok\"."
+  },
+  {
+   "h": "zgiy4k",
+   "what": "\"a used pebble does not count\" was \"kerikil bekas tidak terhitung\"; tidak terhitung usually means \"countless\" in Indonesian. Now \"tidak dihitung\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

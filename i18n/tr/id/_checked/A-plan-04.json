@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "4i5sji",
+   "what": "muslim:2733 has no text in the sources (note: no text from the API), so the words quoted for the angel (\"Amin, and for you the same\") could not be read against the Arabic. The translation follows the English and was left as it is."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "d4qtdp",
+   "what": "'the congregation turned as one' was «جماعت همگی با هم رو برگرداندند». In Persian, «رو برگرداندن» means turning away from someone, so the line said the congregation turned away together. Changed to «چرخیدند», and untangled the doubled relative clause «جایی که نمازی که …» into «جایی که نمازی رو به بیت‌المقدس آغاز شد و … رو به کعبه به پایان رسید»."
+  },
+  {
+   "h": "1cvbcgq",
+   "what": "'on his Saturday visits' was «در رفتن‌های شنبه‌اش به قبا», which is not idiomatic. Changed to «در دیدارهای شنبه‌اش از قبا»."
+  },
+  {
+   "h": "1vkbydi",
+   "what": "Removed the ezafe kasra in «اسماعیلِ نوزاد», which the term sheet does not write."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

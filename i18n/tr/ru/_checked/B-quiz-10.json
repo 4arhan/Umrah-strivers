@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "changed": 1,
+  "serious": [
+    {
+      "h": "ynw32a",
+      "what": "The quoted hadith used Kuliev's word \"обход\" for tawaf («совершили один обход [между Сафой и Марвой]»); the term sheet keeps обход only inside his verses and the English says tawaf (Arabic «طَافُوا طَوَافًا وَاحِدًا»). Now «совершили один таваф [между Сафой и Марвой]»."
+    }
+  ],
+  "source_issues": [],
+  "unsure": [
+    {
+      "h": "ioi44q",
+      "what": "The English says the same thing twice (\"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\"), the second sentence without the \"most scholars\" qualifier. The Russian mirrors both faithfully; the English may want one of them removed."
+    }
+  ]
+}

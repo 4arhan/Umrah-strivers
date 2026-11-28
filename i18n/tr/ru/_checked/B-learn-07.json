@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "changed": 4,
+  "serious": [
+    {
+      "h": "2hlbhe",
+      "what": "\"riding: Bukhari, Muslim\" was narrowed to \"о тавафе верхом\" (tawaf only), though the line covers tawaf and sa'i and Muslim 1273 [b] has him riding for both («طَافَ ... عَلَى رَاحِلَتِهِ بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ»). Now «о совершении их верхом»."
+    },
+    {
+      "h": "dxc9tw",
+      "what": "\"a congregation of the Ansar\" was rendered as the Ansar in general (\"дошла до ансаров, молившихся общиной\"); the Arabic is «قَوْمٍ مِنَ الأَنْصَارِ», a group of them. Now «до группы ансаров посреди намаза Аср» in all four plural forms."
+    },
+    {
+      "h": "1qdjssu",
+      "what": "Agreement error: \"покоятся Хамза ..., вместе с семьюдесятью сподвижниками\" (with вместе с the verb agrees with the single subject). Now «покоится»."
+    },
+    {
+      "h": "1vknlcr",
+      "what": "Ordinary spaces between placeholder and abbreviation in \"{5}+ дн.\" and \"{13} дн.\"; replaced with no-break spaces as the term sheet requires."
+    }
+  ],
+  "source_issues": [
+    {
+      "h": "1xdwygk",
+      "ref": "bukhari:3",
+      "issue": "The English names Jibril (AS) and Jabal an-Nour, citing Bukhari. The narration says only «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ» (the angel, unnamed; later Waraqa calls him «النَّامُوسُ»), and names the cave of Hira, not the mountain. The identification is the accepted one but comes from other reports. Minor; the Russian follows the English."
+    }
+  ],
+  "unsure": []
+}

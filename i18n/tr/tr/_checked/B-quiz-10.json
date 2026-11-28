@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English says the same thing twice: \"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\" The translation keeps both sentences (\"Âlimlerin çoğu, yapamayanların gece taşlamasını caiz görür. Yapamayanlar gece taşlayabilir.\"), so it repeats itself in Turkish too. Once the English drops one sentence, the Turkish should drop the same one."
+  }
+ ]
+}

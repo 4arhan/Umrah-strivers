@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {
+   "h": "1vknlcr",
+   "what": "«شما را مقیم به شمار می‌آورند و اینجا چهار رکعت می‌خوانند» said that the Hanafi and Shafi'i scholars themselves pray four rakahs at Mina. The ruling is about the pilgrim, as the Hanbali clause of the same line already says («اینجا چهار رکعت می‌خوانید»). Changed the verb to «می‌خوانید»."
+  },
+  {
+   "h": "s8smh4",
+   "what": "'the angel Jibril, who struck the ground' was written «الله فرشته، جبرئیل، را فرستاد که …», an English appositive that does not read as Persian, and 'ran … searching for help' was split into two clauses. Rewritten as «او در جست‌وجوی کمک، هفت بار میان صفا و مروه دوید — و الله جبرئیل را فرستاد، و آن فرشته … با پاشنهٔ خود بر زمین زد». Also removed the ezafe kasra in «اسماعیلِ نوزاد»."
+  },
+  {
+   "h": "dxc9tw",
+   "what": "'they turned to the Kaaba as one' was «رو به کعبه گرداندند», which has no object, and «رو/روی گرداندن» reads first as 'turn away'. Changed to «به سوی کعبه چرخیدند»."
+  },
+  {
+   "h": "1plpaak",
+   "what": "«ولیِ کودک» carried a vowel mark the term sheet does not allow, and without it «ولی» right after a comma reads as 'but'. Changed to «ولی‌اش», as A-plan-02 writes it. The woman's question was also changed to «آیا برای این یکی حج هست؟», matching A-ui-20 and the Arabic «أَلِهَذَا حَجٌّ»."
+  },
+  {
+   "h": "1dsz362",
+   "what": "Removed the ezafe kasra in «رمیِ» (and in «سعیِ» in 1d2v3bt). The term sheet does not write it, and no checked batch does."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "The line says she 'assumes ihram at the miqat like everyone (ihram does not require purity)' and cites Bukhari 305 and 1650 for the whole sentence. Neither text shows a woman entering ihram at the miqat while menstruating: in 305 Aishah was already in ihram when her period began on the way («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), and in 1650 she arrived in Makkah menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). The Prophet's exception names only tawaf («غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي»); delaying the sa'i is supported only by Aishah's own report in 1650 («وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»), not by a command. The same point was reported for 12rilp (B-learn-06) and 189lxxb (B-learn-04)."
+  }
+ ],
+ "unsure": []
+}

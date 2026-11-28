@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "ll1urt",
+   "what": "«(ابراهیم نخعی، که بخاری آن را در عنوان یک باب … آورده است)» had «آن» pointing at a person, so it was unclear what Bukhari reported. Changed to «(قول ابراهیم نخعی، …)». Also removed the ezafe kasra in «احرامِ کثیف»."
+  },
+  {
+   "h": "3b420k",
+   "what": "«و سعیِ آن در انتظار طواف» carried an ezafe kasra the sheet does not write and left the verb hanging. Changed to «و سعی آن در انتظار طواف می‌ماند»."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English itself says the same thing twice: 'Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.' The second sentence also drops 'most scholars'. The translation keeps both sentences, as the English has them. The duplicate probably needs removing from the English, and the Persian should then follow."
+  }
+ ]
+}

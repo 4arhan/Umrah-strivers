@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1cvbcgq",
+   "what": "\"from the Haram\" is about Madinah, and it is written \"Harem'den\". The term sheet defines Harem-i Şerif / Harem only for the mosque in Makkah. Using Harem for the Prophet's Mosque area in Madinah is common Turkish usage and reads fine, but the term sheet could say so (or say \"Mescid-i Nebevi'den\")."
+  }
+ ]
+}

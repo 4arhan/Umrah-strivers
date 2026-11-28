@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "tlyzsv",
+   "what": "Removed the ezafe kasra in «سعیِ پس از آن», which the term sheet does not write. The line is otherwise identical to 1d2v3bt in B-learn-07, and «برای خواهران» matches the section title in B-learn-03."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "tlyzsv",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "The line says she 'assumes ihram at the miqat like everyone (ihram does not require purity)' and cites Bukhari 305 and 1650 for the whole sentence. Neither text shows a woman entering ihram at the miqat while menstruating: in 305 Aishah was already in ihram when her period began on the way («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), and in 1650 she arrived in Makkah menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). The Prophet's exception names only tawaf («غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي»); delaying the sa'i is supported only by Aishah's own report in 1650 («وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ»), not by a command. The same point was reported for 12rilp (B-learn-06) and 189lxxb (B-learn-04)."
+  }
+ ],
+ "unsure": []
+}
