@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1fz3hlq",
+   "what": "\"the Hajj pilgrim\" was written زائر حج; the term sheet keeps حاجی for a Hajj pilgrim, and the matching question in another batch already says حاجی. Now: حاجی چه زمانی تلبیه را قطع می‌کند؟"
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
