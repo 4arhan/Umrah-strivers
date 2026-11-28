@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "3evoj3", "what": "\"resume the interrupted round\" was rendered as \"থেমে যাওয়া চক্করটি সেখান থেকে শুরু করুন\". Here \"সেখান থেকে\" can be read as \"from after the completed rounds\", which means starting the round again and blurs the two options (resume mid-round, or repeat it to be safe). Now: যেখানে থেমেছিলেন সেখান থেকে চালিয়ে যান."},
+  {"h": "1csn8cw", "what": "Same ambiguity in \"resume the interrupted round\" as in 3evoj3. Fixed the same way."},
+  {"h": "1vpwhf", "what": "\"the other three are wajibs, repaired by a dam if missed\" used a singular \"এর\" for the three. It now says that missing any one of them is repaired by a dam: কোনোটি ছুটে গেলে দম দিয়ে তার ক্ষতিপূরণ হয়."},
+  {"h": "1dryh6n", "what": "Same agreement fix as in 1vpwhf."}
+ ],
+ "source_issues": [
+  {"h": "s7kxhl", "ref": "muslim:1333", "issue": "The English says the part of the Hijr inside the original Kaaba is \"roughly six cubits deep\". The cited Arabic says five, twice: لَكُنْتُ أَدْخَلْتُ فِيهِ مِنَ الْحِجْرِ خَمْسَ أَذْرُعٍ and فَزَادَ فِيهِ خَمْسَ أَذْرُعٍ مِنَ الْحِجْرِ."},
+  {"h": "18u2wtu", "ref": "muslim:1374", "issue": "The English says he declared sacred \"what lies between its two lava plains\". The cited Arabic says مَا بَيْنَ مَأْزِمَيْهَا, \"between its two mountain passes\". \"Two lava plains\" (لَابَتَيْهَا) comes from other narrations, not this one."},
+  {"h": "j30mzi", "ref": "tirmidhi:889, quran:2:203", "issue": "The quoted saying of Ibn Umar (\"Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day\") is in neither cited text. Tirmidhi 889 is the hadith of Abdur-Rahman ibn Ya'mar (الْحَجُّ عَرَفَةُ … فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ), and the verse has no such words. The saying is known from the Muwatta (مَنْ غَرَبَتْ لَهُ الشَّمْسُ مِنْ أَوْسَطِ أَيَّامِ التَّشْرِيقِ وَهُوَ بِمِنًى فَلاَ يَنْفِرَنَّ حَتَّى يَرْمِيَ الْجِمَارَ مِنَ الْغَدِ) and needs that reference."},
+  {"h": "o98lft", "ref": "ibnmajah:1412", "issue": "The only cited text is about the reward of praying in Masjid Quba: مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ فَصَلَّى فِيهِ صَلاَةً كَانَ لَهُ كَأَجْرِ عُمْرَةٍ. It says nothing of the Prophet visiting Quba \"every Saturday\". That detail is in a different hadith (Bukhari and Muslim: كُلَّ سَبْتٍ), which the line does not cite."},
+  {"h": "1xz2ohw", "ref": "muslim:1218, muslim:1288, bukhari:1673", "issue": "The line says Ibn Mas'ud describes the calls at Muzdalifah differently, but none of the cited texts is from Ibn Mas'ud. The cited ones are Jabir (بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ) and Ibn Umar (كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ). His report (two adhans and two iqamahs) is a separate narration in Bukhari and is not cited."},
+  {"h": "xln660", "ref": "quran:2:144", "issue": "The verse gives the command to turn (فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ). It does not say that the congregation turned from Jerusalem to the Kaaba \"in a single prayer\". That event is told in hadith, not in the cited verse."},
+  {"h": "k107rc", "ref": "bukhari:1764", "issue": "The cited text says he prayed Dhuhr, Asr, Maghrib and Isha, slept a little at al-Muhassab, then rode to the House and did tawaf (وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ). That he then set out for Madinah is not in any cited text. Night is implied by the order of events, not stated."},
+  {"h": "c8nqj5", "ref": "bukhari:305", "issue": "The cited text names only the tawaf as waiting for purity (غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي). \"(and its sa'i)\" is the app's own inference, since sa'i must follow a tawaf, and is not in the hadith. Minor."}
+ ],
+ "unsure": [
+  {"h": "ns2gcj", "what": "For \"the tawaf of arrival\" the line keeps আগমনের তাওয়াফ instead of the term sheet's তাওয়াফে কুদুম (the sheet also uses it for 'arrival tawaf'). Here the English defines the term as covering both the Umrah tawaf and tawaf al-qudum, so তাওয়াফে কুদুম would make the line contradict itself. I kept the translator's choice. The term sheet could note this exception."},
+  {"h": "1vifw0y", "what": "The verse 2:197 is quoted from Muhiuddin Khan with two obvious typos in the published text corrected (স্ত্রীও সাথে → স্ত্রীর সাথে, ঝাগড়া → ঝগড়া), the same as B-quiz-03 line 1h0b6q4. Left as is. It should be confirmed that correcting typos in the published text is acceptable."}
+ ]
+}

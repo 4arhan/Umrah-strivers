@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1ciq3qj",
+   "what": "Heading used احرام اتار دینا for leaving ihram; the term sheet fixes 'to leave ihram' as احرام کھولنا, so changed to احرام کھول دینا. The rest of the line, and the other 32 lines, read correctly against the English and the Arabic."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1gukkrs",
+   "ref": "muslim:1211",
+   "issue": "The English quotes the Prophet as saying \"Your tawaf suffices for your Hajj and your Umrah\" (Muslim {3}), but the Arabic text shown for this reference has no such words. It has فَلاَ يَضُرُّكِ فَكُونِي فِي حَجِّكِ فَعَسَى اللَّهُ أَنْ يَرْزُقَكِيهَا and the later Umrah from Tan'im (فَلْتُهِلَّ بِعُمْرَةٍ). The quoted wording (طَوَافُكِ ... يَسَعُكِ / يُجْزِئُ عَنْكِ ... لِحَجِّكِ وَعُمْرَتِكِ) is in another narration filed under the same number, so the reference should point to that narration. The English shown for the reference also tells a different narration from its own Arabic."
+  },
+  {
+   "h": "wxgxcx",
+   "ref": "bukhari:1757",
+   "issue": "The Safiyyah hadith supports 'wait': it says أَحَابِسَتُنَا هِيَ (would she hold us back?), then فَلاَ إِذًا once told قَدْ أَفَاضَتْ. It says nothing about staying in the first tahallul, about doing tawaf after the 13th, or 'The Hajj is complete and nothing is owed'. Those are fiqh conclusions with no basis in the cited text."
+  },
+  {
+   "h": "pvjfa0",
+   "ref": "bukhari:1755",
+   "issue": "The hadith excuses only the menstruating woman (إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ). The English cites it for 'not menstruating or postnatal sisters'. The postnatal woman (nifas) is included by analogy, and the exemption for the residents of Makkah is not in this text either."
+  },
+  {
+   "h": "1vf02r7",
+   "ref": "quran:9:108",
+   "issue": "The verse says only لَّمَسۡجِدٌ أُسِّسَ عَلَى ٱلتَّقۡوَىٰ مِنۡ أَوَّلِ يَوۡمٍ (a mosque founded on taqwa from the first day). It does not name Quba or call it 'the first mosque of Islam'. Identifying the mosque as Quba is a tafsir view, and a hadith in Sahih Muslim (1398) names the Prophet's Mosque instead."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "exccdf",
+   "what": "The gloss of the hadith word 'garden (rawdah)' is written (روضۃ). The ta marbuta marks it as the quoted Arabic word, but the term sheet says never to write روضہ for the Rawdah, because Urdu readers take it to mean the grave. Left as it is because it glosses the hadith's word, not the place. A reviewer may prefer to drop the gloss or vowel it."
+  }
+ ]
+}

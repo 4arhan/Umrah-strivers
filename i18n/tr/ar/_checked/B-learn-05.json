@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "nwpqr5", "what": "'far more comfortable' was «أريح بكثير». That comparative is colloquial: راحة comes from the root روح, and a comparative cannot be built from مريح/أراح. It now reads «أكثر راحة بكثير». All other lines were checked against the English, the term sheet and the Arabic sources and were left as they were."}
+ ],
+ "source_issues": [
+  {"h": "12zoj5s", "ref": "bukhari:1778", "issue": "The English quotes Anas: 'Four — the Umrah of Hudaybiyyah, the Umrah of the following year (al-Qada), the Umrah from al-Ji'ranah, and the Umrah with his Hajj.' The cited Arabic names only three: «أَرْبَعٌ عُمْرَةُ الْحُدَيْبِيَةِ فِي ذِي الْقَعْدَةِ ... وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ فِي ذِي الْقَعْدَةِ، حَيْثُ صَالَحَهُمْ، وَعُمْرَةُ الْجِعْرَانَةِ». The fourth, the Umrah with his Hajj, is not in 1778. The second cited number, Bukhari 1780 (the {2} in the app), is not in refs, so it could not be checked. The name 'al-Qada' is not in the text either. Because the quoted wording does not match the Arabic, the translation gives the answer as reported speech without quotation marks («فذكر أنها أربع: ...»). bukhari:1780 should be added to refs."},
+  {"h": "13putpl", "ref": "muslim:1350", "issue": "The English quotes 'returns as the day his mother bore him' (Muslim {2}). The Arabic in refs is a chain-only narration with just «مَنْ حَجَّ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ», and it does not contain the quoted words. The full wording of the matn («رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ») is in the preceding narration under the same number. The translation gives it as reported speech without quotation marks («ومن حج دون رفث ولا فسوق يعود كيوم ولدته أمه»). The ref text should be replaced with the narration that has the full wording."},
+  {"h": "11zcjum", "ref": "tirmidhi:3925", "issue": "The English says the Prophet ﷺ said this 'Leaving for the Hijrah'. The Arabic gives only the place: «رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفًا عَلَى الْحَزْوَرَةِ فَقَالَ». The Hijrah is not mentioned. It can only be inferred from «وَلَوْلاَ أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ». The translation follows the English («وهو يخرج منها مهاجرًا»)."},
+  {"h": "lm0s79", "ref": "abudawud:1984", "issue": "The English says 'Women never shave' and cites the hadith for it. The Arabic lifts a duty and does not forbid: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» ('shaving is not upon women; only trimming is upon women'). 'Never' as a prohibition is the scholars' ruling, not the wording of this text. The translation follows the English («ولا تحلق النساء أبدًا»)."}
+ ],
+ "unsure": []
+}

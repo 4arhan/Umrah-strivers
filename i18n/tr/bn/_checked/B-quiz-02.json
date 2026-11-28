@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1vkf26u",
+   "what": "The children's line used the literary Sanskritised verbs উৎসারিত করেছিলেন and প্রবাহিত হচ্ছে, which a child (or a parent reading aloud) would not take in. Replaced them with the plain মাটি থেকে বের করে দিয়েছিলেন / বয়ে চলেছে, as the register rule and the kids context require."
+  },
+  {
+   "h": "15vhin5",
+   "what": "The word order was unnatural and তার was doubled (যেকোনো রঙের তার সাধারণ শালীন পোশাকই তার ইহরাম). It now reads যেকোনো রঙের সাধারণ শালীন পোশাকই তার ইহরাম, the wording the pack already uses for the same rule (B-learn-03)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "plwy02",
+   "ref": "tirmidhi:894",
+   "issue": "The quoted words \"We used to wait till the sun declined, then do the rami\" are Ibn Umar's, in Bukhari 1746 (كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا). Tirmidhi 894 is a different narration, from Jabir about the Prophet ﷺ (كَانَ النَّبِيُّ صلى الله عليه وسلم يَرْمِي يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدَ ذَلِكَ فَبَعْدَ زَوَالِ الشَّمْسِ). It supports the timing but does not contain the quoted words, so citing both after the quote gives Tirmidhi wording it does not have."
+  },
+  {
+   "h": "durgo0",
+   "ref": "bukhari:1736",
+   "issue": "The Arabic limits the statement to that day: فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ (on that day he was not asked about anything brought forward or put back without saying: do it, there is no harm). The English quote drops يَوْمَئِذٍ and presents it as a general habit (\"Whenever he was asked\"). The translation follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1afth82",
+   "what": "The published Muhiuddin Khan wording that the pack must quote for 2:198 reads যখন তওয়াফের জন্য ফিরে আসবে আরাফাত থেকে (when you return from Arafat for tawaf). The Arabic فَإِذَآ أَفَضۡتُم مِّنۡ عَرَفَٰتࣲ has no 'for tawaf', and neither does the English. I kept the published text, as the brief requires and as A-rites-10 (17prhhc) does. Someone needs to decide whether to shorten it with an ellipsis or keep it."
+  },
+  {
+   "h": "fhptm6",
+   "what": "Neither cited text, as refs shows them, contains the quoted words \"I sacrificed here, and the whole of Mina is a place of sacrifice\" (نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ). muslim:1218 is only the long narration, and abudawud:1937 has كُلُّ مِنًى مَنْحَرٌ without 'I sacrificed here'. The words are in abudawud:1936. I believe they are also in the short narration that Sahih Muslim numbers 1218, but refs could not confirm that. 7ws2gq ('all of Arafah is a place of standing', cited only to muslim:1218) has the same gap. The translations themselves are faithful."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "br9y84",
+   "what": "'the arrival tawaf' was rendered طوافِ قدوم, which in Urdu fiqh is only the Qiran/Ifrad arrival tawaf and excludes the Umrah tawaf, where most users do raml and idtiba. The app defines it as 'the Umrah tawaf, or tawaf al-qudum for Qiran and Ifrad' (ns2gcj). Changed to آمد کے طواف, as the same sentence reads in the quiz (ee5w4u) and in ns2gcj."
+  },
+  {
+   "h": "1c28mgy",
+   "what": "The singular 'تہبند اور اوپر کی چادر ہو جو ... سلی ہوئی نہ ہو' attached 'not tailored' grammatically to the upper sheet alone. Made it plural (ہوں ... نہ ہوں) so the condition covers both the izar and the rida, as the English says."
+  },
+  {
+   "h": "4ecaak",
+   "what": "The cross-reference to the question 'Can I rest?' was “کیا آرام کر سکتے ہیں؟”, which does not match the Urdu title the reader will see above (liosam: کیا طواف یا سعی کے دوران آرام کیا جا سکتا ہے؟). Changed it to “کیا آرام کیا جا سکتا ہے؟” so the reader can find it."
+  },
+  {
+   "h": "5ysusd",
+   "what": "Agreement: two subjects joined by اور (فضول گپ شپ اور فون پر اسکرول کرتے رہنا) had a singular verb. Changed ضائع کر دیتا ہے to ضائع کر دیتے ہیں."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1q2fa7h",
+   "ref": "abudawud:1984",
+   "issue": "The English says 'Trim, never shave'. The Arabic says only that shaving is not required of women and trimming is: «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ». It does not forbid a woman to shave. The prohibition or dislike of shaving comes from the jurists, not from this text. The translation keeps 'never' (کبھی نہ منڈوائیں) to stay faithful to the English."
+  },
+  {
+   "h": "189lxxb",
+   "ref": "bukhari:305",
+   "issue": "The cited text names only the tawaf: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي». It says nothing about delaying the sa'i ('and the sa'i after it'). It also does not concern entering ihram at the miqat while menstruating, because Aishah's period began later, at Sarif («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»). The sa'i point is sound fiqh and is probably in another narration of the same story (Aishah's «وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ», I believe in Bukhari's chapter on how a menstruating woman enters ihram), but bukhari:305 does not carry it."
+  },
+  {
+   "h": "jvpumz",
+   "ref": "bukhari:1536",
+   "issue": "Minor. The English says the man came 'in a perfumed cloak'. In this narration the perfume is on the man himself and the cloak is mentioned separately: «أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ» … «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». The perfumed cloak comes from other narrations. 'Nothing more' is the app's reading that no fidyah was ordered. The text orders none, but it does add «وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ»."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1xdz9ou",
+   "what": "'the mataf ring' is rendered مطاف کے گول پل (the circular mataf bridge). It is understandable, but I could not confirm from the sources which name Urdu-speaking pilgrims now use for this structure (مطاف کا پل / رِنگ)."
+  },
+  {
+   "h": "4ecaak",
+   "what": "The references 'Sahih Muslim' (no number) and 'at-Tirmidhi, after hadith {1}' have no refs entry, so I could not read the quoted words «ألهذا حج؟ قال: نعم ولك أجر» or Tirmidhi's statement of consensus against the Arabic. The translation follows the English and the wording of Muslim as I know it."
+  }
+ ]
+}

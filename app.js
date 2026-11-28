@@ -616,7 +616,7 @@ function renderQz(){
   else need='<span class="qz-need">'+qzLvName(r.lv)+' · '+qzLvName(r.lv,1)+'</span>';
   var h='<div class="qz-top"><span>'+head+' · Q'+(qzI+1)+'/'+tot+(qzMode==='level'?' · '+qzScore+' ✓':'')+'</span><span class="qz-exit" role="button" tabindex="0" onclick="qzExit()">✕ Exit</span></div>'
     +'<div class="qz-needrow">'+(tag?'<span class="qz-ht">'+tag+'</span>':'')+need+'</div>'+qzDots(tot)+'<div class="qz-q">'+q.q+'</div>';
-  qzPerm.forEach(function(j,i){h+='<button class="qz-o" id="qzo-'+i+'" onclick="answerQz('+i+')">'+(q.o?String.fromCharCode(65+i)+'. ':'')+opts[j]+'</button>';});
+  qzPerm.forEach(function(j,i){h+='<button class="qz-o" id="qzo-'+i+'" onclick="answerQz('+i+')">'+(q.o?'<span class="qz-l" data-i18n-skip>'+String.fromCharCode(65+i)+'.</span> ':'')+opts[j]+'</button>';});
   h+='<div id="qzFb" aria-live="polite"></div><p class="qz-keys">Keys: '+(q.o?'1–'+opts.length+' or A–'+String.fromCharCode(64+opts.length):'T or F')+' to answer · Enter for next · Esc to exit</p>';
   document.getElementById('qzArea').innerHTML=h;
 }
@@ -822,8 +822,8 @@ function renderRiteHero(){
   t.classList.toggle('long',String(title).length>56);
   var tq=/^(.*\S) · ((?:round|lap|pebble) \d of 7)$/.exec(title);if(tq)t.innerHTML=esc(tq[1])+'<span class="rh-dot"> ·</span> <span class="rh-2">'+tq[2]+'</span>';else t.textContent=title;
   if(hk)hk.innerHTML=mk(HJ?'tent':'kaaba','mkt')+esc(kick);if(hero){hero.classList.toggle('hj-go',/ · pebble \d of 7$/.test(title));hero.classList.toggle('hj-p2',P2&&!running);}
-  if(hero){if(tap){hero.setAttribute('role','button');hero.setAttribute('tabindex','0');hero.setAttribute('aria-label',kick+': '+title+' — open');hero.setAttribute('onclick',tap);hero.classList.add('tapable');}
-    else{hero.removeAttribute('role');hero.removeAttribute('tabindex');hero.removeAttribute('aria-label');hero.removeAttribute('onclick');hero.classList.remove('tapable');}}
+  if(hero){if(tap){hero.setAttribute('role','button');hero.setAttribute('tabindex','0');hero.removeAttribute('aria-label');if(hk)hk.id='riteHeroK';hero.setAttribute('aria-labelledby','riteHeroK riteHeroT');hero.setAttribute('onclick',tap);hero.classList.add('tapable');}
+    else{hero.removeAttribute('role');hero.removeAttribute('tabindex');hero.removeAttribute('aria-label');hero.removeAttribute('aria-labelledby');hero.removeAttribute('onclick');hero.classList.remove('tapable');}}
   /* the four Umrah rites as the Home card's segmented bar (the ihram time and durations live in the log under the counters) */
   var cur=!ih?0:tw<7?1:sa<7?2:!hq?3:4,segs=(tmHajj()||hajjPart2Active())?'':riteSegs(cur,[ih?1:0,Math.min(7,tw)/7,Math.min(7,sa)/7,hq?1:0]);
   var n=totalUmrahs();
@@ -4087,7 +4087,7 @@ function renderPT(){
   if(!g)return;
   var city=ST.city||'Makkah';
   if(hj)hj.textContent=(ptData.h||hijriIntl())+' · '+city;
-  var note=document.getElementById('ptNote');if(note)note.textContent=(ptSrc==='live'?'✓ Umm al-Qura (live)':ptSrc==='cache'?'Umm al-Qura (cached)':'Computed · ±2 min · follow the adhan')+(ptData.s?' · Duha from ~'+minHM(ptMin(ptData.s)+15):'')+' · '+city+' time';
+  var note=document.getElementById('ptNote');if(note)note.innerHTML='<span>'+(ptSrc==='live'?'✓ Umm al-Qura (live)':ptSrc==='cache'?'Umm al-Qura (cached)':'Computed · ±2 min · follow the adhan')+'</span>'+(ptData.s?' · <span>Duha from ~'+minHM(ptMin(ptData.s)+15)+'</span>':'')+' · <span>'+esc(city)+' time</span>';
   var N=ptNextOf(),d=dailyChk[dayKey()]||{},exc=!!d._excused,fri=isFriday();
   g.innerHTML=PT_NAMES.map(function(nm){var id=nm.toLowerCase(),on=!!d[id]&&!exc;return '<div class="pt'+(on?' done':'')+(exc?' excused':'')+'" id="pt-'+nm+'" role="checkbox" tabindex="0" aria-checked="'+(on?'true':'false')+'" aria-label="'+ptLabel(nm)+' '+cl(ptData.t[nm])+(on?', prayed in congregation':', tap when prayed in congregation')+'" onclick="togDaily(\''+id+'\')"><div class="pn">'+ptLabel(nm)+'</div><div class="pv">'+cl(ptData.t[nm])+'</div></div>';}).join('');
   var el=document.getElementById('pt-'+N.name);if(el)el.classList.add('next');
@@ -4096,7 +4096,7 @@ function renderPT(){
   nx.innerHTML='<b>'+lbl+'</b> in '+fmtDiff(N.diff)+' <span class="ptc">· '+tm+' · '+city+'</span>'+friNote+miss;
   /* 6.5 (G1 #2): on the 9th the prayers are combined — Dhuhr + Asr at Arafah, Maghrib + Isha on arrival at Muzdalifah (the tiles stay tickable) */
   if(journey()==='hajj'&&hajjDay()===9&&expectedDay()===ST.day){var d9p=d9PrayerLine(N,'ptc','');if(d9p)nx.innerHTML=d9p;}
-  var meet=hiOf().m,src=ptSrc==='calc'?' · computed ±2 min':ptSrc==='cache'?' · cached':'',d9h=hn&&journey()==='hajj'&&hajjDay()===9&&onTrip()?d9PrayerLine(N,'',src):'';
+  var meet=hiOf().m,src=ptSrc==='calc'?'<span> · computed ±2 min</span>':ptSrc==='cache'?'<span> · cached</span>':'',d9h=hn&&journey()==='hajj'&&hajjDay()===9&&onTrip()?d9PrayerLine(N,'',src):'';
   if(d9h){hn.onclick=null;hn.innerHTML=d9h;}
   else if(hn){hn.onclick=null;if(onTrip())hn.innerHTML='<b>'+lbl+'</b> in '+fmtDiff(N.diff)+' <span>· '+tm+(meet?' · meet: '+esc(meet):'')+(jum?' · arrive early':'')+src+'</span>'+miss;
     else{var rn=riyadhNow();hn.innerHTML='<b>'+lbl+'</b> at '+tm+' <span>· '+city+' time now '+minHM(rn.getHours()*60+rn.getMinutes())+(meet?' · meet: '+esc(meet):'')+src+'</span>';}}

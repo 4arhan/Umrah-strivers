@@ -70,7 +70,11 @@
   function userStrings() {
     if (uCache) return uCache;
     var out = [], seen = {};
-    function add(v) { if (typeof v !== 'string') return; v = v.replace(/\s+/g, ' ').trim(); if (v.length < 3 || !/[^\d\s+().,:\/-]/.test(v) || seen[v]) return; seen[v] = 1; out.push(v); }
+    function add(v) {
+      if (typeof v !== 'string') return; v = v.replace(/\s+/g, ' ').trim(); if (v.length < 3 || !/[^\d\s+().,:\/-]/.test(v) || seen[v]) return; seen[v] = 1; out.push(v);
+      // "Abu Salman +966 55 …": the app often shows the name without the number
+      var ph = v.match(/\+?\d[\d\s\-().]{6,}\d/); if (ph) add(v.replace(ph[0], '').replace(/^[\s·,:\-–|()]+|[\s·,:\-–|()]+$/g, ''));
+    }
     function all(o, d) { if (!o || d > 3) return; if (typeof o === 'string') return add(o); if (typeof o === 'object') for (var k in o) all(o[k], d + 1); }
     try {
       var S = W.ST || {};

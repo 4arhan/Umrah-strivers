@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "15m4u5h",
+   "what": "Sisters section, exiting ihram: \"بال کٹوائیں\" (have your hair cut by someone) for \"trim\". The section tells women to cut a fingertip length themselves with their own scissors so they depend on no one, and there are no barbers for women (the pack already says \"بال کاٹ کر\" for women in A-plan-03). Changed to \"بال کاٹیں\"; \"سر کبھی نہ منڈوائیں\" kept."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "12rilp",
+   "ref": "bukhari:305",
+   "issue": "The English cites Bukhari 305 for \"delays tawaf — and the sa’i after it — until she is pure\". The hadith only says \"فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي\": tawaf of the House is held back, and sa’i is not named. Delaying sa’i is a fiqh conclusion, because sa’i must follow a tawaf. It is not in this text. Also, in this narration Aisha began bleeding at Sarif, after she was already in ihram (\"فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ\"), so it does not show entering ihram at the miqat while menstruating. The citation sits after the tawaf clause, but the line can be read as citing it for the whole practice. The translation follows the English as written."
+  }
+ ],
+ "unsure": []
+}

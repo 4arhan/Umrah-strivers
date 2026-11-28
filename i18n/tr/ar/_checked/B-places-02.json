@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "mjc5ek", "what": "«تتأمل فيه باحثًا عن الحق» read as the reader being the seeker (حال of the subject); now «تتأمل فيه قصة باحث عن الحق عبر الممالك ليجده», as the English means: reflect on a seeker (Salman) who crossed empires."},
+  {"h": "zt94yz", "what": "'late at night' was «في آخر الليل», which in Arabic and fiqh usage means the last part of the night before dawn; now «في وقت متأخر من الليل» in all plural forms."},
+  {"h": "1sh5j5y", "what": "«وأنت تستحضر القرآن {1}» read as recalling 'the Quran 22:27' as an object; now «وأنت تستحضر الآية (القرآن {1})», with the reference set the way the rest of the pack sets it."},
+  {"h": "11tgv3f", "what": "«معالمه من الداخل» ('its landmarks from inside') corrected to «معالمه في داخله» ('landmarks inside it')."},
+  {"h": "1b29k5f", "what": "The second clause «ودرس في الصدقة الجارية» had no subject; now «وفيها درس في الصدقة الجارية»."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1pr36bv", "what": "'＋Route' (add the place to your route) is rendered «＋إلى المسار». It is short and clear, but the toggled form '✓ In route' is not in this batch, so I could not check that the pair matches. Kept as is."}
+ ]
+}

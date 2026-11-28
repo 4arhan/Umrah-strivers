@@ -41,6 +41,8 @@ const STATES = [
   ['plan-hajj', Object.assign({}, S.HJ, { umrahs: 0 }), '2027-04-10T10:15:00'], ['plan-hajj-qiran', Object.assign({}, S.HJ, { umrahs: 0, hajjType: 'qiran' }), '2027-04-10T10:15:00'], ['plan-hajj-ifrad', Object.assign({}, HJW, { umrahs: 0, hajjType: 'ifrad' }), '2027-04-10T10:15:00'],
   ['leave', S.PLAN, '2027-03-19T09:00:00'],
   ['trip-d2', Object.assign({}, S.UM, { tawaf: 3, wudu: true }), '2027-03-21T09:30:00'], ['trip-d5', S.UM, '2027-03-24T13:30:00'], ['trip-d8-w', W, '2027-03-27T13:30:00'],
+  // on the trip with only the group leader saved: the prompts that ask for the hotel
+  ['trip-nohotel', Object.assign({}, S.UM, { hotelInfo: { l: S.UM.hotelInfo.l } }), '2027-03-24T13:30:00'],
   ['ramadan', S.RAM, '2027-03-03T15:30:00'], ['ramadan-suhoor', S.RAM, '2027-03-05T03:30:00'],
   ['essentials', Object.assign({}, S.UM, { essentials: true }), '2027-03-24T13:30:00'],
   ['after', Object.assign({}, S.UM, { post: true }), '2027-04-20T13:30:00'],
@@ -181,7 +183,9 @@ function walkData(toasts) {
   if (!CHECK && !only) {
     const { p, ctx } = await page(S.UM, '2027-03-24T13:30:00');
     // lines the app puts together for a notification, which never pass through the page
-    const NOTES = ['Asr in 15 min (Makkah)', 'Asr in 15 min (Madinah)', 'Jumu’ah in 45 min (Makkah)', 'Jumu’ah in 45 min (Madinah)', 'Jumu’ah — the Haram fills 1–2 hours before. Head out with wudu.', 'Head out with wudu — the Haram fills early. May it be accepted.', 'Asr in 15 minutes', 'Jumu’ah in 45 minutes', 'Medicine time'];
+    const NOTES = ['Asr in 15 min (Makkah)', 'Asr in 15 min (Madinah)', 'Jumu’ah in 45 min (Makkah)', 'Jumu’ah in 45 min (Madinah)', 'Jumu’ah — the Haram fills 1–2 hours before. Head out with wudu.', 'Head out with wudu — the Haram fills early. May it be accepted.', 'Asr in 15 minutes', 'Jumu’ah in 45 minutes', 'Medicine time',
+      // where the prayer times came from: which one shows depends on whether the timetable could be fetched during the crawl
+      '✓ Umm al-Qura (live)', 'Umm al-Qura (cached)', 'Computed · ±2 min · follow the adhan', 'Makkah time', 'Madinah time', ' · computed ±2 min', ' · cached'];
     // the Sources note that only a translated app shows
     try { NOTES.push(...(await p.evaluate(() => SRC_LANG))); } catch (e) { }
     (await p.evaluate(walkData, toasts.concat(lits, NOTES))).forEach(u => put(u, u.kind, u.c));
