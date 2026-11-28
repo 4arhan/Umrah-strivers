@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "tlyzsv",
+   "what": "Comma before the \"e\" that closes the list of what she does (\"o dhikr e as súplicas, e adia o tawaf\"), which the term sheet does not allow; the same fix was made to the earlier version of this line. Now \"o dhikr e as súplicas e adia o tawaf\". Same change in B-learn-07 1d2v3bt. Meaning unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "tlyzsv",
+   "ref": "bukhari:305",
+   "issue": "The English cites Bukhari 305 and 1650 for the whole sentence, including \"delays tawaf — and the sa'i after it — until she is pure\" inside the bold text. Both narrations hold back only tawaf of the House: «فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي» (305), «افْعَلِي كَمَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي» (1650). Sa'i is not named in the command; in 1650 Aisha says she had done neither «وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ», and still only tawaf is excepted. Delaying the sa'i is a fiqh conclusion (sa'i must follow a tawaf), not words of these narrations. Also, neither text shows a menstruating woman entering ihram at the miqat: in 305 her period began at Sarif, after she had set out in ihram («فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ»), and in 1650 she arrived in Makkah menstruating («قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ»). The translation follows the English."
+  }
+ ],
+ "unsure": []
+}
