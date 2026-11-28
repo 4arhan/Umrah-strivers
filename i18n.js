@@ -33,6 +33,9 @@
   function info(c) { for (var i = 0; i < LANGS.length; i++) if (LANGS[i][0] === c) return LANGS[i]; return null; }
   function has(c) { return c === 'en' || !!PACKS[c]; }
   function stored() { try { var v = localStorage.getItem(KEY); return v && info(v) && has(v) ? v : ''; } catch (e) { return ''; } }
+  // a language just chosen also rides on window.name across the reload: the browser may not have written localStorage yet
+  // when the reloaded page reads it, and the page would then come back in English and ask again
+  (function () { try { var m = /^miqah-lang:([a-z]{2,3})$/.exec(W.name || ''); if (!m) return; W.name = ''; if (info(m[1]) && has(m[1])) localStorage.setItem(KEY, m[1]); } catch (e) { } })();
   var lang = stored() || 'en', pack = null, ready = lang === 'en';
 
   /* ───────────── canonical form ───────────── */
@@ -338,7 +341,7 @@
   function choose(c) { if (!has(c)) return; pick = c; var b = D.getElementById('gSheetBody'); if (b) { var y = b.scrollTop; b.innerHTML = sheetHTML(); b.scrollTop = y; var on = b.querySelector('.lang-opt.on'); if (on) on.focus(); } }
   function confirm() {
     var was = lang; try { localStorage.setItem(KEY, pick); } catch (e) { }
-    if (pick !== was) { location.reload(); return; }
+    if (pick !== was) { try { W.name = 'miqah-lang:' + pick; } catch (e) { } location.reload(); return; }
     if (typeof W.closeSheet === 'function') W.closeSheet();   // the watcher in sheet() runs what comes next
   }
   function unset() { try { return !localStorage.getItem(KEY); } catch (e) { return false; } }
