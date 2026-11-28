@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1eacp0",
+   "what": "\"encurte o cabelo no comprimento da ponta de um dedo\" reads in Portuguese as cutting the hair down to a fingertip length, as \"cortar o cabelo no comprimento do ombro\" means shoulder length. The English means taking off a fingertip length from the ends. The line now says \"encurte o cabelo, cortando o comprimento da ponta de um dedo\". The same phrase is used for other lines in other pt batches (A-rites and A-packs headings and step lists) and should be changed there too."
+  },
+  {
+   "h": "a1zvo5",
+   "what": "The same misreading in the sisters heading for the first tahallul. Changed to \"Irmãs: encurte o cabelo, cortando o comprimento da ponta de um dedo — o primeiro tahallul\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "cmsqa7",
+   "ref": "bukhari:1679",
+   "issue": "The English cites Bukhari {1} for \"Shafi'is and Hanbalis allow the stoning from after midnight\" for \"the weak who left Muzdalifah early\". The narration never mentions midnight. Asma' waits until the moon has set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا), stones the jamrah and then prays Subh at her lodging (ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا). The permission she reports is for the women in howdahs (أَذِنَ لِلظُّعُنِ), not for the weak in general. The hadith supports stoning before Fajr after moonset. The midnight cut-off is the schools' own reading. data.js already says \"(Asma left at moonset and stoned before praying Fajr, Bukhari 1679)\", so the English in this batch is older than the app. The same issue was reported for A-rites-04 (18quxyb). The Portuguese follows the batch English."
+  },
+  {
+   "h": "1h8c67x",
+   "ref": "bukhari:1765",
+   "issue": "The English calls the stop at al-Muhassab \"a sunnah of convenience\" and cites Bukhari {2} for \"rested at al-Muhassab (al-Abtah) on the way into Makkah\". In Aisha's words (إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ ... يَعْنِي بِالأَبْطَحِ) it was \"only a stopping place\" where he camped \"so that his departure would be easier\". The restrictive إِنَّمَا plays the stop down. Nothing in the text calls it a sunnah, and it does not mention the way into Makkah. data.js now reads \"(Bukhari 1764) — a stop “to make his departure easier” (Bukhari 1765): not a rite, though most scholars count stopping there as recommended\", so the English in this batch is older than the app. The Portuguese follows the batch English."
+  }
+ ],
+ "unsure": []
+}

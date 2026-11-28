@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "jqzsyx",
+   "what": "Ungrammatical relative clause: «pide perdón a quienes hayas hecho daño» drops the preposition that «hacer daño a» needs inside the relative clause. Now «pide perdón a las personas a las que hayas hecho daño»."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation «completes the whole night», which reads as Fajr adding the second half to Isha's half. Muslim's Arabic says each on its own: «مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ», «as if he prayed the whole night». The combined reading comes from the Abu Dawud and Tirmidhi wording (Isha and Fajr together equal a night), not from this narration. The translation stays faithful to the English."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The verse names only the mutamatti': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». The line cites it for both Tamattu' and Qiran pilgrims. The qarin's hady comes from the Sunnah and from scholars counting qiran as tamattu' in its broad sense, not from the wording of the verse. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

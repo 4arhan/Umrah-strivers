@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1xfl90i",
+   "what": "'se o líder do seu grupo disser, faça o segundo' left 'dizer' without an object, so it reads as cut off in written Portuguese. The English is 'if your group leader says so'. It now reads 'se o líder do seu grupo assim disser'. This is a wording fix only. No ruling changed."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "18quxyb",
+   "ref": "bukhari:1679",
+   "issue": "The English cites Bukhari {2} for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak who left Muzdalifah early'. The narration never mentions midnight. Asma' waits until the moon has set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا), stones the jamrah and then prays Subh at her lodging (ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا). The permission she reports is for the women in howdahs (أَذِنَ لِلظُّعُنِ), not for the weak in general. So the hadith supports stoning before Fajr after moonset. The midnight cut-off is the schools' own derivation. The current app text in data.js already says '(Asma left at moonset and stoned before praying Fajr, Bukhari 1679)', so this batch's English is older than the app. The Portuguese follows the batch English as written."
+  }
+ ],
+ "unsure": []
+}

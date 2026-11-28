@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation 'completes the whole night', i.e. it adds the second half to Isha's half. The cited Arabic says only «وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ» ('it is as if he prayed the whole night'): no 'completes', and the 'as if' (فَكَأَنَّمَا) is dropped for Fajr. The cumulative reading comes from other narrations (e.g. Abu Dawud: «وَمَنْ صَلَّى الْعِشَاءَ وَالْفَجْرَ فِي جَمَاعَةٍ كَانَ كَقِيَامِ لَيْلَةٍ»), not from this text. Suggested English: '...Fajr in congregation is as if you prayed the whole night.' The Portuguese follows the English as it stands."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». It does not mention qiran, and it does not say that ifrad owes nothing. Scholars count qiran under this verse and add hadith, but the line puts the verse alone behind 'Tamattu' and Qiran pilgrims owe a sacrifice'. This is a minor point: the ruling is agreed, but the citation alone does not cover qiran. The Portuguese follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "91bqug",
+   "what": "refs gives no text for muslim:2733, so the line could not be checked against the Arabic. The Portuguese 'O anjo diz: \"Amin, e para você o mesmo.\"' is faithful to the English and matches the wording I know from memory («آمِينَ وَلَكَ بِمِثْلٍ»), but no source in the repository confirms it."
+  }
+ ]
+}

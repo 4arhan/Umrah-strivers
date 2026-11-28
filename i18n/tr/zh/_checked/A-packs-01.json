@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "19bbkxu",
+   "what": "\"The Authority warns visitors\" was rendered 交通总局提醒访客 (\"reminds\"), which weakens a safety warning about unlicensed drivers; now 告诫访客."
+  },
+  {
+   "h": "mw3oic",
+   "what": "\"security officer\" was 保安人员 (a private guard); the Haram security forces are 安保人员, as every other zh batch writes it."
+  },
+  {
+   "h": "1ukykph",
+   "what": "The valley of Uranah was spelled 欧拉奈谷, while every other zh batch (A-rites-02, A-rites-08, A-rites-10, A-rites-11, B-quiz-03) uses 欧赖奈谷 for the place a pilgrim must stay out of on the Day of Arafah; made consistent."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1h5g99d",
+   "what": "\"Heat exhaustion can turn into heatstroke\" is 热衰竭可能发展为中暑. The whole zh pack uses 中暑 for heatstroke, so I kept it here too. But in Chinese medical usage 中暑 also covers 热衰竭, so the sentence reads slightly circular. The term sheet has no entry for heatstroke. Adding one (热射病, or 重症中暑) and applying it across the pack (also 1dy6lqf here, and A-packs-02, A-ui-02, A-ui-07, A-ui-14) should be considered."
+  }
+ ]
+}

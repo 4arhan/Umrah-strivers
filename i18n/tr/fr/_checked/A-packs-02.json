@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "4i39q3",
+   "what": "Language: « Hommes : mouillez directement la tête » left out the reflexive that French needs when the body part is the reader's own (as in « lavez-vous les mains »). It now reads « mouillez-vous directement la tête ». The meaning is unchanged. The other 34 lines were checked against the English, the term sheet and the Arabic sources and were right."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "4i39q3",
+   "ref": "bukhari:1840",
+   "issue": "The batch English says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic is ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ: he moved his hands forward and back, both ways (the published English has 'from back to front and from front to back'). data.js already reads 'moved his hands over it forward and back', so this batch line is out of date. The translation follows the batch English (« d'avant en arrière »). The French needs updating when the line is extracted again."
+  },
+  {
+   "h": "1f4wlfa",
+   "ref": "bukhari:1751",
+   "issue": "Minor. The line says Ibn Umar 'did this', after telling the pilgrim to move 'out of the path'. The Arabic says يَتَقَدَّمُ حَتَّى يُسْهِلَ (he went forward until he reached level ground) and, after the middle jamrah, يَأْخُذُ ذَاتَ الشِّمَالِ فَيَسْتَهِلُ (he went to the left and down to the level ground). 'Out of the path' is the app's own advice for today, not part of the narration. The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

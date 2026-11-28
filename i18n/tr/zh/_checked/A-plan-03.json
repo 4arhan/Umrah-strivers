@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "c25iwb", "what": "'the Plan tab' was 页面; every other zh batch calls an app tab 标签页 (“副朝”标签页, “学习”和“测验”标签页), so the same thing was named two ways. Now “计划”标签页."},
+  {"h": "1d1qkbs", "what": "Same tab term: “计划”页面 changed to “计划”标签页. The hadith wording itself (被接受的朝觐，其回赐只有天园) matches the Arabic الحج المبرور ليس له جزاء إلا الجنة and was kept."},
+  {"h": "1o9dosm", "what": "'the Quiz tab' was “测验”页面; made “测验”标签页 to match the rest of the app (same fix in gfgui8)."},
+  {"h": "1fqrwal", "what": "'every Umrah and Hajj pilgrim' was the clumsy, repetitive 每一位副朝和朝觐的朝觐者; now 每一位副朝者和朝觐者, using the term sheet's 副朝者 for an Umrah pilgrim."},
+  {"h": "rh5hqr", "what": "'a free timed permit' was 限时段许可证 ('limited time-slot permit'), which reads oddly; now 分时段许可证, the usual word for a permit booked by time slot."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

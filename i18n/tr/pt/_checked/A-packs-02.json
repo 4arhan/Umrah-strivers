@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "4i39q3",
+   "ref": "bukhari:1840",
+   "issue": "Minor omission. The English says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic has both directions: فَأَقْبَلَ بِهِمَا وَأَدْبَرَ (he brought them forward and took them back), which the published English gives as 'from back to front and from front to back'. The English line keeps only one direction. The translation follows the English."
+  },
+  {
+   "h": "1f4wlfa",
+   "ref": "bukhari:1751",
+   "issue": "Minor gloss. The English says that after the small and the middle jamrah Ibn Umar moved 'out of the path'. The Arabic says يَتَقَدَّمُ حَتَّى يُسْهِلَ (he went forward until he reached level ground) and, after the middle one, يَأْخُذُ ذَاتَ الشِّمَالِ فَيَسْتَهِلُ (he took the left side and went down to the level ground). 'Out of the path' is the app's own advice for today, but the line then says 'Ibn Umar (RA) did this'. The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

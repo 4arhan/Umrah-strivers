@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "sns7qg", "what": "'Si tus fechas coinciden con un viaje corto' reads in Spanish as the travel dates, which makes the sentence meaningless; the English means the expected days of the period. Now 'Si las fechas de tu menstruación coinciden con un viaje corto'."},
+  {"h": "4wfz2l", "what": "'sandalias ... ya usadas' for 'broken-in' reads as second-hand sandals on a packing list; now 'con tira y que ya hayas usado'."},
+  {"h": "1o9dosm", "what": "'the circuit' was 'el recorrido' while the item's own label and the rest of the pack call it 'el circuito de conocimientos'; now 'al completar el circuito'."},
+  {"h": "gfgui8", "what": "Same term fix as 1o9dosm: 'recorrido' changed to 'circuito'."},
+  {"h": "pk30nd", "what": "'Recita y obtén detección de errores' was a word-for-word calque; now 'Recita con detección de errores palabra por palabra'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

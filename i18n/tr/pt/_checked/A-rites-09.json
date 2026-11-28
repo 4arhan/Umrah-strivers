@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1u1xlbo",
+   "what": "'Safiyyah (RA) got her period after it' (after the tawaf) was 'ficou menstruada depois dele'. Coming straight after 'Ele ﷺ … fez o tawaf …; depois, fez a oração do Dhuhr', the bare 'dele' can be read as 'after him' (the Prophet) or 'after the Dhuhr'. Bukhari 1757 turns on her having already done the ifadah («إِنَّهَا قَدْ أَفَاضَتْ»), so the point has to be clear. Now 'ficou menstruada depois desse tawaf'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "mdk3xe",
+   "ref": "ibnmajah:3062",
+   "issue": "The line gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' and says it is reported from Ibn Abbas. The cited Ibn Majah 3062 is narrated by Jabir («سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ») and contains only «مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ». Neither the dua («اللهم إني أسألك علمًا نافعًا ورزقًا واسعًا وشفاءً من كل داء») nor Ibn Abbas is in it. The Ibn Abbas wording is usually given from al-Daraqutni or al-Hakim, and refs has no text for it."
+  },
+  {
+   "h": "pbye1h",
+   "ref": "muslim:1218, quran:2:198",
+   "issue": "This is a small point. Muslim 1218 supports dhikr at al-Mash'ar al-Haram after Fajr until it is fully light («فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا»), and Quran 2:198 says only «فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ». Neither gives this wording of the takbir (line 1koonia credits it to Ibn Mas'ud, Ibn Abi Shaybah), and neither mentions takbir 'after every prayer in the days of Mina'."
+  },
+  {
+   "h": "rb44ic",
+   "ref": "bukhari:1556",
+   "issue": "Inside Aishah's words the English has 'they performed another tawaf [between Safa and Marwah]'. The Arabic is «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» ('one tawaf', not 'another'), and it does not say the tawaf was between Safa and Marwah: the bracket is a reading placed inside a quotation. The narration speaks only of «الَّذِينَ جَمَعُوا الْحَجَّ وَالْعُمْرَةَ» (Qiran), so 'Ifrad = one' does not come from this text. The translation keeps the English, bracket included."
+  },
+  {
+   "h": "1pljfvj",
+   "ref": "abudawud:1984",
+   "issue": "This is a minor point. The English puts 'women do not shave, they trim' in quotation marks as the Prophet's words. The Arabic «لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ» says what is required of women (shaving is not on them, only shortening), not what they do. Line 1cn3i7v quotes the same hadith accurately. The translation keeps the English ('as mulheres não raspam, elas encurtam'), which reads as a description, not a prohibition."
+  },
+  {
+   "h": "1rlom4i",
+   "ref": "bukhari:1745, abudawud:1975",
+   "issue": "This is a small point. The English says 'he exempted only the water-carriers of Zamzam and the herdsmen'. The two texts each record one permission: al-Abbas for his water-giving («اسْتَأْذَنَ … لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ») and the camel herders («رَخَّصَ لِرِعَاءِ الإِبِلِ فِي الْبَيْتُوتَةِ»). Neither says that these were the only exemptions, so 'only' is an inference, not something in the text."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1atps9g",
+   "what": "The translation is faithful to the English. But the Prophet's own order ('stoned, then slaughtered, then shaved, then went to the House') is not in Bukhari 1736, the only text refs gives: that hadith has only the questions and «افْعَلْ وَلاَ حَرَجَ». The line's second Bukhari number has no text in refs, so the first half could not be checked against a source."
+  },
+  {
+   "h": "1oq2avl",
+   "what": "'my place of release' (مَحِلِّي) is 'o lugar em que me libero'. That is faithful but vague in Portuguese. The term sheet maps 'release' and 'leave ihram' to tahallul / sair do ihram, but the English dua does not name ihram, so I did not add it. A native editor may prefer 'o lugar em que saio do ihram'."
+  }
+ ]
+}

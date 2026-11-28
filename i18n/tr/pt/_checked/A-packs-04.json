@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "9nk91y",
+   "what": "Heading called the jamrah wall 'a parede' while the body under it (A-packs-03 1mof7u8) and the rites (A-rites-06 1wz7q3p) call the same wall 'o muro'; a free-standing wall is muro. Now 'Onde mirar: o muro e a bacia'."
+  },
+  {
+   "h": "brzugw",
+   "what": "Heading 'De colunas a paredes' did not match its body (A-packs-03 1cpkd9m), which says the pillars were replaced by 'muros longos e grossos'. Now 'De colunas a muros'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "t4jznt", "what": "\"as irmãs dão o salam do portão\" can read as \"give the gate's salam\"; changed to \"junto ao portão\", the wording the same Baqi' line already uses in A-ui-16, so the pieces and the full line say the same thing."},
+  {"h": "1l41u44", "what": "Same fix as t4jznt, in the version of the piece that ends with the separator."}
+ ],
+ "source_issues": [
+  {"h": "d5vcrn", "ref": "bukhari:1556, bukhari:1784", "issue": "The label is only the place name Ji'ranah and claims nothing. But both cited hadiths are about Aisha's Umrah from Tan'im only (\"أَرْسَلَنِي النَّبِيُّ صلى الله عليه وسلم مَعَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ إِلَى التَّنْعِيمِ\"; \"وَيُعْمِرَهَا مِنَ التَّنْعِيمِ\"), and neither one mentions الجعرانة. The Prophet's Umrah from al-Ji'ranah is Bukhari 1778, which the app's own Ji'ranah place entry cites. The references look copied from the Tan'eem link."}
+ ],
+ "unsure": []
+}

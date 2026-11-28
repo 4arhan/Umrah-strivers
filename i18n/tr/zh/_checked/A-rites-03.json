@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "t5qyhx", "what": "The English tells the pilgrim who fears illness or an obstacle to add the condition (ishtirat); the translation softened it to 'may add' (可以加上). Now 就加上."},
+  {"h": "5jvouy", "what": "The time range had no subject (这一夜大约在凌晨{1}到{2}之间), so it read as if the night itself fell between those hours, not the moonset. It now says the moon sets about then, in the last third of the night. Also changed the clipped 开始射 to 射石."},
+  {"h": "74q33b", "what": "'men perfume the body not the cloth' came out as 不是布上 ('not on the fabric'), which reads oddly. It now says 不涂在戒衣上 ('not on the ihram garments')."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

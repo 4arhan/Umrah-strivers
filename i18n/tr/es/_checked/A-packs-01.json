@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "vwa6ih", "what": "Heat-exhaustion first aid was written in bare infinitives (ir, aflojar, rociar, beber) instead of the tú imperatives the term sheet requires and the sibling heatstroke card uses; 'sponge' had become just 'mojar'. Now: ponte a la sombra…, afloja o quita…, rocía la piel… o mójala con una esponja…, bebe…"},
+  {"h": "4q7kkc", "what": "'pale, clammy skin' was rendered 'piel pálida y húmeda', losing the coolness that tells heat exhaustion apart from heatstroke (hot skin). Now 'piel pálida, fría y húmeda'."},
+  {"h": "abmtkw", "what": "'Three {1}-of-{2} days earn the Little Pilgrim badge' read as 'Con tres días de {1} de {2}', which is unclear Spanish ('days of 5 of 5'). Now 'Tres días con {1} de {2} estrellas dan la insignia Pequeño peregrino.'"}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "vwa6ih", "what": "Changed to tú and 'fría y húmeda' here (also 4q7kkc). The same English text is in A-packs-04 m7w8wo, which still uses infinitives and 'piel pálida y húmeda'. I could not edit that file, so it should be brought into line so the two do not differ."}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "139elm0", "what": "'scholars agree this rules out a cap, hat or ghutra, or a towel or cloth laid on the head' was rendered 这也排除了便帽……, and 排除 can be read as 'these are excluded from the ban', which would let a man in ihram cover his head. Now: 据此也不可戴便帽、帽子或阿拉伯头巾，也不可把毛巾或布搭在头上。"},
+  {"h": "1bygod5", "what": "'so give every one of them your best' (each odd night of the last ten) was rendered 每一夜, which reads as every night. Now 每个单数夜. Also fixed the awkward 那一夜的人群是全年最多的之一, now 那一夜是全年人群最多的时候之一."}
+ ],
+ "source_issues": [
+  {"h": "4i39q3", "ref": "bukhari:1840", "issue": "Minor. The English says Abu Ayyub 'passed his hands over it from front to back'. The Arabic is ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ, 'he moved his head with his hands, bringing them forward and back', so the movement goes both ways. The published English has 'from back to front and from front to back'. 'From front to back' gives only one direction. The translation follows the English (从前往后)."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1b6gku2",
+   "what": "'Hanafis allow before midday only on the {1}th' was 哈乃斐派只允许在{1}日正午之前射. Because of where 只 sat, it could also be read as 'on the {1}th Hanafis allow stoning only before midday', which gets the exception backwards. Now 哈乃斐派只在{1}日允许正午之前射石, the same wording as the identical line in A-rites-11."
+  },
+  {
+   "h": "1ojd89t",
+   "what": "'Do it tonight (...) or, at the latest, tomorrow before that day's three jamarat' had no 'or': after the bracket, 今晚去射（…），最迟在明天… ran the two options together. Now （…），或最迟在明天…, as in the identical line in A-rites-11."
+  },
+  {
+   "h": "vfhvyp",
+   "what": "'If a package insists you pay for one' was 如果套餐坚持要您支付献牲费用. That makes the package (套餐), a product, the one that 'insists', which reads unnaturally in Chinese. Now 如果套餐硬性要求您支付献牲费用."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "cpplf6",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari {2} for 'many contemporary scholars excuse all forgetting'. The hadith is about a man who did not know the ruling and asked about it: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ». He was told only «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». The text does not mention forgetting (no نسي), fidyah, nails, niqab or gloves. Excusing someone who did not know is inferred from the fact that no fidyah was ordered; excusing someone who forgot is an analogy, not the text. The current data.js already reads 'excuse all forgetting (Quran 2:286) and not knowing (Bukhari 1536)', so this chunk is older than the app text."
+  },
+  {
+   "h": "fj65oi",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari {1} for 'nothing is owed for forgetting or not knowing'. The hadith supports at most the 'not knowing' half, and only because it is silent: after «اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ» no fidyah is ordered. Forgetting does not appear in the text."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1nhbb2y",
+   "what": "The translation follows the English, but the English may have the two Hanbali views the wrong way round, and the line cites no source to settle it. It gives a dam for one missed Mina night as the relied-upon Hanbali view and a mudd as the other view. As I recall the later Hanbali manuals (al-Muntaha, al-Iqna'), one night owes what one hair owes (feeding one poor person), and only all the nights owe a dam. This should be checked against a Hanbali source. The same English is in A-rites-11 (ikiaas) and A-rites-13."
+  }
+ ]
+}

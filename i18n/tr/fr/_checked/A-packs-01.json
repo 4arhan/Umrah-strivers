@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  { "h": "1dy6lqf", "what": "'check on your companions' was rendered 'prenez des nouvelles de vos compagnons' (ask for news, as if from a distance); now 'assurez-vous que vos compagnons vont bien'. 'Prévenez tôt' was awkward for 'tell ... early'; now 'Prévenez sans attendre'." },
+  { "h": "19bbkxu", "what": "'Prenez un taxi agréé, ou une application de VTC' made 'take' govern an app; now 'Prenez un taxi agréé ou utilisez une application de VTC agréée'." },
+  { "h": "mw3oic", "what": "'comment il était habillé' put the lost child in the masculine where a neutral wording exists; now 'et quelle était sa tenue', as the term sheet prefers wordings that show no gender." },
+  { "h": "1vs8nsc", "what": "'avant de compter dessus' is spoken register, which the term sheet excludes; now 'avant de vous y fier'." },
+  { "h": "lkof6v", "what": "'Le jour d'Arafat de {4}' (year) read awkwardly; now 'En {4}, le jour d'Arafat, il a demandé ...'." }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

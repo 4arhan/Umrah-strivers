@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "7ttwwq", "what": "The 'Ready for no signal' card title was 'Listo para cuando no haya señal', but the sheet it opens (A-ui-01 m381hb) calls the same feature '¿Todo listo para estar sin señal?'. The pilgrim saw two names for one feature, and 'Listo' on its own reads as an adjective about a man. Now 'Todo listo para estar sin señal', which matches the sheet and shows no gender."},
+  {"h": "t4uiqg", "what": "'{P1} + {P2} combined' was rendered 'juntados', an awkward participle. A-ui-02 rlzhw9 renders the same 'combined' as 'juntos'. Now '{P1} + {P2} juntos'."},
+  {"h": "skh09q", "what": "The full Arafah/Muzdalifah line carried the same 'Dhuhr + Asr juntados'. Changed to 'juntos' so the joined line matches its piece t4uiqg."}
+ ],
+ "source_issues": [
+  {"h": "d5vcrn", "ref": "bukhari:1556, bukhari:1784", "issue": "The line only names the place 'Ji'ranah', in the itinerary text 'Second Umrah from Tan'eem (or Ji'ranah)'. Both cited narrations name only al-Tan'im: 'أَرْسَلَنِي النَّبِيُّ صلى الله عليه وسلم مَعَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ إِلَى التَّنْعِيمِ' (1556) and 'وَيُعْمِرَهَا مِنَ التَّنْعِيمِ' (1784). Neither mentions al-Ji'rana (الجعرانة). The app's own Ji'ranah place card cites Bukhari 1778 for it, and that hadith is not attached here. The line makes no false claim, but its references do not support it."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1ecs6gc",
+   "what": "'encurtando o cabelo no comprimento da ponta de um dedo' is the pack's fixed rendering of 'trim a fingertip's length' (A-rites-04, A-rites-07, A-ui-12 all use it). A reader could take it to mean cutting the hair down to a fingertip's length rather than cutting a fingertip's length off. Here no line follows to explain it ('corte cerca de {1} cm das pontas'). I kept it for consistency. If it changes, 'encurtando o cabelo em um comprimento igual ao da ponta de um dedo' should be used everywhere."
+  }
+ ]
+}

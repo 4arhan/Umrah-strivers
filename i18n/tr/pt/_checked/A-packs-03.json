@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1md37n1", "what": "'Hoje, as jamarat ficam dentro de um edifício...' could be read as 'on this day' by a pilgrim reading it during the days of stoning; the context (the facility today versus its history) means 'nowadays', so it is now 'Atualmente'."},
+  {"h": "19artlg", "what": "'até que Allah o levou' used the indicative after 'até que'; standard written Portuguese takes the subjunctive: 'até que Allah o levasse'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

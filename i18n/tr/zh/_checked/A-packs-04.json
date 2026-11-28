@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "yzvkzw", "what": "'scholars agree this rules out a cap, hat or ghutra, or a towel or cloth laid on the head' was rendered 这也排除了便帽、帽子、阿拉伯头巾……. 排除 can be read as 'these are excluded from the ban', which would let a man in ihram cover his head. Now: 据此也不可戴便帽、帽子或阿拉伯头巾，也不可把毛巾或布搭在头上, the same as the checked piece 139elm0 in A-packs-02."},
+  {"h": "bs9amr", "what": "'Set one→' (the link beside 'Family meeting point', which opens Plan▶Prepare) was 去设置→. 设置 is the Settings tab's name on the term sheet, so it read as 'Go to Settings'. Now 设定一个→."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "m7w8wo", "what": "Heatstroke is 中暑 in every zh batch (yx8nec and others), so this line keeps 热衰竭可能发展为中暑. In Chinese medical usage 中暑 also covers heat exhaustion, and the precise word for heatstroke is 热射病 (重症中暑). The term sheet should fix one word for heatstroke for the whole app. The same applies to 99th36's heading."},
+  {"h": "hj66ft", "what": "Laylat al-Qadr (盖德尔夜), Usamah (乌萨麦), Bilal (比拉勒), Khalil (哈利勒), Dar al-Ifta (埃及教令局), Ansar (辅士) and the scouts (童子军) are not on the term sheet. The forms match the other zh batches, but they should be added to the sheet."}
+ ]
+}

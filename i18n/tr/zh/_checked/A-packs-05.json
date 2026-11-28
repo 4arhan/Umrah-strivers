@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "1vpxpc0", "what": "Wherever the English had a line break, a space was left straight after 。 (。 {2}：, 。 {3}：, 。 {5}：, 。 麦加). The term sheet says nothing goes before or after a full-width mark. The spaces are now closed up. The wording was already right."},
+  {"h": "vj42hm", "what": "The same stray spaces after 。 at the two paragraph breaks (。 {4}年, 。 从麦地那) are now closed up. The meaning was already right, and 分别 correctly pairs about {2} km with the Kaaba and about {3} km with the Prophet's Mosque."},
+  {"h": "4rtfzx", "what": "A stray space after 。 at the paragraph break (至晒肉日结束。 并非) is now closed up. 伊历{2}年（{3}年） is already right."},
+  {"h": "vvdi1g", "what": "A stray space after 。 between the numbered list and the stoning days (一座。 {4}日) is now closed up. The spaces before the list markers {1}. {2}. {3}. are kept."},
+  {"h": "168r2f8", "what": "A stray space after 。 before the closing sentence (½小时。 如果步行) is now closed up. The spaces before the ' - ' list markers are kept, as in A-packs-04 176xxsq."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "vvdi1g", "what": "as-Sughra = 苏格拉, al-Wusta = 伍斯塔 and al-Kubra = 库布拉 are not on the term sheet. They follow its sound rules and match A-packs-04 (87xbcf, 1venqot, 1dqzfe4), but they should be added to the sheet."},
+  {"h": "3f511y", "what": "Outside this batch, so not edited: in A-packs-01, 3f511y is the on-screen paragraph that matches 4rtfzx. It still reads {2}年（{3}年）朝觐期间 with no 伊历, so a Chinese reader takes 1447 for a Gregorian year. It should read 伊历{2}年（{3}年）, as 4rtfzx here and A-packs-03 ooe9zv do."}
+ ]
+}

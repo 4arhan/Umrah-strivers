@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1rohss3", "what": "\"As orações de quatro rak'at são feitas com duas\" (\"are done with two\") was a slip for \"feitas como duas\" (\"prayed as two\"). It is the sentence that tells the pilgrim how to shorten in Mina."},
+  {"h": "1u8ri3y", "what": "The Shafi'i residency condition read \"{2} dias completos, ... e ficar mais {3} dias completos depois do Hajj\", a loose infinitive that does not read as a condition. It is now \"e se for ficar mais {3} dias completos depois do Hajj\", which matches the English and the Hanbali clause after it."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

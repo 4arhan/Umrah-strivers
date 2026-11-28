@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1kt30y9", "what": "'O peregrino que a sua escola considera residente' read as 'whom your school considers resident' (sua = your by default in Brazilian Portuguese); now 'cuja escola o considera residente'. Also 'Ibn Umar disse que ele tinha falado a verdade' let 'ele' point to al-Hajjaj, the last man named; the Arabic (فَقَالَ سَالِمٌ ... فَقَالَ عَبْدُ اللَّهِ بْنُ عُمَرَ صَدَقَ) shows it is Salim, so it now says Salim."},
+  {"h": "1jkvsmg", "what": "'Umar (RA) o dizia na sua tenda' and 'na sua cama, na sua tenda', right after a sentence addressed to the reader, read as 'your tent / your bed'; now 'na tenda dele', 'na cama, na tenda'. 'sem a sua cadeia' became 'sem a cadeia'."},
+  {"h": "svl35c", "what": "'por isso há margem:' is a calque of 'there is room' and reads as unfinished in Portuguese; now 'por isso há flexibilidade:'."}
+ ],
+ "source_issues": [
+  {"h": "1a9dxde", "ref": "quran:2:196", "issue": "The English says the hady is owed by a pilgrim doing Tamattu' or Qiran and cites only the Quran. The verse names only tamattu': فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. It does not mention qiran. Including Qiran comes from how the scholars read the verse, and from the Sunnah, not from its words. This is a minor point."}
+ ],
+ "unsure": [
+  {"h": "1utcsb0", "what": "'should not fast it' is 'não deve jejuar', as the term sheet says for 'should' in a ruling. But the ruling described is a preference (the next sentence says breaking the fast is better and only some call fasting disliked), and a reader may take 'não deve' as a prohibition. I kept it because of the term sheet and the sentence that follows. A reviewer may prefer 'não convém jejuar'."}
+ ]
+}

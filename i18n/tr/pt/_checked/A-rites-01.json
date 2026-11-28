@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1ojd89t",
+   "what": "'(primeiro as de hoje, na ordem)' made today's (10th) stoning plural, as if there were several jamarat to make up; on the 10th only Jamrat al-Aqabah is stoned. Now '(primeiro o apedrejamento de hoje, na ordem)', as the English 'today's first'."
+  },
+  {
+   "h": "15bdee1",
+   "what": "'Os malikitas e os hanbalitas permitem os dias de Tashriq' says they 'permit the days' without saying for what; now 'permitem jejuar nos dias de Tashriq', which is what the English means and what Bukhari 1997 says (أَنْ يُصَمْنَ)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "fj65oi",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari {1} for 'nothing is owed for forgetting or not knowing'. The hadith is about a man who entered ihram for Umrah perfumed and in a cloak (رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ) and was told only 'اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ' with no fidyah. That backs not knowing (and only by silence); nothing in it is about forgetting (no نسي/نسيان). data.js already reads '(Quran 2:286) or not knowing (Bukhari 1536)', so the inventory behind this chunk is older than the app text."
+  },
+  {
+   "h": "cpplf6",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari {2} for 'many contemporary scholars excuse all forgetting'. The cited hadith concerns a man who did not know the ruling (أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ ... اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ), not one who forgot; it says nothing about forgetting. data.js already reads 'excuse all forgetting (Quran 2:286) and not knowing (Bukhari 1536)', so this chunk is out of date."
+  }
+ ],
+ "unsure": []
+}

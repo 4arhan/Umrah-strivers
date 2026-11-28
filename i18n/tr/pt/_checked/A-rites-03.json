@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "jiilds", "what": "'As orações de quatro rak'at são feitas com duas' left it unclear what 'with two' meant; the English says they are prayed as two. Now 'são encurtadas para duas'."},
+  {"h": "2w06hf", "what": "'comprar comida ... ou esperar o seu ônibus não é problema' was an awkward rendering of 'is fine'. Now 'não há problema em comprar comida para o caminho ou esperar o seu ônibus'."},
+  {"h": "it6rqd", "what": "'Não tem nenhuma dívida de sacrifício' could be read as the colloquial existential 'there is no'. Now 'Você não tem nenhuma dívida de sacrifício', which matches 'You carry no sacrifice debt'."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

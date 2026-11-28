@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1szzmk9", "what": "The Hanafi and Hanbali rulings said that returning 'lo anula'. In the language of worship 'anular' reads as 'invalidates', so a reader could take it that going back spoils something. It now says plainly that the dam is no longer owed ('si vuelves antes de la puesta del sol, ya no se debe'). The Shafi'i clause 'el dam es recomendable, no se debe' could be read as 'one should not'. It now reads 'el dam es recomendable y no se debe'."},
+  {"h": "by7yn6", "what": "'mantente dentro de los carteles' literally says 'stay inside the signs'. It now says 'mantente dentro del límite que marcan los carteles' (stay within the boundary the signs mark)."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says a man in a perfumed cloak was simply told to remove it. In the Arabic the man himself was drenched in perfume ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ') and was given two orders: wash off the perfume on him three times ('اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ') and take off the cloak ('وَانْزِعْ عَنْكَ الْجُبَّةَ'). The point the line makes still holds, since no fidyah is mentioned. But the text does not say the cloak was perfumed, and 'simply told to remove it' leaves out the washing."},
+  {"h": "qwjg4u", "ref": "ibnmajah:3038", "issue": "The line cites this report for delegating the stoning when a pilgrim is unable. The Arabic is about children only: 'وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ'. Extending it to an adult who is unable is the scholars' analogy, not the text itself. The current data.js line adds 'the Companions stoned on behalf of the children', but the English in this batch does not have it."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  { "h": "4ikv3g", "what": "“在先知寺礼昏礼和宵礼” doubled 礼 on a named prayer (礼昏礼). The term sheet says 'pray {P1}' = 做{P1} and never 礼…拜, and other batches write 集体做宵礼. Changed it to 在先知寺做昏礼和宵礼." },
+  { "h": "8twwio", "what": "The two screens the camp details lead were quoted inconsistently: “帮助”页面 had quotation marks and 计数器页面 did not. A screen named inside a sentence takes “ ”, so it now reads “计数器”页面." }
+ ],
+ "source_issues": [
+  { "h": "d5vcrn", "ref": "bukhari:1556, bukhari:1784", "issue": "The line is only the place name Ji'ranah, a link in 'Second Umrah from Tan'eem (or Ji'ranah)'. Both narrations cited for it name only al-Tan'im: 'أَرْسَلَنِي النَّبِيُّ ... إِلَى التَّنْعِيمِ فَاعْتَمَرْتُ' (1556) and 'وَيُعْمِرَهَا مِنَ التَّنْعِيمِ' (1784). Neither mentions الجعرانة. The app's own place entry for Ji'ranah cites Bukhari 1778, so the ref list on this line looks wrong. The translation is unaffected. A related point: in 1556 the Prophet ﷺ calls Aishah's Umrah from al-Tan'im 'هَذِهِ مَكَانَ عُمْرَتِكِ', a replacement for the Umrah she had missed, not an extra one. These refs therefore support Tan'eem as a place of ihram, but not by themselves the idea of a 'second Umrah'." }
+ ],
+ "unsure": []
+}

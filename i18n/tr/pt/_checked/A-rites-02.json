@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "23u22j",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the perfume is on the man himself (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ; اغْسِلِ الطِّيبَ الَّذِي بِكَ), the cloak is not described as perfumed, and he was told two things: to wash the perfume off three times (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ) and to take off the cloak (وَانْزِعْ عَنْكَ الْجُبَّةَ). What the narration does support is that no fidyah was ordered. The app's own quiz explanation (data.js) already says 'told to take it off and wash off the scent'. The Portuguese follows the English as written."
+  }
+ ],
+ "unsure": []
+}

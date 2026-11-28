@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "14tnibn",
+   "what": "Same for cgjpor and rb5rwq. This batch writes « J'ai perdu mon enfant », but A-packs-04 renders the same sentence as « Mon enfant est perdu / perdue ». Both are correct French. Out of context, « J'ai perdu mon enfant » can also mean the child has died, but the sentences that follow make the meaning clear. Left unchanged; the two batches could be made to match."
+  }
+ ]
+}

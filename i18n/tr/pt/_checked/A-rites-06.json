@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ncj36r",
+   "what": "The third step was the bare infinitive menu label 'Adicionar à tela inicial' after two imperatives ('Escaneie, abra e depois Adicionar…'), which reads as broken grammar. It is now 'adicione à tela inicial', which matches the other steps and the existing 'Adicione à tela inicial' in A-ui-02."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "lgndrn",
+   "ref": "muslim:1232",
+   "issue": "The line gives the talbiyah for Umrah alone as 'Labbayk Allahumma 'Umrah'. The cited narration has neither that wording nor 'Allahumma'. Anas reports «لَبَّيْكَ عُمْرَةً وَحَجًّا» (Umrah and Hajj together, the qiran form), and Ibn Umar says only «لَبَّى بِالْحَجِّ وَحْدَهُ» / «أَهْلَلْنَا بِالْحَجِّ». The text supports naming the rite in the talbiyah, not this formula for Umrah. Better support for it may be elsewhere. This reference fits the unreferenced line 1rhqm3k ('Labbayk Allahumma 'Umratan wa Hajjan') better."
+  },
+  {
+   "h": "1h5q9ft",
+   "ref": "muslim:1232",
+   "issue": "The line gives 'Labbayk Allahumma Hajjan'. The cited narration has no such wording. Its only quoted talbiyah is «لَبَّيْكَ عُمْرَةً وَحَجًّا» (Umrah and Hajj together). Ibn Umar's «لَبَّى بِالْحَجِّ وَحْدَهُ» says the Prophet ﷺ made talbiyah for Hajj alone but does not give the words, and there is no «اللَّهُمَّ» in it."
+  }
+ ],
+ "unsure": []
+}

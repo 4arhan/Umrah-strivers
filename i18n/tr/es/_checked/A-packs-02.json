@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "139elm0", "what": "'scholars agree this rules out a cap, hat or ghutra' was rendered 'esto excluye una gorra…', which in Spanish can read as 'the prohibition leaves caps out', the opposite of the ruling. Now 'esto descarta una gorra…'."},
+  {"h": "ahham", "what": "'to shade him from the heat' was the unnatural 'darle sombra contra el calor'; now 'para darle sombra y protegerlo del calor', matching يستره من الحر."}
+ ],
+ "source_issues": [
+  {"h": "4i39q3", "ref": "bukhari:1840", "issue": "The batch English says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic says ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ: he moved his hands forward and back, in both directions. The translation follows the batch English ('de delante hacia atrás'). data.js now reads 'moved his hands over it forward and back', so this batch line is out of date. When it is extracted again, the new line needs translating as 'hacia delante y hacia atrás'."}
+ ],
+ "unsure": []
+}

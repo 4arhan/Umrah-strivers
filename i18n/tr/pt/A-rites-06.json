@@ -98,7 +98,7 @@
  "su7w13": "Corte ao longo das linhas e guarde um em cada bolso — para quando o celular descarregar.",
  "16n0hwe": "Miqah · impresso em {1} de {M1} de {2} para {U1} · miqah.app",
  "pn60ln": "Miqah · impresso em {1} de {M1} de {2} · miqah.app",
- "ncj36r": "<1>Escaneie</1>, <2>abra</2> e depois <3>Adicionar à tela inicial</3>",
+ "ncj36r": "<1>Escaneie</1>, <2>abra</2> e depois <3>adicione à tela inicial</3>",
  "7jmzmo": "Grátis · offline · sem conta",
  "yupmcx": "sem conta",
  "1tms9ig": "offline",
@@ -108,6 +108,9 @@
  "5ecm6i": "wajib",
  "h87szn": "pedrinha {1} de {2}",
  "1haoxgp": "volta {1} de {2}",
- "1dt4pak": {"one": "{1} Umrah concluída", "other": "{1} Umrah concluídas"},
+ "1dt4pak": {
+  "one": "{1} Umrah concluída",
+  "other": "{1} Umrah concluídas"
+ },
  "w6xr24": "A partir do nascer do sol ≈ {1} · toque para abrir o contador do rami"
 }

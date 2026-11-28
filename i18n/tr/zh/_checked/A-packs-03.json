@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 7,
+ "serious": [
+  {"h": "ooe9zv", "what": "\"In 1447 (2026)\" was rendered {2}年（{3}年） with no 伊历, so a Chinese reader takes 1447 as a Gregorian year; now 伊历{2}年（{3}年）, as A-packs-05 writes it."},
+  {"h": "fksr6b", "what": "\"run by permit holders with an approved food list\" had become an added obligation (须使用核准的食品清单); now 按核准的食品清单供应, which keeps it a description."},
+  {"h": "1fwqdsl", "what": "直到黎明斋戒开始时 could be parsed as \"until the time the dawn fast begins\"; now 直到黎明，即斋戒开始之时, matching \"until dawn, when the fast begins\"."},
+  {"h": "1md37n1", "what": "长约{1}米，宽约{2}米 came after 石柱 and read as if the jamarat were 950 m long; the dimensions now sit on the building (一座长约{1}米、宽约{2}米的五层建筑)."},
+  {"h": "1327nxq", "what": "\"the nights before the 21st, 23rd ... days\" was 之前的那一夜 (one night) after a list of five days; now 各自之前的那一夜."}
+ ],
+ "source_issues": [
+  {"h": "fksr6b", "ref": "abudawud:2356", "issue": "Minor: the English lists \"fresh dates, or dry dates, or a few sips of water\" as equal choices, but the Arabic gives an order of preference: يُفْطِرُ عَلَى رُطَبَاتٍ قَبْلَ أَنْ يُصَلِّيَ فَإِنْ لَمْ تَكُنْ رُطَبَاتٌ فَعَلَى تَمَرَاتٍ فَإِنْ لَمْ تَكُنْ حَسَا حَسَوَاتٍ مِنْ مَاءٍ (fresh dates; if there were none, dry dates; if there were none, sips of water). The translation stays faithful to the English."}
+ ],
+ "unsure": [
+  {"h": "eaqirr", "what": "The term sheet has no transliteration for al-Masjid an-Nabawi; the line keeps 先知寺（麦斯吉德·奈伯维）. The form 麦斯吉德·奈伯维 is plausible but not fixed by the sheet; it should be added there or replaced."},
+  {"h": "1327nxq", "what": "Laylat al-Qadr (盖德尔夜), Ibn Umm Maktum (伊本·乌姆·麦克图姆), Bilal (比拉勒), al-Albani (艾勒巴尼), Ibn Uthaymeen (伊本·欧赛敏), tawkil (委托) and 'hasan sahih' (良好健全) are not on the term sheet. The forms match the other zh batches, but they should be added to the sheet."}
+ ]
+}

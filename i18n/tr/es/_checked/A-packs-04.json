@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "yzvkzw", "what": "'scholars agree this rules out a cap, hat or ghutra' was rendered 'esto excluye una gorra…', which in Spanish can read as 'the prohibition leaves caps out', the opposite of the ruling. Now 'esto descarta una gorra…', as in the verified piece 139elm0. Also 'darle sombra contra el calor' is now 'darle sombra y protegerlo del calor' (يستره من الحر), as in ahham."},
+  {"h": "m7w8wo", "what": "The heat-exhaustion steps used bare infinitives (ir, Aflojar, Rociar, Beber) and then switched to tú (Quédate), which breaks the term sheet's tú rule and reads as machine-made. Now tú imperatives in both plural forms (ponte, Afloja, Rocía, Bebe), matching the verified pieces vwa6ih and 1h5g99d. 'pale, clammy skin' is now 'piel pálida, fría y húmeda', as in 4q7kkc."},
+  {"h": "1d84hcq", "what": "'Please call:' was 'llama al:'. On the I'm-lost card with no phone saved, the app puts the group leader's name after this line, so 'llama al: <name>' was ungrammatical. Now 'llama a:', which works before a number or a name."}
+ ],
+ "source_issues": [
+  {"h": "1rkoq08", "ref": "tirmidhi:889", "issue": "This is minor, in a children's quiz. The cited text says only الْحَجُّ عَرَفَةُ, 'the Hajj is Arafah'. That supports Arafah as the core of the Hajj, but the text says nothing about making dua. 'The biggest day of Hajj' also echoes يَوْمُ الْحَجِّ الْأَكْبَرِ, a name the Sunnah (Ibn Umar in Bukhari, Abu Dawud) gives to the Day of Sacrifice, not to Arafah. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "1lcjwot", "what": "'Arabic first, English underneath' is translated faithfully. But the English lines under the Arabic phrases (.ck-en, .lost-en, SAY.en) are in this batch and are not on the i18n.js SKIP list, so in the Spanish interface the line under the Arabic shows in Spanish. The note would then be wrong on screen. The same applies to 1nnt3tc, 'in Arabic and English'. Either those lines should be skipped from translation or the note reworded; this needs the owner's decision."}
+ ]
+}

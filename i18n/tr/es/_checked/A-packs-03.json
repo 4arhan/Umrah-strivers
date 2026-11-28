@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1ynr8n",
+   "what": "The hadith «من صام رمضان» (\"Whoever fasts Ramadan\") was rendered «A quien ayune en Ramadán», which reads as fasting some days during Ramadan; corrected to «A quien ayune Ramadán», matching the Arabic and the English (fasting the month)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

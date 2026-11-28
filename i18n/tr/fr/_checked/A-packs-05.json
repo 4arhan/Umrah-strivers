@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "168r2f8", "what": "'less from its Mina side, more from its Arafah side' had become 'depuis le côté de Mina / le côté d'Arafat', which drops 'its' and can be read as the distance from Mina or Arafat themselves; now 'depuis son côté proche de Mina, davantage depuis son côté proche d'Arafat', the two sides of Mouzdalifa."},
+  {"h": "vj42hm", "what": "The station districts were written Al-Roussaifa and Al-Soulaymaniya. The term sheet assimilates the article before a sun letter (Ach-Chafi'i, An-Nawawi, Jabal ar-Rahma, At-Tan'im), so they are now Ar-Roussaifa and As-Soulaymaniya."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "vj42hm", "what": "The French spellings of the district names (Ar-Roussaifa, As-Soulaymaniya) and of Knowledge Economic City and the ville économique Roi-Abdallah are not in the term sheet. I followed the sheet's letter rules, and they could be added to it."}
+ ]
+}

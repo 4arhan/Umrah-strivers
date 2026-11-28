@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "i8e5po",
+   "what": "'precisão de cerca de {1} metros a céu aberto, e menos perto de prédios' could be read as fewer metres (more accurate) near buildings, the opposite of the English 'worse near buildings'; now 'e é menos preciso perto de prédios' in both plural forms."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

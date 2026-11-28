@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "itt3n1",
+   "what": "The Shafi'i/Hanbali nearness test read \"约{1}公里以内，即可以做短礼的距离\" (within about {1} km, i.e. the distance at which you may shorten prayers), which reads as if shortening applies inside that range. The English says the pilgrim is still under the shortening distance. Now \"不到约{1}公里，即做短礼的路程\", the same wording A-rites-11 uses."
+  },
+  {
+   "h": "23u22j",
+   "what": "\"误剪了头发或换上了普通衣服\" attached 'by mistake' (误) to the haircut only, so changing into ordinary clothes did not read as a mistake. That matters because the fidyah ruling that follows depends on whether the act was done by mistake. Now \"因失误剪了头发或换上了普通衣服\", which covers both acts."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "23u22j",
+   "ref": "bukhari:1536",
+   "issue": "The English says \"a man in a perfumed cloak was simply told to remove it\". In the Arabic the man is \"مُتَضَمِّخٌ بِطِيبٍ\" (his body smeared with perfume, not his cloak), and he is told two things: \"اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ\" (wash off the perfume on you three times and take off the cloak). He was not only told to remove the cloak. What the line relies on is supported: no fidyah was ordered. Suggested wording: \"a man in ihram wearing perfume and a cloak was told only to wash the perfume off and take the cloak off\"."
+  },
+  {
+   "h": "by7yn6",
+   "ref": "bukhari:1988",
+   "issue": "The English says the Prophet ﷺ drank milk at Arafah \"in front of the people\". Bukhari 1988 (Umm al-Fadl) says only \"فَأَرْسَلَتْ إِلَيْهِ بِقَدَحِ لَبَنٍ وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ\" (he drank it while standing on his camel), with nothing about people watching. That detail (\"وَالنَّاسُ يَنْظُرُونَ\") is in Maymunah's narration, Bukhari 1989 as far as I recall. The line cites two numbers ({1}, {2}), but refs list only bukhari:1988, so the second reference should be checked and added to refs."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "by7yn6",
+   "what": "The line cites two Bukhari numbers, but refs gives the text of only one (1988). I could not see the second source, so the phrase 'in front of the people' (当着众人的面) is checked against the English only."
+  }
+ ]
+}

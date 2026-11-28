@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "4aztjg", "what": "'two rakahs after it if you can, a last drink of Zamzam, a last dua at the door' came out as 如果可以，之后礼两拜，最后喝一次渗渗泉水，在门口做最后一次杜阿, where 'if you can' opens the whole list and reads as covering the Zamzam and the last dua too. It now binds only to the two rakahs: 之后如果可以就礼两拜；最后喝一次渗渗泉水，……"},
+  {"h": "1ckxpg3", "what": "The heading 'Emergency & help' was 紧急与求助, which uses the adjective 紧急 as a noun and reads as machine-made. Now 紧急情况与求助."}
+ ],
+ "source_issues": [
+  {"h": "18quxyb", "ref": "bukhari:1679", "issue": "The line cites Bukhari for the Shafi'i and Hanbali view that the weak may stone 'from after midnight'. The hadith says Asma' left Muzdalifah once the moon had set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا), stoned (حَتَّى رَمَتِ الْجَمْرَةَ), then prayed Fajr at her lodging (ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا), and that the Prophet ﷺ had given permission to الظُّعُن (the women in howdahs). It backs stoning before Fajr, after moonset, by women. It does not say 'midnight', and it does not name 'the weak' in general. Both of those come from the schools' reading. This is minor, but the citation sits right next to 'after midnight'."}
+ ],
+ "unsure": []
+}

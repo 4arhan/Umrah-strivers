@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "changed": 9,
+ "serious": [
+  {
+   "h": "k2lmlo",
+   "what": "The Chinese said Fajr in congregation is 如同礼拜了整夜 ('as if you prayed the whole night'). That matches the Arabic, but not the English 'completes the whole night', which adds Fajr to Isha's half. VERIFY says to keep the translation faithful to the English and report the gap, so it now reads 则补足整夜. The gap is listed under source_issues. data.js now reads 'is like praying the whole night', and 如同礼拜了整夜 is the right Chinese for that new English when it is extracted."
+  },
+  {
+   "h": "h4qzzk",
+   "what": "'Security' in Mina, the people who walk a lost pilgrim back to the camp, was 保安, a private guard. Every other zh batch calls the Haram and Mina security 安保人员 (A-packs-01, A-packs-04, A-ui-02, A-ui-05, B-learn-04). A lost pilgrim should find one name for them everywhere, so this is now 安保人员. The same fix went into the children's lines 155js1p (穿制服的安保人员), xafvrz and jgopz1 (“走失了就去找安保人员”)."
+  },
+  {
+   "h": "14ucb5u",
+   "what": "'Rawdah permit booked on Nusuk' was 预约天园花园许可证. That does not use the term sheet's name for the permit, 天园花园预约许可证, which every other batch uses. It now reads 已在Nusuk上订好天园花园预约许可证."
+  },
+  {
+   "h": "me78ug",
+   "what": "'Learned ... step by step' was 已逐步学习, which reads as 'gradually studied'. It is now 已一步步学习, as in 1szv2yc ('Learn the rites step by step' = 一步步学习仪式). Also changed in xpgwfs and 13rnv9f."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "k2lmlo",
+   "ref": "muslim:656",
+   "issue": "The English says Fajr in congregation 'completes the whole night', as if it adds the second half to the half that Isha earns. The cited text has two separate statements: «مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ». Whoever prays Subh in congregation, it is as if he prayed the whole night. The idea of adding the two together comes from other narrations (Abu Dawud and Tirmidhi: «مَنْ صَلَّى الْعِشَاءَ وَالْفَجْرَ فِي جَمَاعَةٍ»), not from this one. The Chinese follows the English (则补足整夜). data.js already reads 'Fajr in congregation is like praying the whole night', so this inventory line is out of date."
+  },
+  {
+   "h": "w7zds6",
+   "ref": "quran:2:196",
+   "issue": "The line cites the verse for 'Tamattu' and Qiran pilgrims owe a sacrifice' and 'Ifrad pilgrims owe none'. The verse names only the one who joins Umrah to Hajj: «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». It does not name qiran. The qarin's hady comes from the majority counting qiran under tamattu' here, and from the Sunnah. Another line of the app says exactly that (mgknkh: 'Quran {1} covers both by the majority view'). The verse also says nothing about ifrad. This is a minor point, because the ruling is the standard one. The Chinese follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "91bqug",
+   "what": "refs has no text for muslim:2733, so I could not check the angel's words against the Arabic. The Chinese (天使说：“阿米乃，你也得到同样的。”) follows the English and matches A-ui-17 162b17p word for word. It also agrees with the wording known for this hadith, «آمِينَ وَلَكَ بِمِثْلٍ», but that wording is not in refs. That narration is about a dua made for a brother in his absence, while this line sits under the deed of making dua for others (#dw-duaothers). The Arabic should be added to hadith.json so the line can be checked."
+  }
+ ]
+}

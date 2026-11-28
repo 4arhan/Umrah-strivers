@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1b6gku2", "what": "'Stone it tomorrow before that day's three' was «Hazlo mañana antes de las tres de ese día». In Spanish «antes de las tres de ese día» reads first as 'before three o'clock that day', which adds a time limit the English does not have (and the 12th's stoning only starts after midday). Now «antes de las tres Yamarat de ese día … primero las tres Yamarat de hoy, luego las de mañana», as the same line reads in A-rites-11."},
+  {"h": "188wgbm", "what": "'(the {1}th's three, then the {2}th's)' was «(las tres del día {1}, luego las del día {2})». Once {1} is filled in, «las tres del día 12» reads as 'three o'clock on the 12th'. Now «las tres Yamarat del día {1}», as in A-rites-11."}
+ ],
+ "source_issues": [
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "The English cites Bukhari {2} (1536) for 'many contemporary scholars excuse all forgetting'. The hadith is about a man who did not know the ruling: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», and he is only told «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». Forgetting (نسيان) is not mentioned, and neither is a fidyah. The text says nothing about nails, niqab or gloves either. Excusing someone who did not know is inferred from the fact that no fidyah was ordered. Excusing forgetting is an analogy, not something the text says."},
+  {"h": "fj65oi", "ref": "bukhari:1536", "issue": "The English cites Bukhari {1} (1536) for 'nothing is owed for forgetting or not knowing'. The hadith supports only the 'not knowing' half, and only by silence: after «اغْسِلِ الطِّيبَ … وَانْزِعْ عَنْكَ الْجُبَّةَ» no fidyah is ordered. Forgetting does not appear in the text."}
+ ],
+ "unsure": [
+  {"h": "1nhbb2y", "what": "The translation is faithful to the English. But the English may have the two Hanbali views the wrong way round, and the line cites no source to check it against. It gives a dam for one missed Mina night as the relied-upon Hanbali view and a mudd as the other view. As I recall the later Hanbali manuals (al-Rawd al-Murbi', al-Iqna', al-Muntaha), one night owes what one hair owes (feeding one poor person) and only all the nights owe a dam. This needs checking against a Hanbali source."}
+ ]
+}
