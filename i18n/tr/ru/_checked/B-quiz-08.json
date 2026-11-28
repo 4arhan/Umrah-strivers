@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "175k3dg",
+   "what": "The stem 'Visiting the Rawdah requires…' was «Для посещения Рауды нужно…». The answers that follow it are nominative nouns («Платный билет», «Гид», «Бесплатное разрешение…», «Ничего — заходите в любое время»), and «нужно платный билет» / «нужно гид» is ungrammatical (it would need нужен). Now a question that every option answers: «Что нужно для посещения Рауды?», as B-quiz-07 does with stems such as «Что мужчине НЕЛЬЗЯ носить в ихраме?»."
+  },
+  {
+   "h": "10g14hr",
+   "what": "«Когда Пророк ﷺ совершил свой единственный хадж после хиджры?» let «после хиджры» attach to the verb, so it could read as 'when, after the Hijrah, did he perform his only Hajj' (his only Hajj ever). Bukhari 4404 says one Hajj after the Hijrah and «وَبِمَكَّةَ أُخْرَى». Now «…свой единственный после хиджры хадж?», which ties 'after the Hijrah' to 'one'."
+  },
+  {
+   "h": "1aw1rbj",
+   "what": "'the practice is agreed' was «в этой практике учёные единодушны», which reads as 'scholars are unanimous within this practice'. Now «в отношении этой практики учёные единодушны», the wording other Russian lines use («В отношении никаба учёные единодушны»). The same fix is in the full line 9cudoh so that the piece and the line still match."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1o8wsau",
+   "ref": "quran:2:197",
+   "issue": "The question calls one violation 'the only one that can spoil the Hajj itself' (the answer is marital intimacy before the first release) and cites 2:197. The verse forbids it, «فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي ٱلۡحَجِّ», under the same «لَا» as fusuq and jidal, and says nothing about any of them spoiling (fasad) the Hajj. That ruling comes from the Companions' rulings in al-Muwatta' and the agreement of the schools, which the app's explanation cites, not from the words of the verse. Minor: the translation keeps the English."
+  }
+ ],
+ "unsure": []
+}

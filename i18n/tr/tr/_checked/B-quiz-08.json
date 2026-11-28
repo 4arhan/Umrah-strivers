@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "175k3dg",
+   "what": "The stem \"Visiting the Rawdah requires…\" was rendered as a fill-in-the-blank, \"Ravza'yı ziyaret etmek için … gerekir.\". It is the only stem in the Turkish quiz written that way; every other one is a question. With the first option, \"Hiçbir şey — istediğiniz zaman girebilirsiniz\", the blank reads \"hiçbir şey gerekir\", which Turkish grammar does not allow (hiçbir şey needs a negative verb). It now reads \"Ravza'yı ziyaret etmek için ne gerekir?\", which fits all four options."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
