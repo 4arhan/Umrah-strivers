@@ -11,32 +11,54 @@
  {
   "h": "4vesuu",
   "k": "Ibrahim calls the whole world to Hajj",
-  "c": ".acc-h < #st-call"
+  "c": ".acc-h < #st-call",
+  "refs": [
+   "quran:22:26-27"
+  ]
  },
  {
   "h": "af9soa",
   "k": "Hajar, baby Isma'il and the water from nowhere",
-  "c": ".acc-h < #st-hajar"
+  "c": ".acc-h < #st-hajar",
+  "refs": [
+   "bukhari:3364"
+  ]
  },
  {
   "h": "1mvn7cp",
   "k": "Ibrahim and Isma'il build the Kaaba",
-  "c": ".acc-h < #st-kaaba"
+  "c": ".acc-h < #st-kaaba",
+  "refs": [
+   "quran:2:127",
+   "quran:3:96",
+   "bukhari:3364"
+  ]
  },
  {
   "h": "1mmlv99",
   "k": "Ibrahim, Isma'il and the great sacrifice",
-  "c": ".acc-h < #st-sacrifice"
+  "c": ".acc-h < #st-sacrifice",
+  "refs": [
+   "quran:37:102-107",
+   "quran:22:37"
+  ]
  },
  {
   "h": "1wkj4wp",
   "k": "Young Muhammad ﷺ and the Black Stone",
-  "c": ".acc-h < #st-stone"
+  "c": ".acc-h < #st-stone",
+  "refs": [
+   "tirmidhi:877"
+  ]
  },
  {
   "h": "xi6plh",
   "k": "Why is everyone wearing white?",
-  "c": ".acc-h < #st-white"
+  "c": ".acc-h < #st-white",
+  "refs": [
+   "bukhari:1542",
+   "abudawud:3878"
+  ]
  },
  {
   "h": "1hvxb4v",
@@ -421,7 +443,10 @@
  {
   "h": "tne7qu",
   "k": "Hajj",
-  "c": ".btn < .jbtns < #nextCard"
+  "c": ".btn < .jbtns < #nextCard",
+  "refs": [
+   "muslim:121"
+  ]
  },
  {
   "h": "inlw2z",
@@ -451,7 +476,11 @@
  {
   "h": "ohiapz",
   "k": "Hajj is obligatory on an able adult Muslim…",
-  "c": ".card < #homeArea"
+  "c": ".card < #homeArea",
+  "refs": [
+   "muslim:1337",
+   "quran:3:97"
+  ]
  },
  {
   "h": "3mci3c",

@@ -1,6 +1,6 @@
 /* Miqah — application logic */
 /* Release note: bump APP_VERSION here AND in sw.js for every release (the SW cache name is derived from it). */
-var APP_VERSION='6.10.2';
+var APP_VERSION='6.11.0';
 var APP_URL='https://miqah.app/';
 /* prefers-reduced-motion: JS motion (confetti, the % count-up, smooth scrolling) honours it like the CSS does */
 var RM=window.matchMedia?matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
@@ -1115,7 +1115,7 @@ function hajjMissing(){var m=[];if(hajjType()==='tamattu'&&!hajjChk.h8niyyah)m.p
   if(!(hajjChk.hwada||hajjChk.hwadaw||hajjChk.hwadaEx))m.push('tawaf al-wada (or its exemption)');return m;}
 function hajjReady(){return hajjMissing().length===0;}
 /* wajibs that do not block the record but deserve a look at "Missed it?" before it */
-function hajjUnticked(){var ids=[['h9nstay','the night at Muzdalifah'],['h10hady','the hady'],['h10night','the night of the 10th in Mina'],['h11rami','rami of the 11th'],['h11night','the night of the 11th'],['h12rami','rami of the 12th']];if(ST.stay13)ids.push(['h13night','the night of the 13th'],['h13rami','rami of the 13th']);
+function hajjUnticked(){var ids=[['h9nstay','the night at Muzdalifah'],['h10hady','the hady'],['h10night','the night after the 10th, in Mina'],['h11rami','rami of the 11th'],['h11night','the night after the 11th'],['h12rami','rami of the 12th']];if(ST.stay13)ids.push(['h13night','the night before the 13th'],['h13rami','rami of the 13th']);
   var L=[];ids.forEach(function(x){var st=hajjStep(x[0]);if(st&&forMe(st)&&!hajjChk[x[0]])L.push(x[1]);});return L;}
 /* the sa'i of Hajj is still owed: always for Tamattu'; for Qiran / Ifrad only if no sa'i was done after the arrival tawaf */
 function hajjSaiNeeded(){return hajjType()==='tamattu'||!(hajjChk.h10sai||riteChk.laps||(ST.log||{}).saiEnd);}
@@ -4749,9 +4749,14 @@ function citeFilter(v){var q=citeNorm(v),n=0;document.querySelectorAll('#srcList
     bd.querySelectorAll('.src-r').forEach(function(r){var ok=!q||r.getAttribute('data-q').indexOf(q)>-1;r.hidden=!ok;if(ok)hit++;});
     if(q){bd.hidden=!hit;b.setAttribute('aria-expanded',hit?'true':'false');c.hidden=!hit;n+=hit;}else{c.hidden=false;bd.hidden=true;b.setAttribute('aria-expanded','false');}});
   var e=document.getElementById('srcNone');if(e)e.hidden=!q||n>0;}
+/* 6.11: in a translated app, how this language's text was made and which Quran translation it quotes */
+var SRC_LANG=['<b>In this language.</b> The app’s own words are translated by software and checked against the English and against the Arabic text of each cited hadith. Verses of the Quran are quoted from a published translation, never translated by the app:','<b>In this language.</b> The app’s own words are translated by software and checked against the English and against the Arabic text of each cited hadith. Verses of the Quran are quoted in their own Arabic text, never reworded by the app.'];
+function srcLangNote(){var I=window.I18N;if(!I||I.lang==='en')return '';var P=I.packs[I.lang]||{};
+  return '<div class="note src-note" id="srcLang">'+(I.lang==='ar'?SRC_LANG[1]:SRC_LANG[0]+(P.quran?'<br><bdi data-i18n-skip>'+esc(P.quran)+'</bdi>':''))+'</div>';}
 function sourcesSheet(openKey){citeIdx=null;var nH=CITES.filter(function(e){return e.c!=='quran';}).length,nQ=CITES.length-nH,on=CITES.length?CITES.map(function(e){return e.v;}).sort().pop():'';
   var h='<div class="sheet-h">'+mk('book')+'</div><h3>Sources</h3><p>Every numbered hadith and Quran reference in Miqah: '+nH+' hadith and '+nQ+' Quran references, each with the app’s own sentence that cites it — or, where the reference sits in an item’s source line, the name of that item — and where it is used. These are the app’s words, not the text of the verse or hadith.</p>'
     +'<div class="note src-note" id="srcNote"><b>Numbering.</b> Hadith numbers follow sunnah.com; Sahih Muslim is numbered as in the Abdul Baqi edition. The Quran is cited as surah:ayah. A grade is shown only where the app states one. Reports the app cites without a number (such as the Muwatta) are not listed here.<br><b>Checked</b> against the source texts on '+ckDate(on)+'. Scholar review is still pending.</div>'
+    +srcLangNote()
     +'<label class="care-l" for="srcQ">Find a reference</label><input class="srch" id="srcQ" type="search" placeholder="e.g. 1773, 2:196 or Arafah" autocomplete="off" oninput="citeFilter(this.value)">'
     +'<div class="pk-list" id="srcList">'+CITE_COLS.map(function(c){var n=CITES.filter(function(e){return e.c===c[0];}).length;return n?'<div class="src-c"><button type="button" class="src-ch" data-c="'+c[0]+'" aria-expanded="false" onclick="citeColTog(this)"><b>'+c[1]+'</b><span>'+n+'</span><i class="acc-c" aria-hidden="true">▶</i></button><div class="src-cb" hidden></div></div>':'';}).join('')+'</div>'
     +'<p class="src-none" id="srcNone" role="status" hidden>Nothing matches. Try the number alone.</p>'
@@ -4759,11 +4764,10 @@ function sourcesSheet(openKey){citeIdx=null;var nH=CITES.filter(function(e){retu
   openSheet(h);if(openKey){var b=document.querySelector('#srcList .src-ch[data-c="'+openKey+'"]');if(b)citeColTog(b);}}
 
 /* ── #64 What’s new ── */
-var WHATS_NEW={v:'6.10.0',items:[
-  ['book','Sources','Every hadith and Quran reference in one list, with its number and where the app uses it. More › Settings › Sources.'],
-  ['calendar','“Checked” dates','Visa, vaccine, permit, phone-number and transport rules now show the day they were last checked, with the official page where there is one.'],
-  ['pen','Report a correction','A button under every article, dua, step and place opens an email with the item already named.'],
-  ['scroll','Trip journal','One line a day on Daily › Today. It stays on this phone, goes into your backup, and one line can sit on your keepsake.']]};
+var WHATS_NEW={v:'6.11.0',items:[
+  ['globe','Your language','Choose the app’s language when you first open it, or any time in More › Settings › Language. Arabic, Urdu and Persian read right to left.'],
+  ['book','Checked against the sources','Every translated line that cites a hadith was read against the hadith’s Arabic text. Verses are quoted from a named, published translation; Miqah never translates the Quran itself.'],
+  ['info','What stays in English','The translations were made by software and checked line by line; no scholar or native-speaking editor has reviewed them yet. A line without a translation, search, the keepsake and the certificate stay in English.']]};
 function whatsNewSheet(){var W=WHATS_NEW;
   openSheet('<div class="sheet-h">'+mk('info')+'</div><h3>What’s new</h3><p>Version '+esc(APP_VERSION)+'</p><div class="pk-list wn-list" id="wnList">'+W.items.map(function(x){return '<div class="wn-r"><span class="wn-i">'+mk(x[0])+'</span><div><b>'+esc(x[1])+'</b><p>'+esc(x[2])+'</p></div></div>';}).join('')+'</div>'
     +'<p class="corr-p">Find this again in More › Settings › What’s new.</p><button class="btn tall" id="wnOk" onclick="closeSheet()">Got it</button>');}

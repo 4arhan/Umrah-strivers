@@ -184,7 +184,14 @@
  {
   "h": "xmg7t8",
   "k": "Arafah",
-  "c": ".hs-ml < .hs-mi < #hsMet"
+  "c": ".hs-ml < .hs-mi < #hsMet",
+  "refs": [
+   "tirmidhi:889",
+   "quran:2:198",
+   "muslim:1218",
+   "bukhari:1556",
+   "bukhari:1784"
+  ]
  },
  {
   "h": "1shbjhd",
@@ -315,7 +322,10 @@
  {
   "h": "qlmf28",
   "k": "Tawaf",
-  "c": ".hs-sl < .hs-sg < #riteSegs"
+  "c": ".hs-sl < .hs-sg < #riteSegs",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "ss74ii",

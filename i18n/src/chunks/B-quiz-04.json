@@ -2,7 +2,11 @@
  {
   "h": "knse9g",
   "k": "Ibn Abbas (RA): the talbiyah of Umrah stops on touching the Black Stone. Your Hajj then has its own talbiyah, from the ihram on the {1}th until Jamrat al-Aqabah. Malikis stop the Umrah talbiyah on entering the Haram.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "tirmidhi:919",
+   "bukhari:1685"
+  ]
  },
  {
   "h": "o98lft",
@@ -23,7 +27,10 @@
  {
   "h": "11fld41",
   "k": "Ihram at the miqat, tawaf, sa'i, then cut the hair and leave ihram. You enter ihram again for Hajj on the {1}th.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1691"
+  ]
  },
  {
   "h": "c8nqj5",
@@ -36,12 +43,19 @@
  {
   "h": "q83dk6",
   "k": "Jabir (RA): the Prophet ﷺ and his companions — meaning those who, like him, stayed in ihram — went between Safa and Marwah only once: \"his first tawaf.\" Hanafis hold that a Qiran pilgrim does a second sa'i; follow your school.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1215"
+  ]
  },
  {
   "h": "1bx3b07",
   "k": "Ka'b ibn Ujrah was told: \"Have your head shaved, then either fast three days, or feed six poor persons, or slaughter a sheep.\"",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1814",
+   "quran:2:196"
+  ]
  },
  {
   "h": "rfdfsj",
@@ -56,12 +70,21 @@
  {
   "h": "1xz2ohw",
   "k": "On arrival he prayed Maghrib (three rakahs) and Isha (two) together, with no voluntary prayer between them, then lay down until dawn. Jabir (RA) reports one adhan and two iqamahs; Ibn Umar and Ibn Mas'ud (RA) describe the calls a little differently, and the schools follow different reports.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "muslim:1288",
+   "bukhari:1673"
+  ]
  },
  {
   "h": "aa4s0j",
   "k": "On the morning of the {1}th he said to Ibn Abbas, \"Pick up some pebbles for me,\" and he told the people to take pebbles as he came into Muhassir. Many pick up seven at Muzdalifah; pebbles from anywhere will do — just not ones already thrown at the jamarat, which some schools do not count.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "nasai:3057",
+   "muslim:1282"
+  ]
  },
  {
   "h": "1yq788r",
@@ -83,7 +106,11 @@
  {
   "h": "ixev76",
   "k": "Only the big pillar, Jamrat al-Aqabah, on the {1}th — seven pebbles, a takbir with each. All three are stoned on the days that follow.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1750"
+  ]
  },
  {
   "h": "1a6qxm0",
@@ -103,17 +130,27 @@
  {
   "h": "1csn8cw",
   "k": "Renew your wudu and return. Hanafis and Shafi'is build on the rounds already done (resume the interrupted round, or repeat it to be safe); Malikis and Hanbalis restart from round {1} — the safer course if you are able. Nothing is lost either way.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "tirmidhi:960"
+  ]
  },
  {
   "h": "ednn2z",
   "k": "Said to Amr ibn al-As (RA) when he accepted Islam and asked to be forgiven: \"…and Hajj wipes out what came before it.\"",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:121"
+  ]
  },
  {
   "h": "1d90248",
   "k": "Sawdah left Muzdalifah early, and the Prophet ﷺ himself did tawaf mounted. Tawaf al-ifadah can be done late, on the upper floors or in a wheelchair — but never skipped.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1607"
+  ]
  },
  {
   "h": "l8sa62",
@@ -123,7 +160,12 @@
  {
   "h": "k107rc",
   "k": "Seven rounds in ordinary clothes, no raml and no sa'i; then the two rakahs prayed after every tawaf, and you leave. The Prophet ﷺ did his at night, after a short sleep at al-Muhassab, before setting out for Madinah.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:2:125",
+   "bukhari:1691",
+   "bukhari:1764"
+  ]
  },
  {
   "h": "16v3e9s",
@@ -144,7 +186,11 @@
  {
   "h": "1bm1iki",
   "k": "Tamattu' — what the Prophet ﷺ told his companions without a sacrificial animal to do: tawaf, sa'i, cut the hair, leave ihram, then ihram for Hajj later. A hady is owed.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1691",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "1vpwhf",
@@ -157,17 +203,27 @@
  {
   "h": "1dryh6n",
   "k": "Tawaf al-ifadah is a pillar: the Hajj stays incomplete until it is done. For the majority the other three are wajibs, repaired by a dam if missed (Malikis count the farewell tawaf a sunnah).",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:22:29"
+  ]
  },
  {
   "h": "q8qzm2",
   "k": "The Prophet ﷺ prayed Dhuhr to Fajr in Mina on the {1}th, and the four schools agree this stay is a sunnah — nothing is owed for missing it. Arafah and tawaf al-ifadah are pillars; the stoning is a wajib.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1y09n4a",
   "k": "The Prophet ﷺ sent her with her brother Abdur-Rahman to Tan'eem: \"This Umrah is instead of your missed one.\" Today Masjid Aisha stands there.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1784"
+  ]
  },
  {
   "h": "xln660",
@@ -180,7 +236,11 @@
  {
   "h": "r6cvyv",
   "k": "The farewell tawaf: the last thing you do in Makkah before you travel home.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1327",
+   "bukhari:1755"
+  ]
  },
  {
   "h": "1l907n6",
@@ -190,7 +250,10 @@
  {
   "h": "3ihpd4",
   "k": "The miqats are \"for those who pass through them intending Hajj or Umrah\" — on a plane, at the miqat announcement. Tamattu': ihram for Umrah; Qiran: for Umrah and Hajj; Ifrad: for Hajj.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1524"
+  ]
  },
  {
   "h": "6ticz1",
@@ -203,7 +266,10 @@
  {
   "h": "1bfxqiw",
   "k": "The words of tawhid — \"None has the right to be worshipped but Allah alone, without partner; His is the dominion and His the praise, and He is over all things capable.\"",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "1faslu8",
@@ -282,12 +348,18 @@
  {
   "h": "1vifw0y",
   "k": "True — \"…there is no sexual relations and no disobedience and no disputing during Hajj.\" The manners of the pilgrim start the moment you enter ihram.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:2:197"
+  ]
  },
  {
   "h": "1xjipfn",
   "k": "True — Abu Ayyub (RA) showed how the Prophet ﷺ washed his head while in ihram. Swapping a soiled set for a clean one is fine; only scented products are avoided.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1840"
+  ]
  },
  {
   "h": "sknzh8",
@@ -300,12 +372,20 @@
  {
   "h": "j30mzi",
   "k": "True — Ibn Umar (RA): \"Whoever is at Mina when the sun sets on the middle day of tashreeq must not leave until he has stoned the jamarat the next day.\" The verse gives the choice — \"whoever hastens in two days, there is no sin on him.\" Hanafis allow leaving that night, before Fajr of the {1}th; and many scholars, including Ibn Baz, excuse one who had already set off and was held up in Mina by the traffic.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:2:203",
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "tb4141",
   "k": "True — Sawdah (RA), a slow woman, asked and he allowed her to leave before the rush; Ibn Abbas was sent ahead with the weak of the family. The schools differ on the earliest time (Shafi'is and Hanbalis: after midnight) — follow your group.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1678"
+  ]
  },
  {
   "h": "89bdo0",
@@ -315,7 +395,11 @@
  {
   "h": "1dkiied",
   "k": "True — a pillar is never \"too late\": the Hajj is completed when it is done. With an excuse such as a period, nothing is owed. Delaying it without an excuse is discouraged, and some schools then owe a dam (Hanafis, once the days of sacrifice have passed; Malikis, once Dhul Hijjah ends).",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1757",
+   "quran:22:29"
+  ]
  },
  {
   "h": "1bohcv4",

@@ -1,0 +1,172 @@
+[
+ {
+  "h": "rc28nb",
+  "k": "The stoning of the {1}th is after midday (Dhuhr ≈ {2} in Mina, computed ±{3} min). Count anyway?",
+  "c": "#gSheetBody"
+ },
+ {
+  "h": "itzjgs",
+  "k": "A. Al-Juhfah",
+  "c": "#qzo-0"
+ },
+ {
+  "h": "1ihhhra",
+  "k": "A. Every year",
+  "c": "#qzo-0"
+ },
+ {
+  "h": "7k9xla",
+  "k": "A. Musa & Harun",
+  "c": "#qzo-0"
+ },
+ {
+  "h": "6lnrfb",
+  "k": "A. The night journey",
+  "c": "#qzo-0"
+ },
+ {
+  "h": "1fab2w",
+  "k": "A. The sins committed between them",
+  "c": "#qzo-0"
+ },
+ {
+  "h": "7w1uhi",
+  "k": "A. {1} elsewhere (except al-Masjid al-Haram)",
+  "c": "#qzo-0"
+ },
+ {
+  "h": "1od96pr",
+  "k": "B. Debts",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "1ehaztj",
+  "k": "B. Never",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "1e97200",
+  "k": "B. Quraysh",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "1vgl4z4",
+  "k": "B. The Yamani corner",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "1whdzb7",
+  "k": "B. The farewell pilgrimage",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "19f6pah",
+  "k": "B. The greater pilgrimage",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "136qpf1",
+  "k": "B. Yalamlam",
+  "c": "#qzo-1"
+ },
+ {
+  "h": "vnjmft",
+  "k": "C. All future sins",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "1qsk6ua",
+  "k": "C. Dhul-Hulayfah (Abyar Ali)",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "19sjvks",
+  "k": "C. Ibrahim & Isma'il",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "86n48j",
+  "k": "C. Maqam Ibrahim",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "nvsf4e",
+  "k": "C. Once in a lifetime",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "1ye3ws6",
+  "k": "C. The greater pilgrimage",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "aus3af",
+  "k": "C. {1} elsewhere",
+  "c": "#qzo-2"
+ },
+ {
+  "h": "1qu1wld",
+  "k": "D. Major sins only",
+  "c": "#qzo-3"
+ },
+ {
+  "h": "1x1qq9r",
+  "k": "D. Qarn al-Manazil",
+  "c": "#qzo-3"
+ },
+ {
+  "h": "1o9sq22",
+  "k": "D. The minor pilgrimage",
+  "c": "#qzo-3"
+ },
+ {
+  "h": "hctlsl",
+  "k": "D. Yes — after having performed your own Umrah first",
+  "c": "#qzo-3"
+ },
+ {
+  "h": "m5ml9i",
+  "k": "Hajj steps · The night before the {1}th, in Mina",
+  "c": ".src-l < .src-u < #src-abudawud-1973"
+ },
+ {
+  "h": "uheh80",
+  "k": "Checked against the sources",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "1by1q2o",
+  "k": "Choose the app's language when you first open it, or any time in More▶Settings▶Language. Arabic, Urdu and Persian read right to left.",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "bt83ee",
+  "k": "Every translated line that cites a hadith was read against the hadith's Arabic text. Verses are quoted from a named, published translation; Miqah never translates the Quran itself.",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "16rmive",
+  "k": "The translations were made by software and checked line by line; no scholar or native-speaking editor has reviewed them yet. A line without a translation, search, the keepsake and the certificate stay in English.",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "l1zleo",
+  "k": "What stays in English",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "n8g70c",
+  "k": "Your language",
+  "c": ".wn-r < #wnList"
+ },
+ {
+  "h": "1471tsb",
+  "k": "<1>In this language.</1> The app's own words are translated by software and checked against the English and against the Arabic text of each cited hadith. Verses of the Quran are quoted from a published translation, never translated by the app:",
+  "c": "SRC_LANG"
+ },
+ {
+  "h": "2ckt8j",
+  "k": "<1>In this language.</1> The app's own words are translated by software and checked against the English and against the Arabic text of each cited hadith. Verses of the Quran are quoted in their own Arabic text, never reworded by the app.",
+  "c": "SRC_LANG"
+ }
+]

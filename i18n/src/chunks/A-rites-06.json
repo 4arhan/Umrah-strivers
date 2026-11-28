@@ -190,12 +190,19 @@
  {
   "h": "fv1pfx",
   "k": "On Safa & Marwah",
-  "c": ".dua-top < .dua < #saiDua"
+  "c": ".dua-top < .dua < #saiDua",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "16xzhgi",
   "k": "Between the Yamani corner & Black Stone",
-  "c": ".dua-top < .dua < #tawafDua"
+  "c": ".dua-top < .dua < #tawafDua",
+  "refs": [
+   "quran:2:201",
+   "abudawud:1892"
+  ]
  },
  {
   "h": "kbchvt",
@@ -215,27 +222,44 @@
  {
   "h": "yi3swj",
   "k": "Dhikr at Muzdalifah (al-Mash'ar al-Haram) & the takbir of tashriq",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "muslim:1218",
+   "quran:2:198"
+  ]
  },
  {
   "h": "1yfm352",
   "k": "Entering the mosque",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "muslim:713"
+  ]
  },
  {
   "h": "184y34l",
   "k": "Intention for Hajj (Tamattu' — on the {1}th · Ifrad — at the miqat)",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1562"
+  ]
  },
  {
   "h": "1dgsqi6",
   "k": "Leaving the mosque",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "muslim:713"
+  ]
  },
  {
   "h": "180shrh",
   "k": "Returning home from Hajj or Umrah",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "tirmidhi:950"
+  ]
  },
  {
   "h": "up1qdi",
@@ -245,22 +269,36 @@
  {
   "h": "1u3uvqr",
   "k": "Takbir with each pebble",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "bukhari:1750",
+   "bukhari:1753"
+  ]
  },
  {
   "h": "d653w6",
   "k": "The Talbiyah",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "bukhari:1549"
+  ]
  },
  {
   "h": "16echzq",
   "k": "The travel dua",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "quran:43:13-14",
+   "muslim:1342"
+  ]
  },
  {
   "h": "dot85r",
   "k": "When drinking Zamzam",
-  "c": ".dua-top < .duacard < #duaContainer"
+  "c": ".dua-top < .duacard < #duaContainer",
+  "refs": [
+   "ibnmajah:3062"
+  ]
  },
  {
   "h": "13x3z2t",
@@ -376,7 +414,11 @@
  {
   "h": "1qm12yb",
   "k": "Tawaf al-ifadah",
-  "c": ".lg-t < .lg < #hlogArea"
+  "c": ".lg-t < .lg < #hlogArea",
+  "refs": [
+   "muslim:1218",
+   "quran:22:29"
+  ]
  },
  {
   "h": "1qhmlm3",
@@ -466,7 +508,10 @@
  {
   "h": "lgndrn",
   "k": "Labbayk Allahumma 'Umrah",
-  "c": ".pr-dua < #printSheet"
+  "c": ".pr-dua < #printSheet",
+  "refs": [
+   "muslim:1232"
+  ]
  },
  {
   "h": "1rhqm3k",
@@ -476,7 +521,10 @@
  {
   "h": "1h5q9ft",
   "k": "Labbayk Allahumma Hajjan",
-  "c": ".pr-dua < #printSheet"
+  "c": ".pr-dua < #printSheet",
+  "refs": [
+   "muslim:1232"
+  ]
  },
  {
   "h": "1aay6ww",

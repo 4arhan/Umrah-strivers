@@ -1,10 +1,5 @@
 [
  {
-  "h": "s3vc3w",
-  "k": "Checking… · The pages, rites, duas and places",
-  "c": ".rdy-t < #rdy-cache"
- },
- {
   "h": "8mttlm",
   "k": "Not yet · {1} of {2} files saved — open the app once with signal",
   "c": ".rdy-t < #rdy-cache"
@@ -28,11 +23,6 @@
   "h": "5pw2cx",
   "k": "Ready · The driver and I'm-lost cards read them offline",
   "c": ".rdy-t < #rdy-cards"
- },
- {
-  "h": "110jah1",
-  "k": "Checking… · Manrope and the Arabic script survive an update in Mina",
-  "c": ".rdy-t < #rdy-fonts"
  },
  {
   "h": "14gmymu",
@@ -344,7 +334,11 @@
   "h": "1w1wldr",
   "k": "{1}th–{2}th",
   "c": ".rtile < #riteTiles",
-  "part_of": "{1}th–{2}th · Tashreeq"
+  "part_of": "{1}th–{2}th · Tashreeq",
+  "refs": [
+   "muslim:1218",
+   "quran:2:203"
+  ]
  },
  {
   "h": "10bmf91",

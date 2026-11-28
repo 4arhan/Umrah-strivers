@@ -47,7 +47,12 @@
  {
   "h": "19t07ve",
   "k": "What follows the farewell tawaf?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "quran:2:125",
+   "bukhari:1691",
+   "bukhari:1764"
+  ]
  },
  {
   "h": "1yrjany",
@@ -62,12 +67,19 @@
  {
   "h": "ha20du",
   "k": "When did the Prophet ﷺ leave Arafah?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "10g14hr",
   "k": "When did the Prophet ﷺ perform his one Hajj after the Hijrah?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "muslim:1218",
+   "bukhari:4404"
+  ]
  },
  {
   "h": "1fz3hlq",
@@ -82,7 +94,11 @@
  {
   "h": "1jcw900",
   "k": "Where may the hady be slaughtered?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1937"
+  ]
  },
  {
   "h": "1tp0fk3",
@@ -92,12 +108,20 @@
  {
   "h": "2foifb",
   "k": "Which of these does the Quran itself forbid in ihram?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "quran:5:95-96",
+   "muslim:1218"
+  ]
  },
  {
   "h": "b1ry1a",
   "k": "Which of these is NOT a concession given to the weak?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1607"
+  ]
  },
  {
   "h": "1q6e9fx",
@@ -107,12 +131,18 @@
  {
   "h": "lat1aq",
   "k": "Which of these is a pillar of Hajj that no dam can replace?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "quran:22:29"
+  ]
  },
  {
   "h": "d7a4g7",
   "k": "Which of these is a sunnah of Hajj — leaving it costs nothing?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1hqif4f",
@@ -122,27 +152,44 @@
  {
   "h": "1yr9izx",
   "k": "Which place does the Quran call al-Mash'ar al-Haram?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "quran:2:198",
+   "muslim:1218"
+  ]
  },
  {
   "h": "1o8wsau",
   "k": "Which violation is the only one that can spoil the Hajj itself?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "quran:2:197"
+  ]
  },
  {
   "h": "n18viz",
   "k": "Which words open a Qiran Hajj at the miqat?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "muslim:1232"
+  ]
  },
  {
   "h": "bat6m1",
   "k": "Who is excused from the farewell tawaf?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "bukhari:1755",
+   "bukhari:1757"
+  ]
  },
  {
   "h": "qcx9vt",
   "k": "Who owes a hady (sacrifice)?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "1dojg8v",
@@ -152,7 +199,11 @@
  {
   "h": "1v9dmzc",
   "k": "Whom did the Prophet ﷺ excuse from spending the nights of Mina in Mina?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "bukhari:1745",
+   "abudawud:1975"
+  ]
  },
  {
   "h": "1o5d2tv",
@@ -162,7 +213,10 @@
  {
   "h": "a680dq",
   "k": "Your wudu breaks in round {1} of tawaf al-ifadah. What do you do?",
-  "c": "QUIZ_LEVELS.q"
+  "c": "QUIZ_LEVELS.q",
+  "refs": [
+   "tirmidhi:960"
+  ]
  },
  {
   "h": "51recl",

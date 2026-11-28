@@ -46,7 +46,11 @@
  {
   "h": "yvedmi",
   "k": "The Year of the Elephant",
-  "c": ".acc-h < .acc < #histContainer"
+  "c": ".acc-h < .acc < #histContainer",
+  "refs": [
+   "quran:105",
+   "bukhari:2731"
+  ]
  },
  {
   "h": "6lz7g2",

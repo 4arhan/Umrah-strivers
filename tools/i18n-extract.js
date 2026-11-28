@@ -76,7 +76,7 @@ async function explore(deep) {
   const day = ["showHelp()", "showLost()", "showCampDriver()", "showCampCard()", "homeDriver()", "troubleSheet()", "periodSheet()", "jamSheet(10)", "jamSheet(11)", "catchSheet()", "ramiForSheet(11)", "sosSheet()", "campSheet()", "hotelSheet()", "niySheet()", "showCheckin()", "printSheet()", "whatsNewSheet()", "showOnboard()", "showOnboard(1)", "showOnboard(2)", "showOnboard('hajj')"];
   for (const c of day) { shut(); await tryDo(c, 25); open(); grab(top()); }
   shut();
-  for (const k of ['tawaf', 'sai', 'rami', 'arafah', 'tasbih', 'nafl']) { await tryDo("goTab('umrah','count');enterFocus('" + k + "')", 50); await tryDo("troubleSheet()", 25); shut(); }
+  for (const k of ['tawaf', 'sai', 'rami', 'arafah', 'tasbih']) { await tryDo("goTab('umrah','count');enterFocus('" + k + "')", 50); await tryDo("troubleSheet()", 25); shut(); }
   await tryDo("goTab('umrah','steps');startWalk()", 80);
   for (let i = 0; i < 70; i++) { const b = document.querySelector('.focus.on .btn'); if (!b) break; try { b.click(); } catch (e) { break; } await nap(8); grab(top()); }
   shut();
@@ -85,7 +85,7 @@ async function explore(deep) {
   try { for (const p of PLACES) { try { openPlace(p.id); } catch (e) { } } await nap(120); grab(document.getElementById('view-places') || document.body); } catch (e) { }
   shut();
   const ids = (name, f) => { try { const v = (0, eval)(name); return (Array.isArray(v) ? v : Object.values(v)).map(f || (x => x.id)).filter(Boolean); } catch (e) { return []; } };
-  const calls = ["troubleSheet('tawaf')", "troubleSheet('sai')", "troubleSheet('rami')", "wuduSheet()", "excusedSheet()", "myDuasSheet()", "addDuaSheet()", "sortedSheet()", "careSheet()", "readySheet()", "pasteGroupSheet()", "estUmrahSheet()", "ramSheet()", "heatSheet()", "campWaySheet()", "campPinSheet()", "goSheet()", "homePTSheet()", "medSheet(0)", "medSheet(-1)", "sourcesSheet()", "jrSheet()", "showQR()", "showSayList()", "showKids()", "showKidCard(0,'child')", "showKidCard(0,'parent')", "showKidCard(1,'child')", "openMyDuas()", "I18N.sheet()", "depLinkSheet()", "ramiEarlySheet()", "ramiOrderSheet()"];
+  const calls = ["troubleSheet('tawaf')", "troubleSheet('sai')", "troubleSheet('rami')", "wuduSheet()", "excusedSheet()", "myDuasSheet()", "addDuaSheet()", "sortedSheet()", "careSheet()", "readySheet()", "pasteGroupSheet()", "estUmrahSheet()", "ramSheet()", "heatSheet()", "campWaySheet()", "campPinSheet()", "goSheet()", "homePTSheet()", "medSheet(0)", "medSheet(-1)", "sourcesSheet()", "jrSheet()", "showQR()", "showSayList()", "showKids()", "showKidCard(0,'child')", "showKidCard(0,'parent')", "showKidCard(1,'child')", "openMyDuas()", "I18N.sheet()", "depLinkSheet()", "ramiEarlySheet('aqabah',11)", "ramiOrderSheet()"];
   ids('SAY').forEach(id => calls.push("showSay('" + id + "')"));
   ids('HEAT_PACK').forEach(id => calls.push("heatSheet('" + id + "')"));
   ids('RAM_PACK').forEach(id => calls.push("ramSheet('" + id + "')"));
@@ -117,8 +117,17 @@ function walkData(toasts) {
   const I = window.I18N, seen = Object.create(null), out = [], host = document.createElement('div');
   const NAMES = Object.getOwnPropertyNames(window).filter(n => /^[A-Z][A-Z0-9_]+$/.test(n) && !/^(CSS|URL|JSON|NaN|PERSISTENT|TEMPORARY|I18N|MARKS|ST|CITES)$/.test(n));
   const skipKey = /^(id|ar|arH|tl|ll|go|place|req|g|ci|city|i|ico|icon|emoji|q2|url|href|src|maps|key|on|j|ht|who|ck|cks|stk|img|mk|study|a)$/;
-  function add(str, from, kind) { if (typeof str !== 'string' || str.length < 2) return; host.innerHTML = str; I.collect(host).forEach(u => { if (!seen[u.k]) { seen[u.k] = 1; const o = { k: u.k, h: u.h, c: from, kind: kind }; if (u.n) o.n = u.n; if (u.of) o.of = u.of; out.push(o); } }); }
-  function walk(v, from, key, depth) { if (depth > 8 || v == null) return; if (typeof v === 'string') { if (!skipKey.test(key || '') || /\s/.test(v) && key !== 'ar' && key !== 'arH' && key !== 'tl' && key !== 'url' && key !== 'href') add(v, from + (key ? '.' + key : ''), 'data'); } else if (Array.isArray(v)) v.forEach(x => walk(x, from, key, depth + 1)); else if (typeof v === 'object') for (const k in v) walk(v[k], from, k, depth + 1); }
+  // a dua's meaning, a rite's explanation: the source sits in a field of its own (s, src, ref) beside the text it supports
+  const COL = { Quran: 'quran', Bukhari: 'bukhari', Muslim: 'muslim', Tirmidhi: 'tirmidhi', 'Abu Dawud': 'abudawud', Nasai: 'nasai', "Nasa'i": 'nasai', 'Ibn Majah': 'ibnmajah', Ahmad: 'ahmad', Muwatta: 'malik', Malik: 'malik' };
+  const citesIn = str => { const r = [], re = /(Quran|Bukhari|Muslim|Tirmidhi|Abu Dawud|Nasa'?i|Ibn Majah|Ahmad|Muwatta|Malik)\s+(\d+(?::\d+(?:[-\u2013]\d+)?)?)/g; let m; while ((m = re.exec(str))) r.push(COL[m[1]] + ':' + m[2].replace('\u2013', '-')); return r; };
+  const byK = Object.create(null);
+  function add(str, from, kind, sr) { if (typeof str !== 'string' || str.length < 2) return; host.innerHTML = str; I.collect(host).forEach(u => { let o = byK[u.k]; if (!o) { o = byK[u.k] = { k: u.k, h: u.h, c: from, kind: kind }; if (u.n) o.n = u.n; if (u.of) o.of = u.of; out.push(o); } if (sr && sr.length) o.sr = [...new Set((o.sr || []).concat(sr))]; }); }
+  function walk(v, from, key, depth, sr) {
+    if (depth > 8 || v == null) return;
+    if (typeof v === 'string') { if (!skipKey.test(key || '') || /\s/.test(v) && key !== 'ar' && key !== 'arH' && key !== 'tl' && key !== 'url' && key !== 'href') add(v, from + (key ? '.' + key : ''), 'data', sr); }
+    else if (Array.isArray(v)) v.forEach(x => walk(x, from, key, depth + 1, sr));
+    else if (typeof v === 'object') { const own = ['s', 'src', 'ref'].map(f => typeof v[f] === 'string' ? v[f] : '').join(' · '), here = citesIn(own); for (const k in v) walk(v[k], from, k, depth + 1, /^(s|src|ref)$/.test(k) ? null : (here.length ? here : null)); }
+  }
   const DATA = ['PLAN', 'DAILY', 'RITES', 'HAJJ_RITES', 'HAJJ_TYPES', 'HAJJ_PATH', 'HAJJ_RULINGS', 'DUAS', 'TB_HAJJ', 'KNOW', 'SISTERS', 'HISTORY', 'VIRTUES', 'MADINAH', 'FIQHQA', 'SCAMS', 'QUIZ_LEVELS', 'KIDSQ', 'KIDS_STORIES', 'PLACES', 'TROUBLE', 'TROUBLE_HAJJ', 'RAMI_PROB', 'WAY_PACK', 'RAM_PACK', 'HEAT_PACK', 'SAY', 'QUOTES', 'WHATS_NEW', 'BADGES', 'TOUR', 'GLABEL', 'GSHORT', 'TROUBLE_QA', 'DUA_SUG'];
   NAMES.concat(DATA).filter((n, i, a) => a.indexOf(n) === i).forEach(n => { let v; try { v = (0, eval)(n); } catch (e) { return; } if (v && typeof v === 'object' && n !== 'MARKS' && n !== 'ST' && n !== 'I18N_PACKS' && n !== 'CITES') walk(v, n, '', 0); });
   toasts.forEach(t => add(t, 'toast', 'say'));
@@ -131,7 +140,7 @@ function walkData(toasts) {
   const proxy = process.env.HTTPS_PROXY || process.env.https_proxy;
   const browser = await chromium.launch(Object.assign({}, process.env.CHROME ? { executablePath: process.env.CHROME } : {}, proxy ? { proxy: { server: proxy, bypass: '127.0.0.1,localhost' } } : {}));
   const units = new Map(), errs = [], missed = new Set();
-  const put = (u, kind, where) => { const e = units.get(u.k); if (e) { if (kind === 'dom' && e.kind !== 'dom') e.kind = 'dom'; if (e.where.length < 3 && e.where.indexOf(where) < 0) e.where.push(where); } else { const o = { k: u.k, h: u.h, kind: u.kind || kind, c: u.c, where: [where] }; if (u.n) o.n = u.n; if (u.of) o.of = u.of; units.set(u.k, o); } };
+  const put = (u, kind, where) => { const e = units.get(u.k); if (e) { if (kind === 'dom' && e.kind !== 'dom') e.kind = 'dom'; if (e.where.length < 3 && e.where.indexOf(where) < 0) e.where.push(where); } else { const o = { k: u.k, h: u.h, kind: u.kind || kind, c: u.c, where: [where] }; if (u.n) o.n = u.n; if (u.of) o.of = u.of; if (u.sr) o.sr = u.sr; units.set(u.k, o); } if (u.sr) { const e2 = units.get(u.k); e2.sr = [...new Set((e2.sr || []).concat(u.sr))]; } };
   const appSrc = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
   const toasts = [...appSrc.matchAll(/toast\('((?:[^'\\\n]|\\.)*)'\s*[,)]/g)].map(m => m[1].replace(/\\'/g, "'").replace(/\\n/g, ' '));
   const lits = [...appSrc.matchAll(/\.(?:textContent|innerHTML|innerText|placeholder|title)\s*=\s*'((?:[^'\\\n]|\\.)*)'\s*[;,)}]/g)].map(m => m[1].replace(/\\'/g, "'").replace(/\\n/g, ' ')).filter(x => /[A-Za-z]{3}/.test(x));
@@ -173,6 +182,8 @@ function walkData(toasts) {
     const { p, ctx } = await page(S.UM, '2027-03-24T13:30:00');
     // lines the app puts together for a notification, which never pass through the page
     const NOTES = ['Asr in 15 min (Makkah)', 'Asr in 15 min (Madinah)', 'Jumu’ah in 45 min (Makkah)', 'Jumu’ah in 45 min (Madinah)', 'Jumu’ah — the Haram fills 1–2 hours before. Head out with wudu.', 'Head out with wudu — the Haram fills early. May it be accepted.', 'Asr in 15 minutes', 'Jumu’ah in 45 minutes', 'Medicine time'];
+    // the Sources note that only a translated app shows
+    try { NOTES.push(...(await p.evaluate(() => SRC_LANG))); } catch (e) { }
     (await p.evaluate(walkData, toasts.concat(lits, NOTES))).forEach(u => put(u, u.kind, u.c));
     await ctx.close();
     // the page as it is written, before the app fills it in: what shows for a moment, or in a part nothing has drawn yet
@@ -188,7 +199,7 @@ function walkData(toasts) {
     const list = [...missed].sort(); fs.writeFileSync(path.join(OUT, 'missed-' + CHECK + '.json'), JSON.stringify(list, null, 1));
     console.log(CHECK + ': ' + list.length + ' runs were left in English (i18n/src/missed-' + CHECK + '.json)');
   } else {
-    const junk = u => /Qz[a-z]/.test(u.k) || (u.kind === 'data' && /^[a-z0-9_-]+$/.test(u.k));
+    const junk = u => /Qz[a-z]|\bundefined|\bNaN\b/.test(u.k) || (u.kind === 'data' && /^[a-z0-9_-]+$/.test(u.k));
     const all = [...units.values()].filter(u => !junk(u)).sort((a, b) => a.k < b.k ? -1 : 1), hs = new Map(), clash = [];
     all.forEach(u => { if (hs.has(u.h) && hs.get(u.h) !== u.k) clash.push(u.k); hs.set(u.h, u.k); });
     const chars = all.reduce((n, u) => n + u.k.length, 0), by = {}; all.forEach(u => by[u.kind] = (by[u.kind] || 0) + 1);

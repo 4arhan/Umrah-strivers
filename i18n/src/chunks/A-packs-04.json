@@ -47,7 +47,10 @@
  {
   "h": "5m2f1p",
   "k": "After breaking your fast",
-  "c": ".acc-h < #pka-ram-iftar-dua"
+  "c": ".acc-h < #pka-ram-iftar-dua",
+  "refs": [
+   "abudawud:2357"
+  ]
  },
  {
   "h": "c1q1wi",
@@ -67,7 +70,11 @@
  {
   "h": "9a6hm4",
   "k": "The dua for Laylat al-Qadr",
-  "c": ".acc-h < #pka-ram-qadr-dua"
+  "c": ".acc-h < #pka-ram-qadr-dua",
+  "refs": [
+   "ibnmajah:3850",
+   "tirmidhi:3513"
+  ]
  },
  {
   "h": "1brsrgd",
@@ -167,17 +174,23 @@
  {
   "h": "70jsxg",
   "k": "On Eid day, after the pebbles at the big pillar, what do pilgrims do?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q",
+  "refs": [
+   "muslim:1305"
+  ]
  },
  {
   "h": "1rkoq08",
   "k": "On the biggest day of Hajj, everyone stands on a huge plain and makes dua. What is it called?",
-  "c": ".kq-q < #kidsArea"
+  "c": ".kq-q < #kidsArea",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "a5c3zg",
   "k": "What happens at the very end of Umrah?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "xqfz48",
@@ -187,12 +200,15 @@
  {
   "h": "1w58pbl",
   "k": "Which city has the Prophet's ﷺ beautiful mosque with the green dome?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "1azegq1",
   "k": "Which prophet did Allah tell to call all the people to Hajj?",
-  "c": ".kq-q < #kidsArea"
+  "c": ".kq-q < #kidsArea",
+  "refs": [
+   "quran:22:26-27"
+  ]
  },
  {
   "h": "1kq403i",

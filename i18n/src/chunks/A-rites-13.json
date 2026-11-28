@@ -1,0 +1,55 @@
+[
+ {
+  "h": "14z3la2",
+  "k": "Still unticked (not required to record, but read \"Missed it?\" on each first): the hady · the night after the {1}th, in Mina · rami of the {2}th · the night after the {3}th · rami of the {4}th.",
+  "c": "#hajjWajibNote"
+ },
+ {
+  "h": "1gyzzpi",
+  "k": "Still unticked (not required to record, but read \"Missed it?\" on each first): the night at Muzdalifah · the hady · the night after the {1}th, in Mina · rami of the {2}th · the night after the {3}th · rami of the {4}th.",
+  "c": "#hajjWajibNote"
+ },
+ {
+  "h": "1qfd86u",
+  "k": "Still unticked (not required to record, but read \"Missed it?\" on each first): the night at Muzdalifah · the hady · the night after the {1}th, in Mina · the night after the {2}th · rami of the {3}th.",
+  "c": "#hajjWajibNote"
+ },
+ {
+  "h": "1938x7r",
+  "k": "Still unticked (not required to record, but read \"Missed it?\" on each first): the night at Muzdalifah · the hady · the night after the {1}th, in Mina · the night after the {2}th.",
+  "c": "#hajjWajibNote"
+ },
+ {
+  "h": "nd3qig",
+  "k": "Still unticked (not required to record, but read \"Missed it?\" on each first): the night at Muzdalifah · the night after the {1}th, in Mina · rami of the {2}th · the night after the {3}th · rami of the {4}th.",
+  "c": "#hajjWajibNote"
+ },
+ {
+  "h": "3mv6bx",
+  "k": "Still unticked (not required to record, but read \"Missed it?\" on each first): the night at Muzdalifah · the night after the {1}th, in Mina · the night after the {2}th.",
+  "c": "#hajjWajibNote"
+ },
+ {
+  "h": "81e7hz",
+  "k": "<1>Missed it?</1> Missed with no excuse? For this night alone the schools differ: the Malikis owe a dam, as do the Hanbalis in their relied-upon view (another Hanbali view: a mudd of food), the Shafi'is a mudd of food, the Hanafis nothing; missing all the nights owes a dam for the majority — see the night after the {1}th. Excuses (illness, caring, no space) remove it. Tell your group leader / ask a scholar.",
+  "c": "#miss-h11night"
+ },
+ {
+  "h": "zuotk9",
+  "k": "The night before the {1}th, in Mina",
+  "c": ".stp-t < #rw-h13night"
+ },
+ {
+  "h": "1aw99xh",
+  "k": "Having stayed, the night before the {1}th belongs to the nights of Mina, which the Prophet ﷺ spent there (Aishah, Abu Dawud {2}).",
+  "c": ".whyb < .stp-t < #rw-h13night",
+  "refs": [
+   "abudawud:1973"
+  ]
+ },
+ {
+  "h": "1dhyag1",
+  "k": "Missed with no excuse? For this night alone the schools differ: the Malikis owe a dam, as do the Hanbalis in their relied-upon view (another Hanbali view: a mudd of food), the Shafi'is a mudd of food, the Hanafis nothing; missing all the nights owes a dam for the majority — see the night after the {1}th. Excuses (illness, caring, no space) remove it. Tell your group leader / ask a scholar.",
+  "c": "HAJJ_RITES.miss"
+ }
+]

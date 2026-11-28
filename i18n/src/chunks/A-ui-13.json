@@ -201,37 +201,63 @@
  {
   "h": "riy1ju",
   "k": "Tell it: on the bus to Mina on the {1}th",
-  "c": ".story-when < .acc-b < #st-call"
+  "c": ".story-when < .acc-b < #st-call",
+  "refs": [
+   "quran:22:26-27"
+  ]
  },
  {
   "h": "1yxvw12",
   "k": "Tell it: in the hotel, or looking at the Kaaba from above",
-  "c": ".story-when < .acc-b < #st-elephant"
+  "c": ".story-when < .acc-b < #st-elephant",
+  "refs": [
+   "quran:105",
+   "bukhari:2731"
+  ]
  },
  {
   "h": "vxjb7m",
   "k": "Tell it: at Safa, just before sa'i",
-  "c": ".story-when < .acc-b < #st-hajar"
+  "c": ".story-when < .acc-b < #st-hajar",
+  "refs": [
+   "bukhari:3364"
+  ]
  },
  {
   "h": "svb8yf",
   "k": "Tell it: while waiting for tawaf to begin",
-  "c": ".story-when < .acc-b < #st-kaaba"
+  "c": ".story-when < .acc-b < #st-kaaba",
+  "refs": [
+   "quran:2:127",
+   "quran:3:96",
+   "bukhari:3364"
+  ]
  },
  {
   "h": "1d245ze",
   "k": "Tell it: on Eid morning, the {1}th",
-  "c": ".story-when < .acc-b < #st-sacrifice"
+  "c": ".story-when < .acc-b < #st-sacrifice",
+  "refs": [
+   "quran:37:102-107",
+   "quran:22:37"
+  ]
  },
  {
   "h": "3cru1v",
   "k": "Tell it: when you first see the Black Stone corner",
-  "c": ".story-when < .acc-b < #st-stone"
+  "c": ".story-when < .acc-b < #st-stone",
+  "refs": [
+   "tirmidhi:877"
+  ]
  },
  {
   "h": "tdegqj",
   "k": "Tell it: while putting on ihram",
-  "c": ".story-when < .acc-b < #st-white"
+  "c": ".story-when < .acc-b < #st-white",
+  "refs": [
+   "bukhari:1542",
+   "abudawud:3878"
+  ]
  },
  {
   "h": "1cqa99j",
@@ -717,12 +743,19 @@
  {
   "h": "4ehgs0",
   "k": "O Allah, You are Pardoning and You love to pardon, so pardon me.",
-  "c": ".tr < .pk-ar < .acc-b"
+  "c": ".tr < .pk-ar < .acc-b",
+  "refs": [
+   "ibnmajah:3850",
+   "tirmidhi:3513"
+  ]
  },
  {
   "h": "1n8jdt0",
   "k": "The thirst has gone, the veins are moistened, and the reward is certain, if Allah wills.",
-  "c": ".tr < .pk-ar < .acc-b"
+  "c": ".tr < .pk-ar < .acc-b",
+  "refs": [
+   "abudawud:2357"
+  ]
  },
  {
   "h": "1toz114",
@@ -793,36 +826,6 @@
   "h": "17gpzt5",
   "k": "Where things are: Departure date→<1>Plan▶Prepare</1> · Prayer city & reminders→<2>Daily▶Today</2> · Hotel→<3>Plan▶Prepare</3> / <4>Places</4>",
   "c": ".where < .card < #sub-more-settings"
- },
- {
-  "h": "19wuusp",
-  "k": "\"Checked\" dates",
-  "c": ".wn-r < #wnList"
- },
- {
-  "h": "rfzr98",
-  "k": "A button under every article, dua, step and place opens an email with the item already named.",
-  "c": ".wn-r < #wnList"
- },
- {
-  "h": "xt1516",
-  "k": "Every hadith and Quran reference in one list, with its number and where the app uses it. More▶Settings▶Sources.",
-  "c": ".wn-r < #wnList"
- },
- {
-  "h": "9dh43w",
-  "k": "One line a day on Daily▶Today. It stays on this phone, goes into your backup, and one line can sit on your keepsake.",
-  "c": ".wn-r < #wnList"
- },
- {
-  "h": "l2ztmh",
-  "k": "Trip journal",
-  "c": ".wn-r < #wnList"
- },
- {
-  "h": "gig9wl",
-  "k": "Visa, vaccine, permit, phone-number and transport rules now show the day they were last checked, with the official page where there is one.",
-  "c": ".wn-r < #wnList"
  },
  {
   "h": "1u5k8j6",

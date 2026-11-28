@@ -2,12 +2,20 @@
  {
   "h": "2qxcnn",
   "k": "\"Whoever had assumed ihram for Hajj, or for Hajj and Umrah together, did not finish the ihram till the Day of Sacrifice.\" No cutting until after the stoning on the {1}th. (Hanbalis recommend that one who has no hady with him change his ihram to an Umrah on arrival — he then becomes a Tamattu' pilgrim.)",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1562",
+   "bukhari:1615"
+  ]
  },
  {
   "h": "1piip0z",
   "k": "\"Whoever has the hady with him should assume ihram for Hajj along with Umrah, and should not finish the ihram till he finishes both.\" Qiran also owes a hady.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1556",
+   "muslim:1211"
+  ]
  },
  {
   "h": "m07ago",
@@ -20,57 +28,98 @@
  {
   "h": "m6lkfe",
   "k": "\"Whoever performs Umrah [during the Hajj months] followed by Hajj [offers] what can be obtained with ease of sacrificial animals… This is for those whose family is not in the area of al-Masjid al-Haram.\" Qiran counts as joining the two, so it owes a hady too; Ifrad owes none. Who counts as a resident differs a little between the schools.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "nsg0sc",
   "k": "\"…and the people of Makkah from Makkah.\" The companions who had done Umrah entered ihram for Hajj as they set out for Mina — no trip to a miqat is needed.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1526",
+   "muslim:1218"
+  ]
  },
  {
   "h": "jo54cg",
   "k": "\"…as the day his mother bore him\" — free of sins, as if born anew.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1521",
+   "muslim:1350"
+  ]
  },
  {
   "h": "1hd700l",
   "k": "\"…except the menstruating women, who were excused.\" Safiyyah (RA) could leave because she had already done tawaf al-ifadah. People who live in Makkah do not owe it either.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1755",
+   "bukhari:1757"
+  ]
  },
  {
   "h": "1h0b6q4",
   "k": "\"…no sexual relations… during Hajj.\" Before Arafah it spoils the Hajj in all four schools — the Hajj is still completed and then repeated another year; after Arafah the schools differ. Every other violation is repaired by a fidyah, or by nothing.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:2:197"
+  ]
  },
  {
   "h": "ctzhtl",
   "k": "\"…nothing except Paradise.\" Mabrur: done sincerely, the Sunnah way, without sin — and a life that changes after it.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1773",
+   "muslim:1349"
+  ]
  },
  {
   "h": "b7aj43",
   "k": "\"…perform tawaf of the Ka'bah and between Safa and Marwah, then cut short his hair and finish his ihram, and later assume ihram for Hajj.\" Many scholars advise a trim when the {1}th is near, so there is hair to shave on the Day of Nahr.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1691",
+   "muslim:1218"
+  ]
  },
  {
   "h": "wbr8c3",
   "k": "\"…than these ten days.\" They asked: \"Not even jihad in the path of Allah?\" He said: \"Not even jihad, except a man who goes out with himself and his wealth and returns with nothing.\" Your Hajj sits inside the best days of the year.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "tirmidhi:757",
+   "abudawud:2438",
+   "bukhari:969"
+  ]
  },
  {
   "h": "1lgy6n8",
   "k": "\"…the day of Arafah. He draws near, then praises them before the angels: What do these want?\" Bring your dua list — and your family's.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1348"
+  ]
  },
  {
   "h": "jddmi4",
   "k": "\"…the penalty is an equivalent from sacrificial animals to what he killed, as judged by two just men… or an expiation: feeding needy people, or the equivalent of that in fasting.\"",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:5:95"
+  ]
  },
  {
   "h": "1q0hm66",
   "k": "A man in a perfumed cloak was simply told to take it off and wash off the scent. Forgetting is not a sin; whether a fidyah is still owed differs — Shafi'is and Hanbalis excuse clothing and perfume, Hanafis and Malikis do not.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1536",
+   "quran:2:286"
+  ]
  },
  {
   "h": "mf218e",
@@ -83,17 +132,29 @@
  {
   "h": "klpo93",
   "k": "Aishah (RA) perfumed him \"for his release, when he came out of ihram, before he performed tawaf\" — that is, before tawaf al-ifadah. Clothes, nails and perfume return at this first release; intimacy waits for tawaf al-ifadah — and, for most schools, the sa'i too if you still owe it. (Malikis also keep hunting forbidden and dislike perfume until then; Malikis, Shafi'is and Hanbalis keep the marriage contract forbidden.)",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1754",
+   "bukhari:1539"
+  ]
  },
  {
   "h": "s6b7hg",
   "k": "Aishah (RA): Quraysh (al-Hums) stayed at Muzdalifah while the other Arabs stood at Arafah; with Islam, Allah ordered His Prophet ﷺ to go to Arafah, stand there and depart from there.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:4520",
+   "quran:2:199"
+  ]
  },
  {
   "h": "myyqkc",
   "k": "Aishah (RA): those who had done Umrah first \"performed another tawaf (between Safa and Marwah) after returning from Mina.\" The four schools require this second sa'i of the Tamattu' pilgrim, normally after tawaf al-ifadah; a minority (e.g. Ibn Taymiyyah) held the first sa'i suffices.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "18890kg",
@@ -106,27 +167,45 @@
  {
   "h": "1kt5k2y",
   "k": "Al-Abbas (RA) asked to stay in Makkah for the siqayah and was allowed; the herders were allowed to stay with the camels and gather their stoning. Scholars extend this to others with a real need.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1745",
+   "abudawud:1975"
+  ]
  },
  {
   "h": "vcdw0j",
   "k": "All four schools allow the one unable to delegate the stoning; the deputy normally throws his own pebbles first. Malikis add that the one unable still owes a dam.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "quran:64:16",
+   "ibnmajah:3038"
+  ]
  },
  {
   "h": "2lf7u7",
   "k": "Anas (RA) heard the Prophet ﷺ say \"Labbayka 'umratan wa hajjan.\" Tamattu' says \"'Umrah\"; Ifrad says \"Hajjan\"; \"'an …\" is said only when performing for someone else.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1232"
+  ]
  },
  {
   "h": "1fsal6v",
   "k": "Anas (RA): he came to the Jamrah and stoned it, went to his place in Mina and sacrificed, then called the barber — and then rode to the House. Ifrad has no hady: stone, cut, tawaf.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218"
+  ]
  },
  {
   "h": "ux53ym",
   "k": "Asked what the muhrim wears, the Prophet ﷺ said: \"He should not wear a shirt, a turban, trousers, a hooded cloak or leather socks\" — nor clothes scented with saffron or wars.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1542"
+  ]
  },
  {
   "h": "e8jb9e",
@@ -168,7 +247,11 @@
  {
   "h": "vkihiy",
   "k": "Dhul-Hulayfah, just outside Madinah — the miqat the Prophet ﷺ set for the people of Madinah, and the one he used for his own Hajj.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1524",
+   "muslim:1218"
+  ]
  },
  {
   "h": "4oghvq",
@@ -246,7 +329,11 @@
  {
   "h": "1n88b0r",
   "k": "False — tawaf al-ifadah is a pillar. \"Would she delay us?\" he asked about Safiyyah, until told she had already done it. She waits until she is pure; if her travel truly cannot wait, she asks a scholar before leaving. Only the farewell is waived.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1757",
+   "bukhari:1650"
+  ]
  },
  {
   "h": "q5eid3",
@@ -308,7 +395,11 @@
  {
   "h": "j2cr2c",
   "k": "He stayed nine years in Madinah without performing Hajj, then announced it in the tenth year — his only Hajj after the Hijrah.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "bukhari:4404"
+  ]
  },
  {
   "h": "okna68",
@@ -321,7 +412,11 @@
  {
   "h": "1u47lob",
   "k": "He ﷺ \"kept reciting the talbiyah till he did the rami of Jamrat al-Aqabah.\" Stopping at tawaf is the rule of Umrah, not Hajj. Some stop at the last pebble; Malikis stop on reaching Arafah after midday on the {1}th — if that is your school, your practice is sound.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1685",
+   "muslim:1282"
+  ]
  },
  {
   "h": "irs71x",

@@ -133,7 +133,7 @@
  {
   "h": "1ohh9h2",
   "k": "\"Hajj is Arafah.\" — Tirmidhi {1}",
-  "c": ".note < .sec-bd < #sec-hd9",
+  "c": "#quoteLine",
   "refs": [
    "tirmidhi:889"
   ]
@@ -376,7 +376,11 @@
  {
   "h": "dic2gw",
   "k": "Tamattu'",
-  "c": ".on < #hajjTypeSeg"
+  "c": ".on < #hajjTypeSeg",
+  "refs": [
+   "bukhari:1691",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "vuco",
@@ -431,7 +435,10 @@
  {
   "h": "k83ifj",
   "k": "The {1}th",
-  "c": ".on < .segmini < #jamBody"
+  "c": ".on < .segmini < #jamBody",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1kof7b5",
@@ -596,7 +603,10 @@
  {
   "h": "1bcvlc2",
   "k": "Jumu'ah",
-  "c": ".pn < #pt-Dhuhr"
+  "c": ".pn < #pt-Dhuhr",
+  "refs": [
+   "muslim:121"
+  ]
  },
  {
   "h": "1ceqrfp",

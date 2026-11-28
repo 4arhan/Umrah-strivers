@@ -50,22 +50,36 @@
  {
   "h": "1sgriuu",
   "k": "Umar (RA): \"We know when and where it was revealed to the Prophet ﷺ: it was a Friday, and he was standing at Arafah.\"",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:45",
+   "quran:5:3"
+  ]
  },
  {
   "h": "1ch462y",
   "k": "Umm al-Fadl sent him a bowl of milk and he drank it on his camel at Arafah. Most scholars say the pilgrim does not fast that day, keeping strength for dua; the famous fast of Arafah is for those not on Hajj.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1988",
+   "bukhari:1989"
+  ]
  },
  {
   "h": "1xnbo2i",
   "k": "Women trim about a fingertip's length (~{1} cm) from the ends — never shave: \"Shaving is not a duty laid on women; only clipping the hair is incumbent on them.\"",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "abudawud:1984"
+  ]
  },
  {
   "h": "1tst2s3",
   "k": "Your ihram has run since the miqat; nothing new is needed. You leave it only after the stoning and the cut on the {1}th.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "bukhari:1562"
+  ]
  },
  {
   "h": "1rr7ozp",
@@ -78,7 +92,11 @@
  {
   "h": "34mghx",
   "k": "{1} at Aqabah on the {2}th + {3} on the {4}th + {5} on the {6}th = {7}. Staying for the {8}th adds {9} more: {10}.",
-  "c": "QUIZ_LEVELS.e"
+  "c": "QUIZ_LEVELS.e",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1753"
+  ]
  },
  {
   "h": "1pxys06",
@@ -96,12 +114,20 @@
  {
   "h": "oycerf",
   "k": "\"Do it, and there is no harm\"",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1736",
+   "bukhari:1734"
+  ]
  },
  {
   "h": "1oc9oa7",
   "k": "\"Fast ten days\"",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1736",
+   "bukhari:1734"
+  ]
  },
  {
   "h": "olh83y",
@@ -126,17 +152,28 @@
  {
   "h": "1bmhhal",
   "k": "\"Repeat it next year\"",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1736",
+   "bukhari:1734"
+  ]
  },
  {
   "h": "1kndocf",
   "k": "\"Your Hajj is void\"",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1736",
+   "bukhari:1734"
+  ]
  },
  {
   "h": "h7gukn",
   "k": "'izzah (the honour)",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1549"
+  ]
  },
  {
   "h": "1itf6sf",
@@ -151,7 +188,10 @@
  {
   "h": "1ofpkr5",
   "k": "A belt or a money pouch round the waist",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1542"
+  ]
  },
  {
   "h": "1cau4p6",
@@ -171,17 +211,30 @@
  {
   "h": "1c9m85j",
   "k": "A good name among people",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1773",
+   "muslim:1349"
+  ]
  },
  {
   "h": "1dlxls8",
   "k": "A last sa'i between Safa and Marwah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:125",
+   "bukhari:1691",
+   "bukhari:1764"
+  ]
  },
  {
   "h": "1eiqpfw",
   "k": "A long and healthy life",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1773",
+   "muslim:1349"
+  ]
  },
  {
   "h": "d40loa",
@@ -196,12 +249,20 @@
  {
   "h": "1s2v8ts",
   "k": "A second shave or trim",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:125",
+   "bukhari:1691",
+   "bukhari:1764"
+  ]
  },
  {
   "h": "1i9tqp",
   "k": "A shirt, trousers, turban or hooded cloak",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1542"
+  ]
  },
  {
   "h": "glvhx6",
@@ -216,12 +277,19 @@
  {
   "h": "1nsa97x",
   "k": "A woman still on her period when she leaves",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1755",
+   "bukhari:1757"
+  ]
  },
  {
   "h": "nu12ra",
   "k": "A wristwatch, glasses or a ring",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1542"
+  ]
  },
  {
   "h": "1da8rne",
@@ -236,22 +304,42 @@
  {
   "h": "kz7wvd",
   "k": "About a chickpea or a date stone — fingertip size",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "nasai:3057",
+   "ibnmajah:3029",
+   "muslim:1299"
+  ]
  },
  {
   "h": "154gv3i",
   "k": "About a fist, to show strength",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "nasai:3057",
+   "ibnmajah:3029",
+   "muslim:1299"
+  ]
  },
  {
   "h": "1fwxslu",
   "k": "About a walnut — between thumb and finger",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "nasai:3057",
+   "ibnmajah:3029",
+   "muslim:1299"
+  ]
  },
  {
   "h": "1yhk71p",
   "k": "About an egg, so that it surely reaches",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "nasai:3057",
+   "ibnmajah:3029",
+   "muslim:1299"
+  ]
  },
  {
   "h": "ecaxh2",
@@ -276,17 +364,27 @@
  {
   "h": "d3q7i2",
   "k": "After landing, at Jeddah airport",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524"
+  ]
  },
  {
   "h": "1l718q9",
   "k": "After praying {P1} there on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1mrzjro",
   "k": "After returning from Mina, with tawaf al-ifadah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "so75g7",
@@ -296,12 +394,19 @@
  {
   "h": "gse11o",
   "k": "After sunset, once the disc of the sun had gone",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "82sh8h",
   "k": "After tawaf al-ifadah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1685",
+   "muslim:1282"
+  ]
  },
  {
   "h": "1mn98qs",
@@ -311,17 +416,28 @@
  {
   "h": "z9w6yc",
   "k": "After the last lap of the sa'i, at Marwah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:919",
+   "bukhari:1685"
+  ]
  },
  {
   "h": "l3iswa",
   "k": "After the small and the middle only",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1753"
+  ]
  },
  {
   "h": "1cq54z1",
   "k": "After the sun had passed its zenith (zawal)",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1299",
+   "bukhari:1746"
+  ]
  },
  {
   "h": "7urshb",
@@ -336,7 +452,11 @@
  {
   "h": "66xaw7",
   "k": "Al-Abbas, to give pilgrims water, and the camel herders",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1745",
+   "abudawud:1975"
+  ]
  },
  {
   "h": "11j9y2t",
@@ -346,7 +466,11 @@
  {
   "h": "1cj5vdx",
   "k": "Al-Juhfah (near Rabigh)",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524",
+   "muslim:1218"
+  ]
  },
  {
   "h": "1xlhyee",
@@ -356,7 +480,11 @@
  {
   "h": "1hmu50k",
   "k": "All three",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1750"
+  ]
  },
  {
   "h": "t92zfm",
@@ -366,7 +494,11 @@
  {
   "h": "gn74ur",
   "k": "Aloud — Jibril ordered that the companions raise their voices",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1814",
+   "tirmidhi:829"
+  ]
  },
  {
   "h": "mu3bun",
@@ -376,37 +508,63 @@
  {
   "h": "1gb3d94",
   "k": "An apology and a prayer of repentance only",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95"
+  ]
  },
  {
   "h": "1pxurtp",
   "k": "An equivalent animal judged by two just men — or feeding the poor, or fasting",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95"
+  ]
  },
  {
   "h": "1a8skr0",
   "k": "Any Friday",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1348"
+  ]
  },
  {
   "h": "1vivc60",
   "k": "Any Monday and Thursday",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:757",
+   "abudawud:2438",
+   "bukhari:969"
+  ]
  },
  {
   "h": "ocwtq9",
   "k": "Anyone who prefers to sleep in a Makkah hotel",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1745",
+   "abudawud:1975"
+  ]
  },
  {
   "h": "1fevwk2",
   "k": "Anyone whose flight leaves early",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1755",
+   "bukhari:1757"
+  ]
  },
  {
   "h": "i5iybs",
   "k": "Anywhere in Mina, or elsewhere in the Haram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1937"
+  ]
  },
  {
   "h": "1pbp6t5",
@@ -416,37 +574,54 @@
  {
   "h": "r6ziyo",
   "k": "Appoint a fellow pilgrim to throw on his behalf",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:64:16",
+   "ibnmajah:3038"
+  ]
  },
  {
   "h": "25gwl2",
   "k": "As on the day his mother bore him",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1521",
+   "muslim:1350"
+  ]
  },
  {
   "h": "5cwrkj",
   "k": "As the Umrah's tawaf begins — a new talbiyah starts on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:919",
+   "bukhari:1685"
+  ]
  },
  {
   "h": "jizyij",
   "k": "Astaghfirullah alladhi la ilaha illa huwa al-Hayy al-Qayyum wa atubu ilayh",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "124plnj",
   "k": "At Marwah on the {1}th, with no tawaf before it",
-  "c": "QUIZ_LEVELS.o"
- },
- {
-  "h": "8ac84o",
-  "k": "At Muzdalifah, on the night of the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "htrsg9",
   "k": "At midnight, after resting in the tent",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "16a7nt4",
@@ -456,7 +631,11 @@
  {
   "h": "1pl9wfw",
   "k": "At sunset on the day of Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1685",
+   "muslim:1282"
+  ]
  },
  {
   "h": "1mqebqz",
@@ -466,7 +645,10 @@
  {
   "h": "6vkeh7",
   "k": "At the hotel in Makkah, after resting",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524"
+  ]
  },
  {
   "h": "1du3bj4",
@@ -476,7 +658,11 @@
  {
   "h": "arh3xx",
   "k": "Badal",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "10vnk31",
@@ -491,7 +677,10 @@
  {
   "h": "bouljy",
   "k": "Before the plane crosses the miqat on its route",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524"
+  ]
  },
  {
   "h": "1s2xwbj",
@@ -521,17 +710,27 @@
  {
   "h": "nn95ex",
   "k": "Carry on, as wudu is only recommended",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:960"
+  ]
  },
  {
   "h": "plg651",
   "k": "Changing your ihram garments",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95-96",
+   "muslim:1218"
+  ]
  },
  {
   "h": "nqhcs3",
   "k": "Charity",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:121"
+  ]
  },
  {
   "h": "1ewhc3i",
@@ -541,22 +740,37 @@
  {
   "h": "1lqht9o",
   "k": "Cut a single strand",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1984"
+  ]
  },
  {
   "h": "i11t1c",
   "k": "Cut just three hairs and stay in ihram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691",
+   "muslim:1218"
+  ]
  },
  {
   "h": "elk7be",
   "k": "Cut their hair short and leave ihram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691",
+   "muslim:1218"
+  ]
  },
  {
   "h": "1nvtc8t",
   "k": "Cutting the nails",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1754",
+   "bukhari:1539"
+  ]
  },
  {
   "h": "haxwkd",
@@ -566,7 +780,11 @@
  {
   "h": "malgaq",
   "k": "Depart from where all the people depart — stand at Arafah with everyone",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:4520",
+   "quran:2:199"
+  ]
  },
  {
   "h": "jt8ksa",
@@ -576,42 +794,71 @@
  {
   "h": "1cbecth",
   "k": "Dhul-Hulayfah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1784"
+  ]
  },
  {
   "h": "1cgpt7d",
   "k": "Dhul-Hulayfah (Abyar Ali)",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524",
+   "muslim:1218"
+  ]
  },
  {
   "h": "13cr94v",
   "k": "Do an extra Umrah from Tan'eem instead",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "4jwxt3",
   "k": "Do not repeat it — that sa'i counts for your Hajj",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1215"
+  ]
  },
  {
   "h": "opg9fg",
   "k": "Do two more, one for each tawaf",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1215"
+  ]
  },
  {
   "h": "679wau",
   "k": "Does Umrah, leaves ihram, then a fresh ihram for Hajj on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "muslim:1211"
+  ]
  },
  {
   "h": "upufzm",
   "k": "Does a separate Umrah first, like a Tamattu' pilgrim",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562",
+   "bukhari:1615"
+  ]
  },
  {
   "h": "bhxqeh",
   "k": "Does tawaf and sa'i, then cuts the hair and leaves ihram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562",
+   "bukhari:1615"
+  ]
  },
  {
   "h": "36vx78",
@@ -621,17 +868,29 @@
  {
   "h": "tfcfa7",
   "k": "Does the Hajj first, then an Umrah from Tan'eem after it",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "muslim:1211"
+  ]
  },
  {
   "h": "dkxtqq",
   "k": "Does the arrival tawaf (and may do the sa'i now) but no cut — in ihram until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562",
+   "bukhari:1615"
+  ]
  },
  {
   "h": "17xngkq",
   "k": "Doing tawaf carried or in a wheelchair",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1607"
+  ]
  },
  {
   "h": "8ulxlk",
@@ -641,7 +900,12 @@
  {
   "h": "1scvnki",
   "k": "Each in its own time after arriving there",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "muslim:1288",
+   "bukhari:1673"
+  ]
  },
  {
   "h": "2oaj1",
@@ -651,12 +915,20 @@
  {
   "h": "emjtkz",
   "k": "Enters ihram for Hajj alone, with no Umrah joined to it",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "muslim:1211"
+  ]
  },
  {
   "h": "16m8is6",
   "k": "Every Qiran and Ifrad pilgrim",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1755",
+   "bukhari:1757"
+  ]
  },
  {
   "h": "1nvldwi",
@@ -666,27 +938,44 @@
  {
   "h": "13gopo6",
   "k": "Every pilgrim over the age of sixty",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1755",
+   "bukhari:1757"
+  ]
  },
  {
   "h": "1x8jga9",
   "k": "Every pilgrim, whatever the type of Hajj",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "12k2wy9",
   "k": "Fast sixty days in a row",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196",
+   "bukhari:1809"
+  ]
  },
  {
   "h": "1340wt2",
   "k": "Fast three days during Hajj and seven on returning — ten in all",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "19niwvd",
   "k": "Fasting",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:121"
+  ]
  },
  {
   "h": "vw9vvg",
@@ -696,12 +985,20 @@
  {
   "h": "1v8zudj",
   "k": "Fasting three days, or feeding six poor people, or a sheep",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1814",
+   "quran:2:196"
+  ]
  },
  {
   "h": "9rc2jp",
   "k": "Fishing at sea",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95-96",
+   "muslim:1218"
+  ]
  },
  {
   "h": "2hs4xo",
@@ -716,7 +1013,10 @@
  {
   "h": "ippo6y",
   "k": "Forgetting the talbiyah for a whole day",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:197"
+  ]
  },
  {
   "h": "17p28sl",
@@ -741,12 +1041,20 @@
  {
   "h": "10c3r73",
   "k": "Give up — the Hajj is spoiled now",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1536",
+   "quran:2:286"
+  ]
  },
  {
   "h": "13zoj3u",
   "k": "Go home at once — nothing is owed",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196",
+   "bukhari:1809"
+  ]
  },
  {
   "h": "1x2vekk",
@@ -771,12 +1079,19 @@
  {
   "h": "12t2vwr",
   "k": "Hasbunallahu wa ni'mal-wakil, ni'mal-mawla wa ni'man-nasir",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "1wy50sr",
   "k": "Having someone else throw the pebbles",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1607"
+  ]
  },
  {
   "h": "brz824",
@@ -786,7 +1101,11 @@
  {
   "h": "14w3she",
   "k": "He fasted both the {1}th and the {2}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1988",
+   "bukhari:1989"
+  ]
  },
  {
   "h": "1a1wnva",
@@ -796,12 +1115,19 @@
  {
   "h": "iqhyoz",
   "k": "He never performed Hajj",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:4404"
+  ]
  },
  {
   "h": "1aretz",
   "k": "He pays a dam and continues to Muzdalifah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "89iix7",
@@ -811,7 +1137,10 @@
  {
   "h": "1r6kjmm",
   "k": "He stands at Muzdalifah instead, which counts for Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "ztsmbw",
@@ -836,7 +1165,11 @@
  {
   "h": "1qy96nd",
   "k": "Hunting land game",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95-96",
+   "muslim:1218"
+  ]
  },
  {
   "h": "hjq0wr",
@@ -861,7 +1194,10 @@
  {
   "h": "1ynel1r",
   "k": "Ifrad pilgrims only, since they did no Umrah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "1h36bp6",
@@ -871,6 +1207,9 @@
  {
   "h": "u8ux24",
   "k": "Ihram→sa'i→tawaf→cut, then out of ihram until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691"
+  ]
  }
 ]

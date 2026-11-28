@@ -372,7 +372,10 @@
  {
   "h": "91bqug",
   "k": "The angel says: \"Amin, and for you the same.\"",
-  "c": ".x < .row-t < #dw-duaothers"
+  "c": ".x < .row-t < #dw-duaothers",
+  "refs": [
+   "muslim:2733"
+  ]
  },
  {
   "h": "k2lmlo",
@@ -405,7 +408,10 @@
  {
   "h": "5dqla2",
   "k": "The Haram at {1}am is an experience you will never forget.",
-  "c": ".x < .row-t < #dw-tahajjud"
+  "c": ".x < .row-t < #dw-tahajjud",
+  "refs": [
+   "bukhari:1145"
+  ]
  },
  {
   "h": "1mp0bpi",

@@ -17,7 +17,8 @@ const units = () => JSON.parse(fs.readFileSync(path.join(SRC, 'units.json'), 'ut
 // ── which reference a line carries ──
 const COLL = { 'Bukhari': 'bukhari', 'Muslim': 'muslim', 'Tirmidhi': 'tirmidhi', 'Abu Dawud': 'abudawud', 'Nasai': 'nasai', 'Ibn Majah': 'ibnmajah', 'Muwatta': 'malik', 'Ahmad': 'ahmad', 'Quran': 'quran' };
 function refsOf(u) {
-  if (!u.n) return []; const out = [];
+  const out = (u.sr || []).slice();   // the source field beside the line (a dua's meaning and its verse)
+  if (!u.n) return [...new Set(out)];
   u.k.replace(/(Bukhari|Muslim|Tirmidhi|Abu Dawud|Nasai|Ibn Majah|Muwatta|Ahmad|Quran) \{(\d+)\}/g, (a, c, i) => { const n = u.n[+i - 1]; if (n) out.push(COLL[c] + ':' + n); return a; });
   return [...new Set(out)];
 }

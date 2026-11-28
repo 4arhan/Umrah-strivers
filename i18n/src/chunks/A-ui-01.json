@@ -438,11 +438,6 @@
   "c": "#focusLive"
  },
  {
-  "h": "i08vkc",
-  "k": "Lap undefined of {1}",
-  "c": "#focusLive"
- },
- {
   "h": "1x9v8cm",
   "k": "Lap {1} of {2}",
   "c": "#focusLive"
@@ -502,7 +497,10 @@
  {
   "h": "1ljrm9g",
   "k": "The dua of Arafah",
-  "c": "#focusTitle"
+  "c": "#focusTitle",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "lbioiz",
@@ -821,11 +819,6 @@
  {
   "h": "kfejo6",
   "k": "The farewell tawaf is the last thing you do — after tawaf al-ifadah. If you did the ifadah without the counter, tick its step first; then the wada counter opens.",
-  "c": "#gSheetBody"
- },
- {
-  "h": "1ildaqk",
-  "k": "The stoning of the undefinedth is after midday (Dhuhr ≈ {1} in Mina, computed ±{2} min). Count anyway?",
   "c": "#gSheetBody"
  },
  {

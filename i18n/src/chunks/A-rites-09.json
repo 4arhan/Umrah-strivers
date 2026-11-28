@@ -120,57 +120,97 @@
  {
   "h": "7gak1g",
   "k": "Allah is the Greatest (three times). None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is able to do all things. We return, repenting, worshipping, travelling, praising our Lord. Allah fulfilled His promise, gave victory to His servant, and defeated the confederates alone. — Said on every rise of the road on the way home.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "tirmidhi:950"
+  ]
  },
  {
   "h": "pbye1h",
   "k": "Allah is the Greatest, Allah is the Greatest, there is no god but Allah; Allah is the Greatest, Allah is the Greatest, and to Allah belongs all praise. — After Fajr at Muzdalifah until the sky brightens, with your own duas; and after every prayer in the days of Mina.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "muslim:1218",
+   "quran:2:198"
+  ]
  },
  {
   "h": "10m96qz",
   "k": "Allah is the Greatest. — One pebble, one takbir, seven times at each jamarah.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "bukhari:1750",
+   "bukhari:1753"
+  ]
  },
  {
   "h": "lfc9o8",
   "k": "Glory to Him who has subjected this to us, and we could never have it by our efforts. Surely to our Lord we are returning.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "quran:43:13-14",
+   "muslim:1342"
+  ]
  },
  {
   "h": "1iudbwu",
   "k": "Here I am, O Allah, for Hajj. — A Tamattu' pilgrim says it from the hotel in Makkah on the morning of {1} Dhul Hijjah; an Ifrad pilgrim at the miqat.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1562"
+  ]
  },
  {
   "h": "1afxpah",
   "k": "Here I am, O Allah, for Umrah and Hajj. — One ihram for both; you stay in it until the {1}th.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "bukhari:1551",
+   "bukhari:1691",
+   "muslim:1232"
+  ]
  },
  {
   "h": "1xst67",
   "k": "None has the right to be worshipped but Allah alone, without partner. His is the dominion and His is the praise, and He is able to do all things. — \"The best of supplication is the supplication of the Day of Arafah, and the best of what I and the prophets before me have said is…\"",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "1wxwsqy",
   "k": "None has the right to be worshipped but Allah alone, without partner. His is the dominion and the praise, and He is able to do all things. None has the right to be worshipped but Allah alone; He fulfilled His promise, gave victory to His servant, and defeated the confederates alone. (Repeat {1}× with your own duas between.)",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1al8m0m",
   "k": "O Allah, I ask You of Your bounty.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "muslim:713"
+  ]
  },
  {
   "h": "1svb6hu",
   "k": "O Allah, open for me the gates of Your mercy.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "muslim:713"
+  ]
  },
  {
   "h": "ts2a8n",
   "k": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
-  "c": ".tr < .dua < .duacard"
+  "c": ".tr < .dua < .duacard",
+  "refs": [
+   "quran:2:201",
+   "abudawud:1892"
+  ]
  },
  {
   "h": "62ck6n",
@@ -213,7 +253,10 @@
  {
   "h": "ywbi1m",
   "k": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise, favour and sovereignty are Yours. You have no partner.",
-  "c": ".tr < .dua < .stp-t"
+  "c": ".tr < .dua < .stp-t",
+  "refs": [
+   "bukhari:1549"
+  ]
  },
  {
   "h": "1y9f4u9",
@@ -241,7 +284,10 @@
  {
   "h": "mdk3xe",
   "k": "O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness. (Reported from Ibn Abbas RA)",
-  "c": ".tr < .dua < .stp-t"
+  "c": ".tr < .dua < .stp-t",
+  "refs": [
+   "ibnmajah:3062"
+  ]
  },
  {
   "h": "1oq2avl",

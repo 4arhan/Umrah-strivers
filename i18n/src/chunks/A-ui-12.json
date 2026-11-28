@@ -456,11 +456,6 @@
   "c": ".src-l < .src-u < #src-abudawud-1973"
  },
  {
-  "h": "1t5ire8",
-  "k": "Hajj steps · The night of the {1}th in Mina",
-  "c": ".src-l < .src-u < #src-abudawud-1973"
- },
- {
   "h": "141bmsh",
   "k": "Umrah steps · Women: trim a fingertip's length",
   "c": ".src-l < .src-u < #src-abudawud-1984"
@@ -864,7 +859,12 @@
   "h": "1o5f706",
   "k": "How big should the pebbles be?",
   "c": ".src-l < .src-u < #src-muslim-1299",
-  "part_of": "Pebble problems · How big should the pebbles be?"
+  "part_of": "Pebble problems · How big should the pebbles be?",
+  "refs": [
+   "nasai:3057",
+   "ibnmajah:3029",
+   "muslim:1299"
+  ]
  },
  {
   "h": "1hmuuid",

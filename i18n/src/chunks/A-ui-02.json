@@ -257,12 +257,20 @@
  {
   "h": "wn76bd",
   "k": "Ifrad",
-  "c": "#hajjTypeSeg"
+  "c": "#hajjTypeSeg",
+  "refs": [
+   "bukhari:1691",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "nlkws4",
   "k": "Qiran",
-  "c": "#hajjTypeSeg"
+  "c": "#hajjTypeSeg",
+  "refs": [
+   "bukhari:1691",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "1vogzwi",
@@ -392,7 +400,10 @@
  {
   "h": "1rahdlj",
   "k": "Madinah",
-  "c": "#hsegMd"
+  "c": "#hsegMd",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1vs96l4",
@@ -629,17 +640,23 @@
  {
   "h": "12w3yr",
   "k": "A haircut!",
-  "c": "#kqo-0"
+  "c": "KIDSQ.o"
  },
  {
   "h": "1dwiiwz",
   "k": "Get a haircut!",
-  "c": "#kqo-0"
+  "c": "KIDSQ.o",
+  "refs": [
+   "muslim:1305"
+  ]
  },
  {
   "h": "c5ri3t",
   "k": "Prophet Ibrahim",
-  "c": "#kqo-0"
+  "c": "#kqo-0",
+  "refs": [
+   "quran:22:26-27"
+  ]
  },
  {
   "h": "1gdy5o2",
@@ -649,7 +666,7 @@
  {
   "h": "1bkkvvm",
   "k": "A big cake",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o"
  },
  {
   "h": "1wkts5s",
@@ -659,22 +676,34 @@
  {
   "h": "exbbsc",
   "k": "Go swimming",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o",
+  "refs": [
+   "muslim:1305"
+  ]
  },
  {
   "h": "13vjwzl",
   "k": "Jeddah",
-  "c": "#kqo-1"
+  "c": "KIDSQ.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "181azep",
   "k": "Prophet Yunus",
-  "c": "#kqo-1"
+  "c": "#kqo-1",
+  "refs": [
+   "quran:22:26-27"
+  ]
  },
  {
   "h": "1hpuumx",
   "k": "Uhud",
-  "c": "#kqo-1"
+  "c": "#kqo-1",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "16ih0hf",
@@ -684,27 +713,36 @@
  {
   "h": "ws43l1",
   "k": "Fireworks",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "16icgia",
   "k": "Prophet Isa",
-  "c": "#kqo-2"
+  "c": "#kqo-2",
+  "refs": [
+   "quran:22:26-27"
+  ]
  },
  {
   "h": "1ohhkpa",
   "k": "Riyadh",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "64g1uh",
   "k": "Sleep all day",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o",
+  "refs": [
+   "muslim:1305"
+  ]
  },
  {
   "h": "1790b41",
   "k": "Taif",
-  "c": "#kqo-2"
+  "c": "#kqo-2",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "1b61xuh",

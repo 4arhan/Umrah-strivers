@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "15votgn", "what": "On the excused-day sheet, 'continue and still count' (they still count in Daily, as the toast 'everything else still counts' says) was «كلها مستمرة، وأجرها محسوب», 'their reward is counted'. That is a claim about reward the English does not make. Now «كلها مستمرة، وتبقى محسوبة»."},
+  {"h": "nmft0q", "what": "'Mark it done' (the Umrah, from the heading «أديت عمرتك من قبل؟») was «ضع عليه», a masculine pronoun with no antecedent. Now «ضع عليها». Also 'the counter opens on Nafl' was «النافلة», which on its own reads as a voluntary prayer. The counter button is 'Nafl tawaf', so it now reads «طواف النافلة»."},
+  {"h": "emhp3w", "what": "'It is listed as \"recorded on arrival\" … the app did not see it … its keepsake card' refers to the Umrah, but every word that agrees with it was masculine: «يظهر … «مسجل عند الوصول» … لم يشهده … له … بطاقته». Now feminine: «تظهر بعبارة «مسجلة عند الوصول»: لم يشهدها التطبيق، فليس لها … وبطاقتها التذكارية تعرض». «تعرض» replaces «تظهر», which could be read as 'appears' as well as 'shows'."},
+  {"h": "1ildaqk", "what": "'Count anyway?' was «هل تعد رغم ذلك؟», which without vowels can be read as «هل تَعِدُ» ('do you promise'). Now «هل تعدّ رغم ذلك؟»."},
+  {"h": "1o221ii", "what": "The rami 'Delegated' switch «وكلت غيري» could be misread. A shadda now gives «وكّلت غيري» ('I appointed someone else'). This matches the fix to the same verb in A-rites-01."}
+ ],
+ "source_issues": [
+  {"h": "fezy8r", "ref": "tirmidhi:960", "issue": "The English quotes the hadith and goes on 'it needs wudu. Sa'i does not.' The cited text says only «الطَّوَافُ حَوْلَ الْبَيْتِ مِثْلُ الصَّلاَةِ إِلاَّ أَنَّكُمْ تَتَكَلَّمُونَ فِيهِ». It has no word for wudu or purity and says nothing about sa'i. The need for wudu is the scholars' inference from 'like salah' (the majority make it a condition, the Hanafis count it wajib). Tirmidhi also notes «وَقَدْ رُوِي هَذَا الْحَدِيثُ … عَنِ ابْنِ عَبَّاسٍ مَوْقُوفًا … وَلاَ نَعْرِفُهُ مَرْفُوعًا إِلاَّ مِنْ حَدِيثِ عَطَاءِ بْنِ السَّائِبِ». The ruling is sound. The line should still present it as drawn from the hadith, not stated in it. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "m7jb4t", "what": "'<1>Miqah</1> · v' is followed in the page by <span id=verLbl> with the version number and no space, and the pack refuses a trailing space. So «الإصدار» touches the number («الإصدار6.11.0»). Not fixable in the translation: the app needs a space before verLbl, or the label and number in one unit."},
+  {"h": "1wewy2y", "what": "The countdown unit 'days' (#cdU) sits under a separate number and cannot take plural forms. «أيام» is correct only for 3 to 10. Arabic needs «يومان» for 2, «يومًا» for 11 to 99 and «يوم» for 100 and up. A departure countdown usually shows 11 or more. The fix is in the app: send the number and unit as one line with {1} so the plural forms apply. 'day' (1rciku5) is fine."},
+  {"h": "emhp3w", "what": "The quoted label «مسجلة عند الوصول» and the path segment «بعد الرحلة» (More▶After) must match how the journeys-list label 'recorded on arrival' and the More 'After' segment (1akqxyh) are translated in their own batches. Neither is in this batch."}
+ ]
+}

@@ -156,7 +156,12 @@
   "h": "18lxnt0",
   "k": "Intention for Qiran (at the miqat)",
   "c": ".lnk < .src-u < #src-bukhari-1551",
-  "part_of": "Duas · Intention for Qiran (at the miqat)"
+  "part_of": "Duas · Intention for Qiran (at the miqat)",
+  "refs": [
+   "bukhari:1551",
+   "bukhari:1691",
+   "muslim:1232"
+  ]
  },
  {
   "h": "1em8cub",
@@ -177,13 +182,21 @@
   "h": "1e6hseo",
   "k": "Ifrad — at the miqat)",
   "c": ".lnk < .src-u < #src-bukhari-1562",
-  "part_of": "Duas · Intention for Hajj (Tamattu' — on the {1}th · Ifrad — at the miqat)"
+  "part_of": "Duas · Intention for Hajj (Tamattu' — on the {1}th · Ifrad — at the miqat)",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1562"
+  ]
  },
  {
   "h": "1ww67ff",
   "k": "Intention for Hajj (Tamattu' — on the {1}th",
   "c": ".lnk < .src-u < #src-bukhari-1562",
-  "part_of": "Duas · Intention for Hajj (Tamattu' — on the {1}th · Ifrad — at the miqat)"
+  "part_of": "Duas · Intention for Hajj (Tamattu' — on the {1}th · Ifrad — at the miqat)",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1562"
+  ]
  },
  {
   "h": "nyv6d5",

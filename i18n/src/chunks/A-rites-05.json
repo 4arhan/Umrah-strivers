@@ -281,7 +281,11 @@
   "h": "60adwa",
   "k": "Yawm an-Nahr",
   "c": "#walkHd",
-  "part_of": "{1} Dhul Hijjah · Yawm an-Nahr · step {2} of {3}"
+  "part_of": "{1} Dhul Hijjah · Yawm an-Nahr · step {2} of {3}",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1765"
+  ]
  },
  {
   "h": "yiv5j6",

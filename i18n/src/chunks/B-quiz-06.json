@@ -2,27 +2,45 @@
  {
   "h": "hw8zcq",
   "k": "Ihram→tawaf→sa'i, then in ihram until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691"
+  ]
  },
  {
   "h": "1te6ewa",
   "k": "Ihram→tawaf→sa'i→cut, then out of ihram until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691"
+  ]
  },
  {
   "h": "1pha1iy",
   "k": "In {1} AH",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:4404"
+  ]
  },
  {
   "h": "1hckfuu",
   "k": "In {1} AH — the Farewell Hajj",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:4404"
+  ]
  },
  {
   "h": "o9fcax",
   "k": "In {1} AH, right after the Conquest",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:4404"
+  ]
  },
  {
   "h": "1y20ekw",
@@ -32,7 +50,10 @@
  {
   "h": "1b5y2on",
   "k": "Is still in the ihram from the miqat, and sets out for Mina",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562"
+  ]
  },
  {
   "h": "1d2j1ht",
@@ -47,7 +68,11 @@
  {
   "h": "1rps9pj",
   "k": "It runs on until the stoning on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:919",
+   "bukhari:1685"
+  ]
  },
  {
   "h": "v4rchf",
@@ -62,7 +87,11 @@
  {
   "h": "1u17ros",
   "k": "Jamrat al-Aqabah only",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1750"
+  ]
  },
  {
   "h": "7wqgj4",
@@ -72,27 +101,44 @@
  {
   "h": "jb51p4",
   "k": "Joins Umrah and Hajj in one ihram and stays in it until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "muslim:1211"
+  ]
  },
  {
   "h": "9uczoj",
   "k": "Keep it on, since the harm is already done",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1536",
+   "quran:2:286"
+  ]
  },
  {
   "h": "izq4el",
   "k": "La ilaha illallah wahdahu la sharika lah, lahul-mulk wa lahul-hamd, wa huwa 'ala kulli shay'in qadir",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "14lkm6q",
   "k": "Labbayk 'Umratan wa Hajjan",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1232"
+  ]
  },
  {
   "h": "10fyq3a",
   "k": "Labbayk 'an Shubrumah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1232"
+  ]
  },
  {
   "h": "yufpox",
@@ -102,47 +148,79 @@
  {
   "h": "1dgliid",
   "k": "Leave ihram and enter it again at the miqat",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1536",
+   "quran:2:286"
+  ]
  },
  {
   "h": "xe5drs",
   "k": "Leave the hair untouched and leave ihram anyway",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691",
+   "muslim:1218"
+  ]
  },
  {
   "h": "105jpbz",
   "k": "Leave the tawaf until next year's Hajj",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:960"
+  ]
  },
  {
   "h": "do2exl",
   "k": "Leaves ihram for the day and re-enters it at Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562"
+  ]
  },
  {
   "h": "ssyid4",
   "k": "Leaves ihram on arrival and enters it again on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562",
+   "bukhari:1615"
+  ]
  },
  {
   "h": "ld7g0m",
   "k": "Leaving Muzdalifah during the night",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1607"
+  ]
  },
  {
   "h": "c2q0y4",
   "k": "Leaving ihram and entering it again at the miqat",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95"
+  ]
  },
  {
   "h": "1qiejj2",
   "k": "Let each tribe keep its own place of standing",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:4520",
+   "quran:2:199"
+  ]
  },
  {
   "h": "102mdvi",
   "k": "Losing a pebble before throwing it",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:197"
+  ]
  },
  {
   "h": "nhvhep",
@@ -152,7 +230,10 @@
  {
   "h": "1nxew13",
   "k": "Makes a fresh ihram and intention at the hotel",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1562"
+  ]
  },
  {
   "h": "1gjvxno",
@@ -162,12 +243,19 @@
  {
   "h": "o6c2x3",
   "k": "Marital intimacy",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1754",
+   "bukhari:1539"
+  ]
  },
  {
   "h": "1wvoos6",
   "k": "Marital intimacy before the first release",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:197"
+  ]
  },
  {
   "h": "1uvz26s",
@@ -177,7 +265,11 @@
  {
   "h": "13tvusi",
   "k": "Masjid Aisha at Tan'eem, outside the Haram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1526",
+   "muslim:1218"
+  ]
  },
  {
   "h": "1kcq7vk",
@@ -207,27 +299,46 @@
  {
   "h": "1fu20bx",
   "k": "Never — the sa'i of their Umrah covered it",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1572"
+  ]
  },
  {
   "h": "1sszt9s",
   "k": "No one — not even his own household",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1745",
+   "abudawud:1975"
+  ]
  },
  {
   "h": "1awxfzr",
   "k": "No — he drank milk in front of the people",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1988",
+   "bukhari:1989"
+  ]
  },
  {
   "h": "129bpds",
   "k": "No — pebbles picked up elsewhere count too; his were picked on the morning of the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "nasai:3057",
+   "muslim:1282"
+  ]
  },
  {
   "h": "zdp9i7",
   "k": "No — the time for the standing ended at sunset",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "g0qhcb",
@@ -237,12 +348,19 @@
  {
   "h": "3woq0n",
   "k": "Nobody — the sacrifice on Eid is optional",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "lmshx2",
   "k": "Normal clothes",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1754",
+   "bukhari:1539"
+  ]
  },
  {
   "h": "dvbuhk",
@@ -257,17 +375,27 @@
  {
   "h": "1xcfnmy",
   "k": "Nothing but Paradise",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1773",
+   "muslim:1349"
+  ]
  },
  {
   "h": "av8loy",
   "k": "Nothing is owed, since Arafah is a sunnah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "1ftbms7",
   "k": "Nothing required",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1984"
+  ]
  },
  {
   "h": "o5yl12",
@@ -277,12 +405,18 @@
  {
   "h": "1plil2i",
   "k": "Nothing the first time, and a sheep the second",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95"
+  ]
  },
  {
   "h": "rwftvv",
   "k": "Nothing — the hady falls away completely",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "ta6qyh",
@@ -297,27 +431,47 @@
  {
   "h": "1wjagse",
   "k": "Nothing, since an illness excuses it",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1814",
+   "quran:2:196"
+  ]
  },
  {
   "h": "kz0fpq",
   "k": "Offer whatever hady is easy, then leave ihram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196",
+   "bukhari:1809"
+  ]
  },
  {
   "h": "12cv8ht",
   "k": "On Laylat al-Qadr, in the cave of Hira",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:45",
+   "quran:5:3"
+  ]
  },
  {
   "h": "1u18c5e",
   "k": "On beginning tawaf, as in Umrah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1685",
+   "muslim:1282"
+  ]
  },
  {
   "h": "1d7tosb",
   "k": "On first seeing the buildings of Makkah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:919",
+   "bukhari:1685"
+  ]
  },
  {
   "h": "hwww0",
@@ -332,42 +486,74 @@
  {
   "h": "1qmuus6",
   "k": "On stoning Jamrat al-Aqabah on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1685",
+   "muslim:1282"
+  ]
  },
  {
   "h": "13p1wcu",
   "k": "On the day of Arafah, during the Farewell Hajj",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:45",
+   "quran:5:3"
+  ]
  },
  {
   "h": "1i478uz",
   "k": "On the day of the Conquest of Makkah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:45",
+   "quran:5:3"
+  ]
  },
  {
   "h": "b4goi0",
   "k": "On the morning after the battle of Badr",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:45",
+   "quran:5:3"
+  ]
  },
  {
   "h": "1b9xxuv",
   "k": "On the road, each at its time, before arriving",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "muslim:1288",
+   "bukhari:1673"
+  ]
  },
  {
   "h": "17lmpqb",
   "k": "On the {1}th of Dhul Hijjah, from Mina",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524"
+  ]
  },
  {
   "h": "1dokd0r",
   "k": "Once in a lifetime",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1337",
+   "quran:3:97"
+  ]
  },
  {
   "h": "1i927xx",
   "k": "Once only, at the miqat, and then not again",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1814",
+   "tirmidhi:829"
+  ]
  },
  {
   "h": "7ym8b3",
@@ -377,7 +563,12 @@
  {
   "h": "1sjubed",
   "k": "One more stoning of Aqabah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:125",
+   "bukhari:1691",
+   "bukhari:1764"
+  ]
  },
  {
   "h": "15d7432",
@@ -387,7 +578,11 @@
  {
   "h": "jphyb7",
   "k": "Only back home, after the Hajj is over",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1937"
+  ]
  },
  {
   "h": "nth4qc",
@@ -412,52 +607,89 @@
  {
   "h": "19gbv3q",
   "k": "Only if he stays at Arafah until noon on the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "jep3of",
   "k": "Only in congregation, led by the group leader",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1814",
+   "tirmidhi:829"
+  ]
  },
  {
   "h": "jcc3d5",
   "k": "Only in the courtyard beside the Kaaba",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1937"
+  ]
  },
  {
   "h": "13v4v5h",
   "k": "Only on the plain of Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "abudawud:1937"
+  ]
  },
  {
   "h": "1vznyfl",
   "k": "Only once he has paid a dam for arriving late",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "19iu01i",
   "k": "Only pebbles carried from Arafah count",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "nasai:3057",
+   "muslim:1282"
+  ]
  },
  {
   "h": "1ko3xua",
   "k": "Only the elderly and the sick of his family",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1745",
+   "abudawud:1975"
+  ]
  },
  {
   "h": "1uamcfz",
   "k": "Only {P1} that night, and {P2} at {P3} time",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "muslim:1288",
+   "bukhari:1673"
+  ]
  },
  {
   "h": "1srl1d1",
   "k": "Owe a dam for doing it so early",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1215"
+  ]
  },
  {
   "h": "1vcgrfg",
   "k": "Pay for two sacrifices on the next trip",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "hz2mv4",
@@ -472,7 +704,12 @@
  {
   "h": "1xuily1",
   "k": "Prayed Dhuhr, Asr, Maghrib, Isha and Fajr there, each in its own time",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1653",
+   "bukhari:1655"
+  ]
  },
  {
   "h": "5ktg76",
@@ -497,7 +734,11 @@
  {
   "h": "1wqmo2m",
   "k": "Qarn al-Manazil (As-Sayl)",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1524",
+   "muslim:1218"
+  ]
  },
  {
   "h": "5ib7ta",
@@ -517,7 +758,10 @@
  {
   "h": "1d3dl42",
   "k": "Renew the wudu and return to the tawaf",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:960"
+  ]
  },
  {
   "h": "1qvh5uv",
@@ -527,22 +771,37 @@
  {
   "h": "me2f34",
   "k": "Repeat it, since the first came before Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1215"
+  ]
  },
  {
   "h": "nf07r6",
   "k": "Repeating the whole Hajj the following year",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1814",
+   "quran:2:196"
+  ]
  },
  {
   "h": "jxdck6",
   "k": "Sacrifice→tawaf→stoning→shave",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218"
+  ]
  },
  {
   "h": "18gbik5",
   "k": "Sacrificing a camel in the Haram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1814",
+   "quran:2:196"
+  ]
  },
  {
   "h": "edatg6",
@@ -557,7 +816,10 @@
  {
   "h": "6vh89b",
   "k": "Sandals that leave the ankles uncovered",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1542"
+  ]
  },
  {
   "h": "1otzqn2",
@@ -567,17 +829,28 @@
  {
   "h": "1axmrne",
   "k": "Shave completely and stay in ihram until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691",
+   "muslim:1218"
+  ]
  },
  {
   "h": "8qm50n",
   "k": "Shave her head",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1984"
+  ]
  },
  {
   "h": "1cyip0a",
   "k": "Shave→stoning→tawaf→sacrifice",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218"
+  ]
  },
  {
   "h": "up3zko",
@@ -587,12 +860,20 @@
  {
   "h": "1liurj9",
   "k": "Silently, in the heart only, so as not to show off",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "abudawud:1814",
+   "tirmidhi:829"
+  ]
  },
  {
   "h": "1o6e68n",
   "k": "Sitting in the shade of a tent",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:5:95-96",
+   "muslim:1218"
+  ]
  },
  {
   "h": "xfx9fn",
@@ -602,67 +883,113 @@
  {
   "h": "aimctn",
   "k": "Skip the stoning with nothing owed",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:64:16",
+   "ibnmajah:3038"
+  ]
  },
  {
   "h": "15foala",
   "k": "Skipping tawaf al-ifadah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1681",
+   "bukhari:1607"
+  ]
  },
  {
   "h": "77jfuz",
   "k": "Small (nearest Masjid al-Khayf)→middle→Aqabah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1751",
+   "bukhari:1753"
+  ]
  },
  {
   "h": "1tu9x2r",
   "k": "Spending the {1}th and the night before Arafah in Mina",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "u3blwv",
   "k": "Stand in Mina, closer to the House",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:4520",
+   "quran:2:199"
+  ]
  },
  {
   "h": "17q69yf",
   "k": "Standing at Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1cby5qz",
   "k": "Stay at Muzdalifah, as Quraysh had always done",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:4520",
+   "quran:2:199"
+  ]
  },
  {
   "h": "ukd75t",
   "k": "Stay in ihram until the following year",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196",
+   "bukhari:1809"
+  ]
  },
  {
   "h": "1sqk1yg",
   "k": "Stoning the jamarat",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:22:29"
+  ]
  },
  {
   "h": "71aned",
   "k": "Stoning the jamarat on the days of tashreeq",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "1w4iysx",
   "k": "Stoning→sacrifice→shave→tawaf al-ifadah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218"
+  ]
  },
  {
   "h": "hgi487",
   "k": "Straight after praying {P1} and {P2}",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218"
+  ]
  },
  {
   "h": "qqld4s",
   "k": "Subhan Allah wa bihamdihi, subhan Allah al-'Azim",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:3585"
+  ]
  },
  {
   "h": "17srh7z",
@@ -677,7 +1004,11 @@
  {
   "h": "1nrq7zw",
   "k": "Take it off at once, carry on, then ask about any fidyah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1536",
+   "quran:2:286"
+  ]
  },
  {
   "h": "1gq5gdp",
@@ -687,32 +1018,54 @@
  {
   "h": "1em4hzv",
   "k": "Tamattu' and Qiran pilgrims whose family is not present at al-Masjid al-Haram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:196"
+  ]
  },
  {
   "h": "1szt1nv",
   "k": "Tawaf al-ifadah, the pillar of the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1327",
+   "bukhari:1755"
+  ]
  },
  {
   "h": "55mziw",
   "k": "Tawaf al-qudum, the tawaf of arrival",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1327",
+   "bukhari:1755"
+  ]
  },
  {
   "h": "5jfj79",
   "k": "Tawaf al-wada, the farewell tawaf",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1327",
+   "bukhari:1755"
+  ]
  },
  {
   "h": "1p1f1x6",
   "k": "Tawaf→ihram→sa'i→cut, then out of ihram until the {1}th",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "bukhari:1691"
+  ]
  },
  {
   "h": "1xfrkiu",
   "k": "Tawaf→stoning→sacrifice→shave",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218"
+  ]
  },
  {
   "h": "181zetq",
@@ -727,7 +1080,10 @@
  {
   "h": "c6u07r",
   "k": "The Hajj is missed: he leaves ihram by an Umrah and repeats Hajj later",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:889"
+  ]
  },
  {
   "h": "2n9uhb",
@@ -787,7 +1143,10 @@
  {
   "h": "19h2qpc",
   "k": "The day of Arafah",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1348"
+  ]
  },
  {
   "h": "1kr5ry5",
@@ -802,7 +1161,10 @@
  {
   "h": "natwx3",
   "k": "The farewell tawaf",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:22:29"
+  ]
  },
  {
   "h": "11qdspx",
@@ -817,12 +1179,20 @@
  {
   "h": "xp743m",
   "k": "The first of Muharram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1348"
+  ]
  },
  {
   "h": "1p6j14w",
   "k": "The first ten days of Muharram",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:757",
+   "abudawud:2438",
+   "bukhari:969"
+  ]
  },
  {
   "h": "1cpzer4",
@@ -837,16 +1207,29 @@
  {
   "h": "5atnl",
   "k": "The mataf",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "quran:2:198",
+   "muslim:1218"
+  ]
  },
  {
   "h": "p35gh2",
   "k": "The middle of Sha'ban",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "tirmidhi:757",
+   "abudawud:2438",
+   "bukhari:969"
+  ]
  },
  {
   "h": "11ad571",
   "k": "The middle one only",
-  "c": "QUIZ_LEVELS.o"
+  "c": "QUIZ_LEVELS.o",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1750"
+  ]
  }
 ]

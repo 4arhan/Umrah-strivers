@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "1b6gku2", "what": "'Delegate to someone who has stoned for themselves' was written «وكل من رمى عن نفسه (يجوز…)», which without vowels reads as «وكُلُّ من رمى عن نفسه» ('and everyone who has stoned for himself …'), so the instruction to appoint a deputy is lost. Now «اتخذ وكيلًا ممن رمى عن نفسه»."},
+  {"h": "188wgbm", "what": "'Unable? Delegate' was «لا تستطيع؟ وكل غيرك», which reads as «وكُلُّ غيرك» ('and everyone other than you'). Now «اتخذ وكيلًا»."},
+  {"h": "1ojd89t", "what": "Same misreading of «وكل من رمى عن نفسه ليرمي عنك» ('and everyone who stoned …'), now «اتخذ وكيلًا ممن رمى عن نفسه يرمي عنك حصياتك السبع». Also 'at the latest, tomorrow' was «غدًا على الأكثر» right after «(عند أكثر العلماء…)», where it can be read as 'according to most'. Now «غدًا على أبعد تقدير»."},
+  {"h": "sfqxhi", "what": "'see the night of the 10th' (the Mina night that follows the 10th, step h10night) was «انظر ليلة {1}». An Arabic reader takes ليلة العاشر as the night before the 10th, the Muzdalifah night, which has a different ruling. Now «انظر المبيت بمنى بعد يوم {1}». Also 'For this night alone the schools differ' now reads «في ترك هذه الليلة وحدها», so it no longer says the schools differ about this night only."},
+  {"h": "15bdee1", "what": "'Forgot to arrange it?' (the hady) was «نسيت ترتيب الهدي؟». In a fiqh text ترتيب means the sequence of the rites, so the line read as 'forgot the order of the hady'. Now «نسيت أن ترتب لذبح الهدي؟»."}
+ ],
+ "source_issues": [
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "The English says many contemporary scholars 'excuse all forgetting (Bukhari 1536)'. The cited hadith is about a man who did not know the ruling: «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ» … «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». It says nothing about forgetting and does not mention fidyah. Excusing the ignorant is inferred from the fact that no fidyah was ordered. Excusing the forgetful is an analogy, not the text."},
+  {"h": "fj65oi", "ref": "bukhari:1536", "issue": "The English says 'nothing is owed for forgetting or not knowing (Bukhari 1536)'. The hadith supports at most the 'not knowing' part, by the absence of any fidyah after «اغْسِلِ الطِّيبَ … وَانْزِعْ عَنْكَ الْجُبَّةَ». Forgetting does not appear in the text."}
+ ],
+ "unsure": [
+  {"h": "1bzb61g", "what": "The night numbers in the 'Still unticked' list (also kquf8w, 1ojuc64, 1atz69x, 11ahana, 1okqy0f) follow the term sheet: 'the night of the {n}th' = «ليلة {n}». But the English mixes two ways of counting nights. In hajjUnticked, 'the night of the 10th in Mina' (h10night) and 'the night of the 11th' (h11night) are the nights after those days, while 'the night of the 13th' (h13night) is the night before the 13th, and the quiz uses 'At Muzdalifah, on the night of the 10th'. In Arabic, ليلة {n} always means the night before day n. So «ليلة 10 في منى» reads as the Muzdalifah night, and «ليلة 11» reads as the night h10night means. Because numbers are placeholders, no single Arabic wording is right for both {n}=11 (h11night) and {n}=13 (h13night). The fix belongs in the English labels (for example 'the night after the 10th in Mina' or Islamic numbering throughout), or in a term-sheet decision. I left these lines as the term sheet says."},
+  {"h": "kquf8w", "what": "Same night-numbering problem as 1bzb61g: «ليلة {1} في منى» with {1}=10 reads as the Muzdalifah night to an Arabic reader."},
+  {"h": "1ojuc64", "what": "Same night-numbering problem as 1bzb61g."},
+  {"h": "1atz69x", "what": "Same night-numbering problem as 1bzb61g."},
+  {"h": "11ahana", "what": "Same night-numbering problem as 1bzb61g."},
+  {"h": "1okqy0f", "what": "Same night-numbering problem as 1bzb61g."}
+ ]
+}

@@ -501,7 +501,10 @@
   "h": "1sq6g3x",
   "k": "Tahajjud in the Haram",
   "c": ".it-t < #it-6",
-  "part_of": "Tahajjud in the Haram · dua list at the Multazam · shopping"
+  "part_of": "Tahajjud in the Haram · dua list at the Multazam · shopping",
+  "refs": [
+   "bukhari:1145"
+  ]
  },
  {
   "h": "oy3rym",
@@ -709,12 +712,22 @@
  {
   "h": "1srhnaa",
   "k": "Mina",
-  "c": ".pl-link < .it-t < #it-2"
+  "c": ".pl-link < .it-t < #it-2",
+  "refs": [
+   "muslim:1218",
+   "tirmidhi:889",
+   "quran:2:198"
+  ]
  },
  {
   "h": "dsbpj6",
   "k": "Muzdalifah",
-  "c": ".pl-link < .it-t < #it-2"
+  "c": ".pl-link < .it-t < #it-2",
+  "refs": [
+   "tirmidhi:889",
+   "quran:2:198",
+   "muslim:1218"
+  ]
  },
  {
   "h": "1bynxhx",
@@ -724,12 +737,20 @@
  {
   "h": "d5vcrn",
   "k": "Ji'ranah",
-  "c": ".pl-link < .it-t < #it-3"
+  "c": ".pl-link < .it-t < #it-3",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1784"
+  ]
  },
  {
   "h": "1pnv666",
   "k": "Tan'eem",
-  "c": ".pl-link < .it-t < #it-3"
+  "c": ".pl-link < .it-t < #it-3",
+  "refs": [
+   "bukhari:1556",
+   "bukhari:1784"
+  ]
  },
  {
   "h": "k3r95d",
@@ -802,7 +823,10 @@
  {
   "h": "15mvt8a",
   "k": "Made dua for family & the ummah",
-  "c": ".rl < .row-t < #dw-duaothers"
+  "c": ".rl < .row-t < #dw-duaothers",
+  "refs": [
+   "muslim:2733"
+  ]
  },
  {
   "h": "59uhms",
@@ -817,7 +841,10 @@
  {
   "h": "xk8axb",
   "k": "{P1} in congregation",
-  "c": ".rl < .row-t < #dw-fajr"
+  "c": ".rl < .row-t < #dw-fajr",
+  "refs": [
+   "muslim:656"
+  ]
  },
  {
   "h": "dqj3dl",
