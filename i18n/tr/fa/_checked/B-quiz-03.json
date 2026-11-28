@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "irs71x", "what": "«نزدیک‌ترین دو صحابی او و جانشینانش» could be read as two companions plus a separate group of successors, which clashes with 'all three'. «بر هر سه … سلام دهید» is also not idiomatic. Now: «دو صحابی که از همه به او نزدیک‌تر بودند و جانشینانش شدند — با آرامش به هر سه سلام کنید.»"},
+  {"h": "mf218e", "what": "'near where baby Isma'il lay' was «جایی که اسماعیل شیرخوار خوابیده بود», which reads as 'was asleep'. The narration has the thirsty baby writhing (يَتَلَوَّى / يَتَلَبَّطُ), only placed there (وَضَعَهُمَا … فَوْقَ زَمْزَمَ). Now «نزدیک جایی که اسماعیل شیرخوار بود»."},
+  {"h": "klpo93", "what": "'intimacy waits for tawaf al-ifadah' was calqued as «رابطهٔ زناشویی تا طواف افاضه منتظر می‌ماند» (intimacy itself 'waits'). Now «… تا طواف افاضه جایز نمی‌شود», which matches the clause before it («دوباره جایز می‌شود») and keeps the meaning."},
+  {"h": "w0eli7", "what": "'Ordinary modest dress applies' was «همان پوشش پوشیدهٔ معمول برقرار است» ('covered covering', tautological and machine-like). Now «همان پوشش معمول و باحجاب رعایت می‌شود.»"}
+ ],
+ "source_issues": [
+  {"h": "1rtikte", "ref": "bukhari:1190", "issue": "'exceeded only by Masjid al-Haram': the Arabic «خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ» only leaves al-Masjid al-Haram out of the comparison. It does not say that prayer there is worth more. That is the usual reading, but it comes from other narrations that the line does not cite."},
+  {"h": "1g76795", "ref": "bukhari:4083", "issue": "The cited hadith says only «هَذَا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ». Hamza (RA) and the seventy martyrs of Uhud resting at its foot are not in it."},
+  {"h": "z3qb1w", "ref": "bukhari:1778", "issue": "Anas says «أَرْبَعٌ» but this narration names only three: «عُمْرَةُ الْحُدَيْبِيَةِ … وَعُمْرَةٌ مِنَ الْعَامِ الْمُقْبِلِ … وَعُمْرَةُ الْجِعْرَانَةِ». 'The one with his Hajj' is not in it. The line's second number {2} is not listed in refs, so it could not be checked."},
+  {"h": "1fsal6v", "ref": "muslim:1305", "issue": "The line puts the whole sequence under 'Anas (RA):'. Anas's narration ends with the barber and the hair («ثُمَّ قَالَ لِلْحَلاَّقِ خُذْ … ثُمَّ جَعَلَ يُعْطِيهِ النَّاسَ»). 'Then rode to the House' is Jabir's, in Muslim 1218: «ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ»."},
+  {"h": "myyqkc", "ref": "bukhari:1556", "issue": "The quote 'performed another tawaf (between Safa and Marwah) after returning from Mina' reads in the Arabic «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» ('one tawaf'). Safa and Marwah are not named there: the bracket is the English translator's gloss inside a quotation, and the line itself notes that the reading is disputed. The second sa'i is explicit in the other cited hadith, bukhari:1572: «جِئْنَا فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ»."},
+  {"h": "okna68", "ref": "bukhari:1685", "issue": "The quote 'till he did the rami of Jamrat al-Aqabah' reads in the Arabic «لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ» ('the Jamrah'). 'Al-Aqabah' is a gloss inside the quotation. The meaning is not in doubt, since only one jamrah is stoned on the Day of Nahr."},
+  {"h": "1u47lob", "ref": "bukhari:1685", "issue": "Same quote as okna68: the Arabic has «حَتَّى رَمَى الْجَمْرَةَ», and Muslim 1282 also has «حَتَّى رَمَى الْجَمْرَةَ». 'Jamrat al-Aqabah' is a gloss inside the quotation marks."},
+  {"h": "1q0hm66", "ref": "bukhari:1536", "issue": "'A man in a perfumed cloak': in this narration the man himself is perfumed («أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ»), and the cloak appears only in the command «اغْسِلِ الطِّيبَ الَّذِي بِكَ … وَانْزِعْ عَنْكَ الْجُبَّةَ». The text does not say the cloak was perfumed. Minor."},
+  {"h": "18890kg", "ref": "bukhari:5779", "issue": "The hadith says «سَبْعِ تَمَرَاتٍ عَجْوَةٍ». 'Of Madinah' is not in this narration. Minor."}
+ ],
+ "unsure": []
+}
