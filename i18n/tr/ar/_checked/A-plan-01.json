@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "lsdfjo",
+   "what": "A dash was left inside a sentence («أنت مُحرِم بالفعل — فاستمر في إحرامك»). The term sheet turns a dash inside a sentence into ، or :, so it is now «أنت مُحرِم بالفعل، فاستمر في إحرامك». The meaning did not change."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "15hro48",
+   "what": "'Ministry of Hajj & Umrah care' (the label beside 1966) is «رعاية وزارة الحج والعمرة». It is understandable but stiff, and could be read as 'under the ministry's patronage'. I could not confirm the official Arabic name of the 1966 line from the sources, so I left it. A native editor may prefer the name the ministry itself uses."
+  },
+  {
+   "h": "1muawom",
+   "what": "'Day {1} · today' becomes «اليوم {1} · اليوم», so the same word shows twice. It is correct, but a reader may take it for a duplicate. I left it because it matches 'Day {1}' (9vlzeu) and 'today' (ibe1mm)."
+  }
+ ]
+}

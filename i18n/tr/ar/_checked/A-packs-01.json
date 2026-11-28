@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "4q7kkc", "what": "'cramps' in the heat-exhaustion signs was «تشنجات». Alone, an Arabic reader takes this as convulsions or a seizure, which is a heatstroke sign and an emergency (A-packs-02 uses «نوبة تشنج» for the seizure). The line now says «تقلصات عضلية», which means muscle cramps. The same wording is still in A-packs-04."},
+  {"h": "vwa6ih", "what": "'Loosen or remove extra clothing' was «وخفف الملابس الزائدة أو انزعها» ('reduce the extra clothing or remove it'), so 'loosen' was lost and the two verbs said almost the same thing. It now says «وفك الملابس الزائدة أو انزعها». The same wording is still in A-packs-04."}
+ ],
+ "source_issues": [
+  {"h": "1ukykph", "ref": "muslim:1218", "issue": "The English quotes the Prophet ﷺ: \"I stood here, and all of Arafah is a place of standing\" (Muslim 1218). The Arabic text that refs gives for muslim:1218 is the long hadith of Jabir. It describes the standing («حَتَّى أَتَى الْمَوْقِفَ فَجَعَلَ بَطْنَ نَاقَتِهِ الْقَصْوَاءِ إِلَى الصَّخَرَاتِ ... فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ»), but the words «وَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ» are not in it. They come from a shorter narration that Muslim gives under the same number, and no text of that narration is in hadith.json. Because no Arabic text is available, the translation puts this as reported speech without quotation marks («وقال إنه وقف هنا وإن عرفة كلها موقف»). Its Arabic should be added to the sources. The first quotation, «الْحَجُّ عَرَفَةُ» (Tirmidhi 889), matches the refs text."},
+  {"h": "1s1d3co", "ref": "muslim:1218", "issue": "The English quotes \"I stood here, and all of Jam' (Muzdalifah) is a place of standing\" (Muslim 1218). The refs text (the long hadith of Jabir) only tells how he came to al-Mash'ar al-Haram and stayed standing there («حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ ... فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا»). The words «وَقَفْتُ هَا هُنَا وَجَمْعٌ كُلُّهَا مَوْقِفٌ» are not in it. They belong to a shorter narration under the same number, which hadith.json does not hold. The translation gives the quotation as reported speech without quotation marks, and that narration's text should be added."}
+ ],
+ "unsure": []
+}

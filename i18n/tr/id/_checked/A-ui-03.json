@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "17iqgsa",
+   "ref": "muslim:1350",
+   "issue": "The Arabic that refs stores for muslim:1350 is the variant narration (وَحَدَّثَنَاهُ سَعِيدُ بْنُ مَنْصُورٍ ... وَفِي حَدِيثِهِمْ جَمِيعًا «مَنْ حَجَّ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ»). It says 'whoever performs Hajj', not 'whoever comes to this House', and it stops before the clause 'returns as the day his mother bore him'. The English line matches the first narration under the same number (مَنْ أَتَى هَذَا الْبَيْتَ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ), and so does the English that refs gives. The stored Arabic should point at that narration; the English line does not need to change. The translation follows the English."
+  },
+  {
+   "h": "drloe2",
+   "ref": "bukhari:1773",
+   "issue": "The line adds '— minor sins; major sins need sincere tawbah' right after the citation. The Arabic does not limit what is expiated: الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا. Limiting it to minor sins is how most scholars read it, by analogy with texts such as مَا اجْتُنِبَتِ الْكَبَائِرُ (Muslim 233). It is an explanation and is outside the quotation marks, so this is a matter of precision, not a contradiction. The translation follows the English."
+  },
+  {
+   "h": "p1uj3u",
+   "ref": "bukhari:1782",
+   "issue": "This is a matter of precision. The words inside the quotation marks are a general command, 'Perform Umrah in Ramadan'. In the Arabic, the Prophet ﷺ speaks to one Ansari woman who had missed the Hajj: فَإِذَا كَانَ رَمَضَانُ اعْتَمِرِي فِيهِ فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ, where اعْتَمِرِي is feminine singular. The narrator adds أَوْ نَحْوًا مِمَّا قَالَ ('or words to that effect'). 'Equal to a Hajj' renders حَجَّةٌ, as the published English does ('in reward'). The substance is supported. The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

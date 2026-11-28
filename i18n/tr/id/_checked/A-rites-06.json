@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "b9beoo", "what": "The cross-reference to the heading \"Not sure how many you have thrown\" did not match that heading's Indonesian (A-ui-12: \"Tidak yakin berapa butir yang sudah Anda lontarkan\"), and \"yang sudah Anda lontar\" used the wrong verb form (lontar instead of lontarkan), so the pilgrim would not find the section it points to."},
+  {"h": "ez0q0m", "what": "\"Satu butir kerikil setiap kali\" for \"One pebble at a time\" read as a calque; changed to \"Satu per satu\", the wording used for the same instruction everywhere else (A-ui-13, A-rites-04, B-quiz-01)."},
+  {"h": "162nxub", "what": "\"Ibnu al-Qasim\" is a hybrid form; the Maliki jurist is Ibnul Qasim in Indonesian fiqh writing."},
+  {"h": "143x1hu", "what": "\"kerikil lebih\" (colloquial for extra) changed to standard \"kerikil tambahan\"."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "1s1tgmm", "what": "refs muslim:1299 shows the Arabic of a different sub-narration under that number (رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ), which says nothing about timing, while the published English shown is the timing narration. The line's claim (forenoon on the 10th, after the sun passed its height on later days) matches the timing narration of Muslim 1299 (رَمَى ... الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ), which I checked from memory, not from refs. The translation (pada waktu duha, setelah matahari tergelincir) fits that wording. The refs data for muslim:1299 should carry both narrations."}
+ ]
+}

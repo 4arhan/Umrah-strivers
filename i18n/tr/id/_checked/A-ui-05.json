@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "47m3a1",
+   "what": "'the Hajj stands' was given twice as \"haji tetap berlaku\". That can be read as 'the Hajj (obligation) still applies', meaning it must be done again, and it sits right beside the sentence about intimacy spoiling the Hajj so that it must be repeated. The English means the Hajj stays valid. Both are now \"haji tetap sah\" (term sheet: valid = sah; A-ui-10 already has \"Hajinya tetap sah\")."
+  },
+  {
+   "h": "nb4uix",
+   "what": "\"Imam Ahmad menyukai agar orang yang diwakili hadir jika mampu\" is not idiomatic: 'menyukai agar' is translationese. It is now \"Imam Ahmad menyukai kehadiran orang yang diwakili jika ia mampu\". The meaning is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic, the man himself was smeared with perfume (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ). He was told two things: wash the perfume off three times, and take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ). The text does not say the cloak was perfumed, and 'simply ... remove it' leaves out the washing. The line also cites the hadith for 'forgetting or not knowing'. The man did not know the ruling (كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), but forgetting is not in the text. 'Nothing is owed' rests on the fact that no fidyah is mentioned."
+  },
+  {
+   "h": "1c3cq37",
+   "ref": "bukhari:1736, muslim:1306",
+   "issue": "The English says the Prophet ﷺ was asked about 'every one of these': shaving before the sacrifice, stoning after shaving, and tawaf before stoning. The texts supplied name only two questions: حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ (shaved before slaughtering) and نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ (slaughtered before stoning). After that comes the general statement فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ. Shaving before stoning and tawaf (ifadah) before stoning are not asked in these texts; they are covered only by that general statement. The line has a second Bukhari number (1722 in data.js) with no refs entry, so it could not be checked; that narration may be where those cases come from. Also, Bukhari 1736 places the scene فِي حَجَّةِ الْوَدَاعِ ... يَوْمَئِذٍ and does not name the Day of Nahr."
+  },
+  {
+   "h": "zj6lqi",
+   "ref": "bukhari:1679, ibnmajah:3038",
+   "issue": "These are small points. (1) 'Asma stoned before Fajr': the text says فَارْتَحَلْنَا، وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا and قَدْ غَلَّسْنَا. So she stoned in the dark, before she prayed Subh. No hour is given, and 'before dawn' is the usual inference rather than the words. Her departure is tied to moonset (هَلْ غَابَ الْقَمَرُ ... فَارْتَحِلُوا), not to midnight, and the permission is given لِلظُّعُنِ (to the women). (2) Ibn Majah is cited for an unable adult appointing someone to stone, but the text is about children only: فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. Applying it to adults is an analogy, as the line's 'its meaning is accepted' suggests."
+  },
+  {
+   "h": "amudi9",
+   "ref": "ibnmajah:3038",
+   "issue": "The line cites the narration for delegating the stoning when 'you cannot physically go'. The Arabic only says it was done for children: وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ. The women were present, but nothing was done for them. Extending it to an unable adult is an analogy, not the text. The weak-chain remark fits the isnad (أَشْعَثَ عَنْ أَبِي الزُّبَيْرِ)."
+  },
+  {
+   "h": "dt2oo4",
+   "ref": "quran:2:196",
+   "issue": "This is a minor point. The bold quotation presented as the verse reads 'seven when you return home'. The Arabic is وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ ('when you return') and has no word for home. 'Home' is Saheeh International's bracketed gloss ([home]), and the Hanafis take the return to mean finishing the rites. The Indonesian quotes Kemenag (\"setelah kamu kembali\"), so it is not affected."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "dt2oo4",
+   "what": "'Many groups can also sponsor a voucher — ask.' is translated literally as \"menanggung biaya voucher\" (pay for a voucher). The English does not say what the voucher is for (presumably a hady voucher), or whether 'sponsor' means the group pays for it or only arranges it. If it means 'arrange', the Indonesian promises more than the app means."
+  }
+ ]
+}

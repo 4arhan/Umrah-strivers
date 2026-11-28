@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "11ukskg",
+   "what": "\"The Jamarat, drawn→\" was \"Jamarat dalam gambar→\"; the section this link opens is called \"Gambar Jamarat\" (B-places-01 1xk6auq), so the link now uses the same name: \"Gambar Jamarat→\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

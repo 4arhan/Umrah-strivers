@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1atn0hw",
+   "what": "'it does not end at the arrival tawaf as it does in an Umrah' was rendered 'উমরায় যেমন হয়, তেমনভাবে তাওয়াফে কুদুমে এটি শেষ হয় না'. That can also read as 'just as in Umrah, it does not end at the arrival tawaf', which loses the contrast. It now says outright that in Umrah the talbiyah ends at the tawaf and here it does not: 'উমরায় যেমন তাওয়াফে এসে এটি শেষ হয়ে যায়, এখানে তাওয়াফে কুদুমে তা শেষ হয় না'."
+  },
+  {
+   "h": "1kiq6d6",
+   "what": "Same unclear negation as 1atn0hw (the Ifrad/Hajj talbiyah line), fixed the same way, so a pilgrim does not read it as saying that in Umrah the talbiyah also carries on past the tawaf."
+  },
+  {
+   "h": "it6rqd",
+   "what": "The heading wrote 'ইফরাদ হজে'. The term sheet fixes the kinds of Hajj as হজে তামাত্তু / হজে কিরান / হজে ইফরাদ, and this batch writes 'হজে কিরানে' elsewhere, so it is now 'হজে ইফরাদে কোনো হাদী দিতে হবে না'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

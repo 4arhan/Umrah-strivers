@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1oox907",
+   "what": "The piece \"Only if you stayed\" read «فقط إن بقيت», while the whole line it belongs to (A-ui-06 cxl16s and related) is already «فقط إن تأخرت · رمي الجمرات الثلاث بعد الزوال · ثم غادر منى». The same choice (staying for the 13th, التأخر) had two names depending on which lookup the app hit; aligned to «فقط إن تأخرت»."
+  },
+  {
+   "h": "1v5v7n7",
+   "what": "«ذكر الصفا» was unvowelled, against the term sheet (الذِّكر carries its kasra so it is not read as ذَكَر) and against the same phrase in the other sa’i lines («ذِكر الصفا»); fixed in all five plural forms."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

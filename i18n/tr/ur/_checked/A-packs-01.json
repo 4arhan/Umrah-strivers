@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1dy6lqf", "what": "'check on your companions through the day' was \"دن بھر اپنے ساتھیوں کی خبر لیں\". In Urdu \"کسی کی خبر لینا\" also means to take someone to task, so the advice could read as 'deal with your companions'. Now \"دن بھر اپنے ساتھیوں کی خیریت معلوم کرتے رہیں\"."},
+  {"h": "abmtkw", "what": "'Three {1}-of-{2} days earn the Little Pilgrim badge' was \"تین دن {2} میں سے {1} ستارے لینے پر ننھا حاجی کا تمغہ ملتا ہے\": the badge name was left uninflected before کا (ungrammatical), and the sentence could be read as {1} stars in total over three days. Now \"جس دن {2} میں سے {1} ستارے ملیں، ایسے تین دن پورے ہونے پر ننھے حاجی کا تمغہ ملتا ہے\": three days, each with {1} of {2} stars."},
+  {"h": "1s1d3co", "what": "\"دور رہنے کا کہا گیا ہے\" is colloquial; written Urdu takes کو with کہنا. Now \"بطنِ محسر سے دور رہنے کو کہا گیا ہے\". Meaning unchanged."}
+ ],
+ "source_issues": [
+  {"h": "1ukykph", "ref": "muslim:1218", "issue": "The line quotes the Prophet ﷺ: \"I stood here, and all of Arafah is a place of standing\" (Muslim {2}), i.e. وَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ. These words are not in the muslim:1218 text that refs gives, which is Jabir's long narration (1218a). At Arafah it says only حَتَّى أَتَى الْمَوْقِفَ فَجَعَلَ بَطْنَ نَاقَتِهِ الْقَصْوَاءِ إِلَى الصَّخَرَاتِ ... فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ. The quoted words are in Jabir's short narration under the same number (نَحَرْتُ هَا هُنَا وَمِنًى كُلُّهَا مَنْحَرٌ ... وَوَقَفْتُ هَا هُنَا وَعَرَفَةُ كُلُّهَا مَوْقِفٌ), which hadith.json does not hold. The ref, or its stored text, should point to that narration. The Urdu follows the English. The first quotation, الْحَجُّ عَرَفَةُ (Tirmidhi 889), matches the refs text. There it is a caller sent by the Prophet ﷺ who proclaims it (فَأَمَرَ مُنَادِيًا فَنَادَى)."},
+  {"h": "1s1d3co", "ref": "muslim:1218", "issue": "The line quotes: \"I stood here, and all of Jam' (Muzdalifah) is a place of standing\" (Muslim {1}), i.e. وَوَقَفْتُ هَا هُنَا وَجَمْعٌ كُلُّهَا مَوْقِفٌ. The muslim:1218 text in refs (Jabir's long narration) does not have these words. At Muzdalifah it says only حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ ... فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا. The wording comes from the short narration under the same number. The Muwatta and Ibn Majah reports about بطن محسر have no refs, so they could not be checked."}
+ ],
+ "unsure": [
+  {"h": "1h5g99d", "what": "This batch writes heatstroke as لو لگنا (also in 1dy6lqf and 1ukykph), which is the everyday Urdu word and fits the term sheet's rule on English loanwords. But the Heatstroke card on the same heat screen (A-packs-02 yx8nec) and A-ui-02/07/14 call it ہیٹ اسٹروک, so 'can turn into heatstroke' may not lead the reader to that card. The term sheet should fix one name for heatstroke, and also one for heat exhaustion: گرمی کی تھکن here, گرمی سے نڈھال ہونا in A-packs-02."}
+ ]
+}

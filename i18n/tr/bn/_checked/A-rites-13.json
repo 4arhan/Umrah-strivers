@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "81e7hz", "what": "\"For this night alone the schools differ\" was rendered শুধু এই রাতটির ক্ষেত্রে মাযহাবগুলোর মধ্যে মতভেদ আছে, which reads as 'the schools differ only about this night' (implying they agree about the other nights). Now শুধু এই রাতটি ছুটে গেলে মাযহাবগুলোর মধ্যে মতভেদ আছে ('if only this one night is missed, the schools differ'), matching the contrast with missing all the nights."},
+  {"h": "1dhyag1", "what": "Same mistranslation of \"For this night alone the schools differ\" as in 81e7hz; corrected the same way."},
+  {"h": "1aw99xh", "what": "Relative clause after the plural রাতগুলোর used যা and the present perfect; now যেগুলো ... যাপন করেছিলেন for the Prophet's ﷺ past act. Meaning checked against Abu Dawud 1973 (فَمَكَثَ بِهَا لَيَالِيَ أَيَّامِ التَّشْرِيقِ)."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "81e7hz", "what": "The translation follows the English, but the English's fiqh could not be checked from the sources because the line cites none. It says the relied-upon Hanbali view on missing one night of Mina is a dam, with a mudd as the other view. Some later Hanbali texts (Muntaha / Kashshaf: ما في حلق شعرة, i.e. a mudd of food for one night) may give it the other way round. The same applies to 1dhyag1."}
+ ]
+}

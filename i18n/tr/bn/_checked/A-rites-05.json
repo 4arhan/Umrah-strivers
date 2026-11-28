@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1dqwe3w", "what": "The Shafi'i exception had two negatives in one clause (যদি না … আরও পূর্ণ {4} দিন না থেকেই … রওনা হন), which is easy to misread as the opposite on a ruling about when to shorten. It is now a plain condition, worded as the pack's other batches word the same rule: তবে আমলগুলো শেষে মক্কায় আরও পূর্ণ {4} দিন না থেকেই যদি আপনি বাড়ির পথে রওনা হন, তাহলে … কসর করবেন. The sentence also says outright that the Shafi'is count you a resident (আপনাকে মুকীম গণ্য করেন). Before, তা-ই গণ্য করেন came before its time phrase, against Bengali word order."},
+  {"h": "cges0a", "what": "The heading 'First day of tashriq' said তাশরীকের প্রথম দিন. The term sheet fixes the Days of Tashriq as আইয়ামে তাশরীক, and the rest of the pack, including the matching hero title, writes আইয়ামে তাশরীকের প্রথম দিন. Changed to that form."},
+  {"h": "2s387g", "what": "The same term fix for 'Second day of tashriq': now আইয়ামে তাশরীকের দ্বিতীয় দিন, as the term sheet and the rest of the pack write it."}
+ ],
+ "source_issues": [
+  {"h": "1a9dxde", "ref": "quran:2:196", "issue": "The line cites the verse for the hady being owed by a pilgrim doing Tamattu' or Qiran. The verse only names tamattu': فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. Including the qarin is how the jurists read it: they take tamattu' in its wider sense, which the Companions also used for qiran, and they rely on the Sunnah. The verse's wording does not say it. The translation follows the English."}
+ ],
+ "unsure": [
+  {"h": "1x54ep2", "what": "The English says the Prophet ﷺ 'hoped from Allah' that the fast of Arafah expiates two years (Muslim). The muslim:1162 text shown by refs is a shorter narration: يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ وَالْبَاقِيَةَ, with no word of hoping. The fuller wording, أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ, is to my knowledge an earlier narration under the same number in Sahih Muslim, but refs does not show it. The Bengali follows the English and matches that fuller wording. Someone should check the reference text."},
+  {"h": "svl35c", "what": "'Wording' is rendered শব্দরূপ, here and in four other bn batches. In Bengali grammar শব্দরূপ is the word for noun declension; শব্দাবলি or তাকবীরের শব্দগুলো would be more natural. I left it unchanged so the pack stays consistent, and it could be settled pack-wide in the term sheet."}
+ ]
+}

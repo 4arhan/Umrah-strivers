@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "w41o4", "what": "'Malikis add a dam for the one unable' was rendered 'mazhab Maliki menambahkan dam', which does not say clearly that a dam becomes owed; now 'menambahkan kewajiban dam'. The same fix was made in 1xvb2ks and s8bd9s."},
+  {"h": "uo7y7k", "what": "'the stoning alone opens their first tahallul' was a calque ('melontar saja sudah membuka tahalul awal'); now 'tahalul awal sudah tercapai dengan melontar saja'."},
+  {"h": "amahbk", "what": "'leaving after midnight without excuse is also a dam' had the act itself as the one who must pay ('pergi ... juga wajib membayar dam'); now 'pergi ... juga mewajibkan dam'."}
+ ],
+ "source_issues": [
+  {"h": "jj2klp", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic, the perfume is on the man himself ('وَهْوَ مُتَضَمِّخٌ بِطِيبٍ'), and he is given two commands: 'اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ' (wash off the perfume three times, and take off the cloak). The text does not call the cloak perfumed, and 'simply remove it' leaves out the washing. It does support the point being made: no fidyah was ordered. The man had not known the ruling. Nothing in the text says he forgot, so it supports 'unknowingly' but not 'forgetfully'."},
+  {"h": "uo7y7k", "ref": "bukhari:1536", "issue": "'many contemporary scholars excuse all forgetting (Bukhari {2})' cites a hadith about a man who entered ihram for Umrah perfumed and asked what to do ('كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ'). That case is not knowing the ruling. The text never mentions forgetting (نسيان), so extending it to forgetting is the scholars' analogy, not the hadith's words. The text only shows that no fidyah was ordered."}
+ ],
+ "unsure": [
+  {"h": "ikiaas", "what": "This line has no refs. I kept the translation faithful to the English, but the English says the Hanbali relied-upon view for one missed night at Mina is a dam, with 'a mudd of food' as the other view. My understanding of the later Hanbali texts (al-Muntaha, al-Iqna': 'what is owed for one hair', i.e. feeding one poor person) is the reverse. A fiqh editor should check the English itself."},
+  {"h": "4fkifi", "what": "'in genuine necessity' is rendered 'dalam keadaan yang benar-benar darurat'. Darurat is the stronger fiqh term (darurah). It is close to the cited view (Ibn Taymiyyah's), but if the app means hajah rather than darurah, 'kebutuhan yang benar-benar mendesak' would be the weaker, closer word."}
+ ]
+}

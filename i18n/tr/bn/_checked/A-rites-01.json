@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "cpplf6",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari 1536 for “many contemporary scholars excuse all forgetting”. The hadith is about a man who did not know the ruling: “أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ”, wearing a jubbah. He was told only “اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ”, with no fidyah mentioned. The text says nothing about forgetting (no نسي), and nothing about nails, niqab or gloves. It supports excusing ignorance of perfume and clothing, and only because it does not mention a fidyah. It does not cover “all forgetting”."
+  },
+  {
+   "h": "fj65oi",
+   "ref": "bukhari:1536",
+   "issue": "The English cites Bukhari 1536 for “nothing is owed for forgetting or not knowing”. The hadith covers the “not knowing” half: a man who entered ihram “وَهْوَ مُتَضَمِّخٌ بِطِيبٍ”, wearing a jubbah, was told “اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ”, and no fidyah is mentioned. It does not mention forgetting, so the “forgetting” half is an inference, not in the text."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1nhbb2y",
+   "what": "The translation follows the English faithfully. The English may have the two Hanbali views the wrong way round, and the line cites no source to settle it. It says the relied-upon Hanbali view owes a dam for one missed night, with a mudd as the other view. As I recall the Hanbali manuals (al-Muntaha, al-Iqna’), one night owes what one hair owes (feeding one poor person), and only all the nights owe a dam. Worth checking against a Hanbali source."
+  }
+ ]
+}

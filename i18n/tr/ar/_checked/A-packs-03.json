@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "19artlg", "what": "'pray through the night' was «وصلى الليل كله» ('prayed the whole night'). That says more than the cited Arabic, «وَأَحْيَا لَيْلَهُ» (Bukhari 2024). It now says «وأحيا ليله بالصلاة», which keeps the source's wording and the English 'pray'."},
+  {"h": "1qv72x1", "what": "'you can book another once it expires, or cancel it before its start time' was «بعد انتهاء صلاحيته، أو أن تلغيه». Both pronouns could be read as the new permit, so the line could say to cancel the permit you are booking. It now names the current one: «بعد انتهاء صلاحية تصريحك، أو أن تلغي تصريحك». The last sentence was a bare label set inside the paragraph («{H1} {4}: تحقق في Nusuk…»). It is now a sentence, with the Hijri date as its topic, as the term sheet asks: «وأما {H1} {4} فتحقق في Nusuk من القاعدة المعمول بها فيه»."},
+  {"h": "1md37n1", "what": "Language: «ولا تقف في الممر: وإذا أردت الدعاء…، فتنحَّ» had a و straight after the colon and a comma before the answer of the condition. It is now «ولا تقف في الممر: إذا أردت الدعاء بعد الجمرتين الأوليين فتنحَّ جانبًا عن الطريق»."}
+ ],
+ "source_issues": [
+  {"h": "1qz15fe", "ref": "muslim:335", "issue": "The English cites Muslim 335 for 'A woman does not fast during her period and makes the days up later'. The Arabic that refs gives for muslim:335 is Aisha's answer about prayer only: «أَتَقْضِي إِحْدَانَا الصَّلاَةَ أَيَّامَ مَحِيضِهَا ... ثُمَّ لاَ تُؤْمَرُ بِقَضَاءٍ». It does not mention fasting or making up fasts. The other cited text, bukhari:1951 («أَلَيْسَ إِذَا حَاضَتْ لَمْ تُصَلِّ، وَلَمْ تَصُمْ»), supports only that she does not fast. The wording about making up the fasts («فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ», Mu'adha's narration, which is the one the refs English gives) is a different narration under the same number. Its Arabic is not in hadith.json and should be added. The translation follows the English."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1kq403i",
+   "what": "'ID wristband' was شناختی کڑا (a bangle), while every other Urdu batch calls the children's ID wristband کلائی کی شناختی پٹی (A-plan-02, A-ui-02, A-ui-05). Changed it to match, so the timeline item and this line name the same thing. Also dropped the added ضروری from 'briefing' (انہیں ہدایات دینا)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1rkoq08",
+   "ref": "tirmidhi:889",
+   "issue": "The cited text says only الْحَجُّ عَرَفَةُ ('Hajj is Arafah') and mentions no dua. It does not call Arafah 'the biggest day of Hajj'. That phrase echoes يوم الحج الأكبر, which Bukhari 1742 applies to the Day of Nahr (هذا يوم الحج الأكبر). This is a kids' paraphrase; 'the most important day of Hajj' would match the source. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": []
+}

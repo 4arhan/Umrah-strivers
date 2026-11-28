@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "xxz6ze", "what": "The quiz option '{1} elsewhere' was অন্যত্র {1} নামাজের চেয়ে ('than {1} prayers elsewhere'). The Bengali question it answers (B-quiz-02 1n8lrpe) already carries the 'than': মসজিদে নববীতে এক ওয়াক্ত নামাজ যার চেয়ে উত্তম, তা হলো…, so the option read 'it is… than {1} prayers elsewhere'. Now a noun phrase, অন্যত্র {1} নামাজ, as in the matching option of B-quiz-07 (অন্যত্র {1} নামাজ (মসজিদুল হারাম ছাড়া)). A-ui-19 (aus3af, 7w1uhi) still has the নামাজের চেয়ে form and needs the same fix."},
+  {"h": "ogmfnc", "what": "Same fix as xxz6ze for option D: অন্যত্র {1} নামাজের চেয়ে → অন্যত্র {1} নামাজ."},
+  {"h": "nh63pa", "what": "'The days of Hajj themselves follow the Hijri calendar' was হজের দিনগুলো নিজে হিজরি ক্যালেন্ডার অনুযায়ী হয়: নিজে ('in person') on a plural thing reads as machine-made. Now তবে হজের দিনগুলো হিজরি ক্যালেন্ডার মেনে চলে।"}
+ ],
+ "source_issues": [
+  {"h": "17iqgsa", "ref": "muslim:1350", "issue": "The Arabic that refs stores for muslim:1350 is the variant chain (وَحَدَّثَنَاهُ سَعِيدُ بْنُ مَنْصُورٍ ... وَفِي حَدِيثِهِمْ جَمِيعًا «مَنْ حَجَّ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ»). It says 'whoever performs Hajj', not 'whoever comes to this House', and it stops before 'returns as the day his mother bore him'. The English line, and the English refs shows, follow the first narration under the same number (مَنْ أَتَى هَذَا الْبَيْتَ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ). The stored Arabic should point at that narration. The English line does not need to change, and the translation follows the English."},
+  {"h": "drloe2", "ref": "bukhari:1773", "issue": "The line adds '— minor sins; major sins need sincere tawbah' straight after the citation. The Arabic does not limit what is expiated: الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا. Limiting it to minor sins is the majority reading, but it is the scholars' explanation, not the hadith's words. It sits outside the quotation marks, so this is about precision, not a contradiction. The translation follows the English."}
+ ],
+ "unsure": []
+}

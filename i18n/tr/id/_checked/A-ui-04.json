@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "esj1i7", "what": "\"− Batalkan putaran terakhir\" can read as \"invalidate the last round\" (batal is the fiqh word for invalid) on the tawaf counter. Changed to \"− Urungkan putaran terakhir\", the word the other counters use for Undo (Urungkan satu kerikil...)."},
+  {"h": "17ec6pd", "what": "\"Rukun yang melengkapi haji Anda\" (\"the pillar that supplements your Hajj\") weakened \"completes\" and differed from the same phrase in the tawaf al-ifadah steps (A-rites-04, A-rites-07). Changed to \"Rukun yang menyempurnakan haji Anda\"."},
+  {"h": "138wk99", "what": "\"Diperiksa dengan teks sumbernya\" reads as \"checked using the source texts\", not \"checked against\". Changed to \"Dicocokkan dengan teks sumbernya\", matching the trust notes in the other batches."},
+  {"h": "1azt0jt", "what": "The quoted button name \"Catat umrah yang sudah selesai\" did not match the button's own translation (\"Catat umrah yang telah selesai\", as in 1rcchbd and 1mmfpzk). Aligned the quotation so the pilgrim can find the button."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

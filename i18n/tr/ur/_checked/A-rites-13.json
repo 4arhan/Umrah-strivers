@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "81e7hz",
+   "what": "'For this night alone' was rendered اگر صرف یہی ایک رات چھوٹی ہو تو. Without vowel marks چھوٹی reads just as easily as chhoti, 'small', and رات چھوٹی ہو is the everyday phrase for 'the night is short'. So the condition for the ruling could be misread as 'if only this one night is short'. It now says اگر صرف یہی ایک رات چھوٹ گئی ہو تو ('if only this one night was missed')."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same wording as 81e7hz, without the 'Missed it?' heading: چھوٹی ہو could be read as 'is short'. Changed to چھوٹ گئی ہو in the same way."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "81e7hz",
+   "what": "The translation follows the English. The English gives a dam for one missed night of Mina as 'the Hanbalis in their relied-upon view' and a mudd of food as 'another Hanbali view'. As I recall the later Hanbali manuals (al-Muntaha, al-Iqna', Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة), the relied-upon view for one night is what is owed for one hair, feeding one poor person, with a dam only for all the nights. If so, the English has the two views the wrong way round. The line has no refs, so the sources cannot settle it; a fiqh editor should check the English. The same point was raised for ikiaas in A-rites-11."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same English claim about the Hanbali relied-upon view as 81e7hz: possibly reversed (one night: ما في حلق شعرة in the later Hanbali manuals). It has no refs to settle it from."
+  }
+ ]
+}

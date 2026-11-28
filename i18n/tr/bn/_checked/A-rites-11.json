@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1xgcdx3",
+   "what": "Farewell tawaf: \"প্রায় {1} কিমির কম, অর্থাৎ নামাজ কসর করার দূরত্ব\" read as if being under about {1} km were itself the qasr distance, so a pilgrim could take 'close' to mean 'a traveller's distance away'. Now: \"প্রায় {1} কিমির কম, অর্থাৎ নামাজ কসর করার দূরত্বের চেয়ে কম\"."
+  },
+  {
+   "h": "4fkifi",
+   "what": "Tawaf al-ifadah never done: the clause \"তাতে কয়েক মাস পরে হলেও বা আবার সফর করে আসতে হলেও\" was clumsy and did not clearly attach to doing the tawaf. Now: \"তা কয়েক মাস পরে হোক বা আবার সফর করে এসে হোক\" (whether it is months later or on a return trip)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ, اغْسِلِ الطِّيبَ الَّذِي بِكَ), not on the cloak. He was also told to wash it off three times (ثَلاَثَ مَرَّاتٍ) as well as take off the cloak (وَانْزِعْ عَنْكَ الْجُبَّةَ), so 'simply told to remove it' leaves out the washing. The text says nothing about him acting forgetfully or unknowingly; that, and the point that no fidyah was ordered, come from inference. Other narrations mention traces of khaluq on the jubbah, but this one does not."
+  },
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "The line cites this hadith for 'many contemporary scholars excuse all forgetting'. The narration has no word about forgetting (no نسي or نسيان). It is about a man who came to ask the ruling (كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ وَهْوَ مُتَضَمِّخٌ بِطِيبٍ) and was told to wash off the perfume and take off the jubbah. So at most it supports excusing ignorance; extending that to forgetting is the scholars' reasoning, not the text."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "No source is cited. The English gives the Hanbali relied-upon view for missing one Mina night as a dam, with a mudd of food as 'another Hanbali view'. As I recall, the later Hanbali manuals (al-Iqna', al-Muntaha, Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة) make one night like one hair, i.e. feeding one poor person, and keep the dam for all the nights, so the English may have the two the wrong way round. I cannot settle this from the sources here. The translation follows the English faithfully."
+  }
+ ]
+}

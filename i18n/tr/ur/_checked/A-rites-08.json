@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {"h": "1nmv08", "what": "'Shafi'is and Hanbalis already allow leaving after midnight' was rendered آدھی رات کے بعد ہی, which an Urdu reader takes as 'only after midnight', losing the point that these schools allow leaving earlier than moonset. Now آدھی رات گزرتے ہی."},
+  {"h": "rnahb6", "what": "'in the relied-upon Shafi'i view such a resident also prays the two each at its own time' used اس کے علاوہ ایسا مقیم, which reads as 'a resident other than this one'. Now نیز ... ایسا مقیم, so it is clearly the same resident who also prays the two at their own times."},
+  {"h": "1u8ri3y", "what": "Same misreading as rnahb6: اس کے علاوہ ایسا مقیم could be taken as a different resident; now نیز فقہِ شافعی کے معتمد قول میں ایسا مقیم."},
+  {"h": "azmzx", "what": "'stay within the signs' was بورڈوں سے اندر ہی رہیں, unclear Urdu; now بورڈوں کی حد کے اندر ہی رہیں."},
+  {"h": "bu559j", "what": "'a last drink of Zamzam' was آخری بار آبِ زمزم, a phrase with no action in it; now آبِ زمزم کا آخری گھونٹ."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

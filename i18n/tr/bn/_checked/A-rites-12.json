@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1v5v7n7",
+   "what": "Tense mismatch: 'তাওয়াফ ও সাঈ শেষ হলে আপনি দ্বিতীয় তাহাল্লুলে আছেন' paired a conditional ('once done') with a present-continuous 'you are (right now)'. This step is read before the sa'i, so it now says 'থাকবেন' (you will be in the second tahallul). The meaning and the ruling are unchanged."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

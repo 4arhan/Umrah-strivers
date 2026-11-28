@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1fe4x46",
+   "what": "\"Edit hotel & contacts\" read as হোটেল ও যোগাযোগ সম্পাদনা করুন (\"edit hotel and communication\"). Changed to হোটেল ও যোগাযোগের তথ্য সম্পাদনা করুন so it clearly means the saved contact details, matching জরুরি যোগাযোগের তথ্য in A-plan-02. This is a clarity fix: every other line in the batch was checked and is correct, and agrees with the term sheet and the other bn batches."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ohiapz",
+   "ref": "quran:3:97, muslim:1337",
+   "issue": "The quiz stem says Hajj is obligatory on an \"able adult Muslim\". Quran 3:97 supports \"able\" (مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلًا), but neither cited text says \"adult\". Adulthood (بلوغ) is a condition by consensus, taken from other evidence. A small point, since the claim is correct fiqh. Also, the Arabic stored for muslim:1337 is only the tail of a variant chain (ذَرُونِي مَا تَرَكْتُكُمْ). It lacks the words about Hajj being made obligatory that are in its English, so this line could not be checked against the Arabic of that hadith. The translation follows the English faithfully."
+  }
+ ],
+ "unsure": []
+}

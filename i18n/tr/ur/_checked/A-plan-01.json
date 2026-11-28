@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "b5k9u3", "what": "'Drank Zamzam with dua' was \"دعا کر کے آبِ زمزم پیا\" (made dua first, then drank), which adds an order the English does not give. Now \"دعا کے ساتھ آبِ زمزم پیا\", the wording the rest of the pack uses for Zamzam (دعا کے ساتھ پئیں)."},
+  {"h": "iov3qo", "what": "'tap \"Show to driver\" ... or \"I'm lost\"' used دبائیں, while the rest of the pack says ٹیپ کریں for 'tap' (73 times; this was the only line using دبائیں). Now \"... “ڈرائیور کو دکھائیں” پر ٹیپ کریں، یا ... “مجھے راستہ نہیں مل رہا” پر ٹیپ کریں۔\". Meaning unchanged."}
+ ],
+ "source_issues": [
+  {"h": "d5vcrn", "ref": "bukhari:1556, bukhari:1784", "issue": "The line is only the place name 'Ji'ranah' (a link in 'Second Umrah from Tan'eem (or Ji'ranah)'), but neither source cited for it mentions Ji'ranah. Both are about Tan'eem: Bukhari 1556 has أَرْسَلَنِي النَّبِيُّ صلى الله عليه وسلم مَعَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ إِلَى التَّنْعِيمِ فَاعْتَمَرْتُ, and Bukhari 1784 has وَيُعْمِرَهَا مِنَ التَّنْعِيمِ. الجعرانة appears in neither. The app's own Ji'ranah place card cites Bukhari 1778 (Anas: the Umrah from al-Ji'ranah). These refs look copied from the Tan'eem link. The Urdu name جعرانہ is not affected."}
+ ],
+ "unsure": [
+  {"h": "wul0dc", "what": "'Second Umrah from' comes before the place links (Tan'eem, then '(or' Ji'ranah). Urdu needs سے after the place name (تنعیم سے عمرہ), and this piece cannot hold it, so the translation reads \"دوسرا عمرہ:\" and 'from' is left implied: the row reads \"دوسرا عمرہ: تنعیم (یا جعرانہ) · زمزم اور لمبی دعا\". It is clear, but the row would read better if the app sent the whole line as one unit."}
+ ]
+}

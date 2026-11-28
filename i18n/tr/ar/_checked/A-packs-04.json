@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 5,
+ "serious": [
+  {"h": "m7w8wo", "what": "Heat exhaustion signs: 'cramps' was rendered «تشنجات», which an Arabic reader takes as convulsions/seizures, a sign of heatstroke (the heatstroke card in this batch says «نوبة تشنج»). That blurs the line between the two emergencies. Now «تقلصات عضلية» (muscle cramps), as in A-packs-01. 'Loosen' was «خفف» (lighten); now «فك», also as in A-packs-01. Fixed in all five plural forms."},
+  {"h": "j21baq", "what": "Walking time range was '{2} to {3} ساعات'. With the app's values this reads «من 1 إلى 2 ساعات», which is ungrammatical. Now the unit form «ساعة», as in 1mj8pvb and the joined walking text in A-packs-05."},
+  {"h": "c3savb", "what": "Same hour-range fix (ساعات → ساعة), for consistency with the other walking lines and A-packs-05."},
+  {"h": "1dbiqob", "what": "Same hour-range fix (ساعات → ساعة أو أكثر)."},
+  {"h": "1p8vx3j", "what": "'Mina camp / tent' was «المخيم / الخيمة في منى». Now «مخيم منى / الخيمة», which matches how 'Mina camp' is written everywhere else in the app."}
+ ],
+ "source_issues": [],
+ "unsure": [
+  {"h": "16d6t22", "what": "Both quotations match the Arabic of Bukhari 1782 («فَإِذَا كَانَ رَمَضَانُ اعْتَمِرِي فِيهِ فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ») and Bukhari 1863 («تَقْضِي حَجَّةً مَعِي») letter for letter. The Muslim citations ({2}, {4}; muslim:1256) have no text in refs, so I could not confirm that Muslim carries the same wording."},
+  {"h": "1rkoq08", "what": "The English 'the biggest day of Hajj' paraphrases tirmidhi:889, whose text says only «الْحَجُّ عَرَفَةُ». The translation uses «أعظم يوم من أيام الحج» and avoids «يوم الحج الأكبر», a phrase other reports give to Yawm an-Nahr. I left the line as it is, but someone should look at the English wording."}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "ng5dbe",
+   "what": "\"Centang semuanya\" (tick all of them) said the button ticks every row at once; it opens a sheet where the pilgrim picks which ones are done. Now \"Sudah mengerjakan ini? Centang\"."
+  },
+  {
+   "h": "afk7hq",
+   "what": "\"Hari tercatat ibadahnya\" was awkward, unnatural word order for a stats label. Now \"Hari dengan ibadah tercatat\"."
+  },
+  {
+   "h": "1gpgcim",
+   "what": "\"Hari Nahar\" capitalised after the separator; the term sheet writes hari Nahar and the sibling labels (Zulhijah · Tasyrik · hari ke-{1}) keep lowercase after the dot. Now \"Zulhijah · hari Nahar\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1qzms9k",
+   "what": "\"Iftar in the Haram\" is rendered Masjidilharam, matching the linked sheet (\"the Grand Mosque\") and its title in A-packs-04. The same Ramadan card also appears with Madinah times, where the term sheet would read \"the Haram\" as Masjid Nabawi; the English does not say which city the pill means there."
+  },
+  {
+   "h": "bnoshp",
+   "what": "\"Hours\" is rendered \"Jam-jam terik\" (the hottest hours). The linked heat sheet is about keeping out of the sun from 10 am to 4 pm, so the sense is right, but terik is a word the English does not have; a bare \"Jam\" would not be understood."
+  }
+ ]
+}

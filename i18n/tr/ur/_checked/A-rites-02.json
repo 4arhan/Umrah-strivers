@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "2znfuu",
+   "what": "'as long as you are in ihram before your standing at Arafah ends' was rendered as 'before the wuquf of Arafah ends' (وقوفِ عرفہ ختم ہونے سے پہلے). An Urdu reader takes that as the end of the wuquf time, Fajr of the 10th, which drops 'your': someone who stood at Arafah without ihram and entered it later that night would read their Hajj as valid. Now آپ اپنے وقوفِ عرفہ کے ختم ہونے سے پہلے حالتِ احرام میں ہوں."
+  },
+  {
+   "h": "by7yn6",
+   "what": "'Wadi Uranah and part of Masjid Namirah lie outside it' was وادیٔ عرنہ اور مسجدِ نمرہ کا کچھ حصہ اس سے باہر ہے. The singular اس did not match حدود, the singular verb did not match a two-part subject, and کا کچھ حصہ could be read as applying to Wadi Uranah too, so only part of Uranah would be outside. Now وادیٔ عرنہ حدود سے باہر ہے، اور مسجدِ نمرہ کا کچھ حصہ بھی۔"
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "23u22j",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself (أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and the cloak is not called perfumed. He was told two things: اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ, that is, wash off the perfume on you three times and take off the cloak. The point the line uses it for, that no fidyah is mentioned, is supported. 'Perfumed cloak' and 'simply told to remove it' are not. The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

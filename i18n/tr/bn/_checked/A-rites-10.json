@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "The English says he ﷺ 'permitted only those with a duty elsewhere' to miss the nights. The Arabic only reports that al-Abbas asked and was allowed: اسْتَأْذَنَ النَّبِيَّ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ. The word 'only' is an inference and is not in the text."
+  },
+  {
+   "h": "87jvif",
+   "ref": "tirmidhi:959",
+   "issue": "The hadith is a saying, not a report of what the Prophet ﷺ did: مَنْ طَافَ بِهَذَا الْبَيْتِ أُسْبُوعًا فَأَحْصَاهُ كَانَ كَعِتْقِ رَقَبَةٍ. It does not say that seven is the number he performed. It also ties the reward ('like freeing a slave') to doing seven and أَحْصَاهُ; it does not say that keeping count is itself part of the reward."
+  },
+  {
+   "h": "12hnbmv",
+   "ref": "bukhari:1725",
+   "issue": "The quoted words are the Prophet's ﷺ answer to Hafsa about himself: إِنِّي لَبَّدْتُ رَأْسِي، وَقَلَّدْتُ هَدْيِي، فَلاَ أَحِلُّ حَتَّى أَنْحَرَ. The text says nothing about 'those who had a sacrificial animal' or about 'after the arrival tawaf and sa'i'. The general statement comes from Muslim 1218 (إِلاَّ النَّبِيَّ ... وَمَنْ كَانَ مَعَهُ هَدْىٌ)."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "The Arabic says: صَلَّى الظُّهْرَ وَالْعَصْرَ، وَالْمَغْرِبَ وَالْعِشَاءَ، وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ. It says nothing about 'setting out for Madinah'. Also, Bukhari 1755 has the passive أُمِرَ النَّاسُ ('the people were ordered'), not an explicit 'the Prophet ﷺ ordered'."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "f6t17k",
+   "what": "The text of Musnad Ahmad 15243 is not available (refs gives only a note), so the report that he ﷺ drank Zamzam and poured some on his head before sa'i could not be checked against the Arabic. The line was translated as written."
+  },
+  {
+   "h": "acj78m",
+   "what": "The Muslim 1218 text that refs shows is the long narration of Jabir. It does not contain وَعَرَفَةُ كُلُّهَا مَوْقِفٌ. That wording is in Abu Dawud 1936, which is also cited, and in Sahih Muslim in a shorter narration of Jabir. Please confirm the Muslim number. The translation itself is right."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1ehaztj",
+   "what": "The option Never (to: Can you perform Umrah on behalf of a deceased parent?) read \"Sama sekali tidak boleh\", while the same option without its letter (B-quiz-06 1dny5gp) reads \"Tidak boleh sama sekali\". The meaning was right; the wording now matches, so the same answer reads the same in both places."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

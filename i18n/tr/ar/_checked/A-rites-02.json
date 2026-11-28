@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "vt8nr8", "what": "'if your school counts you a resident of Makkah' was rendered «يعدك من أهل مكة» (a native of Makkah), a different fiqh category: Malikis have even the people of Makkah shorten at Mina. Changed to «يعدّك مقيمًا بمكة», the residency status that decides shortening."},
+  {"h": "qwjg4u", "what": "'Malikis add a dam for the one unable' was «ويزيد المالكية على العاجز دمًا», which reads awkwardly and can be misread. Changed to «ويوجب المالكية على العاجز دمًا أيضًا», so it is clear the dam is owed on top of delegating."}
+ ],
+ "source_issues": [
+  {"h": "23u22j", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the man himself was perfumed («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ»), and he was told both to wash the perfume off three times and to take off the cloak: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». No fidyah is mentioned, so the point stands, but 'simply told to remove it' leaves out the washing, and this narration does not say the cloak was perfumed. The app's own cite text (cites.js) does mention the washing."}
+ ],
+ "unsure": [
+  {"h": "by7yn6", "what": "refs shows only Bukhari 1988. That narration says he drank 'while standing on his camel' («وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ») and does not say 'in front of the people'. That detail is in Bukhari 1989 (Maymunah: «وَالنَّاسُ يَنْظُرُونَ»), which the line cites as {2} (per cites.js) but which refs did not show. I am confident of it from memory but could not check it against the refs text."}
+ ]
+}

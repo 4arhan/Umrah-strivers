@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "5jvouy",
+   "what": "'Shafi'is and Hanbalis already allow leaving after midnight' was شوافع اور حنابلہ تو آدھی رات کے بعد ہی روانگی کی اجازت دیتے ہیں. آدھی رات کے بعد ہی also reads as 'only after midnight', and the next Muzdalifah line (1g6636x) uses that exact phrase to mean 'only after midnight'. So a reader could take it as a limit, not as these schools allowing an earlier departure than moonset. Now آدھی رات گزرتے ہی روانگی کی اجازت دے دیتے ہیں ('as soon as midnight has passed')."
+  },
+  {
+   "h": "9rsicr",
+   "what": "'Pray behind the imam at Namirah if you are there' was اگر آپ وہاں ہوں تو نمرہ میں امام کے پیچھے نماز پڑھیں. The وہاں comes before Namirah is named, so in the Arafah step it reads as 'if you are at Arafah, pray at Namirah', which would send the whole group to Namirah. Now اگر آپ نمرہ میں ہوں تو وہاں امام کے پیچھے نماز پڑھیں."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

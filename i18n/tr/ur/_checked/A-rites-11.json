@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "s8bd9s",
+   "what": "'Stone it tomorrow before that day's three' was rendered اس دن کے تینوں جمرات سے پہلے ('before that day's three jamarat'), which can read as a place rather than a time; now اس دن کے تینوں جمرات کی رمی سے پہلے, as 1t8q77z in this batch already says it. In the same line 'Hanafis allow before midday only on the {1}th' read زوال سے پہلے کی اجازت ('permission of before midday'); now زوال سے پہلے رمی کی اجازت, naming the stoning."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "uo7y7k",
+   "ref": "bukhari:1536",
+   "issue": "The line cites this hadith for 'many contemporary scholars excuse all forgetting'. Nothing in the narration is about forgetting (no نسي or نسيان). A man asks «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ» and is told «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ», and no fidyah is mentioned. That bears on not knowing the ruling. Applying it to forgetting is the scholars' analogy, not what the text says."
+  },
+  {
+   "h": "jj2klp",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In this narration the perfume is on the man himself («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», «الطِّيبَ الَّذِي بِكَ»), and nothing says the cloak was perfumed. He was also given two commands, «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ»: wash the perfume off three times and take off the jubbah. So 'simply told to remove it' leaves out the washing. The point the line makes still holds: no fidyah was ordered."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ikiaas",
+   "what": "The translation follows the English. The English gives a dam for one missed night of Mina as 'the Hanbalis in their relied-upon view' and a mudd of food as 'another Hanbali view'. As I recall the later Hanbali manuals (al-Muntaha, al-Iqna', Kashshaf al-Qina': وفي ترك مبيت ليلة ما في حلق شعرة), the relied-upon view for one night is what is owed for one hair, feeding one poor person, with a dam only for all the nights. If so, the English has the two views the wrong way round. The line has no refs, so the sources cannot settle it; a fiqh editor should check the English."
+  }
+ ]
+}

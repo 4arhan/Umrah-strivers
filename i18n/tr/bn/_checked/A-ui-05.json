@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1wyd3xw",
+   "what": "The offline-card sentence named a button “ড্রাইভার কার্ড দেখান” that does not exist in the Bengali app: the place button is “Show driver”, shown as “ড্রাইভারকে দেখান” (B-places-01), and the English speaks of the card it opens. Now: প্রতিটি স্থানের “ড্রাইভারকে দেখান” কার্ডটি অফলাইনে কাজ করে।"
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "47m3a1",
+   "ref": "bukhari:1536",
+   "issue": "The English says a man in a perfumed cloak was simply told to remove it. In the Arabic the man himself was perfumed (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he was told two things: wash off the perfume three times and take off the cloak (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ). The text does support the point that no fidyah was mentioned. The app's own line in B-learn-04 already says 'wash off the perfume and take the cloak off'. The translation follows the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1c3cq37",
+   "what": "The English cites Bukhari 1736, 1722 and Muslim 1306, but refs shows only 1736 and 1306. In those two texts the questions named are shaving before slaughter and slaughtering before stoning; shaving before stoning and tawaf before stoning come only under the general clause (فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ). Tawaf before stoning is probably in Bukhari 1722 (زُرْتُ قَبْلَ أَنْ أَرْمِيَ), which I could not see. The translation of the line is faithful either way."
+  }
+ ]
+}

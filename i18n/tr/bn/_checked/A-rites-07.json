@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "fa52g5", "what": "'The pillar that completes your Hajj' was the bare relative clause যে রুকন আপনার হজ পূর্ণ করে। which reads as an unfinished sentence (the rukn that completes your Hajj ...); now the full sentence এই রুকনেই আপনার হজ পূর্ণ হয়।, as the same text is worded in A-rites-04."},
+  {"h": "nbq6l2", "what": "The Prophet's ﷺ answer لا حرج ('no harm') was “কোনো অসুবিধা নেই” (no inconvenience), unlike the same sentence in A-rites-04 and the rest of the pack (“কোনো দোষ নেই”); also the দাঁড়ি of the quoted full sentence now goes inside the closing mark, as the term sheet requires."},
+  {"h": "cmsqa7", "what": "Agreement: honorific verb পারেননি with the plain pronoun তাদের for generic pilgrims in a ruling; now plain (পারেনি … তাদের) as the term sheet prescribes, matching the corrected twin line in A-rites-04."},
+  {"h": "1ge1htn", "what": "Same agreement fault in the rami-time ruling for the days of tashriq: পারেন না … তাদের; now পারে না … তাদের."}
+ ],
+ "source_issues": [
+  {"h": "cmsqa7", "ref": "bukhari:1679", "issue": "The line cites this narration for 'Shafi'is and Hanbalis allow the stoning from after midnight' for the weak. The Arabic does not mention midnight: Asma' waits for moonset (هَلْ غَابَ الْقَمَرُ … قَالَتْ فَارْتَحِلُوا), stones the Jamrah, then prays Fajr at her lodging, and the permission is for the women in litters (إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ), not for 'the weak' in general. It supports pre-dawn stoning after moonset; the midnight threshold and its extension to all the weak are the schools' inference. The Bengali follows the English."},
+  {"h": "1h8c67x", "ref": "bukhari:1765", "issue": "Minor. The line says the Prophet ﷺ rested at al-Muhassab 'on the way into Makkah' and calls it 'a sunnah of convenience'. Aisha's words are only إِنَّمَا كَانَ مَنْزِلٌ يَنْزِلُهُ النَّبِيُّ صلى الله عليه وسلم لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ (it was merely a halting place, to make his departure easier). That supports 'convenience, not a rite', but the text ties the stop to his departure (خُرُوجِهِ), does not say 'on the way into Makkah', and does not call it a sunnah; her point إِنَّمَا كَانَ مَنْزِلٌ is usually cited to say it is not one. The Bengali follows the English."}
+ ],
+ "unsure": [
+  {"h": "1vt6ie4", "what": "'Wording reported from Ibn Mas'ud' is rendered শব্দরূপটি. In Bengali grammar শব্দরূপ is the term for noun declension; শব্দগুলো or শব্দাবলি would read more naturally. Left unchanged because the pack uses শব্দরূপ for 'wording' in several batches (A-rites-05 flagged the same); best settled pack-wide in the term sheet."}
+ ]
+}

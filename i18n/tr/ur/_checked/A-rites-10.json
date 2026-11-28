@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1a6ugw8", "what": "'نبی کریم ﷺ نے جمرۂ اولیٰ کی سات کنکریوں سے رمی کی' reads as 'stoned with the seven pebbles of the first jamrah'. Changed to 'جمرۂ اولیٰ کی رمی سات کنکریوں سے کی' (Bukhari 1753: يَرْمِيهَا بِسَبْعِ حَصَيَاتٍ)."},
+  {"h": "1o358au", "what": "The English refers back to the Prophet as 'him', and this was given as the less respectful 'ان کا'. The term sheet asks for 'آپ' with the respectful plural, so it now reads 'آپ کا اسے بوسہ دینا'."},
+  {"h": "f6t17k", "what": "'you follow his sequence': 'his' was given as 'انہی کی' in a line that also calls the reader 'آپ'. The term sheet says to write 'نبی کریم' again here, so it now reads 'نبی کریم کی ترتیب' (no ﷺ added, because the English has only one)."},
+  {"h": "87jvif", "what": "'سات وہی تعداد ہے جو نبی کریم ﷺ نے ادا کی' is unidiomatic: you do not 'perform' a number. It now reads 'نبی کریم ﷺ نے سات ہی چکر لگائے', which keeps the meaning and the stress on seven."}
+ ],
+ "source_issues": [
+  {"h": "90ynz1", "ref": "bukhari:1745", "issue": "The English says he 'permitted only those with a duty elsewhere'. The hadith reports one permission, to al-Abbas, for his water duty: اسْتَأْذَنَ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ. The word 'only' (a rule that no one else may miss the nights) is an inference and is not in the text."},
+  {"h": "hjsjow", "ref": "bukhari:1764", "issue": "The text says صَلَّى الظُّهْرَ وَالْعَصْرَ، وَالْمَغْرِبَ وَالْعِشَاءَ، وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ. Nothing in it says 'before setting out for Madinah', and 'at night' is only implied. Also, bukhari:1755 is in the passive (أُمِرَ النَّاسُ): it does not say outright that 'the Prophet ﷺ ordered it'."}
+ ],
+ "unsure": [
+  {"h": "acj78m", "what": "'All of Arafah is a place of standing' is cited to Muslim {1}. The muslim:1218 text shown by refs (Jabir's long hadith) does not contain عَرَفَةُ كُلُّهَا مَوْقِفٌ. The wording is in abudawud:1936, and probably in a separate narration that Muslim files under the same number. Someone should check against a printed Sahih Muslim."},
+  {"h": "f6t17k", "what": "ahmad:15243 has no text available (a note only), so Zamzam 'poured some on his head before sa'i' could not be checked against the Arabic."}
+ ]
+}

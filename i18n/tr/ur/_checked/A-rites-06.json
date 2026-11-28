@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1asxdil", "what": "'then that day's' (the next day's own three jamarat, after the missed day's) was «پھر اسی دن کے». Coming straight after «چھوٹے ہوئے دن», «اسی دن» reads as the missed day itself, so the order of the make-up stoning was unclear. It is now «پھر اگلے دن کے اپنے»."},
+  {"h": "b9beoo", "what": "The cross-reference to the heading 'Not sure how many you have thrown' was «یقین نہیں کہ کتنی کنکریاں ماریں», but that heading is «یقین نہیں کہ کتنی کنکریاں ماری ہیں» (A-ui-12, 1ce4z9b), so a pilgrim could not find the section it points to. Also «جس دن کی رمی رہ گئی ہو اس پر ... دم لازم ہے» put the dam 'on the day'. It is now «اس کے لیے»."},
+  {"h": "ok8bqr", "what": "'do not add the one that missed' was «جو کنکری چوک گئی», which is not natural Urdu for a pebble (a throw or an aim «چوکتا ہے», a pebble does not). It is now «جو کنکری حوض میں نہیں گری», which also matches the heading 1a5god6."}
+ ],
+ "source_issues": [
+  {"h": "1s1tgmm", "ref": "muslim:1299", "issue": "The line cites Muslim for 'stoned on the 10th in the forenoon and on the later days after the sun had passed its height'. The Arabic that refs holds for muslim:1299 is a different narration of Jabir with the same number: «رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ». It is about the size of the pebbles and has no «ضُحًى» or «إِذَا زَالَتِ الشَّمْسُ». Only the stored English supports the line. That English belongs to the timing narration «رَمَى رَسُولُ اللَّهِ صلى الله عليه وسلم الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى، وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ», which I know from memory and which should be added to hadith.json. The Urdu (چاشت کے وقت، سورج ڈھلنے کے بعد) fits that wording."},
+  {"h": "lgndrn", "ref": "muslim:1232", "issue": "Minor. The line is the formula 'Labbayk Allahumma 'Umrah'. The cited Arabic has only «لَبَّيْكَ عُمْرَةً وَحَجًّا», which is Umrah and Hajj together, with no «اللَّهُمَّ». The words «لبيك اللهم عمرةً» are not in it. The text fits 1rhqm3k ('Umratan wa Hajjan') better, and that line has no refs."},
+  {"h": "1h5q9ft", "ref": "muslim:1232", "issue": "Minor. The line is the formula 'Labbayk Allahumma Hajjan'. The cited Arabic has only Ibn Umar's report «لَبَّى بِالْحَجِّ وَحْدَهُ» and the wording «لَبَّيْكَ عُمْرَةً وَحَجًّا». The words «لبيك اللهم حجًّا» are not in it."},
+  {"h": "yi3swj", "ref": "muslim:1218, quran:2:198", "issue": "Minor. The card title adds 'the takbir of tashriq', but neither cited text mentions it. The verse has «فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ», and Jabir has «حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ», and both are about Muzdalifah only."}
+ ],
+ "unsure": [
+  {"h": "1e7wb90", "what": "The Prophet's words quoted from al-Nasa'i ('Pebbles like these. And beware of going to extremes in religion') have no refs entry, since refs has only muslim:1299 for the Jabir part. I checked «ایسی ہی کنکریاں۔ اور دین میں غلو سے بچو» against the Arabic I remember, «بِأَمْثَالِ هَؤُلَاءِ، وَإِيَّاكُمْ وَالْغُلُوَّ فِي الدِّينِ», not against refs. The same goes for the quoted Sa'd report in 11cbshl, Malik's words in 162nxub (al-Mudawwanah) and al-Mughni's size in 1qen80b."},
+  {"h": "1qen80b", "what": "'hazelnut' (al-Mughni's البندق) is «فندق». That is the correct Urdu and Persian word, but many Urdu readers may not know it. I kept it because a more familiar comparison would change the size the Hanbalis give."}
+ ]
+}

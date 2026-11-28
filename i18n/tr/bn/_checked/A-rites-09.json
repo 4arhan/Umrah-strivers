@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "changed": 6,
+  "serious": [
+    { "h": "1pljfvj", "what": "The quoted hadith was rendered “নারীরা মাথা মুণ্ডাবে না, তারা চুল ছোট করবে” ('women shall not shave, they shall trim'), which reads as a prohibition. The English says 'women do not shave, they trim' and the Arabic is لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ (shaving is not on women; only shortening is). Now “নারীরা মাথা মুণ্ডায় না, তারা চুল ছোট করে”." },
+    { "h": "1wxwsqy", "what": "'(Repeat {1}× with your own duas between.)' was প্রতিবারের মাঝে নিজের দোয়া করে …, which can be read as making dua in the middle of each recitation. Muslim 1218 says ثُمَّ دَعَا بَيْنَ ذَلِكَ (he made dua between the repetitions). Now ({1} বার পড়ুন, ফাঁকে ফাঁকে নিজের দোয়া করুন।), the same wording the pack uses in A-rites-08 and A-rites-12." },
+    { "h": "9wd5r8", "what": "The step title '{1} rounds complete — use the counter' was {1} চক্কর পূর্ণ, which in Bengali reads as a status ('7 rounds done') rather than the step to carry out. Now {1} চক্কর পূর্ণ করুন." },
+    { "h": "1oq2avl", "what": "Duba'ah (ضُبَاعَةَ) was written দুবাআ. The term sheet writes ض as য, and Bengali hadith translations write যুবাআ. Now যুবাআ বিনতে যুবাইর (রা.)." },
+    { "h": "1o7511e", "what": "'women walk normally' was মহিলারা স্বাভাবিকভাবে হাঁটুন. That mixes a third-person subject with the imperative, and it used মহিলারা where the rest of the batch says নারীরা. Now নারীরা স্বাভাবিকভাবে হাঁটবেন." }
+  ],
+  "source_issues": [
+    { "h": "mdk3xe", "ref": "ibnmajah:3062", "issue": "The line gives the Zamzam dua as '(Reported from Ibn Abbas RA)', but its only reference, Ibn Majah 3062, is narrated by Jabir (سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ) and contains only مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ. It has no dua (no اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ) and no Ibn Abbas. The card's own source line ties Ibn Majah only to the 'Zamzam is for whatever it is drunk for' statement, so the Ibn Abbas wording (usually given from al-Daraqutni or al-Hakim) has no source text in refs. The reference should be added or the mapping corrected." }
+  ],
+  "unsure": [
+    { "h": "1atps9g", "what": "The translation is faithful. But the order 'stoned, then slaughtered, then shaved, then went to the House' is not in Bukhari 1736, the only text refs gives. That hadith has only the questions and افْعَلْ وَلاَ حَرَجَ. The line's second Bukhari number (1723 in data.js) has no text in refs, so the first half of the line could not be checked against a source." },
+    { "h": "ts2a8n", "what": "The verse uses Muhiuddin Khan's wording as refs shows it, except দুনয়াতেও, which is corrected to দুনিয়াতেও (a dropped vowel sign in the digital text; B-quiz-02 does the same). 1kay3rl likewise joins নিদর্শন গুলোর into নিদর্শনগুলোর. Both are spelling fixes to the published text, not changes of wording; worth confirming against the printed edition." }
+  ]
+}

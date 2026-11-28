@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1dzficq",
+   "what": "'I speak' (a label on the help card, followed by the pilgrim's languages) was 'Saya berbicara', which reads incomplete before a bare language name and differs from the same field elsewhere (A-ui-10: 'I speak: {U1}' = 'Bahasa saya: {U1}'). Changed to 'Bahasa saya'."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

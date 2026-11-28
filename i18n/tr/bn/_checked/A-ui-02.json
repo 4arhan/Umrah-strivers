@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1aym6ai", "what": "\"if your group combined\" was rendered আপনার দল একত্রে পড়ে থাকলে, which reads as \"if your group prayed together (in congregation)\"; a pilgrim who only prayed Dhuhr in congregation could think Asr was already done. Now আপনার দল দুই ওয়াক্ত একত্রে পড়ে থাকলে (combined the two prayers)."},
+  {"h": "1bug5kg", "what": "The list of people to show the Nusuk card to ended in a locative (নিরাপত্তাকর্মী, কোনো স্কাউট বা Nusuk Care পয়েন্টে দেখান), leaving the staff and scout without the dative; aligned with the checked line 18na1wi: নিরাপত্তাকর্মীদের, কোনো স্কাউটকে বা কোনো Nusuk Care পয়েন্টে দেখান."},
+  {"h": "9wslqk", "what": "\"the essential duas\" was জরুরি দোয়াসমূহ; this pack uses জরুরি অবস্থা for 'emergency', so it read as 'emergency duas'. Now প্রয়োজনীয় দোয়াসমূহ, as in A-ui-10 (অডিওসহ প্রয়োজনীয় দোয়া); comma before এবং removed. Same fix in k4bn1a."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

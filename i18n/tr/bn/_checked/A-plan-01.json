@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "8twwio",
+   "what": "The end of the sentence read “এগুলো সবার আগে দেখাবে”. দেখাবে is transitive (“these will show [something] first”), so it did not say what the English says: that these camp details appear first on the driver card, the “I’m lost” card, Help and the Counters header. Changed to “এগুলোই সবার আগে দেখা যাবে”."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "d5vcrn",
+   "ref": "bukhari:1556, bukhari:1784",
+   "issue": "The line is only the place name Ji’ranah, a link in “Second Umrah from Tan’eem (or Ji’ranah)”. Both cited hadiths name only Tan’eem: “أَرْسَلَنِي ... إِلَى التَّنْعِيمِ فَاعْتَمَرْتُ” (1556) and “وَيُعْمِرَهَا مِنَ التَّنْعِيمِ” (1784). Neither mentions الجعرانة, so the citation does not support Ji’ranah as a place to start an umrah. That needs a narration of the Prophet’s ﷺ umrah from al-Ji’ranah, such as Anas’s count of his umrahs (“عمرة من الجعرانة”)."
+  }
+ ],
+ "unsure": []
+}

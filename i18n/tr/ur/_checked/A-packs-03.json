@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1qv72x1",
+   "what": "\"you can book another once it expires, or cancel it before its start time\" was \"اس کی مدت ختم ہونے پر آپ دوسرا پرمٹ بک کر سکتے ہیں، یا اس کے شروع ہونے کے وقت سے پہلے اسے منسوخ کر سکتے ہیں\". The nearest noun before \"اسے\" is \"دوسرا پرمٹ\", so it could be read as cancelling the new permit you are booking. Both pronouns now name the current permit: \"موجودہ پرمٹ کی مدت ختم ہونے پر … یا موجودہ پرمٹ کو اس کے شروع ہونے کے وقت سے پہلے منسوخ کر سکتے ہیں\"."
+  },
+  {
+   "h": "1md37n1",
+   "what": "\"after the first two jamarat\" was \"پہلے دو جمروں کے بعد\". The term sheet gives جمرات as the plural, and the other Urdu batches write \"پہلے دو جمرات\". Now \"پہلے دو جمرات کے بعد\"."
+  },
+  {
+   "h": "155vq0k",
+   "what": "\"a second congregational night prayer, tahajjud, is held late in the night\" read \"رات گئے رات کی دوسری باجماعت نماز\", with رات twice in a row, which reads as machine-made. Now \"رات گئے ایک دوسری باجماعت نماز، یعنی تہجد، ادا کی جاتی ہے\". The meaning is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1qz15fe",
+   "ref": "muslim:335",
+   "issue": "The line says a woman \"makes the days up later (Bukhari {3}; Muslim {4})\". The Arabic that refs gives for muslim:335 is the first narration under that number, which is about prayer only: \"أَتَقْضِي إِحْدَانَا الصَّلاَةَ أَيَّامَ مَحِيضِهَا ... ثُمَّ لاَ تُؤْمَرُ بِقَضَاءٍ\". It mentions neither the fast nor making it up. bukhari:1951 (\"لَمْ تُصَلِّ، وَلَمْ تَصُمْ\") supports only the not fasting. The English that refs stores under the same id comes from Muadha's narration, \"فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ\", and that narration does support the line. So the Arabic in hadith.json should be that narration. The Urdu follows the English."
+  }
+ ],
+ "unsure": []
+}

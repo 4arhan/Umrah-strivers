@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "23u22j",
+   "what": "The closing sentence put the 'whether a fidyah applies to you' clause in front of both verbs, so it read 'inform your group leader whether a fidyah applies', as if the pilgrim already knew the answer. The clause now goes with 'ask a scholar', as the English means. In the same line, 'হানাফীদের ও মালিকীদের মতে' is now 'হানাফী ও মালিকীদের মতে', matching how the batch writes paired schools elsewhere (শাফেয়ী ও হাম্বলীদের মতে)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "23u22j",
+   "ref": "bukhari:1536",
+   "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic, the man himself was smeared with perfume (وَهْوَ مُتَضَمِّخٌ بِطِيبٍ), and he was told two things: wash the perfume off three times (اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ) and take off the cloak (وَانْزِعْ عَنْكَ الْجُبَّةَ). The perfume was not only on the cloak, and he was not 'simply' told to remove it. The text names no fidyah, which is the point the line is making, but it also does not say he acted forgetfully or without knowing. The translation follows the English faithfully."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "by7yn6",
+   "what": "The line cites two Bukhari numbers (data.js: Bukhari 1988, 1989), but refs only shows 1988. That text says he drank while standing on his camel (وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ) and does not say 'in front of the people'. That detail is probably in 1989 (Maymunah: وَالنَّاسُ يَنْظُرُونَ), which refs did not show, so it could not be confirmed from the sources given. The translation itself follows the English."
+  }
+ ]
+}

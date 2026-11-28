@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "1bygod5", "what": "\"so give every one of them your best\" (the odd nights of the last ten) was rendered as প্রতিটি রাতেই (every night), losing the link to the odd nights; now প্রতিটি বেজোড় রাতেই."},
+  {"h": "1iryn06", "what": "Heading \"Numbers to call\" was singular (যে নম্বরে কল করবেন, 'the number to call'); now যেসব নম্বরে কল করবেন."}
+ ],
+ "source_issues": [
+  {"h": "1fj8r93", "ref": "muslim:1299", "issue": "The Arabic text supplied for muslim:1299 is the pebble-size narration (رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ) and says nothing about the time of stoning. The line's claim (forenoon on the 10th, after midday on the later days) matches the supplied English and the timing narration of Muslim 1299 (رَمَى ... الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ), which is not the Arabic in i18n/src/hadith.json. Most likely the source data is wrong, not the line; the Arabic entry should be replaced with the ضُحًى narration."},
+  {"h": "4i39q3", "ref": "bukhari:1840", "issue": "Minor. The line says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic says ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ, so he moved his hands both forward and back, not in one direction only."},
+  {"h": "1f4wlfa", "ref": "bukhari:1751", "issue": "Minor. 'move a little ahead and out of the path' and 'step aside to the left, out of the path' are presented as what Ibn Umar did. The Arabic says ثُمَّ يَتَقَدَّمُ حَتَّى يُسْهِلَ and ثُمَّ يَأْخُذُ ذَاتَ الشِّمَالِ فَيَسْتَهِلُ (he went forward or to the left until he reached level ground). 'Out of the path' is the app's practical gloss and is not in the text."}
+ ],
+ "unsure": []
+}

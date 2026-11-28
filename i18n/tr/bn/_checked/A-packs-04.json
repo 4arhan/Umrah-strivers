@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1w58pbl",
+   "what": "Modifier attached to the wrong noun: “সবুজ গম্বুজওয়ালা নবী ﷺ-এর সুন্দর মসজিদটি” reads as ‘the green-domed Prophet’s mosque’; reordered to “নবী ﷺ-এর সবুজ গম্বুজওয়ালা সুন্দর মসজিদটি” so the green dome belongs to the mosque."
+  },
+  {
+   "h": "16d6t22",
+   "what": "The second narration “আমার সঙ্গে একটি হজের সমান” was ambiguous (‘equal, with me, to a Hajj’); changed to “আমার সঙ্গে একটি হজ করার সমান”, which matches تَقْضِي حَجَّةً مَعِي (a Hajj performed with me)."
+  },
+  {
+   "h": "99th36",
+   "what": "“ছায়ায় বা এসির মধ্যে নিয়ে যান” (‘take them inside the AC’) was unclear in an emergency instruction; changed to “এসি আছে এমন জায়গায়”, the wording the heat-exhaustion line already uses."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1rkoq08",
+   "ref": "tirmidhi:889",
+   "issue": "The children's question calls Arafah ‘the biggest day of Hajj’ on which everyone ‘makes dua’. The cited text says only الْحَجُّ عَرَفَةُ (‘Hajj is Arafah’), spoken while the Prophet was بِعَرَفَةَ; it does not call it the biggest day and says nothing about dua. The set phrase يَوْمَ الْحَجِّ الْأَكْبَرِ (Quran 9:3) is identified in Bukhari's narration from Abu Hurayrah as the Day of Nahr, so ‘biggest day of Hajj’ may mislead. This is a mild issue: the hadith does support Arafah as the answer. The translation stays faithful to the English."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "16d6t22",
+   "what": "muslim:1256 has no text available, so the Muslim citations for both narrations could not be checked against the Arabic; the Bukhari wording supports the line."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "12u97pm", "what": "'Say it with your heart and tongue' (the intention for Hajj) was «انوِها بقلبك», 'intend the intention with your heart', which repeats itself and reads oddly. It now says «اعقدها بقلبك وانطق بها بلسانك», which matches the step's heading «اعقد نية الحج»."},
+  {"h": "8qxuon", "what": "The list of ways to stand at Arafah ended «على كرسي متحرك أو في حافلة، داخل الخيمة» with no conjunction before the last item, so 'inside the tent' read as describing where the bus or wheelchair is. It now says «أو داخل الخيمة», giving it as a separate place."}
+ ],
+ "source_issues": [
+  {"h": "1wx2zra", "ref": "(none; the text is muslim:1348)", "issue": "The English quotes \"there is no day on which Allah frees more people from the Fire than the Day of Arafah\" (Sahih Muslim), but the line has no refs, so refs gives no Arabic. The quotation matches Muslim 1348, which hadith.json holds: «مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ». As BRIEF.md requires, the translation gives it as reported speech without quotation marks. If the line cites muslim:1348, the Arabic can quote the hadith in its own words."},
+  {"h": "1nmv08", "ref": "bukhari:1679", "issue": "The English says \"Asma stoned before Fajr\". The Arabic says she left after moonset and went on «حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا» and that her servant said «مَا أُرَانَا إِلاَّ قَدْ غَلَّسْنَا». So she stoned before she prayed Fajr, in the dark. The text does not say in so many words that this was before dawn, which is what the line uses it to show. Also, the permission it reports is «أَذِنَ لِلظُّعُنِ», for the women, while the line speaks of a concession for the weak in general."},
+  {"h": "cqd9re", "ref": "bukhari:1679", "issue": "The step heading says the elderly, the sick, sisters and their carers 'may leave after midnight'. The step's own text, and the hadith it cites, put the agreed time at moonset: Asma asks «هَلْ غَابَ الْقَمَرُ» and leaves only when told «نَعَمْ». The text gives midnight only as the Shafi'i and Hanbali view. The translation follows the English, but the heading gives one school's view as if it held for everyone."}
+ ],
+ "unsure": []
+}

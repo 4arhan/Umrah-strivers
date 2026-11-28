@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 6,
+ "serious": [
+  {
+   "h": "14z3la2",
+   "what": "\"tidak diperlukan untuk mencatat\" sounded translated, and a tired reader could take \"tidak diperlukan\" as \"not needed\", meaning the wajib acts themselves are not needed. It now says the items need not be ticked in order to record the Hajj: \"tidak harus dicentang untuk mencatat\". The same fix was made in 1gyzzpi, 1qfd86u, 1938x7r, nd3qig and 3mv6bx."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "81e7hz",
+   "what": "The translation follows the English, but this fiqh claim cites no source, so the sources cannot settle it. The English says the relied-upon Hanbali view for one missed night of Mina is a dam, and gives a mudd of food as the other Hanbali view. As far as I recall, the later Hanbali manuals (al-Muntaha, al-Iqna) give \"ما في حلق شعرة\" (feeding one poor person) for a single night and keep the dam for missing all the nights. That would reverse the two Hanbali views. The same text is in 1dhyag1, and in A-rites-01 1nhbb2y and A-rites-11 ikiaas. A scholar should check the English."
+  }
+ ]
+}

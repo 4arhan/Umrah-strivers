@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "bmz24n",
+   "what": "Screen-reader label said \"Lacak hari ini\" (\"Track today\") while the same button on screen reads \"Catat hari ini→\" (A-ui-13 se7clh); aligned it to \"Catat hari ini\" so the spoken label matches the visible button."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

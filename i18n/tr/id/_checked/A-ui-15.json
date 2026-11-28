@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1ainbd9",
+   "what": "The hotel phrase \"Which Haram gate is nearest?\" is used at hotels in both cities, but was rendered \"Pintu Masjidilharam\", which tells a pilgrim in Madinah to look for a gate of the mosque in Makkah. Now \"Gerbang Masjidilharam atau Masjid Nabawi\", the wording the pack already uses for \"Nearest Haram gate\" (14gtblq, b8cbfn, y8k32v), with gerbang as in the other gate lines of this batch."
+  },
+  {
+   "h": "14hj1xw",
+   "what": "\"Lama perjalanan dalam hari\" is a word-for-word calque of \"in days\" that does not read as Indonesian (it suggests \"inside a day\"). Now \"Lama perjalanan (hari)\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1ainbd9",
+   "what": "Changed for the reason given under serious, so the spoken label no longer matches the visible title, which still says \"Pintu Masjidilharam mana yang paling dekat?\" (A-ui-04 1kls2m5, and A-packs-04 c38l3b \"...dekat dengan hotel ini?\"). Those two lines are outside this batch and should be aligned the same way, or this line reverted, so that the label and the title agree."
+  }
+ ]
+}

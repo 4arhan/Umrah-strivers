@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {"h": "cmsqa7", "ref": "bukhari:1679", "issue": "Minor. The line cites Bukhari for 'Shafi'is and Hanbalis allow the stoning from after midnight'. The narration has no midnight in it. Asma' waits until the moon has set («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stones, and prays Subh afterwards («حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ»), and the permission she cites is for the women in litters («أَذِنَ لِلظُّعُنِ»), not 'the weak' in general. So it supports stoning before Fajr for those who leave early, but the midnight limit comes from the schools, not from the text. The Urdu follows the English."}
+ ],
+ "unsure": [
+  {"h": "1vt6ie4", "what": "The takbir wording 'reported from Ibn Mas'ud (Ibn Abi Shaybah)' has no refs entry, so I could not check it. The Muslim part is supported at al-Mash'ar al-Haram («فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ»)."},
+  {"h": "jcgq1s", "what": "Refs cannot show al-Albani's grading of 'hasan'. The Tirmidhi text in refs grades it «حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ» and says one narrator «لَيْسَ هُوَ بِالْقَوِيِّ». The Urdu «حسن (البانی)» is faithful to the English."}
+ ]
+}

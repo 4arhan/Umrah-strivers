@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "15uaehc", "what": "'four rakahs if your school counts you a resident of Makkah' was a bare noun phrase «وأربع ركعات إن كان مذهبك...» straight after «فقد صلى النبي ﷺ بمنى ركعتين (البخاري {1})؛», so it could be read as part of what the Prophet ﷺ prayed. Added the instruction verb: «وصلِّ أربع ركعات إن كان مذهبك يعدك مقيمًا في مكة»."},
+  {"h": "1vrnkue", "what": "'Safa dhikr' was written «ذكر الصفا» without its vowel mark. The term sheet says dhikr always carries it (الذِّكر, because of its twin الذَّكَر), and on its own the word also reads as the verb ذَكَرَ. Changed to «ذِكر الصفا» in all five plural forms."},
+  {"h": "1nazt2v", "what": "Same problem: 'the same Safa dhikr' was «ذكر الصفا نفسه» with no mark. Changed to «ذِكر الصفا نفسه» in all five plural forms."}
+ ],
+ "source_issues": [
+  {"h": "8iupr6", "ref": "Sahih Muslim (no number, no refs entry)", "issue": "The English quotes a hadith in quotation marks ('there is no day on which Allah frees more people from the Fire than the Day of Arafah') but gives no number, and the batch has no refs entry, so the Arabic could not be checked. The translation gives it as reported speech without quotation marks, as BRIEF.md says. From memory, this is Muslim 1348 (Aishah): «ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة». Please add the ref so the text can be checked."},
+  {"h": "9nszfe", "ref": "none (the step's own why-line cites Bukhari 1736, 1723)", "issue": "The English quotes the Prophet ﷺ answering \"no harm\" but the line has no refs, so the Arabic could not be checked. The translation gives it as reported speech («فأجاب بأنه لا حرج»). From memory, the wording in Bukhari 1736 is «فما سئل يومئذ عن شيء قُدّم ولا أُخّر إلا قال: افعل ولا حرج», so the full answer is 'do it, no harm'. The English summary is still fair."},
+  {"h": "18quxyb", "ref": "bukhari:1679", "issue": "Minor. The line cites Bukhari for 'Shafi'is and Hanbalis allow the stoning from after midnight'. The narration does not mention midnight. Asma' waited until the moon had set («هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ. قَالَتْ فَارْتَحِلُوا»), stoned the Jamrah, and then prayed Fajr at her lodging. The permission she cites is for the women in litters («إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَذِنَ لِلظُّعُنِ»), not for 'the weak' in general. The text supports stoning before Fajr, which is these schools' evidence; 'after midnight' is their ruling, not the hadith's wording."}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1kt30y9",
+   "what": "The English asks about prayers already done ('Prayed them separately, or at Asr time?'); the translation read 'Mengerjakan keduanya secara terpisah...?', which an Indonesian reader can take as asking about a choice still to make, so 'Both prayers are valid' sounds like a free option given in advance. Changed to 'Sudah mengerjakan keduanya...?', in line with 'Sudah salat Magrib...?' in 1nykx56."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1x54ep2",
+   "ref": "muslim:1162",
+   "issue": "The English says the Prophet said he 'hoped from Allah' that the fast expiates two years. The Arabic shown for muslim:1162 (the Shu'bah narration) has only: وَسُئِلَ عَنْ صَوْمِ يَوْمِ عَرَفَةَ فَقَالَ «يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ وَالْبَاقِيَةَ». The words أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ are not in it. They are in the other narration under the same number (Hammad bin Zayd from Ghaylan), so the fix is probably to point the refs text at that narration rather than to change the English."
+  },
+  {
+   "h": "1a9dxde",
+   "ref": "quran:2:196",
+   "issue": "The English says the hady is owed by a pilgrim doing Tamattu' or Qiran and cites the verse for this. The verse names only tamattu': فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. Qiran comes in through the jurists' reading of tamattu' in its wider sense, not through the wording of the verse. This is a small point, listed so the citation can be checked."
+  }
+ ],
+ "unsure": []
+}

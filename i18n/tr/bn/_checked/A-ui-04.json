@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "esj1i7", "what": "\"− Undo last round\" used বাতিল করুন, which this pack keeps for Cancel (বাতিল), so the tawaf counter's undo read as 'cancel the last round'. Now − শেষ চক্কর ফিরিয়ে নিন, matching the app's Undo (ফিরিয়ে নিন) and the sa'i counter's \"− Undo last lap\" in A-ui-03."},
+  {"h": "27nm6r", "what": "The story opened with অনেক অনেক দিন আগে ('long, long ago'), but the English says only \"Long ago\" (the doubled form belongs to the Kaaba story xtpx5j, whose English says \"A long, long time ago\"). Now অনেক দিন আগে."},
+  {"h": "xtpx5j", "what": "\"the very first House built for people to worship Allah\" read মানুষের আল্লাহর ইবাদতের জন্য, a clumsy double genitive in a story that is read aloud to children. Now মানুষ যেন আল্লাহর ইবাদত করতে পারে, সে জন্য বানানো সর্বপ্রথম ঘর। The meaning is unchanged."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

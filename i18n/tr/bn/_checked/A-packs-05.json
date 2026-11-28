@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "4rtfzx", "what": "'It has nine stations' was rendered as the bare noun phrase 'এর নয়টি স্টেশন' (its nine stations), which is not a sentence in Bengali; now 'এতে নয়টি স্টেশন আছে'."},
+  {"h": "168r2f8", "what": "'these are rough guides at a steady {2} to {3} km an hour' came out as a clipped, machine-like clause ('...হাঁটার হিসাবে এগুলো মোটামুটি ধারণা'); now 'ঘণ্টায় {2} থেকে {3} কিমি স্থির গতিতে হাঁটা ধরে নিচে একটি মোটামুটি হিসাব দেওয়া হলো', which points clearly to the list below."},
+  {"h": "vj42hm", "what": "English serial commas before এবং in the station list and the journey-times list, which Bengali does not use; removed."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

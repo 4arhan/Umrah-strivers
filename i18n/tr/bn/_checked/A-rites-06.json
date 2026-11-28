@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "b9beoo", "what": "The cross-reference to the heading \"Not sure how many you have thrown\" did not match that heading's Bengali (কয়টি কংকর নিক্ষেপ করেছেন, নিশ্চিত নন), so a pilgrim could not find the section it points to."},
+  {"h": "1asxdil", "what": "\"the missed day's three first\" was rendered as দিনের তিনটি with no noun, which reads as three pebbles rather than the three jamarat; now তিন জামরা."},
+  {"h": "gc8s70", "what": "Hadith wording: وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ (\"build on what he is sure of\") was rendered নির্ভর করে (\"rely on\"); now ভিত্তি করে. Also \"Count five\" was পাঁচটি গণনা করুন (\"count out five\"), now পাঁচটি ধরে নিন (\"take it as five\"), matching the instruction."},
+  {"h": "1qen80b", "what": "Grammar: মালিকীগণ, শাফেয়ীগণ ... মত অনুযায়ী put plural nouns of persons before অনুযায়ী; now মালিকী ও শাফেয়ীদের মতে এবং হানাফী মাযহাবের অগ্রগণ্য মত অনুযায়ী."}
+ ],
+ "source_issues": [
+  {"h": "1s1tgmm", "ref": "muslim:1299", "issue": "The line says the Prophet ﷺ stoned on the day of Nahr in the forenoon and on the later days after the sun had passed its height. The Arabic held for muslim:1299 is only رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ (the size of the pebbles), with nothing about ضُحًى or إِذَا زَالَتِ الشَّمْسُ. The English stored for the same reference is the timing narration, so the Arabic and English in hadith.json are two different narrations of Jabir that share the number 1299. The claim is probably sound, but the Arabic text for it needs to be added."},
+  {"h": "lgndrn", "ref": "muslim:1232", "issue": "The line is the formula \"Labbayk Allahumma 'Umrah\". The cited Arabic has only لَبَّيْكَ عُمْرَةً وَحَجًّا (Umrah and Hajj together, with no اللَّهُمَّ) and Ibn Umar's report لَبَّى بِالْحَجِّ وَحْدَهُ. The words لَبَّيْكَ اللَّهُمَّ عُمْرَةً are not in this text."},
+  {"h": "1h5q9ft", "ref": "muslim:1232", "issue": "The line is the formula \"Labbayk Allahumma Hajjan\". The cited Arabic reports that the Prophet ﷺ made talbiyah for Hajj alone (لَبَّى بِالْحَجِّ وَحْدَهُ, Ibn Umar) but gives no such wording. Its only quoted words are لَبَّيْكَ عُمْرَةً وَحَجًّا. That fits 1rhqm3k (\"Labbayk Allahumma 'Umratan wa Hajjan\"), which cites nothing."}
+ ],
+ "unsure": [
+  {"h": "1qen80b", "what": "\"hazelnut\" (البندق in al-Mughni) is kept as the English loan হ্যাজেলনাট, which many Bengali readers will not know. Bengali has no common word for it. A native editor may prefer a familiar comparison, but that would change the size given."},
+  {"h": "dj4t6h", "what": "al-Shinqiti is written শানকীতী, as elsewhere in the pack (A-ui-05). The Arabic الشِّنْقِيطِي would give শিনকীতী. Both spellings appear in Bengali print, so the pack's form was kept."}
+ ]
+}

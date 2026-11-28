@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "1lovbda", "what": "'Being stuck in a departing bus ... is excused' was 'dimaafkan', which reads as a mistake or sin being forgiven. The line means a pilgrim with a reason: the term sheet's 'mendapat keringanan', with 'Jemaah yang tertahan' as the subject."},
+  {"h": "1n956j", "what": "'any two of stoning, cut and tawaf' was 'dua mana pun dari', which is awkward and reads as machine-made in a dense fiqh line. Now 'dua mana saja di antara melontar, memotong rambut, dan tawaf'."},
+  {"h": "179oowx", "what": "'You carry no sacrifice debt' was 'utang sembelihan', a literal calque. Now 'kewajiban sembelihan'. The ruling weight is unchanged."},
+  {"h": "17v2hg2", "what": "'One pebble at a time' was 'Satu butir kerikil setiap kali', which reads literal. Now 'Kerikil satu per satu', matching the 'satu per satu' wording of the rami steps."}
+ ],
+ "source_issues": [
+  {"h": "cmsqa7", "ref": "bukhari:1679", "issue": "This is about precision, not a contradiction. The English cites the hadith for 'Shafi'is and Hanbalis allow the stoning from after midnight'. Asma' in the hadith sets the time by moonset: 'هَلْ غَابَ الْقَمَرُ ... قَالَتْ فَارْتَحِلُوا', then 'حَتَّى رَمَتِ الْجَمْرَةَ ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ'. The permission it reports is for women in howdahs, 'أَذِنَ لِلظُّعُنِ', not 'the weak' in general. It supports stoning before Fajr for those who left early. The midnight threshold is the schools' inference, not words of the text."}
+ ],
+ "unsure": []
+}

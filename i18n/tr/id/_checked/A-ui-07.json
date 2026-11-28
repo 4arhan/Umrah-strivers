@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1sp6d09",
+   "what": "The flashcard button \"Got it\" was \"Paham\", but the keyboard hint for the same button (A-ui-08 yrkllh) and \"Got it\" elsewhere say \"Mengerti\"; the pilgrim would be told to press a button that is not on screen. Now \"✓Mengerti\"."
+  },
+  {
+   "h": "yreolh",
+   "what": "The swipe hint named the button \"Paham\"; aligned with the button and the key hint: “Mengerti”."
+  },
+  {
+   "h": "g994lj",
+   "what": "Session summary counted \"{2} paham\" for the button now named Mengerti; aligned to \"{2} mengerti\"."
+  },
+  {
+   "h": "136txp1",
+   "what": "\"pertahankan diri Anda yang seperti di Masjidilharam\" was clumsy and did not match the full line it is a piece of (A-ui-08 p2rrkj: \"jaga diri Anda tetap seperti saat di Masjidilharam\"); now the same wording."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1kqmmax",
+   "what": "\"◀Lebih awal\" is right, but its partner button in the same Hijri-day correction row (A-ui-06 o8ijjh, \"Later▶\", aria \"No, it is one day later\") is translated \"Nanti▶\", which reads as \"later on / not now\". It should be \"Lebih lambat▶\" so a pilgrim correcting the date of Dhul Hijjah is not misled. Outside this batch, so not changed."
+  },
+  {
+   "h": "1rd1ss5",
+   "what": "The footer text node ends with \"your\" before a separate <span> holding \"Umrah\"/\"Hajj\". Indonesian puts the possessive after the noun (umrah Anda), which cannot be done across the span, so the rendered sentence reads \"...dan menerima Umrah.\" without \"Anda\". Acceptable, but the app could move the possessive into the span."
+  }
+ ]
+}

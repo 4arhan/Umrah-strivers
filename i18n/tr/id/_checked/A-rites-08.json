@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1bmucia",
+   "what": "\"When the disc has gone\" was rendered \"Setelah bundaran matahari hilang\"; bundaran reads as a traffic roundabout. Changed to \"bulatan matahari\" (the sun's disc)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

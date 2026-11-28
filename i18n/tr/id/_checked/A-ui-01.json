@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "2bhr6k", "what": "\"telah diperiksa dengan teks sumbernya\" read as \"checked using the source text\", and \"parafrase dijaga agar tetap setia\" had no object, so it read as \"kept loyal\". Changed to \"telah dicocokkan dengan teks sumbernya\" and \"tetap setia pada aslinya\" (faithful to the original)."},
+  {"h": "9ieo9e", "what": "\"mencantumkan tahun yang dijelaskannya\" (\"the year it explains\") was stiff and unclear for a fact dated to a year. Changed to \"tahun yang menjadi acuannya\" (the year it refers to)."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

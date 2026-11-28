@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "w1n3xj", "what": "'the well-known Maliki view does not prescribe it [the udhiyah] for the pilgrim' was «لا تُشرع للحاج». That says the act is not lawful for him at all. The Maliki point, set against 'remains a sunnah' in the same sentence, is only that it is not a sunnah for the pilgrim. Now «لا تُسنّ للحاج»."},
+  {"h": "1u1xlbo", "what": "'he said \"then she will not delay us\"' was only the bare quote «فَلاَ إِذًا». Without the question «أَحَابِسَتُنَا هِيَ» it reads as 'then no' and loses what the English says. The exact quote stays and is followed by the meaning: «فَلاَ إِذًا»، أي: فلن تحبسنا."},
+  {"h": "xy9p48", "what": "Agreement error: 'king and labourer stand identical before Allah, dressed as they will be shrouded' had a dual subject (يقفان) followed by a plural verb («كالأكفان التي سيُكفنون فيها»). Now «في ثياب كأكفانهما»."}
+ ],
+ "source_issues": [
+  {"h": "mdk3xe", "ref": "ibnmajah:3062", "issue": "The line gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' and says it is reported from Ibn Abbas. The cited Ibn Majah 3062 is narrated by Jabir («سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ») and contains only «مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ». Neither the dua («اللهم إني أسألك علمًا نافعًا…») nor Ibn Abbas is in it. The dua has no text in refs. The translation gives it without quotation marks."},
+  {"h": "rb44ic", "ref": "bukhari:1556", "issue": "The English quotes Aishah: 'after returning from Mina they performed another tawaf [between Safa and Marwah]'. The Arabic shown says «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى», which is 'one tawaf', not 'another'. The text does not say this tawaf was between Safa and Marwah; the bracket is the translator's reading. The narration also speaks only of «الَّذِينَ جَمَعُوا الْحَجَّ وَالْعُمْرَةَ» (Qiran), so 'Ifrad = one' is not from this text. The translation quotes the Arabic exactly and keeps the English bracket as a gloss."},
+  {"h": "pbye1h", "ref": "muslim:1218, quran:2:198", "issue": "This is a small point. Muslim 1218 supports the dhikr at al-Mash'ar until it brightens («فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا»). It does not give this wording of the takbir (the card's own label credits Ibn Mas'ud, Ibn Abi Shaybah). Neither cited source mentions takbir 'after every prayer in the days of Mina'."}
+ ],
+ "unsure": [
+  {"h": "1wxwsqy", "what": "The Safa dhikr is copied from Muslim 1218. The refs text has «عَلَى كَلِّ شَىْءٍ», with a fatha on كل, which is a typo in the source. The translation writes «كُلِّ»: the letters are the same and only the vowel is corrected. Left as is."}
+ ]
+}

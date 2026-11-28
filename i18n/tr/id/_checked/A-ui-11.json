@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1pj0b90",
+   "what": "\"hold the Haram version of you\" was rendered as \"pertahankan diri Anda yang seperti di Masjidilharam\" (\"keep your self that is like at Masjidilharam\"), which is awkward and unclear. Now \"pertahankan diri Anda tetap seperti saat di Masjidilharam\", the same wording the other lines with this phrase use (A-ui-02, A-ui-03, A-ui-07, A-ui-08)."
+  },
+  {
+   "h": "1wurx01",
+   "what": "\"your\" was translated as a second \"Anda\" (\"Apakah Anda sudah melaksanakan umrah tamattu Anda?\"), which reads as machine-made. The second Anda is removed; the meaning is unchanged."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "j27kqw",
+   "what": "\"Prepared\" (the label under the preparation ring on Home) is \"Disiapkan\". It is understandable, but a passive verb is an odd ring label. The obvious alternative, \"Siap\", is already used for \"Ready\" (39rjx0). Left as it is."
+  },
+  {
+   "h": "1g8o6yy",
+   "what": "\"Knowledge & spirit\" is \"Ilmu dan ruhani\". KBBI gives \"rohani\" as the standard spelling, but A-ui-13 (71vf2) already uses \"ruhani\" for the same heading, so it was kept for consistency. If the spelling changes, it should change in both places."
+  }
+ ]
+}

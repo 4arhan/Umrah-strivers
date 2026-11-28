@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "86ybjf",
+   "what": "\"The numbers {1}, {2} and {3}\" was rendered as \"{1}، {2} اور {3} کے نمبر\", which reads as \"the numbers of 911, 937 and ...\", as if the emergency numbers belonged to something else. Now \"نمبر {1}، {2} اور {3}، اپنے فون میں محفوظ\". The medicines item read \"ان کی اور ان کی خوراک کی\" and is now \"ان دواؤں اور ان کی خوراک کی لکھی ہوئی فہرست\", with \"اپنی\" for \"your\"."
+  },
+  {
+   "h": "1fj8r93",
+   "what": "\"get back into the shade straight after\" was \"اس کے فوراً بعد\". The sentence just before is about the Prophet's stoning times, so \"after it\" had no clear antecedent. Now \"رمی کے فوراً بعد\", which says plainly: straight after the stoning."
+  },
+  {
+   "h": "1bygod5",
+   "what": "\"نبی کریم ﷺ نے ہمیں فرمایا کہ\" is colloquial; written Urdu takes سے with فرمانا. Now \"ہم سے فرمایا کہ\". The meaning is unchanged."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1fj8r93",
+   "ref": "muslim:1299",
+   "issue": "The Arabic stored for muslim:1299 is the pebble-size narration \"رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ\". It says nothing about the time of stoning. The line says he stoned Jamrat al-Aqabah in the forenoon on the day of Nahr and after midday on the later days. That matches the stored English and Jabir's sister narration under the same number, \"رَمَى رَسُولُ اللَّهِ صلى الله عليه وسلم الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ\", but that narration is not the Arabic in i18n/src/hadith.json. The source entry most likely needs the ضُحًى narration. The translation follows the English."
+  },
+  {
+   "h": "4i39q3",
+   "ref": "bukhari:1840",
+   "issue": "Minor. The line says Abu Ayyub passed his hands over his head \"from front to back\". The Arabic \"ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ\" says he moved them both forward and back, and the stored English has both directions. The translation follows the English (\"آگے سے پیچھے کی طرف\")."
+  },
+  {
+   "h": "1f4wlfa",
+   "ref": "bukhari:1751",
+   "issue": "Minor. \"Move a little ahead and out of the path\" and \"step aside to the left, out of the path\" are presented as what Ibn Umar did. The Arabic \"ثُمَّ يَتَقَدَّمُ حَتَّى يُسْهِلَ\" and \"ثُمَّ يَأْخُذُ ذَاتَ الشِّمَالِ فَيَسْتَهِلُ\" says he went forward, or to the left, until he reached level ground. \"Out of the path\" is the app's practical gloss and is not in the text."
+  }
+ ],
+ "unsure": []
+}

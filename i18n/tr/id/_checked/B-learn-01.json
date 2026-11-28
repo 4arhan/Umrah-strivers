@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "ovep4",
+   "what": "'Everything else is sunnah for the Shafi'is and Hanbalis' was 'Selain itu, semuanya sunah ...', which Indonesian readers take as 'Furthermore, all of them are sunnah', as if it covered the pillars and wajibs just listed. Changed to 'Amalan selain itu hukumnya sunah ...'."
+  },
+  {
+   "h": "ov8cik",
+   "what": "'Hanafis say the hady is then owed instead' was 'sebagai gantinya kemudian wajib menyembelih hadyu'. That read the logical 'then' as 'later' and the word order was awkward. Changed to 'jika demikian, yang wajib adalah hadyu sebagai gantinya'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1uzsdu",
+   "ref": "bukhari:3364",
+   "issue": "The English says 'Allah sent the angel Jibril, who struck the ground with his heel'. The cited text has only 'فَإِذَا هِيَ بِالْمَلَكِ عِنْدَ مَوْضِعِ زَمْزَمَ، فَبَحَثَ بِعَقِبِهِ ـ أَوْ قَالَ بِجَنَاحِهِ' (the angel, unnamed; with his heel, or the narrator said his wing). It does not name Jibril and it keeps the narrator's doubt. The line's second number {2} is not in refs; if it is 3365, that narration may name Jibril."
+  },
+  {
+   "h": "46gt3k",
+   "ref": "bukhari:3",
+   "issue": "The English says everything 'traces back to that night in that cave'. The cited text says only 'حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ' and gives no time of day; nothing in it says it was night. It also calls him 'الْمَلَكُ' (the angel), not Jibril by name, although Waraqa's 'النَّامُوسُ' is usually taken to mean Jibril."
+  },
+  {
+   "h": "by06j6",
+   "ref": "bukhari:1745",
+   "issue": "The English says 'the Prophet ﷺ excused those with a duty elsewhere'. The cited text records one permission given to one man for one duty: 'أَنَّ الْعَبَّاسَ اسْتَأْذَنَ النَّبِيَّ صلى الله عليه وسلم لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ'. It does not state a general class, and it does not mention the sick or their carers. That ruling is drawn by analogy."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1b022n4",
+   "what": "The line quotes Quran 105:5 ('like eaten straw') but has no refs, and quran.json has surah 105 only as a note, not as text. The translation's 'seperti daun-daun yang dimakan (ulat)' matches the Kemenag wording as far as I know, but I could not check it against a source shown here."
+  },
+  {
+   "h": "12qvgu5",
+   "what": "'slides' is 'sandal selop'. In everyday use that means slip-on sandals, which A-plan-03 also uses, but KBBI's 'selop' can mean a slipper with a closed front, and that would cover the top of the foot. 'Sandal tanpa tali belakang' might be safer for men in ihram. I left it as it is."
+  }
+ ]
+}

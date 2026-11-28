@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "1kt30y9", "what": "'nothing in between' was rendered «ولا شيء بينهما», which can read as 'no gap between them'; now «ولم يصلّ بينهما شيئًا», as in Jabir's text (ولم يصل بينهما شيئا). Also «مقصورة ركعتين» fixed to «مقصورة إلى ركعتين»."},
+  {"h": "1xa5r9s", "what": "'Eat well' was the calque «فكل جيدًا»; now «فأحسن غذاءك»."},
+  {"h": "1rzw9z6", "what": "Awkward word order «من آثار عن الصحابة مختلفة» corrected to «من آثار مختلفة عن الصحابة»."}
+ ],
+ "source_issues": [
+  {"h": "1x54ep2", "ref": "muslim:1162", "issue": "The English says the Prophet ﷺ 'hoped from Allah' that the fast expiates two years. The text shown for Muslim 1162 has only «يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ وَالْبَاقِيَةَ», with no «أَحْتَسِبُ عَلَى اللَّهِ». That wording is in another chain under the same number, not in the text shown. Translated as reported speech, without quotation marks."},
+  {"h": "1xa5r9s", "ref": "muslim:1141", "issue": "The English quotes 'days of eating, drinking and remembrance of Allah'. The text shown has only the addition «وَذِكْرٍ لِلَّهِ» and refers to Hushaym's narration («بِمِثْلِ حَدِيثِ هُشَيْمٍ») for the rest. «أَيَّامُ أَكْلٍ وَشُرْبٍ» is not in the text shown. Translated as reported speech, without quotation marks, until the full text is in refs."},
+  {"h": "1a9dxde", "ref": "quran:2:196", "issue": "The English cites the verse for a hady owed by Tamattu' or Qiran. The verse names only Tamattu' («فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ»). The hady for Qiran comes from the scholars' reading, not the wording of the verse."}
+ ],
+ "unsure": [
+  {"h": "svl35c", "what": "No refs. The takbir is kept in «» as the well-known wording of Ibn Mas'ud's report (الله أكبر، الله أكبر، لا إله إلا الله، والله أكبر، الله أكبر ولله الحمد). It could not be checked letter for letter against Ibn Abi Shaybah, and the claim that the editor grades it sahih could not be checked either."},
+  {"h": "1edt9v", "what": "refs shows only Bukhari 1653 and Muslim 1218. Neither says the prayers at Mina were shortened. Bukhari 1655 and 1656, which the line also cites, were not shown, so the shortening could not be checked against the Arabic."}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "17tt5gl",
+   "what": "\"If the group's flight comes before purity\" was \"Jika jadwal penerbangan rombongan tiba sebelum Anda suci\": \"tiba\" reads as the flight arriving, not leaving. Now \"Jika penerbangan rombongan berangkat sebelum Anda suci\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ohiapz",
+   "ref": "muslim:1337",
+   "issue": "The Arabic in hadith.json for muslim:1337 is only the variant chain ending \"ذَرُونِي مَا تَرَكْتُكُمْ ... فَإِنَّمَا هَلَكَ مَنْ كَانَ قَبْلَكُمْ\". It does not have the matn its English gives (\"أَيُّهَا النَّاسُ قَدْ فَرَضَ اللَّهُ عَلَيْكُمُ الْحَجَّ فَحُجُّوا\"), so the cited Arabic as stored does not support \"Hajj is obligatory\". Quran 3:97 (\"وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلۡبَيۡتِ مَنِ ٱسۡتَطَاعَ\") supports \"obligatory\" and \"able\". Neither cited text says \"adult\" (that comes from consensus on puberty, not from these sources). The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

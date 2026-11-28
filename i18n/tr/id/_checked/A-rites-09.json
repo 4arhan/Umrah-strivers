@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "mdk3xe",
+   "ref": "ibnmajah:3062",
+   "issue": "The line gives the dua 'O Allah, I ask You for beneficial knowledge, abundant provision, and cure from every illness' as reported from Ibn Abbas, but the cited Ibn Majah 3062 is narrated by Jabir (سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ) and contains only مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ. Neither the dua (اللهم إني أسألك علما نافعا ورزقا واسعا وشفاء من كل داء) nor Ibn Abbas is in it. That narration is from another collection, such as al-Daraqutni or al-Hakim, so the reference needs replacing."
+  },
+  {
+   "h": "pbye1h",
+   "ref": "muslim:1218, quran:2:198",
+   "issue": "Muslim 1218 supports only the Muzdalifah part: فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا. It does not give this wording of the takbir, and Quran 2:198 only says فَٱذۡكُرُواْ ٱللَّهَ عِندَ ٱلۡمَشۡعَرِ ٱلۡحَرَامِ. Neither text says anything about 'after every prayer in the days of Mina'. Line 1koonia itself credits the wording to Ibn Mas'ud via Ibn Abi Shaybah."
+  },
+  {
+   "h": "1pljfvj",
+   "ref": "abudawud:1984",
+   "issue": "This is a loose paraphrase inside quotation marks as the Prophet's words. The Arabic لَيْسَ عَلَى النِّسَاءِ حَلْقٌ إِنَّمَا عَلَى النِّسَاءِ التَّقْصِيرُ says what is incumbent on women (shaving is not on them, only taqsir). It is not the description 'women do not shave, they trim'. Line 1cn3i7v quotes the same hadith accurately."
+  }
+ ],
+ "unsure": []
+}

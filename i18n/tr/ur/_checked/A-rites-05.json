@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {"h": "yiv5j6", "what": "The middle slot of the walkthrough header is the day name (DH_NAME[9] = 'Arafah', beside Tarwiyah and Yawm an-Nahr), but it was written عرفات, the place. Changed to یومِ عرفہ, as the term sheet and every other '{1} Dhul Hijjah · Arafah' header in the pack have it."},
+  {"h": "u9fi2q", "what": "It referred to the Prophet ﷺ as انہوں نے in a line that also speaks to the reader with the polite imperative. Rewritten as نبی کریم نے اپنے حج کے دوران آنے والی عید کی نماز نہیں پڑھی, with the meaning unchanged."},
+  {"h": "1x54ep2", "what": "It reported the Prophet's ﷺ hope with انہیں, which the term sheet does not use for him. Now نبی کریم ﷺ نے اللہ سے یہ امید ظاہر فرمائی کہ…, which has no ambiguous pronoun."},
+  {"h": "1nykx56", "what": "It left out 'still' in 'the four schools still count Isha as on time until Fajr', which lost the contrast with the before-midnight advice. Added تاہم."}
+ ],
+ "source_issues": [
+  {"h": "1x54ep2", "ref": "muslim:1162", "issue": "The English says the Prophet ﷺ 'hoped from Allah' that the fast expiates two years. The Arabic text that refs shows (Shu'bah's narration) has only «يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ وَالْبَاقِيَةَ» and no wording of hope. The 'أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ' wording is in the other narration under the same number (Hammad ibn Zayd's), so the English is right for Muslim 1162 but not for the text the tool shows. The fix is to show the matching narration in hadith.json."},
+  {"h": "1a9dxde", "ref": "quran:2:196", "issue": "The verse names only tamattu': «فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ». It does not mention Qiran: that hady comes from the Sunnah and the scholars' agreement, though many count qiran as tamattu' in the wide sense. Also, «وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ» says 'when you return'. 'When you are home' is one reading of it; the Hanafis and Malikis allow the seven once the rites are done."}
+ ],
+ "unsure": []
+}

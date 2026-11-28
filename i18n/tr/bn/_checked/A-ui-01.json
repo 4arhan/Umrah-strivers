@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1o9byhr",
+   "what": "\"set aside\" was rendered স্থগিত. In Bengali that means postponed, which suggests the prayers are done later, against the same line saying missed salah is not made up (Bukhari 321: فَلاَ يَأْمُرُنَا بِهِ). It is now বাদ থাকবে, as the pack writes \"Set aside today\" elsewhere (A-ui-17 e6rpoc). কাযা is also changed to কাজা, the spelling the rest of the pack uses."
+  },
+  {
+   "h": "i2xj06",
+   "what": "The hadith wording তবে এতে তোমরা কথা বলো can be read as an order (\"but do speak in it\"). The Arabic إِلاَّ أَنَّكُمْ تَتَكَلَّمُونَ فِيهِ is a statement, so it now reads তবে এতে তোমরা কথা বলে থাকো."
+  },
+  {
+   "h": "1gvtlol",
+   "what": "The Undo button was called “পূর্বাবস্থায় ফেরান”, but the pack's Undo button and its other mentions say “ফিরিয়ে নিন” (A-rites-06 19a9v3t, A-ui-17 1f5ffno). A pilgrim would look for a button label that does not exist. Aligned."
+  },
+  {
+   "h": "m381hb",
+   "what": "The \"Ready for no signal\" check had yet another name (নেটওয়ার্ক ছাড়া চলার জন্য প্রস্তুত?). Aligned with the Plan row that opens it (A-plan-02 167ywlk: নেটওয়ার্ক না থাকলেও প্রস্তুত)."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1lqvc18",
+   "what": "\"Private\" is গোপনীয় (confidential). It is understandable as a feature tag, but a native editor may prefer a word that says the data stays private. Left as is; vttb1m uses the same word."
+  },
+  {
+   "h": "m381hb",
+   "what": "The same feature is called সিগন্যাল না থাকলেও প্রস্তুত in A-plan-01 (7ttwwq) and নেটওয়ার্ক না থাকলেও প্রস্তুত in A-plan-02 (167ywlk). This batch now follows A-plan-02. A-plan-01 is outside this batch and should be aligned."
+  }
+ ]
+}

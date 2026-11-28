@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1ruekjp",
+   "what": "'start from where you are' was rendered 'dimulai dari tempat Anda berada' (from the place you are), which ties the day counter and Part 2 to a physical place; the context (you are already in Saudi Arabia) means your present point in the journey. Changed to 'dimulai dari posisi Anda saat ini', which keeps the English's open reading."
+  },
+  {
+   "h": "1fcg8xv",
+   "what": "The checkbox name 'Lands the next day' was in single quotes; the term sheet requires double quotation marks for the name of a control inside a sentence. Now \"Mendarat keesokan harinya\", matching the label's translation in A-ui-02."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "162b17p",
+   "what": "refs has no text for muslim:2733, so the line could not be checked against the Arabic. From memory, this hadith gives the angel's words 'آمين ولك بمثل' only when a Muslim prays for his brother in his absence (دعوة المرء المسلم لأخيه بظهر الغيب). The English tip leaves that condition out, but it sits beside the tip about praying for the people who asked you. Translated faithfully to the English; the source text should be fetched and checked."
+  }
+ ]
+}

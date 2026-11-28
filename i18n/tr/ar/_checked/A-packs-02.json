@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "s6nhdm", "what": "In the heatstroke first aid, 'Do not try to make someone drink if they are ... drowsy' was «شديد النعاس» ('very drowsy'). That narrows the warning: someone who is only drowsy might be given water and choke. It now says «ناعسًا»."},
+  {"h": "1bygod5", "what": "'so that night draws some of the largest crowds of the year' was «تشهد تلك الليلة من أكبر حشود العام», which leaves the verb without a proper object and reads awkwardly. It now says «تشهد تلك الليلة بعضًا من أكبر الحشود في العام»."}
+ ],
+ "source_issues": [
+  {"h": "1fj8r93", "ref": "muslim:1299", "issue": "The English says that on the 10th the Prophet ﷺ stoned Jamrat al-Aqabah in the forenoon, and on the later days after midday (Muslim 1299). The Arabic text refs gives for muslim:1299 is a different narration under that number: «رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم رَمَى الْجَمْرَةَ بِمِثْلِ حَصَى الْخَذْفِ». It is about the size of the pebbles and says nothing about «ضُحًى» or «إِذَا زَالَتِ الشَّمْسُ». Only the published English given for the same ref ('on the Day of Nahr after sunrise, and after that ... when the sun had declined') supports the line. That matches the narration «رَمَى رَسُولُ اللَّهِ صلى الله عليه وسلم الْجَمْرَةَ يَوْمَ النَّحْرِ ضُحًى، وَأَمَّا بَعْدُ فَإِذَا زَالَتِ الشَّمْسُ», which should be added to hadith.json. The line only summarises the hadith, so the translation gives it as a summary without quotation marks."},
+  {"h": "4i39q3", "ref": "bukhari:1840", "issue": "The English says Abu Ayyub passed his hands over his head 'from front to back'. The Arabic says «ثُمَّ حَرَّكَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ», which means he moved his hands both forward and back (the published English also has 'from back to front and from front to back'). The English gives only one direction. This is minor, and the translation follows the English."},
+  {"h": "7ujx4j", "ref": "muslim:1296", "issue": "The stance (the House on his left, Mina on his right) and the quoted words «هَكَذَا رَمَى الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ» come from Bukhari 1748, and the refs text matches them. The Muslim 1296 text in refs is a different narration: «فَاسْتَبْطَنَ الْوَادِيَ فَاسْتَعْرَضَهَا فَرَمَاهَا مِنْ بَطْنِ الْوَادِي بِسَبْعِ حَصَيَاتٍ ... هَذَا وَالَّذِي لاَ إِلَهَ غَيْرُهُ مَقَامُ الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ». It has neither the left/right stance nor the quoted words. So the joint citation supports the event but not the exact wording. Muslim's narration with «جَعَلَ الْبَيْتَ عَنْ يَسَارِهِ وَمِنًى عَنْ يَمِينِهِ» should be added to hadith.json if the line keeps both references."}
+ ],
+ "unsure": [
+  {"h": "4i39q3", "what": "The Arabic of the quotation is «هَكَذَا رَأَيْتُهُ صلى الله عليه وسلم يَفْعَلُ». The translation writes it «هَكَذَا رَأَيْتُهُ … يَفْعَلُ», using … in place of the honorific, because the English has ﷺ only once (after 'the Prophet') and the checker counts it. The wording is letter for letter otherwise, but an Arabic reader may take the … as words cut out. The other way is to put ﷺ inside the quotation and drop it after «النبي». That breaks the rule that ﷺ stays where the English has it, so I left the line as it is for the owner to decide."}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1rcoaie",
+   "what": "A dash was left in the middle of the sentence. The term sheet asks for Arabic punctuation there, so it is now «؛ ف…», which also carries the English sense of \"because\"."
+  },
+  {
+   "h": "pj60xi",
+   "what": "«البدء الرسمي» did not say what was starting and read awkwardly. It is now «وقد تختلف بدايته الرسمية بيوم واحد», which points back to Ramadan."
+  },
+  {
+   "h": "wiqnct",
+   "what": "The Learn jump chip said «سؤال وجواب», but everywhere else the app calls the fiqh Q&A card «أسئلة وأجوبة». Made it match."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "1aym6ai",
+   "what": "On the 9th, this shows when Asr is next. If the group combined, Asr has already been prayed with Dhuhr. «تصليها مع الظهر» reads as a general statement and was left as it is; a past form («صليتها») would be more exact."
+  }
+ ]
+}

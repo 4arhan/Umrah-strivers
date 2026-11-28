@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "6lpi2v", "what": "'Gather the hair and cut about {1} cm from the ends' was بالوں کو اکٹھا کر کے سروں سے. Here سروں can be read as the plural of سَر (head) as well as of سِرا (end), so a woman could take it as 'cut from the scalp'. Now بالوں کو اکٹھا کریں اور ان کے سروں سے, which can only mean the ends of the hair."},
+  {"h": "15sc58k", "what": "The same ambiguous سروں سے in 'cut about {1} cm from the ends'. Corrected the same way: ان کے سروں سے."},
+  {"h": "85dd44", "what": "'make dhikr and dua until it is light' was یہاں تک کہ اچھی طرح روشنی ہو جائے. The added اچھی طرح ('well') is not in the English and makes the wait longer. Now یہاں تک کہ روشنی ہو جائے."}
+ ],
+ "source_issues": [
+  {"h": "18quxyb", "ref": "bukhari:1679", "issue": "Minor. The line cites Bukhari 1679 for 'Shafi'is and Hanbalis allow the stoning from after midnight' for 'the weak who left Muzdalifah early'. In the hadith, Asma' leaves once the moon has set (هَلْ غَابَ الْقَمَرُ ... قُلْتُ نَعَمْ ... فَارْتَحِلُوا), stones the jamrah (حَتَّى رَمَتِ الْجَمْرَةَ) and prays Fajr afterwards in her lodging. The permission she cites is for women in litters (أَذِنَ لِلظُّعُنِ), not for 'the weak' in general. The text supports stoning before Fajr after moonset. It does not mention midnight: that cut-off is the two schools' reasoning. The translation follows the English."}
+ ],
+ "unsure": []
+}

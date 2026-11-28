@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "4fkifi", "what": "'some permit tawaf with precautions in genuine necessity' was «مع التحفظ», which a modern reader takes as 'with reservations' (a hesitant permission), not as the practical precautions the English means. It now says «مع أخذ الاحتياطات»."},
+  {"h": "137lybl", "what": "The Hanafi case 'shaving before the hady' was «للحلق قبل الهدي», naming the animal instead of the act. The term sheet gives the act as «ذبح الهدي», so it now says «للحلق قبل ذبح الهدي»."}
+ ],
+ "source_issues": [
+  {"h": "uo7y7k", "ref": "bukhari:1536", "issue": "The English cites Bukhari for 'many contemporary scholars excuse all forgetting'. The narration says nothing about forgetting: a man asks «كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ», which is a man who did not know the ruling, and he is told «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ». No fidyah is mentioned. The text bears on not knowing; applying it to forgetting is the scholars' analogy, not something the text says."},
+  {"h": "jj2klp", "ref": "bukhari:1536", "issue": "The English says 'a man in a perfumed cloak was simply told to remove it'. In the Arabic the perfume is on the man («وَهْوَ مُتَضَمِّخٌ بِطِيبٍ»), not on the cloak; this narration does not say the cloak was perfumed. He was also told to do two things: «اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ», wash the perfume off three times and take off the jubbah. So 'simply told to remove it' leaves out the washing."}
+ ],
+ "unsure": [
+  {"h": "ikiaas", "what": "The translation follows the English faithfully. The English gives a dam for one missed night of Mina as 'the Hanbalis in their relied-upon view', and a mudd of food as 'another Hanbali view'. As I recall the later Hanbali manuals (al-Iqna', al-Muntaha), the relied-upon view for one night is what is owed for one hair, feeding one poor person, with a dam only for all the nights. If so, the English has the two views the wrong way round. The line has no refs, so this cannot be settled from the sources."}
+ ]
+}

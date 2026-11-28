@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "18fcio6", "what": "\"Unscented soap, sunscreen & lip balm\" was بغیر خوشبو کا صابن، سن اسکرین اور لپ بام: کا ties 'unscented' to the soap only, so the sunscreen and lip balm read as any kind, though the item exists because perfumed products are forbidden in ihram. Now بغیر خوشبو کے صابن، سن اسکرین اور لپ بام, which covers all three."},
+  {"h": "b81hjb", "what": "The 'if you are separated' clause was wedged between تصویر سے and تو (…تصویر سے، اگر آپ بچھڑ جائیں، تو فوراً…), which makes the sentence hard to read. The condition now comes first: اگر آپ بچھڑ جائیں تو آج کے کپڑوں میں ہر بچے کی … تصویر سے فوراً حلیہ بتایا جا سکتا ہے۔"},
+  {"h": "1ojab9g", "what": "The comma after 'for the pilgrim' was missing (حاجی کے لیے مالکیہ اور شوافع:). That can be read as 'for the Maliki and Shafi'i pilgrim' only, when the English means it for every school listed. Added the comma: حاجی کے لیے، مالکیہ اور شوافع:"}
+ ],
+ "source_issues": [
+  {"h": "k2lmlo", "ref": "muslim:656", "issue": "The English says Fajr in congregation 'completes the whole night', as if it adds the second half to Isha's half. The cited text of Muslim 656 says that Fajr in congregation on its own is like praying the whole night: وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ. The 'together with Isha' reading comes from other narrations (Abu Dawud and Tirmidhi: مَنْ صَلَّى الْعِشَاءَ وَالْفَجْرَ فِي جَمَاعَةٍ), not from this one. The translation keeps the English."},
+  {"h": "w7zds6", "ref": "quran:2:196", "issue": "The verse names only tamattu': فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِ. It does not mention qiran. That a qarin owes a hady rests on the scholars counting qiran under tamattu' (and on the Sunnah), not on the wording of the verse, and 'Ifrad pilgrims owe none' is likewise not in it. A minor point, since it is the standard fiqh reading, but the line cites the Quran for all three. The translation keeps the English."}
+ ],
+ "unsure": [
+  {"h": "91bqug", "what": "refs has no text for muslim:2733, so the quoted words of the angel could not be checked against the Arabic. From the known text of this hadith (قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ آمِينَ وَلَكَ بِمِثْلٍ), “آمین، اور آپ کے لیے بھی ویسا ہی” matches, and it is the same wording as A-ui-17 162b17p. Re-check once the text is available."}
+ ]
+}

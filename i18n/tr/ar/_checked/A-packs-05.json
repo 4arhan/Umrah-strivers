@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {"h": "vj42hm", "what": "The airport item read «مطار الملك عبدالعزيز الدولي (متصلة بالصالة {1})»: a feminine adjective after the masculine «مطار», so it did not agree with the noun it follows. It now names the station: «(المحطة متصلة بالصالة {1})»."},
+  {"h": "vj42hm", "what": "«أزمنة الرحلة الرسمية لعام {4}» was awkward, and «الرسمية» could be read as describing the journey instead of the times. Now «الأزمنة الرسمية للرحلات لعام {4}»."},
+  {"h": "168r2f8", "what": "«الأوقات الممنوعة» (forbidden times) is an odd pairing and can recall أوقات النهي. Changed to «أوقات المنع» (the times when walking is restricted). «فاحسب وقتًا أطول» did not read naturally as 'allow more time' and is now «فخصص وقتًا أطول»."}
+ ],
+ "source_issues": [],
+ "unsure": []
+}

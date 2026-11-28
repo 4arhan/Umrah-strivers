@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "5luqmr",
+   "what": "\"places & sites\" (a count on the Home screen) was \"tempat dan situs\". Everywhere else in this pack situs means a website (situs web, situs Nusuk palsu), and \"sites\" is translated tempat or lokasi, so the line could be read as \"places and websites\". Changed to \"tempat dan lokasi\"."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

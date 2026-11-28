@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "11tmj8a",
+   "what": "\"Hanafis allow this last day's rami\" was rendered with \"lontaran\", which is not the term sheet's word for rami (melontar jumrah / lontar jumrah). Changed to \"membolehkan melontar jumrah pada hari terakhir ini sebelum tengah hari\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "ad2wjh",
+   "ref": "muslim:1214",
+   "issue": "The quotation \"we assumed ihram for Hajj from al-Abtah\" puts \"for Hajj\" inside the quotation marks, but this narration says only \"فَأَهْلَلْنَا مِنَ الأَبْطَحِ\". The surrounding sentence (\"أَنْ نُحْرِمَ إِذَا تَوَجَّهْنَا إِلَى مِنًى\") implies Hajj without saying it. The words \"فَأَهَلُّوا بِالْحَجِّ\" are in Muslim 1218, not 1214."
+  },
+  {
+   "h": "hjsjow",
+   "ref": "bukhari:1764",
+   "issue": "\"before setting out for Madinah\" is not in the cited text, which ends \"وَرَقَدَ رَقْدَةً بِالْمُحَصَّبِ، ثُمَّ رَكِبَ إِلَى الْبَيْتِ فَطَافَ بِهِ\" and does not mention Madinah. \"at night\" is only implied by the Isha prayer and the sleep."
+  },
+  {
+   "h": "90ynz1",
+   "ref": "bukhari:1745",
+   "issue": "\"permitted only those with a duty elsewhere\": the hadith reports one permission, to al-Abbas, for his water service (\"اسْتَأْذَنَ النَّبِيَّ ... لِيَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى، مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ\"). The restriction \"only\" is the scholars' inference from the request for permission and is not stated in the text."
+  }
+ ],
+ "unsure": []
+}

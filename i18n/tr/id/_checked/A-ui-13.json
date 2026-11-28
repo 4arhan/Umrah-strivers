@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "1ix3avi",
+   "what": "\"Satu per satu, masuk ke kolam penampung\" read as an instruction for the pilgrim to step into the basin; the English means throw the pebbles one at a time into the basin. Now \"Lontarkan satu per satu ke dalam kolam penampung.\""
+  },
+  {
+   "h": "10d1rgf",
+   "what": "The same misreading of \"One at a time, into the basin\" (\"masuk ke kolam penampung\"); now \"Lontarkan satu per satu ke dalam kolam penampung.\""
+  },
+  {
+   "h": "1d245ze",
+   "what": "\"Eid morning\" was \"pagi hari raya\" with no Eid named; the term sheet asks for hari raya Iduladha until the line has named it. Now \"pada pagi hari raya Iduladha, tanggal {1}\"."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "6x5w9c",
+   "ref": "ibnmajah:1406",
+   "issue": "The English says one prayer in the Haram \"is worth {1} (100,000) prayers elsewhere\". The Arabic says \"وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ\": better than (أَفْضَلُ مِنْ) a hundred thousand, not equal to it. This is a minor wording point, and the translation (senilai) keeps to the English."
+  }
+ ],
+ "unsure": []
+}

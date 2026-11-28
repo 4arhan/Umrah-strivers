@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "1g8kvda",
+   "what": "Style: 'sejak dari miqat' is a pleonasm (sejak and dari both mean 'from') and not standard written Indonesian; changed to 'dari miqat sampai tanggal {4}'. Meaning unchanged. No errors of meaning, ruling weight, terms or sources were found in the other 48 lines."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

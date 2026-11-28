@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {"h": "ksr7es", "what": "'use a licensed shop and a fresh blade' was «فاحلق في محل مرخص وبشفرة جديدة» ('so shave in a licensed shop'). The line offers shaving or trimming, so a pilgrim who trims was told to shave. Now «فاختر محلًا مرخصًا وشفرة جديدة». In the same line, the Maliki 'with nothing owed' (for perfume) was «ولا شيء فيه». It is now «ولا شيء على من تطيب», the term sheet's wording for 'nothing is owed'."}
+ ],
+ "source_issues": [
+  {"h": "5jvouy", "ref": "bukhari:1679", "issue": "This is a small point. The English cites the narration for 'Shafi'is and Hanbalis allow it from after midnight (Asma stoned before Fajr, Bukhari {3})'. The text says «فَارْتَحَلْنَا، وَمَضَيْنَا حَتَّى رَمَتِ الْجَمْرَةَ، ثُمَّ رَجَعَتْ فَصَلَّتِ الصُّبْحَ فِي مَنْزِلِهَا». So she stoned before she prayed Subh. It gives no hour, so 'before Fajr' meaning before dawn is the usual inference from the text, not its words. Her departure is tied to moonset («هَلْ غَابَ الْقَمَرُ … فَارْتَحِلُوا»), not to midnight. The permission she cites is «أَذِنَ لِلظُّعُنِ», which is for the women; the line's wider 'for the weak' rests on other narrations. The translation follows the English («رمت أسماء قبل الفجر»)."}
+ ],
+ "unsure": []
+}

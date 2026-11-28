@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {"h": "cpplf6", "ref": "bukhari:1536", "issue": "Minor. The line cites Bukhari 1536 for 'many contemporary scholars excuse all forgetting', applied to perfume, cutting nails, niqab and gloves. The cited text is about a man who entered ihram for Umrah in a cloak and drenched in perfume and asked what to do (رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ). He was told only اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ. It does not mention forgetting, fidyah, nails, niqab or gloves. 'Nothing is owed' is inferred from the Prophet's silence about a fidyah, and the case is one of not knowing. Extending it to forgetting, and to cutting nails, is the scholars' reasoning, not something the text says. The translation keeps the English."},
+  {"h": "fj65oi", "ref": "bukhari:1536", "issue": "Minor, the same point. 'Nothing is owed for forgetting or not knowing (Bukhari 1536)': the text fits 'not knowing', since a man who asked about his perfume and cloak was told to wash and take them off (اغْسِلِ الطِّيبَ ... وَانْزِعْ عَنْكَ الْجُبَّةَ) and no fidyah is mentioned. Forgetting is not in the text. The translation keeps the English."}
+ ],
+ "unsure": []
+}

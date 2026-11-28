@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {"h": "4gvbju", "what": "'The pillar that completes your Hajj' was a dangling Bengali relative clause (যে রুকন আপনার হজ পূর্ণ করে।) that reads as an unfinished sentence; now a full sentence: এই রুকনেই আপনার হজ পূর্ণ হয়।"},
+  {"h": "9nszfe", "what": "The Prophet's ﷺ answer لا حرج ('no harm') was rendered “কোনো অসুবিধা নেই”, unlike the rest of the pack and Bengali hadith books, which write “কোনো দোষ নেই”; also moved the দাঁড়ি inside the closing quote of the quoted sentence, as the term sheet requires."},
+  {"h": "18quxyb", "what": "Agreement: honorific verb পারেননি with the plain pronoun তাদের for generic pilgrims in a ruling; made plain (পারেনি … তাদের) as the term sheet prescribes for a generic person."}
+ ],
+ "source_issues": [
+  {"h": "18quxyb", "ref": "bukhari:1679", "issue": "The line cites this narration for 'Shafi'is and Hanbalis allow the stoning from after midnight'. The Arabic does not mention midnight: Asma' waits for moonset (هَلْ غَابَ الْقَمَرُ … قَالَتْ فَارْتَحِلُوا), stones the Jamrah, then prays Fajr at her lodging, and the permission is given to the women in litters (أَذِنَ لِلظُّعُنِ), not to 'the weak' in general. The text supports pre-dawn stoning by women after moonset; the midnight threshold and its extension to all the weak are the schools' inference, not the narration's wording."}
+ ],
+ "unsure": []
+}

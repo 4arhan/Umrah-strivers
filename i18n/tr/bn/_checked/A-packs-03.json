@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "1ynr8n",
+   "what": "In the hadith of the two joys, the meeting with the Lord (إِذَا لَقِيَ رَبَّهُ) was in the habitual present, “যখন সে তার রবের সঙ্গে সাক্ষাৎ করে”. That reads as if it happens again and again, like breaking the fast. It is one meeting still to come, so it is now “সাক্ষাৎ করবে”."
+  },
+  {
+   "h": "1fwqdsl",
+   "what": "“আপনি খাওয়া ও পান করতে পারেন” joined a verbal noun to an infinitive, which is ungrammatical. It is now “আপনি পানাহার করতে পারেন”, the word Bengali uses for eating and drinking in fasting rulings. It is also the word of the published translation of the verse cited (Quran 2:187)."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1qz15fe",
+   "ref": "muslim:335",
+   "issue": "The line says a woman \"makes the days up later (Bukhari {3}; Muslim {4})\". The Arabic that refs gives for muslim:335 does not say this. It is the first narration under that number, where the question is about prayer: أَتَقْضِي إِحْدَانَا الصَّلاَةَ أَيَّامَ مَحِيضِهَا, and the answer says only ثُمَّ لاَ تُؤْمَرُ بِقَضَاءٍ. It mentions neither the fast nor making it up. The English refs gives under the same id is from a different narration (Mu'adha's question about fasts and prayers), and that one does contain the point: فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ. bukhari:1951 (لَمْ تُصَلِّ، وَلَمْ تَصُمْ) supports only not fasting. So the Arabic text in hadith.json for muslim:335 should be the narration that mentions قضاء الصوم. The Bengali follows the English."
+  }
+ ],
+ "unsure": []
+}

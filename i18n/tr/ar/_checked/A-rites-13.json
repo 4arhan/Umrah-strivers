@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "81e7hz",
+   "what": "The translation is faithful to the English. The English's fiqh claim was not checked against a source because the line cites none. It says that for one missed Mina night the Hanbalis' relied-upon view is a dam, with a mudd as the other view. Later Hanbali manuals (al-Iqna', al-Muntaha, as I recall them) give «ما في حلق شعرة» (feeding one poor person) for a single night and a dam only for all the nights. A scholar should confirm which view is the relied-upon one."
+  },
+  {
+   "h": "1dhyag1",
+   "what": "Same as 81e7hz (the same text without the «فاتك؟» heading): the Hanbali relied-upon view for a single missed Mina night needs a scholar's check. The translation itself is faithful."
+  }
+ ]
+}
