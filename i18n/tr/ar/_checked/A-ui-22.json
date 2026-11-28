@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "changed": 2,
+ "serious": [
+  {
+   "h": "2k9513",
+   "what": "\"your checklists and duas\" was rendered «قوائم التحقق والأدعية», dropping \"your\": the backup saves the pilgrim's own dua list, not the app's duas. Now «قوائم التحقق وأدعيتك», as other lines write «أدعيتك»."
+  },
+  {
+   "h": "1c4yfm9",
+   "what": "Second sentence was a calque of English \"Where ..., it has been corrected\" («وحيث زاد سطر ... فقد صُحّح», with فاء in the answer of حيث). Recast as a plain verbal sentence: «وصُحّح كل سطر زاد على ما في مصدره، أو نقل نصه بغير دقة، أو ذكر رقمًا خاطئًا.» Meaning unchanged."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}
