@@ -1,0 +1,88 @@
+{
+ "ok4b2j": "Ghusli na ihramu kwenye miqati · udhu kabla ya tawafu",
+ "665lww": "Al-Kaaba ikiwa upande wako wa kushoto · gusa duara baada ya kila mzunguko",
+ "8rrp8w": "Tawadha, kisha anza kwenye pembe ya Jiwe Jeusi",
+ "17v2hg2": "Kijiwe kimoja kimoja, \"Allahu akbar\" kwa kila kimoja · gusa ili kuendelea kuhesabu",
+ "5i87h0": "Jua kuzama ≈ {1}",
+ "1i82wq9": "Jua kuzama ≈ {1} ·",
+ "1muop6": "zimebaki · fuata kikundi chako",
+ "15u8us5": "Bukhari {1} · Bukhari {2}",
+ "9dt8qh": "Bukhari {1} · Bukhari {2} · maneno ya Mtume ﷺ mwenyewe: \"Labbayka 'umratan wa hajjan\" (Muslim {3})",
+ "1ihh0ga": "Adabu: sauti tulivu, bila kusongamana",
+ "1muh3x4": "Muslim {1} (Jabir)",
+ "ityv0x": "Muslim {1} (Jabir) · Bukhari {2}",
+ "1auw0h9": "Qur'ani {1} · Abu Dawud {2}",
+ "kraumm": "Qur'ani {1}-{2}",
+ "1krl0ir": "Qur'ani {1}-{2} · Muslim {3}",
+ "1yktrkq": "Tirmidhi {1}",
+ "jcgq1s": "Tirmidhi {1} · hasan (kwa mujibu wa al-Albani)",
+ "1vt6ie4": "Maneno yamepokewa kutoka kwa Ibn Mas'ud (r.a.) (Ibn Abi Shaybah); Mtume ﷺ alileta takbira na tahlili hapa (Muslim {1}); Qur'ani {2}",
+ "br0i04": "hasan (kwa mujibu wa al-Albani)",
+ "v5jvqz": "\"Maji ya Zamzam ni kwa ajili ya lolote ambalo yananywewa kwa ajili yake\" — Ibn Majah {1}",
+ "19tavan": "Wanaume: nyoa nywele (halq) au punguza nywele pande zote (taqsir)",
+ "h0zdze": "Kunyoa kuna thawabu zaidi. Maduka ya vinyozi yenye leseni yako mengi karibu na mlango wa kutokea wa Marwa.",
+ "1dibkrw": "Kusanya nywele na ukate takriban {1} cm kutoka ncha zake — kamwe usinyoe.",
+ "1eacp0": "Wanawake: punguza nywele kiasi cha ncha ya kidole",
+ "16lsygd": "Wanaume: shuka mbili nyeupe zisizoshonwa (izari na ridaa), na makubazi. Wanawake: mavazi ya kawaida ya stara.",
+ "4ofu00": "Vaa mavazi ya ihramu",
+ "1jybbm": "Oga, kata kucha, ondoa nywele zisizotakiwa. Wanaume wanaweza kujipaka manukato mwilini (si kwenye nguo) kabla ya kutia nia.",
+ "1ivbddh": "Inamlazimu mwenye kufanya Qiran kutoa hadyi sawasawa kabisa na mwenye kufanya Tamattu (kwa mujibu wa wanazuoni walio wengi, Qur'ani {1} inawahusu wote wawili). Karibu kila hujaji huilipia kwa vocha ya Adahi kupitia kifurushi chake au jukwaa rasmi la Adahi; huchinjwa kwa niaba yako Mina tarehe {2} au katika siku za Tashriq — huhitaji kuwepo. Hifadhi stakabadhi. Muda wako uliopangiwa ukishapita, unaweza kunyoa nywele.",
+ "65o40s": "Karibu kila hujaji huilipia kwa vocha ya Adahi kupitia kifurushi chake au jukwaa rasmi la Adahi; huchinjwa kwa niaba yako Mina tarehe {1} au katika siku za Tashriq — huhitaji kuwepo. Hifadhi stakabadhi. Muda wako uliopangiwa ukishapita (au vocha ikisema hivyo), unaweza kunyoa nywele. Kununua kondoo wewe mwenyewe na kuhudhuria kuchinjwa kwake ni sunna nzuri ikiwa kikundi chako kitapanga hivyo.",
+ "1lf1wp2": "Hadyi — mnyama wako wa kuchinjwa",
+ "1ohy5s7": "Wanaume: nyoa nywele (halq) au punguza nywele pande zote (taqsir) — tahallul ya kwanza",
+ "1n956j": "Kunyoa kuna thawabu zaidi. Vinyozi wamejaa kwenye njia za kutokea za Jamarat na mitaa ya Aziziya — tumia duka lenye leseni na wembe mpya. Baada ya kurusha vijiwe na kukata nywele (Shafii na Hanbali: mambo yoyote mawili kati ya kurusha vijiwe, kukata nywele na tawafu) uko katika tahallul ya kwanza: kila kitu kinaruhusiwa tena isipokuwa tendo la ndoa na kufunga ndoa (Hanafi: tendo la ndoa peke yake, kwa kuwa wanaruhusu kufunga ndoa hata katika ihramu; Maliki: na kuwinda pia; vilevile wanaona manukato ni makruhu hadi tawafu ya Ifadha, na hakuna kinachokulazimu) — oga, vaa nguo za kawaida. Aisha (r.a.) alimpaka Mtume ﷺ manukato katika hatua hii, kabla ya tawafu yake (Bukhari {1}).",
+ "s4f36s": "Kusanya nywele na ukate takriban {1} cm kutoka ncha zake, mahali pa faragha — hemani, sehemu ya wanawake au hotelini. Mume au maharimu anaweza kukukatia baada ya yeye mwenyewe kutoka katika ihramu yake. Kuanzia sasa kila kitu kinaruhusiwa isipokuwa tendo la ndoa na kufunga ndoa (Hanafi: tendo la ndoa tu, kwa kuwa wao wanaruhusu kufunga ndoa hata katika ihramu; Maliki: na kuwinda pia; vilevile wanaona manukato ni makruhu hadi tawafu ya Ifadha).",
+ "a1zvo5": "Akina dada: punguza nywele kiasi cha ncha ya kidole — tahallul ya kwanza",
+ "33x832": {
+  "one": "Tawafu ya Ifadha — mzunguko {1}, ukiwa na udhu, bila raml, bila idhtibaa",
+  "other": "Tawafu ya Ifadha — mizunguko {1}, ukiwa na udhu, bila raml, bila idhtibaa"
+ },
+ "fa52g5": "Nguzo inayokamilisha Hija yako. Nenda Haram (kuifanya leo ni sunna; siku yoyote ya Tashriq ni sawa — Hanafi: kabla ya jua kuzama tarehe {1} — na baadaye bado inasihi). Mizunguko {2} ileile ya tawafu ya Umra yako, lakini ukiwa umevaa nguo za kawaida na bila mwendo wa haraka (Hanafi na Shafii: raml katika mizunguko mitatu ya kwanza ikiwa sa'yi itafuata) — kisha rakaa mbili na maji ya Zamzam. Fungua kihesabio — hakitagusa rekodi ya Umra yako. <1>Akina dada walio katika hedhi:</1> subiri mpaka utwahirike, kisha uoge ghusli, ufanye tawafu na sa'yi; Hija yako iko salama, na wakati huo unabaki katika tahallul ya kwanza. Ikiwa ndege yako itaondoka kabla ya hapo, tazama \"Imekupita?\".",
+ "14mqn1y": "Ukitoka Haram, rudi kambini kwako na ulale Mina usiku huu (sehemu kubwa ya usiku). Swali swala zilizopunguzwa (rakaa nne ikiwa madhehebu yako yanakuhesabu kuwa mkazi wa Makka — tazama tarehe {1}), endelea kuleta takbira za Tashriq baada ya kila swala, na upumzike — kurusha vijiwe kesho ni baada ya adhuhuri.",
+ "1ud4h9i": "Rudi Mina — lala huko usiku wa leo",
+ "nbq6l2": "Fuata mpangilio huu ukiweza. Ikiwa mpangilio utabadilika kwa sababu ya ratiba ya kikundi au msongamano, hakuna kinachopotea — siku hiyo Mtume ﷺ aliulizwa kuhusu kila namna ya kubadilisha mpangilio, akajibu \"hakuna ubaya\".",
+ "op5wkq": "Mpangilio wa sunna: kurusha vijiwe→hadyi→kunyoa→tawafu ya Ifadha",
+ "158gsw3": {
+  "one": "Rusha vijiwe Jamra ya Aqaba peke yake — kijiwe {1}, takbira kwa kila kimoja",
+  "other": "Rusha vijiwe Jamra ya Aqaba peke yake — vijiwe {1}, takbira kwa kila kimoja"
+ },
+ "cmsqa7": "Tembea kutoka Muzdalifa au kambi yako ya Mina hadi jamra kubwa (iliyo karibu zaidi na Makka, kwenye ghorofa ya daraja ambayo kikundi chako kimepangiwa). Kijiwe kimoja kimoja — kamwe si konzi nzima — kila kimoja ukisema \"Allahu akbar\"; ni lazima kiangukie ndani ya hodhi. Acha kuleta talbiya unaporusha kijiwe cha kwanza. Usisimame hapa kuomba dua. Muda: kuanzia jua kuchomoza hadi jua kuzama; wanazuoni walio wengi wameruhusu wale ambao hawakuweza kufika warushe vijiwe usiku (madhehebu ya Hanbali yanasema badala yake warushe siku inayofuata baada ya adhuhuri). Walio dhaifu walioondoka Muzdalifa mapema: madhehebu ya Shafii na Hanbali yanaruhusu kurusha vijiwe kuanzia baada ya nusu ya usiku (Bukhari {1}), madhehebu ya Hanafi na Maliki kuanzia Alfajiri tu — ukiwa na shaka, subiri Alfajiri; kurusha wakati huo kunasihi kwa wote. Umedhoofika sana au uko kwenye kiti cha magurudumu? Mteue mtu akuwakilishe — tazama \"Imekupita?\".",
+ "rk72bt": {
+  "one": "Ikiwa ulisai baada ya tawafu yako ya kuwasili, hakuna kingine kinachohitajika na sasa uko katika tahallul ya pili. Ikiwa hukusai, fanya sa'yi sasa, mara baada ya tawafu ya Ifadha: dhikri ya Safa, mzunguko {1}, umalizie Marwa.",
+  "other": "Ikiwa ulisai baada ya tawafu yako ya kuwasili, hakuna kingine kinachohitajika na sasa uko katika tahallul ya pili. Ikiwa hukusai, fanya sa'yi sasa, mara baada ya tawafu ya Ifadha: dhikri ya Safa, mizunguko {1}, umalizie Marwa."
+ },
+ "1vy6429": "Ikiwa ulisai baada ya tawafu yako ya kuwasili, umemaliza — kwa mujibu wa wanazuoni walio wengi, sa'yi moja inatosha kwa zote mbili kwa mwenye kufanya Qiran, na sasa uko katika tahallul ya pili. Ikiwa hukusai, fanya sa'yi sasa baada ya tawafu ya Ifadha. Madhehebu ya Hanafi yanaona kwamba mwenye kufanya Qiran hufanya sa'yi mbili (moja kwa ajili ya Umra, moja kwa ajili ya Hija): ikiwa unafuata madhehebu hayo au kiongozi wa kikundi chako anasema hivyo, fanya ya pili — sa'yi ya ziada haidhuru kamwe.",
+ "rqu4ms": "Sa'yi ya Hija — ikiwa tu hujaifanya bado",
+ "hbd37p": {
+  "one": "Sa'yi ya Hija — mzunguko {1}, kutoka Safa hadi Marwa",
+  "other": "Sa'yi ya Hija — mizunguko {1}, kutoka Safa hadi Marwa"
+ },
+ "jde2v6": {
+  "one": "Sa'yi ya Umra yako ilikuwa kwa ajili ya Umra; hii ni kwa ajili ya Hija. Mara baada ya tawafu ya Ifadha, ukiwa umevaa nguo za kawaida: dhikri ileile ya Safa, mzunguko {1}, umalizie Marwa. Tumia kihesabio cha sa'yi. Ukishamaliza tawafu na sa'yi, uko katika tahallul ya pili — kila kitu kinaruhusiwa.",
+  "other": "Sa'yi ya Umra yako ilikuwa kwa ajili ya Umra; hii ni kwa ajili ya Hija. Mara baada ya tawafu ya Ifadha, ukiwa umevaa nguo za kawaida: dhikri ileile ya Safa, mizunguko {1}, umalizie Marwa. Tumia kihesabio cha sa'yi. Ukishamaliza tawafu na sa'yi, uko katika tahallul ya pili — kila kitu kinaruhusiwa."
+ },
+ "179oowx": "Huna deni la kuchinja. Ukitaka, vocha ya Adahi kama udhuhiya inakupatia thawabu za Idd (Hanafi: ni wajibu ikiwa unahesabiwa kuwa mkazi — siku {1} au zaidi Makka — na una uwezo).",
+ "1k9k7vy": "Sehemu kubwa ya usiku, ukiwa kambini. Ikiwa leo ulikwenda Haram kwa ajili ya tawafu ya Ifadha, rudi kabla ya kulala.",
+ "1c6ly1f": "Lala Mina usiku wa leo",
+ "j0yvz1": {
+  "one": "Baada ya adhuhuri: jamra ndogo→ya kati→ya Aqaba, kijiwe {1} kila moja, dua baada ya mbili za kwanza",
+  "other": "Baada ya adhuhuri: jamra ndogo→ya kati→ya Aqaba, vijiwe {1} kila moja, dua baada ya mbili za kwanza"
+ },
+ "1ge1htn": "Anza na jamra ndogo (iliyo karibu zaidi na Msikiti wa Khaif), kisha ya kati, kisha kubwa iliyo upande wa Makka — mpangilio ni muhimu. Kijiwe kimoja kimoja, ukisema \"Allahu akbar\". Baada ya jamra ya kwanza na ya pili, sogea pembeni, elekea kibla na uombe dua ndefu ukiwa umeinua mikono yako; baada ya Aqaba, ondoka. Muda: kuanzia adhuhuri hadi jua kuzama; wanazuoni walio wengi wameruhusu wale wasioweza kufika warushe vijiwe usiku hadi Alfajiri (madhehebu ya Hanbali yanasema badala yake warushe siku inayofuata baada ya adhuhuri). Vikundi hupewa nyakati maalumu ili kuepuka msongamano — fuata wakati wa kikundi chako.",
+ "13mckqq": "Swali swala zilizopunguzwa kambini au katika Msikiti wa Khaif — Mtume ﷺ aliswali rakaa mbili Mina (Bukhari {1}); rakaa nne ikiwa madhehebu yako yanakuhesabu kuwa mkazi wa Makka (tazama tarehe {2}) — leta takbira baada ya kila swala, kunywa, kula vizuri na ulale: mwili wako ndio unaokubeba katika siku tano za ibada. Tembelea Msikiti wa Khaif ikiwa uko karibu; piga simu nyumbani.",
+ "e3b678": "Takbira baada ya kila swala",
+ "heo8dc": "Takbira baada ya kila swala · Qur'ani · mapumziko · dua",
+ "1rbcbmx": "dua",
+ "1lovbda": "Machaguo yote mawili yanatoka katika Qur'ani: kuondoka baada ya kurusha vijiwe vya leo (nafr ya kwanza) au kulala usiku mmoja zaidi na kurusha tena kesho (nafr ya pili — ndivyo alivyofanya Mtume ﷺ, nayo ina thawabu zaidi). Ukichagua kuondoka, ni lazima kikundi chako kiwe nje ya mpaka wa Mina kabla jua halijazama. Jua likizama ukiwa bado ndani — wanazuoni walio wengi wanasema sasa unabaki usiku huo na kurusha vijiwe tarehe {1} (Hanafi: ikiwa tu bado uko huko alfajiri inapoingia). Ukikwama ndani ya basi linaloondoka likiwa bado ndani ya mpaka, kwa wanazuoni walio wengi una udhuru.",
+ "16iigo3": "Unaondoka leo? Toka nje ya Mina kabla jua halijazama — la sivyo baki na urushe vijiwe tarehe {1}",
+ "17y1omu": "Baada ya adhuhuri: ndogo→ya kati→ya Aqaba, {1} kila moja, dua baada ya mbili za kwanza",
+ "tv2xc6": "Mpangilio uleule, mwendo uleule, vituo vilevile vya dua. Ikiwa unaondoka Mina leo, peleka mizigo yako kwenye mabasi kwanza, kisha rusha vijiwe, kisha uondoke — au rusha vijiwe kisha urudi kuchukua mizigo, lakini angalia muda. Vijiwe: {1}.",
+ "1647s4h": "Sawa na nyusiku zilizopita — sehemu kubwa ya usiku ukiwa kambini.",
+ "1xjlpc8": "Baada ya adhuhuri: ndogo→ya kati→ya Aqaba, {1} kila moja — kisha ondoka Mina",
+ "1h8c67x": {
+  "one": "Kijiwe chako {1} cha mwisho, kwa mpangilio, pamoja na takbira na vituo viwili vya dua. Kisha chukua mizigo yako na uondoke Mina; siku za Mina zimekwisha. Mtume ﷺ alipumzika al-Muhassab (al-Abtah) akiwa njiani kuingia Makka (Bukhari {2}) — ni sunna iliyofanywa kwa ajili ya urahisi, si mojawapo ya ibada za Hija.",
+  "other": "Vijiwe vyako {1} vya mwisho, kwa mpangilio, pamoja na takbira na vituo viwili vya dua. Kisha chukua mizigo yako na uondoke Mina; siku za Mina zimekwisha. Mtume ﷺ alipumzika al-Muhassab (al-Abtah) akiwa njiani kuingia Makka (Bukhari {2}) — ni sunna iliyofanywa kwa ajili ya urahisi, si mojawapo ya ibada za Hija."
+ },
+ "12qscg8": "Asubuhi ya tarehe {1} (au usiku wa kuamkia siku hiyo, ikiwa basi lako linaondoka mapema). Oga, kata kucha, wanaume wajipake manukato mwilini, si kwenye shuka, vaa izari na ridaa. Wanawake: mavazi ya kawaida ya stara. Ihramu hii haina miqati — unahirimia pale unapokaa Makka, ikiwemo Aziziya.",
+ "167vkd3": "Nenda Mina"
+}
