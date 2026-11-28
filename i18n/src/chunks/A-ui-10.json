@@ -133,7 +133,7 @@
  {
   "h": "1ohh9h2",
   "k": "\"Hajj is Arafah.\" — Tirmidhi {1}",
-  "c": "#quoteLine",
+  "c": ".note < .sec-bd < #sec-hd9",
   "refs": [
    "tirmidhi:889"
   ]

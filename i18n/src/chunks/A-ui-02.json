@@ -402,7 +402,8 @@
   "k": "Madinah",
   "c": "#hsegMd",
   "refs": [
-   "muslim:1218"
+   "muslim:1218",
+   "abudawud:1973"
   ]
  },
  {
@@ -653,7 +654,7 @@
  {
   "h": "c5ri3t",
   "k": "Prophet Ibrahim",
-  "c": "KIDSQ.o",
+  "c": "#kqo-0",
   "refs": [
    "quran:22:26-27"
   ]
@@ -684,15 +685,16 @@
  {
   "h": "13vjwzl",
   "k": "Jeddah",
-  "c": "#kqo-1",
+  "c": "KIDSQ.o",
   "refs": [
-   "muslim:1218"
+   "muslim:1218",
+   "abudawud:1973"
   ]
  },
  {
   "h": "181azep",
   "k": "Prophet Yunus",
-  "c": "KIDSQ.o",
+  "c": "#kqo-1",
   "refs": [
    "quran:22:26-27"
   ]
@@ -718,7 +720,7 @@
  {
   "h": "16icgia",
   "k": "Prophet Isa",
-  "c": "KIDSQ.o",
+  "c": "#kqo-2",
   "refs": [
    "quran:22:26-27"
   ]
@@ -726,7 +728,7 @@
  {
   "h": "1ohhkpa",
   "k": "Riyadh",
-  "c": "#kqo-2"
+  "c": "KIDSQ.o"
  },
  {
   "h": "64g1uh",

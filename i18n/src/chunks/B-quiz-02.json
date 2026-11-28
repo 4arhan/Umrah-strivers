@@ -240,7 +240,8 @@
   "k": "Mina — a whole valley of tents! Pilgrims stay there on the {1}th and again for the days after Eid.",
   "c": "KIDSQ.e",
   "refs": [
-   "muslim:1218"
+   "muslim:1218",
+   "abudawud:1973"
   ]
  },
  {
@@ -320,7 +321,7 @@
  {
   "h": "10jfi4w",
   "k": "A black suit",
-  "c": "KIDSQ.o"
+  "c": "#kqo-2"
  },
  {
   "h": "12ooei4",
@@ -333,7 +334,7 @@
  {
   "h": "jwelmu",
   "k": "A superhero cape",
-  "c": "KIDSQ.o"
+  "c": "#kqo-1"
  },
  {
   "h": "q16i5d",
@@ -376,7 +377,7 @@
  {
   "h": "fj492u",
   "k": "In a hotel room",
-  "c": "#kqo-0",
+  "c": "KIDSQ.o",
   "refs": [
    "muslim:1218"
   ]
@@ -389,7 +390,7 @@
  {
   "h": "hdjsw",
   "k": "Lemonade",
-  "c": "KIDSQ.o"
+  "c": "#kqo-1"
  },
  {
   "h": "1cd8bkw",
@@ -412,7 +413,7 @@
  {
   "h": "98irhh",
   "k": "On a big boat",
-  "c": "#kqo-2",
+  "c": "KIDSQ.o",
   "refs": [
    "muslim:1218"
   ]
@@ -428,7 +429,7 @@
  {
   "h": "11nl1yq",
   "k": "Rainwater",
-  "c": "KIDSQ.o"
+  "c": "#kqo-2"
  },
  {
   "h": "p8b9im",
@@ -454,7 +455,7 @@
  {
   "h": "tkvh5t",
   "k": "Two white cloths",
-  "c": "KIDSQ.o"
+  "c": "#kqo-0"
  },
  {
   "h": "1xrzxn9",
@@ -464,7 +465,7 @@
  {
   "h": "10w9r1v",
   "k": "Under the open sky",
-  "c": "#kqo-1",
+  "c": "KIDSQ.o",
   "refs": [
    "muslim:1218"
   ]
@@ -485,7 +486,7 @@
  {
   "h": "1ddt23i",
   "k": "At Muzdalifah, where do pilgrims sleep?",
-  "c": ".kq-q < #kidsArea",
+  "c": "KIDSQ.q",
   "refs": [
    "muslim:1218"
   ]
@@ -533,7 +534,7 @@
  {
   "h": "v11y21",
   "k": "What do the men wear for Umrah and Hajj?",
-  "c": "KIDSQ.q"
+  "c": ".kq-q < #kidsArea"
  },
  {
   "h": "2s20xj",
@@ -546,14 +547,15 @@
  {
   "h": "743f13",
   "k": "What special water do we drink in Makkah?",
-  "c": "KIDSQ.q"
+  "c": ".kq-q < #kidsArea"
  },
  {
   "h": "yjpw7q",
   "k": "Where do pilgrims stay in a giant city of white tents?",
   "c": "KIDSQ.q",
   "refs": [
-   "muslim:1218"
+   "muslim:1218",
+   "abudawud:1973"
   ]
  },
  {

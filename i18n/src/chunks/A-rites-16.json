@@ -1,0 +1,31 @@
+[
+ {
+  "h": "1ltps7h",
+  "k": "At Arafah the Prophet ﷺ prayed Dhuhr and then Asr, both at the time of Dhuhr, with one adhan and two iqamahs and nothing in between (Jabir, Muslim {1}), each shortened to two rakahs (Bukhari {2}). Salim told al-Hajjaj that the sunnah is to pray early, just after midday, that day, and Ibn Umar (RA) said he had spoken the truth (Bukhari {3}). This is the practice of the majority. Abu Hanifa allowed this combining only for one praying behind the Hajj imam, so many Hanafi groups pray each prayer at its own time in their tents. A pilgrim whose school counts them a resident of Makkah prays four rakahs each (see Mina's prayers); in the relied-upon Shafi'i view such a resident also prays each at its own time, since the combining is tied to travel. Prayed them separately, or at Asr time? Both prayers are valid and nothing is owed.",
+  "c": "#rulB",
+  "refs": [
+   "muslim:1218",
+   "bukhari:1081",
+   "bukhari:1662"
+  ]
+ },
+ {
+  "h": "m2642d",
+  "k": "He ﷺ stoned, then slaughtered, then shaved, then went to the House (Muslim {1}, {2}) — and when people did it in another order he said \"do it, no harm\" (Bukhari {3}, {4}).",
+  "c": ".whyb < .stp-t < #rw-h10order",
+  "refs": [
+   "muslim:1305",
+   "muslim:1218",
+   "bukhari:1736",
+   "bukhari:1723"
+  ]
+ },
+ {
+  "h": "l7s54v",
+  "k": "The Prophet ﷺ \"kept on reciting the talbiyah till he did the rami of the Jamrah [al-Aqabah]\" (Bukhari {1}).",
+  "c": ".whyb < .stp-t < #rw-h8talb",
+  "refs": [
+   "bukhari:1685"
+  ]
+ }
+]

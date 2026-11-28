@@ -187,12 +187,12 @@
  {
   "h": "1w58pbl",
   "k": "Which city has the Prophet's ﷺ beautiful mosque with the green dome?",
-  "c": ".kq-q < #kidsArea"
+  "c": "KIDSQ.q"
  },
  {
   "h": "1azegq1",
   "k": "Which prophet did Allah tell to call all the people to Hajj?",
-  "c": "KIDSQ.q",
+  "c": ".kq-q < #kidsArea",
   "refs": [
    "quran:22:26-27"
   ]

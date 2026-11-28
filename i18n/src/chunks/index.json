@@ -19,9 +19,9 @@
   "id": "A-packs-03",
   "tier": "A",
   "group": "packs",
-  "units": 37,
-  "chars": 8758,
-  "refs": 10
+  "units": 36,
+  "chars": 8204,
+  "refs": 9
  },
  {
   "id": "A-packs-04",
@@ -45,6 +45,14 @@
   "group": "packs",
   "units": 3,
   "chars": 597,
+  "refs": 1
+ },
+ {
+  "id": "A-packs-07",
+  "tier": "A",
+  "group": "packs",
+  "units": 1,
+  "chars": 576,
   "refs": 1
  },
  {
@@ -115,9 +123,9 @@
   "id": "A-rites-05",
   "tier": "A",
   "group": "rites",
-  "units": 53,
-  "chars": 8466,
-  "refs": 9
+  "units": 52,
+  "chars": 7647,
+  "refs": 8
  },
  {
   "id": "A-rites-06",
@@ -147,17 +155,17 @@
   "id": "A-rites-09",
   "tier": "A",
   "group": "rites",
-  "units": 61,
-  "chars": 8303,
-  "refs": 27
+  "units": 60,
+  "chars": 8150,
+  "refs": 26
  },
  {
   "id": "A-rites-10",
   "tier": "A",
   "group": "rites",
-  "units": 51,
-  "chars": 6504,
-  "refs": 30
+  "units": 50,
+  "chars": 6403,
+  "refs": 29
  },
  {
   "id": "A-rites-11",
@@ -198,6 +206,14 @@
   "units": 20,
   "chars": 8622,
   "refs": 20
+ },
+ {
+  "id": "A-rites-16",
+  "tier": "A",
+  "group": "rites",
+  "units": 3,
+  "chars": 1111,
+  "refs": 3
  },
  {
   "id": "A-ui-01",
@@ -267,8 +283,8 @@
   "id": "A-ui-09",
   "tier": "A",
   "group": "ui",
-  "units": 170,
-  "chars": 5974,
+  "units": 169,
+  "chars": 5932,
   "refs": 3
  },
  {
@@ -360,6 +376,14 @@
   "refs": 10
  },
  {
+  "id": "A-ui-21",
+  "tier": "A",
+  "group": "ui",
+  "units": 1,
+  "chars": 44,
+  "refs": 0
+ },
+ {
   "id": "B-learn-01",
   "tier": "B",
   "group": "learn",
@@ -403,8 +427,8 @@
   "id": "B-learn-06",
   "tier": "B",
   "group": "learn",
-  "units": 81,
-  "chars": 3074,
+  "units": 80,
+  "chars": 3040,
   "refs": 2
  },
  {
@@ -424,12 +448,20 @@
   "refs": 1
  },
  {
+  "id": "B-learn-09",
+  "tier": "B",
+  "group": "learn",
+  "units": 1,
+  "chars": 36,
+  "refs": 0
+ },
+ {
   "id": "B-places-01",
   "tier": "B",
   "group": "places",
-  "units": 58,
-  "chars": 7794,
-  "refs": 20
+  "units": 57,
+  "chars": 7563,
+  "refs": 19
  },
  {
   "id": "B-places-02",
@@ -456,6 +488,14 @@
   "refs": 7
  },
  {
+  "id": "B-places-05",
+  "tier": "B",
+  "group": "places",
+  "units": 1,
+  "chars": 245,
+  "refs": 1
+ },
+ {
   "id": "B-quiz-01",
   "tier": "B",
   "group": "quiz",
@@ -475,9 +515,9 @@
   "id": "B-quiz-03",
   "tier": "B",
   "group": "quiz",
-  "units": 51,
-  "chars": 8388,
-  "refs": 39
+  "units": 47,
+  "chars": 7489,
+  "refs": 35
  },
  {
   "id": "B-quiz-04",
@@ -534,5 +574,13 @@
   "units": 25,
   "chars": 3488,
   "refs": 22
+ },
+ {
+  "id": "B-quiz-11",
+  "tier": "B",
+  "group": "quiz",
+  "units": 4,
+  "chars": 1009,
+  "refs": 4
  }
 ]

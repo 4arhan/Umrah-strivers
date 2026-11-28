@@ -225,7 +225,7 @@
  {
   "h": "nhvhep",
   "k": "Major sins only",
-  "c": "#qzo-2"
+  "c": "#qzo-3"
  },
  {
   "h": "1nxew13",
@@ -238,7 +238,7 @@
  {
   "h": "1gjvxno",
   "k": "Maqam Ibrahim",
-  "c": "#qzo-2"
+  "c": "#qzo-3"
  },
  {
   "h": "o6c2x3",
@@ -294,7 +294,7 @@
  {
   "h": "1dny5gp",
   "k": "Never",
-  "c": "#qzo-3"
+  "c": "#qzo-0"
  },
  {
   "h": "1fu20bx",
@@ -542,7 +542,7 @@
  {
   "h": "1dokd0r",
   "k": "Once in a lifetime",
-  "c": "#qzo-1",
+  "c": "#qzo-2",
   "refs": [
    "muslim:1337",
    "quran:3:97"
@@ -592,7 +592,7 @@
  {
   "h": "nth4qc",
   "k": "Only during Hajj season",
-  "c": "#qzo-2"
+  "c": "#qzo-3"
  },
  {
   "h": "1wiohm8",
@@ -737,7 +737,7 @@
  {
   "h": "e85f4v",
   "k": "Qarn al-Manazil",
-  "c": "#qzo-1"
+  "c": "#qzo-3"
  },
  {
   "h": "1wqmo2m",
@@ -751,7 +751,7 @@
  {
   "h": "5ib7ta",
   "k": "Quraysh",
-  "c": "#qzo-3"
+  "c": "#qzo-2"
  },
  {
   "h": "19jjckl",
@@ -1079,7 +1079,7 @@
  {
   "h": "181zetq",
   "k": "The Black Stone (Hajar al-Aswad) corner",
-  "c": "#qzo-3"
+  "c": "#qzo-0"
  },
  {
   "h": "150ce40",
@@ -1107,7 +1107,7 @@
  {
   "h": "rcxgkq",
   "k": "The Kaaba door",
-  "c": "#qzo-1"
+  "c": "#qzo-2"
  },
  {
   "h": "1w62jsy",
@@ -1117,7 +1117,7 @@
  {
   "h": "1kw047q",
   "k": "The Yamani corner",
-  "c": "#qzo-0"
+  "c": "#qzo-1"
  },
  {
   "h": "eqvrbu",
