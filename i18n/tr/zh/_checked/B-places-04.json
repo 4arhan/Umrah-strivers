@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "changed": 3,
+ "serious": [
+  {
+   "h": "19yeg6z",
+   "what": "\"went with a caller of the jinn\" (Muslim 450: أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ) was 随一位精灵的召唤者前去. 召唤者 reads as \"someone who summons jinn\", like a conjurer. It is now 随精灵派来的一位邀请者前去, the inviter who came from the jinn."
+  },
+  {
+   "h": "fx63ib",
+   "what": "\"every prayer here is better than {2} elsewhere\" was …都优于在别处礼{2}番, a bare measure word with no noun. It is now 在这里做的每一次礼拜，都胜过在别处做{2}次礼拜, which matches the app's other Ibn Majah line in A-ui-01 and A-ui-20."
+  },
+  {
+   "h": "1cvbcgq",
+   "what": "就像先知ﷺ星期六去库巴时有时那样 was an incomplete comparison. It is now …有时所做的那样."
+  }
+ ],
+ "source_issues": [],
+ "unsure": []
+}

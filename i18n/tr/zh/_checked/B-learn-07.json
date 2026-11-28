@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "changed": 4,
+ "serious": [
+  {
+   "h": "1y8sxx3",
+   "what": "\"The House has a Protector\" was 这座房屋有它的保护者 (\"this building\"). The term sheet gives 天房 for \"the House\", so it is now 天房有它的保护者."
+  },
+  {
+   "h": "1qdjssu",
+   "what": "\"give salam\" was 道色兰, a spoken Hui form. Every other zh line, including the Baqi' and Uhud lines, uses 问安, so it is now 向他们问安."
+  },
+  {
+   "h": "1xdwygk",
+   "what": "\"On Jabal an-Nour above Makkah\" was 在麦加上方的光明山上, which reads as \"in the sky above Makkah\". It is now 在俯瞰麦加的光明山上."
+  },
+  {
+   "h": "dxc9tw",
+   "what": "\"in the middle of the Asr prayer\" was 正在礼晡礼, with 礼 doubled. The term sheet gives 做{P1} for praying a named prayer, so it is now 正在做晡礼."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "The line ends with (Bukhari {1}, {2}) after \"She assumes ihram at the miqat like everyone (ihram does not require purity) ... and delays tawaf, and the sa'i after it, until she is pure\". Both texts support the delay. 305 has: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي, and 1650 adds that she did no sa'i either: وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ. Neither text shows ihram being entered at the miqat while menstruating. In 305 Aishah was already in ihram when her period came at Sarif (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ). In 1650 she reached Makkah already menstruating. The Prophet's words make an exception only for tawaf, so the sa'i point rests on what Aishah did, not on an order. The text that does show ihram while bleeding is Asma bint Umays at Dhul Hulayfah in Muslim 1218 (اغْتَسِلِي وَاسْتَثْفِرِي بِثَوْبٍ وَأَحْرِمِي), which this line does not cite. Same English as B-learn-08 tlyzsv."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "1vknlcr",
+   "what": "The term sheet does not list al-Majmu' or Nihayat al-Muhtaj. The line uses 《麦吉姆》, as A-rites-05 and A-rites-08 do, and 《尼哈耶·穆赫塔吉》. Both are left as they are, but they should be added to the term sheet. al-Majmu' is sometimes rendered by its meaning, e.g. 《总汇》."
+  }
+ ]
+}

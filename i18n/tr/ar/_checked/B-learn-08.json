@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "tlyzsv",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "This is the same line as 1d2v3bt in B-learn-07. The delay of the sa'i is supported by 1650: «وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ». Neither text shows ihram being entered at the miqat during a period. In 305 her period began after ihram: «فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ». The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ynw32a",
+   "what": "\"performed one tawaf [between Safa and Marwah]\" was 做了一次巡游〔在赛法与麦尔维之间〕. The bracket came after the noun, so 巡游, which in this pack always means tawaf of the Kaaba, read on its own. It is now 做了一次〔赛法与麦尔维之间的〕巡游."
+  }
+ ],
+ "source_issues": [],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English repeats itself: \"Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.\" The translation keeps both sentences to stay faithful, but the English should probably lose one."
+  }
+ ]
+}

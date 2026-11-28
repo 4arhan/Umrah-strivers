@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "tlyzsv",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "The line ends with (Bukhari {1}, {2}) after \"She assumes ihram at the miqat like everyone (ihram does not require purity) ... and delays tawaf, and the sa'i after it, until she is pure\". Both texts support the delay. 305 has: فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي, and 1650 adds that she did no sa'i either: وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ. Neither text shows ihram being entered at the miqat while menstruating. In 305 Aishah was already in ihram when her period came at Sarif (فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ). In 1650 she reached Makkah already menstruating. The Prophet's words make an exception only for tawaf, so the sa'i point rests on what Aishah did, not on an order. The text that does show ihram while bleeding is Asma bint Umays at Dhul Hulayfah in Muslim 1218 (اغْتَسِلِي وَاسْتَثْفِرِي بِثَوْبٍ وَأَحْرِمِي), which this line does not cite. Same English as B-learn-07 1d2v3bt."
+  }
+ ],
+ "unsure": []
+}

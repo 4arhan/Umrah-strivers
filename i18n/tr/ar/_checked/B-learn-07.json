@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "changed": 0,
+ "serious": [],
+ "source_issues": [
+  {
+   "h": "1xdwygk",
+   "ref": "bukhari:3",
+   "issue": "The English says Jibril (AS) brought the first words. Bukhari 3 never names him: «فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ» ('the angel came'). He is identified only through Waraqa's words «هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى». The identification is standard, but the name is not in the cited text. The text also names only «غَارِ حِرَاءٍ», not Jabal an-Nour. The translation follows the English."
+  },
+  {
+   "h": "1d2v3bt",
+   "ref": "bukhari:305, bukhari:1650",
+   "issue": "Bukhari 1650 now supports delaying the sa'i: «قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ، وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ». Neither text shows a menstruating woman entering ihram at the miqat. In 305 Aishah's period began at Sarif, after she was already in ihram: «فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ». That point rests on evidence this line does not cite, such as Asma bint Umays in Muslim 1218: «اغْتَسِلِي وَاسْتَثْفِرِي بِثَوْبٍ وَأَحْرِمِي». This is minor, because the citation follows the bold clause about the delay. The translation follows the English."
+  }
+ ],
+ "unsure": []
+}

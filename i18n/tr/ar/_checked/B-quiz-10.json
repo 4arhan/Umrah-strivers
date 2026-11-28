@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "changed": 1,
+ "serious": [
+  {
+   "h": "ll1urt",
+   "what": "«أرى أبو أيوب رضي الله عنه كيف كان النبي ﷺ...» opened with أرى, which a reader takes first as 'I see' (أَرى). The causative 'he showed' also has no object here. It now reads «بيّن أبو أيوب رضي الله عنه بفعله كيف كان النبي ﷺ يغسل رأسه وهو مُحرِم», which keeps 'showed (by doing it)'."
+  }
+ ],
+ "source_issues": [
+  {
+   "h": "1ugfnaw",
+   "ref": "none (no refs on the line; the wording is usually cited as Bukhari 1521 / Muslim 1350)",
+   "issue": "The question quotes 'as the day your mother bore you', but the line has no refs, so the Arabic could not be checked. The well-known text is «مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ», but the sources shown do not include it. As BRIEF.md asks, the translation gives the phrase without quotation marks («يعيدك كيوم ولدتك أمك»). A ref should be added."
+  },
+  {
+   "h": "1oq14a5",
+   "ref": "muslim:1374",
+   "issue": "The English says he declared sacred 'what lies between its two mountains, as Ibrahim declared Makkah sacred'. The cited narrations do not say 'mountains'. [e] has «إِنِّي حَرَّمْتُ مَا بَيْنَ لاَبَتَىِ الْمَدِينَةِ كَمَا حَرَّمَ إِبْرَاهِيمُ مَكَّةَ» (its two lava fields), and [a] has «حَرَّمْتُ الْمَدِينَةَ حَرَامًا مَا بَيْنَ مَأْزِمَيْهَا» (its two mountain passes). The translation follows the English («ما بين جبليها»)."
+  },
+  {
+   "h": "ynw32a",
+   "ref": "bukhari:1556",
+   "issue": "The English puts '[between Safa and Marwah]' inside Aishah's words. The Arabic says only «ثُمَّ طَافُوا طَوَافًا وَاحِدًا بَعْدَ أَنْ رَجَعُوا مِنْ مِنًى» and does not say which circuit is meant. Reading it as the sa'i is an interpretation; the published English makes the same insertion. The square brackets mark it as a gloss, and the translation keeps them as brackets inside the quotation."
+  }
+ ],
+ "unsure": [
+  {
+   "h": "ioi44q",
+   "what": "The English says the same thing twice: 'Most scholars allow those who cannot to stone at night. Those who cannot may stone at night.' The second sentence also drops 'most scholars', so it states the ruling without its qualifier. The translation keeps both sentences: «ويجيز أكثر العلماء للعاجز أن يرمي ليلًا. ومن عجز فله أن يرمي ليلًا.» The English probably needs the second sentence removed, and the translation should then follow."
+  }
+ ]
+}
